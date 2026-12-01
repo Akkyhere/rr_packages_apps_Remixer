@@ -30,7 +30,8 @@
         <com.resurrection.settings.statusbar.DualRowDeckPreference
             android:key="dual_statusbar_right_top"
             android:title="@string/dual_row_right_top"
-            android:entries="@array/dual_row_right_top_entries" />
+            android:entries="@array/dual_row_right_top_entries"
+            android:entryValues="@array/dual_row_right_top_values" />
     </PreferenceCategory>
 
     <PreferenceCategory
@@ -43,6 +44,9 @@
             android:summary="@string/dual_row_notif_icons_summary"
             android:entries="@array/dual_row_notif_icons_values"
             android:entryValues="@array/dual_row_notif_icons_values" />
+        <com.resurrection.settings.statusbar.DualRowStepperPreference
+            android:key="dual_statusbar_gap"
+            android:title="@string/dual_row_gap" />
         <com.resurrection.settings.statusbar.DualRowStepperPreference
             android:key="dual_statusbar_clearance"
             android:title="@string/dual_row_clearance"

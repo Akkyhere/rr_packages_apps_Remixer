@@ -14,7 +14,7 @@
     <string name="dual_row_sides">Rows on</string>
     <string name="dual_row_sides_summary">Which side of the bar splits in two</string>
     <string name="dual_row_left_top">Left side</string>
-    <string name="dual_row_left_top_summary">What sits in the upper row</string>
+    <string name="dual_row_left_top_summary">Two rows, or one tall clock</string>
     <string name="dual_row_left_one">The left side keeps one row</string>
     <string name="dual_row_right_top">Right side</string>
     <string name="dual_row_right_top_summary">What sits in the upper row</string>
@@ -22,6 +22,9 @@
     <string name="dual_row_fit">Size and spacing</string>
     <string name="dual_row_notif_icons">Notification icons</string>
     <string name="dual_row_notif_icons_summary">Most shown before the dot, room allowing</string>
+    <string name="dual_row_gap">Row gap</string>
+    <string name="dual_row_gap_summary">Rows closer or further apart, up to ±%1$d dp here</string>
+    <string name="dual_row_gap_none">No room to move the rows on this phone</string>
     <string name="dual_row_clearance">Camera clearance</string>
     <string name="dual_row_clearance_summary">Extra room each side of the camera hole</string>
     <string name="dual_row_clearance_none">No camera hole in this phone\'s bar</string>
@@ -31,7 +34,7 @@
     <string name="dual_row_pad_start_summary">Room at the clock\'s edge</string>
     <string name="dual_row_pad_end_summary">Room at the battery\'s edge</string>
     <string name="dual_row_reset">Reset spacing</string>
-    <string name="dual_row_reset_summary">Camera clearance and padding back to 0</string>
+    <string name="dual_row_reset_summary">Row gap, camera clearance and padding back to 0</string>
     <string name="dual_row_value">%1$s dp</string>
     <string name="dual_row_less">%1$s, less</string>
     <string name="dual_row_more">%1$s, more</string>
@@ -69,10 +72,17 @@
     <string-array name="dual_row_left_top_entries">
         <item>Clock on top</item>
         <item>Icons on top</item>
+        <item>Time over date</item>
     </string-array>
     <string-array name="dual_row_right_top_entries">
         <item>Battery on top</item>
         <item>Icons on top</item>
+        <item>Network on top</item>
+    </string-array>
+    <string-array name="dual_row_right_top_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>3</item>
     </string-array>
     <string-array name="dual_row_notif_icons_values" translatable="false">
         <item>4</item>

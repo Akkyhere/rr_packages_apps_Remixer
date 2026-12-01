@@ -36,6 +36,7 @@ final class DualRowPainter {
     private static final int CHIP = 3;
     private static final int TRAFFIC = 4;
     private static final int DOT = 5;
+    private static final int STACK = 6;
 
     private static final int WIFI = 0;
     private static final int SIGNAL_3 = 1;
@@ -106,7 +107,9 @@ final class DualRowPainter {
     private final int[] mLockWall;
     private int mLevel;
     private String mTime = "";
+    private String mDate = "";
     private String mCarrier = "";
+    private float mGap;
 
     DualRowPainter(Context context) {
         mContext = context;
@@ -135,8 +138,10 @@ final class DualRowPainter {
     void refresh() {
         mLevel = Math.max(0, Math.min(100, mContext.getSystemService(BatteryManager.class)
                 .getIntProperty(BatteryManager.BATTERY_PROPERTY_CAPACITY)));
-        mTime = DateFormat.format(DateFormat.is24HourFormat(mContext) ? "H:mm" : "h:mm",
-                System.currentTimeMillis()).toString();
+        final long now = System.currentTimeMillis();
+        mTime = DateFormat.format(DateFormat.is24HourFormat(mContext) ? "H:mm" : "h:mm", now)
+                .toString();
+        mDate = DateFormat.format("EEE d", now).toString();
         final TelephonyManager telephony = mContext.getSystemService(TelephonyManager.class);
         final String carrier = telephony == null ? null : telephony.getNetworkOperatorName();
         mCarrier = TextUtils.isEmpty(carrier)
@@ -156,7 +161,13 @@ final class DualRowPainter {
         final int traffic = busy ? look.traffic : DualRowLook.NONE;
         final int limit = look.left() ? look.icons : bar.notifications;
         final float avail = bar.height - bar.top;
-        final float half = avail / 2;
+        final float slack = Math.max(0, avail - 2 * bar.icon);
+        final float gap = frame.start || frame.end
+                ? Math.max(-slack, Math.min(slack, look.gap)) : 0;
+        final float half = (avail - gap) / 2;
+        final float lower = bar.top + half + gap;
+        final boolean tall = frame.start && look.left == DualRowSettings.STACK;
+        frame.gap = look.gap;
         final float clear = !lock && bar.gap > 0 && (frame.start || frame.end)
                 ? look.clearance : 0;
         final float side = bar.side - clear;
@@ -165,17 +176,17 @@ final class DualRowPainter {
             final List<Item> carrier = new ArrayList<>();
             carrier.add(text(mCarrier, 14, 500, 0, 0));
             frame.rows.add(new Row(bar.start, bar.top, side, avail, false, carrier));
-        } else if (!frame.start) {
-            final List<Item> items = clock(weather);
+        } else if (!frame.start || tall) {
+            final List<Item> items = clock(weather, tall);
             items.addAll(icons(scene, traffic, limit, side - width(items)));
             frame.rows.add(new Row(bar.start, bar.top, side, avail, false, items));
         } else {
             final boolean iconsTop = look.left == DualRowSettings.ICONS_TOP;
             final float inset = look.corners ? bar.stepIn(false, half) : 0;
             frame.rows.add(new Row(bar.start, bar.top, side, half, false, startPad(iconsTop
-                    ? icons(scene, traffic, limit, side - inset) : clock(weather), inset)));
-            frame.rows.add(new Row(bar.start, bar.top + half, side, half, false,
-                    iconsTop ? clock(weather) : icons(scene, traffic, limit, side)));
+                    ? icons(scene, traffic, limit, side - inset) : clock(weather, false), inset)));
+            frame.rows.add(new Row(bar.start, lower, side, half, false,
+                    iconsTop ? clock(weather, false) : icons(scene, traffic, limit, side)));
         }
         final List<Item> extras = extras(weather, traffic);
         if (!frame.end) {
@@ -183,20 +194,40 @@ final class DualRowPainter {
             extras.addAll(battery());
             frame.rows.add(new Row(end, bar.top, side, avail, true, endPad(extras, 4)));
         } else {
-            final boolean iconsTop = look.right == DualRowSettings.ICONS_TOP;
             final float inset = look.corners ? bar.stepIn(true, half) : 0;
-            extras.addAll(battery());
-            final List<Item> top = iconsTop ? endPad(status(scene), 10) : endPad(extras, 4);
-            final List<Item> bottom = iconsTop ? endPad(extras, 4) : endPad(status(scene), 10);
+            final List<Item> top;
+            final List<Item> bottom;
+            switch (look.right) {
+                case DualRowSettings.ICONS_TOP -> {
+                    top = endPad(status(scene), 10);
+                    bottom = endPad(append(extras, battery()), 4);
+                }
+                case DualRowSettings.NETWORK_TOP -> {
+                    top = endPad(append(endPad(network(scene), 6), battery()), 4);
+                    bottom = endPad(append(extras, others(scene)), 10);
+                }
+                default -> {
+                    top = endPad(append(extras, battery()), 4);
+                    bottom = endPad(status(scene), 10);
+                }
+            }
             frame.rows.add(new Row(end, bar.top, side, half, true, endPad(top, inset)));
-            frame.rows.add(new Row(end, bar.top + half, side, half, true, bottom));
+            frame.rows.add(new Row(end, lower, side, half, true, bottom));
         }
         return frame;
     }
 
-    private List<Item> clock(int weather) {
+    private List<Item> clock(int weather, boolean tall) {
         final List<Item> items = new ArrayList<>();
-        items.add(text(mTime, 14, 500, 0, 2));
+        if (tall) {
+            font(14, 500);
+            final float time = mText.measureText(mTime);
+            font(8.7f, 500);
+            items.add(new Item(STACK, null, 14, 500, 0,
+                    Math.max(time, mText.measureText(mDate)), 0, 8));
+        } else {
+            items.add(text(mTime, 14, 500, 0, 2));
+        }
         if (weather == DualRowLook.START) {
             items.addAll(forecast());
         }
@@ -256,11 +287,14 @@ final class DualRowPainter {
     }
 
     private List<Item> status(int scene) {
+        return append(others(scene), network(scene));
+    }
+
+    private List<Item> others(int scene) {
         final List<Item> items = new ArrayList<>();
         for (int icon : STATUS[scene]) {
             items.add(new Item(ICON, null, 15, 0, icon, 18, 0, 0));
         }
-        items.addAll(network(scene));
         return items;
     }
 
@@ -281,6 +315,11 @@ final class DualRowPainter {
     private Item text(String text, float size, int weight, float ml, float mr) {
         font(size, weight);
         return new Item(TEXT, text, size, weight, 0, mText.measureText(text), ml, mr);
+    }
+
+    private static List<Item> append(List<Item> items, List<Item> more) {
+        items.addAll(more);
+        return items;
     }
 
     private static List<Item> startPad(List<Item> items, float pad) {
@@ -309,6 +348,7 @@ final class DualRowPainter {
             float from, float radius, float density) {
         final float d = density;
         final DualRowBar bar = frame.bar;
+        mGap = frame.gap;
         canvas.save();
         mRect.set(x * d, y * d, (x + w) * d, (y + h) * d);
         mPath.reset();
@@ -387,6 +427,14 @@ final class DualRowPainter {
                 canvas.drawText("MB/s", x + item.width, baseline(cy + 4.5f), mText);
                 mText.setTextAlign(Paint.Align.LEFT);
             }
+            case STACK -> {
+                final float block = 23 + mGap;
+                font(14, 500);
+                mText.setColor(WHITE);
+                canvas.drawText(mTime, x, baseline(cy - block / 2 + 6.5f), mText);
+                font(8.7f, 500);
+                canvas.drawText(mDate, x, baseline(cy + block / 2 - 5), mText);
+            }
             default -> {
                 mFill.setColor(WHITE);
                 canvas.drawCircle(x + 2, cy, 2, mFill);
@@ -428,6 +476,7 @@ final class DualRowPainter {
         final List<Row> rows = new ArrayList<>();
         boolean start;
         boolean end;
+        float gap;
 
         Frame(DualRowBar bar, Shader wall) {
             this.bar = bar;

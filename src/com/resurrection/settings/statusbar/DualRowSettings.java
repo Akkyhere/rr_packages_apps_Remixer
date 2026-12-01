@@ -32,13 +32,16 @@ public class DualRowSettings extends SettingsPreferenceFragment {
     static final String LOCKSCREEN = "dual_statusbar_lockscreen";
     static final String LANDSCAPE = "dual_statusbar_landscape";
     static final String CLEARANCE = "dual_statusbar_clearance";
+    static final String GAP = "dual_statusbar_gap";
     static final int LEFT_ONLY = 1;
     static final int RIGHT_ONLY = 2;
     static final int ICONS_TOP = 1;
+    static final int STACK = 2;
+    static final int NETWORK_TOP = 3;
     private static final String[] KEYS = {ON, SIDES, LEFT_TOP, RIGHT_TOP, NOTIF_ICONS, CORNERS,
             LOCKSCREEN, LANDSCAPE};
     private static final String[] SIZES = {CLEARANCE, "statusbar_extra_padding_top",
-            "statusbar_extra_padding_start", "statusbar_extra_padding_end"};
+            "statusbar_extra_padding_start", "statusbar_extra_padding_end", GAP};
 
     private final ContentObserver mObserver = new ContentObserver(
             new Handler(Looper.getMainLooper())) {
@@ -52,6 +55,7 @@ public class DualRowSettings extends SettingsPreferenceFragment {
     private DualRowStagePreference mStage;
     private DualRowDeckPreference mLeftTop;
     private DualRowDeckPreference mRightTop;
+    private DualRowStepperPreference mGap;
     private Preference mMaster;
     private Preference mLockscreen;
     private Preference mLandscape;
@@ -68,6 +72,7 @@ public class DualRowSettings extends SettingsPreferenceFragment {
         mLockscreen = findPreference(LOCKSCREEN);
         mLandscape = findPreference(LANDSCAPE);
         mReset = findPreference("dual_row_reset");
+        mGap = findPreference(GAP);
         for (int i = 0; i < SIZES.length; i++) {
             mSteppers[i] = findPreference(SIZES[i]);
         }
@@ -107,11 +112,19 @@ public class DualRowSettings extends SettingsPreferenceFragment {
         final DualRowBar portrait = new DualRowBar(context, systemUi, Surface.ROTATION_0);
         final DualRowBar landscape = new DualRowBar(context, systemUi, Surface.ROTATION_90);
         final DualRowLook look = DualRowLook.read(getContentResolver(), portrait.notifications);
+        final float avail = portrait.height - portrait.top;
+        final float slack = Math.max(0, avail - 2 * portrait.icon);
+        final int room = Math.min(6, (int) slack);
         mMaster.setEnabled(portrait.fits);
         mMaster.setSummary(!portrait.fits
                 ? getString(R.string.dual_row_too_short, dp(portrait.height))
-                : look.on ? getString(R.string.dual_row_on, dp((portrait.height - portrait.top) / 2))
+                : look.on ? getString(R.string.dual_row_on,
+                        dp((avail - Math.max(-slack, Math.min(slack, look.gap))) / 2))
                 : getString(R.string.dual_row_off));
+        mGap.setRange(-room, room);
+        mGap.setEnabled(room > 0);
+        mGap.setSummary(room > 0 ? getString(R.string.dual_row_gap_summary, room)
+                : getString(R.string.dual_row_gap_none));
         mLeftTop.setEnabled(look.sides != RIGHT_ONLY);
         mLeftTop.setSummary(look.sides == RIGHT_ONLY ? R.string.dual_row_left_one
                 : R.string.dual_row_left_top_summary);

@@ -23,6 +23,7 @@ final class DualRowLook {
     boolean lockscreen = true;
     boolean landscape;
     int clearance;
+    int gap;
     int weather = NONE;
     int traffic = NONE;
 
@@ -37,6 +38,7 @@ final class DualRowLook {
         look.lockscreen = get(resolver, DualRowSettings.LOCKSCREEN, 1) != 0;
         look.landscape = get(resolver, DualRowSettings.LANDSCAPE, 0) != 0;
         look.clearance = Math.max(0, get(resolver, DualRowSettings.CLEARANCE, 0));
+        look.gap = get(resolver, DualRowSettings.GAP, 0);
         look.weather = get(resolver, "status_bar_weather", 0) == 0 ? NONE
                 : get(resolver, "status_bar_weather_position", 0) == 0 ? START : END;
         final int traffic = LineageSettings.Secure.getInt(resolver, "network_traffic_position", 1);
@@ -60,6 +62,7 @@ final class DualRowLook {
         look.lockscreen = lockscreen;
         look.landscape = landscape;
         look.clearance = clearance;
+        look.gap = gap;
         look.weather = weather;
         look.traffic = traffic;
         return look;
