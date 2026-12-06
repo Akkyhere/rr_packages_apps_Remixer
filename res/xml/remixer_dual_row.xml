@@ -47,6 +47,10 @@
         android:title="@string/dual_row_style"
         android:dependency="use_dual_statusbar_mod">
         <com.resurrection.settings.island.IslandSegmentsPreference
+            android:key="dual_statusbar_day_color"
+            android:title="@string/dual_row_day"
+            android:entries="@array/dual_row_day_entries" />
+        <com.resurrection.settings.island.IslandSegmentsPreference
             android:key="dual_statusbar_traffic_pill"
             android:title="@string/dual_row_pill"
             android:entries="@array/dual_row_pill_entries" />

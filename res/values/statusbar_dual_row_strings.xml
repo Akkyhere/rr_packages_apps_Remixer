@@ -21,6 +21,9 @@
     <string name="dual_row_right_top_summary">What sits in the upper row</string>
     <string name="dual_row_right_one">The right side keeps one row</string>
     <string name="dual_row_style">Style</string>
+    <string name="dual_row_day">Day number</string>
+    <string name="dual_row_day_summary">The big date in Big day</string>
+    <string name="dual_row_day_off">Shows with Big day on the left</string>
     <string name="dual_row_pill">Traffic pill</string>
     <string name="dual_row_pill_summary">Network speed in a soft pill on the right</string>
     <string name="dual_row_pill_off">Shows once network speed sits on the right of the bar</string>
@@ -74,6 +77,7 @@
     </string-array>
     <string-array name="dual_row_presets">
         <item>Classic</item>
+        <item>Big day</item>
         <item>Traffic pill</item>
         <item>Stacked</item>
         <item>Compact</item>
@@ -81,6 +85,7 @@
     </string-array>
     <string-array name="dual_row_preset_summaries">
         <item>Clock and battery up top</item>
+        <item>Date beside the weekday and time</item>
         <item>Speed and weather up top, in a pill</item>
         <item>Time over date, status icons up top</item>
         <item>Two rows on the right only</item>
@@ -95,6 +100,7 @@
         <item>Clock on top</item>
         <item>Icons on top</item>
         <item>Time over date</item>
+        <item>Big day</item>
     </string-array>
     <string-array name="dual_row_right_top_entries">
         <item>Battery on top</item>
@@ -107,6 +113,11 @@
         <item>1</item>
         <item>2</item>
         <item>3</item>
+    </string-array>
+    <string-array name="dual_row_day_entries">
+        <item>Accent</item>
+        <item>Soft</item>
+        <item>Clock</item>
     </string-array>
     <string-array name="dual_row_pill_entries">
         <item>Off</item>

@@ -26,6 +26,7 @@ final class DualRowLook {
     int gap;
     int pill;
     boolean line;
+    int day;
     int weather = NONE;
     int traffic = NONE;
 
@@ -43,6 +44,7 @@ final class DualRowLook {
         look.gap = get(resolver, DualRowSettings.GAP, 0);
         look.pill = get(resolver, DualRowSettings.TRAFFIC_PILL, 0);
         look.line = get(resolver, DualRowSettings.BATTERY_LINE, 0) != 0;
+        look.day = get(resolver, DualRowSettings.DAY_COLOR, 0);
         look.weather = get(resolver, "status_bar_weather", 0) == 0 ? NONE
                 : get(resolver, "status_bar_weather_position", 0) == 0 ? START : END;
         final int traffic = LineageSettings.Secure.getInt(resolver, "network_traffic_position", 1);
@@ -69,6 +71,7 @@ final class DualRowLook {
         look.gap = gap;
         look.pill = pill;
         look.line = line;
+        look.day = day;
         look.weather = weather;
         look.traffic = traffic;
         return look;

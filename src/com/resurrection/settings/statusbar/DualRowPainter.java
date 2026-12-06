@@ -38,6 +38,7 @@ final class DualRowPainter {
     private static final int TRAFFIC = 4;
     private static final int DOT = 5;
     private static final int STACK = 6;
+    private static final int BIG = 7;
 
     private static final int WIFI = 0;
     private static final int SIGNAL_3 = 1;
@@ -112,8 +113,10 @@ final class DualRowPainter {
     private boolean mCharging;
     private String mTime = "";
     private String mDate = "";
+    private String mDayOfMonth = "";
+    private String mWeekday = "";
     private String mCarrier = "";
-    private float mGap;
+    private Frame mFrame;
 
     DualRowPainter(Context context) {
         mContext = context;
@@ -151,6 +154,8 @@ final class DualRowPainter {
         mTime = DateFormat.format(DateFormat.is24HourFormat(mContext) ? "H:mm" : "h:mm", now)
                 .toString();
         mDate = DateFormat.format("EEE d", now).toString();
+        mDayOfMonth = DateFormat.format("dd", now).toString();
+        mWeekday = DateFormat.format("EEE", now).toString();
         final TelephonyManager telephony = mContext.getSystemService(TelephonyManager.class);
         final String carrier = telephony == null ? null : telephony.getNetworkOperatorName();
         mCarrier = TextUtils.isEmpty(carrier)
@@ -175,8 +180,10 @@ final class DualRowPainter {
                 ? Math.max(-slack, Math.min(slack, look.gap)) : 0;
         final float half = (avail - gap) / 2;
         final float lower = bar.top + half + gap;
-        final boolean tall = frame.start && look.left == DualRowSettings.STACK;
+        final boolean tall = frame.start && (look.left == DualRowSettings.STACK
+                || look.left == DualRowSettings.BIG_DAY);
         frame.gap = look.gap;
+        frame.dayColor = look.day;
         frame.line = look.line && !lock && (frame.start || frame.end);
         final float clear = !lock && bar.gap > 0 && (frame.start || frame.end)
                 ? look.clearance : 0;
@@ -187,16 +194,17 @@ final class DualRowPainter {
             carrier.add(text(mCarrier, 14, 500, 0, 0));
             frame.rows.add(new Row(bar.start, bar.top, side, avail, false, carrier));
         } else if (!frame.start || tall) {
-            final List<Item> items = clock(weather, tall);
+            final List<Item> items = clock(weather, tall ? look.left : 0, avail, gap);
             items.addAll(icons(scene, traffic, limit, side - width(items)));
             frame.rows.add(new Row(bar.start, bar.top, side, avail, false, items));
         } else {
             final boolean iconsTop = look.left == DualRowSettings.ICONS_TOP;
             final float inset = look.corners ? bar.stepIn(false, half) : 0;
             frame.rows.add(new Row(bar.start, bar.top, side, half, false, startPad(iconsTop
-                    ? icons(scene, traffic, limit, side - inset) : clock(weather, false), inset)));
+                    ? icons(scene, traffic, limit, side - inset) : clock(weather, 0, avail, gap),
+                    inset)));
             frame.rows.add(new Row(bar.start, lower, side, half, false,
-                    iconsTop ? clock(weather, false) : icons(scene, traffic, limit, side)));
+                    iconsTop ? clock(weather, 0, avail, gap) : icons(scene, traffic, limit, side)));
         }
         final List<Item> extras = extras(weather, traffic, frame.end ? look.pill : 0);
         if (!frame.end) {
@@ -231,9 +239,22 @@ final class DualRowPainter {
         return frame;
     }
 
-    private List<Item> clock(int weather, boolean tall) {
+    private List<Item> clock(int weather, int face, float avail, float gap) {
         final List<Item> items = new ArrayList<>();
-        if (tall) {
+        if (face == DualRowSettings.BIG_DAY) {
+            final float size = Math.max(21, Math.min(36, ((avail + gap) / 2 + 14 * 0.96f) * 1.15f));
+            font(size, 450);
+            mText.setLetterSpacing(-0.04f);
+            final float day = steady(mDayOfMonth);
+            font(12.6f, 500);
+            mText.setLetterSpacing(-0.01f);
+            final float weekday = steady(mWeekday);
+            font(14, 500);
+            final Item big = new Item(BIG, null, size, 450, 0,
+                    day + 5.5f + Math.max(weekday, steady(mTime)), 0, 8);
+            big.split = day;
+            items.add(big);
+        } else if (face == DualRowSettings.STACK) {
             font(14, 500);
             final float time = mText.measureText(mTime);
             font(8.7f, 500);
@@ -332,6 +353,25 @@ final class DualRowPainter {
         return new Item(TEXT, text, size, weight, 0, mText.measureText(text), ml, mr);
     }
 
+    private float steady(String text) {
+        char widest = '0';
+        float most = -1;
+        for (char d = '0'; d <= '9'; d++) {
+            final float w = mText.measureText(String.valueOf(d));
+            if (w > most) {
+                most = w;
+                widest = d;
+            }
+        }
+        final char[] chars = text.toCharArray();
+        for (int i = 0; i < chars.length; i++) {
+            if (chars[i] >= '0' && chars[i] <= '9') {
+                chars[i] = widest;
+            }
+        }
+        return mText.measureText(chars, 0, chars.length);
+    }
+
     private static List<Item> append(List<Item> items, List<Item> more) {
         items.addAll(more);
         return items;
@@ -363,7 +403,7 @@ final class DualRowPainter {
             float from, float radius, float density) {
         final float d = density;
         final DualRowBar bar = frame.bar;
-        mGap = frame.gap;
+        mFrame = frame;
         canvas.save();
         mRect.set(x * d, y * d, (x + w) * d, (y + h) * d);
         mPath.reset();
@@ -462,12 +502,35 @@ final class DualRowPainter {
                 mText.setTextAlign(Paint.Align.LEFT);
             }
             case STACK -> {
-                final float block = 23 + mGap;
+                final float block = 23 + mFrame.gap;
                 font(14, 500);
                 mText.setColor(WHITE);
                 canvas.drawText(mTime, x, baseline(cy - block / 2 + 6.5f), mText);
                 font(8.7f, 500);
                 canvas.drawText(mDate, x, baseline(cy + block / 2 - 5), mText);
+            }
+            case BIG -> {
+                final DualRowBar bar = mFrame.bar;
+                final float avail = bar.height - bar.top;
+                final float slack = Math.max(0, avail - 2 * bar.icon);
+                final float gap = Math.max(-slack, Math.min(slack, mFrame.gap));
+                final float row = (avail - gap) / 2;
+                final float top = cy - avail / 2;
+                final float stack = x + item.split + 5.5f + (item.width - item.split - 5.5f) / 2;
+                mText.setTextAlign(Paint.Align.CENTER);
+                font(item.size, item.weight);
+                mText.setLetterSpacing(-0.04f);
+                mText.setColor(mFrame.dayColor == 0 ? mAccent
+                        : mFrame.dayColor == 1 ? 0xBEFFFFFF : WHITE);
+                canvas.drawText(mDayOfMonth, x + item.split / 2, baseline(cy), mText);
+                font(12.6f, 500);
+                mText.setLetterSpacing(-0.01f);
+                mText.setColor(0xF5FFFFFF);
+                canvas.drawText(mWeekday, stack, baseline(top + row / 2), mText);
+                font(14, 500);
+                mText.setColor(WHITE);
+                canvas.drawText(mTime, stack, baseline(top + row + gap + row / 2), mText);
+                mText.setTextAlign(Paint.Align.LEFT);
             }
             default -> {
                 mFill.setColor(WHITE);
@@ -497,6 +560,7 @@ final class DualRowPainter {
 
     private void font(float size, int weight) {
         mText.setTextSize(size);
+        mText.setLetterSpacing(0);
         mText.setTypeface(Typeface.create(Typeface.DEFAULT, weight, false));
     }
 
@@ -512,6 +576,7 @@ final class DualRowPainter {
         boolean end;
         boolean line;
         float gap;
+        int dayColor;
 
         Frame(DualRowBar bar, Shader wall) {
             this.bar = bar;
@@ -528,6 +593,7 @@ final class DualRowPainter {
         final float width;
         float ml;
         float mr;
+        float split;
 
         Item(int kind, String text, float size, int weight, int icon, float width, float ml,
                 float mr) {

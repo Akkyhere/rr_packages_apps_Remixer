@@ -24,6 +24,7 @@ public class DualRowPresetsPreference extends Preference {
             DualRowSettings.RIGHT_TOP, DualRowSettings.TRAFFIC_PILL};
     private static final int[][] PRESETS = {
             {0, 0, 0, 0},
+            {0, DualRowSettings.BIG_DAY, 0, 1},
             {0, 0, DualRowSettings.SPEED_TOP, 1},
             {0, DualRowSettings.STACK, DualRowSettings.ICONS_TOP, 0},
             {DualRowSettings.RIGHT_ONLY, 0, 0, 0}};

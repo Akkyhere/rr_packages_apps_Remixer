@@ -36,14 +36,16 @@ public class DualRowSettings extends SettingsPreferenceFragment {
     static final String GAP = "dual_statusbar_gap";
     static final String TRAFFIC_PILL = "dual_statusbar_traffic_pill";
     static final String BATTERY_LINE = "dual_statusbar_battery_line";
+    static final String DAY_COLOR = "dual_statusbar_day_color";
     static final int LEFT_ONLY = 1;
     static final int RIGHT_ONLY = 2;
     static final int ICONS_TOP = 1;
     static final int STACK = 2;
     static final int SPEED_TOP = 2;
     static final int NETWORK_TOP = 3;
+    static final int BIG_DAY = 3;
     private static final String[] KEYS = {ON, SIDES, LEFT_TOP, RIGHT_TOP, NOTIF_ICONS, CORNERS,
-            LOCKSCREEN, LANDSCAPE, TRAFFIC_PILL, BATTERY_LINE};
+            LOCKSCREEN, LANDSCAPE, TRAFFIC_PILL, BATTERY_LINE, DAY_COLOR};
     private static final String[] SIZES = {CLEARANCE, "statusbar_extra_padding_top",
             "statusbar_extra_padding_start", "statusbar_extra_padding_end", GAP};
 
@@ -60,6 +62,7 @@ public class DualRowSettings extends SettingsPreferenceFragment {
     private DualRowPresetsPreference mPresets;
     private IslandSegmentsPreference mSides;
     private IslandSegmentsPreference mPill;
+    private IslandSegmentsPreference mDay;
     private DualRowDeckPreference mLeftTop;
     private DualRowDeckPreference mRightTop;
     private DualRowStepperPreference mGap;
@@ -76,6 +79,7 @@ public class DualRowSettings extends SettingsPreferenceFragment {
         mPresets = findPreference("dual_row_presets");
         mSides = findPreference(SIDES);
         mPill = findPreference(TRAFFIC_PILL);
+        mDay = findPreference(DAY_COLOR);
         mMaster = findPreference(ON);
         mLeftTop = findPreference(LEFT_TOP);
         mRightTop = findPreference(RIGHT_TOP);
@@ -149,6 +153,9 @@ public class DualRowSettings extends SettingsPreferenceFragment {
         mPill.setSummary(look.sides == LEFT_ONLY ? R.string.dual_row_lockscreen_needs_right
                 : look.traffic == DualRowLook.END ? R.string.dual_row_pill_summary
                 : R.string.dual_row_pill_off);
+        final boolean bigDay = look.left == BIG_DAY && look.sides != RIGHT_ONLY;
+        mDay.setEnabled(bigDay);
+        mDay.setSummary(bigDay ? R.string.dual_row_day_summary : R.string.dual_row_day_off);
         mSides.sync();
         mPill.sync();
         mLandscape.setEnabled(landscape.fits);
