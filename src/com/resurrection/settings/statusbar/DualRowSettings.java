@@ -19,6 +19,7 @@ import androidx.preference.Preference;
 import com.android.internal.logging.nano.MetricsProto.MetricsEvent;
 import com.android.settings.R;
 import com.android.settings.SettingsPreferenceFragment;
+import com.resurrection.settings.island.IslandSegmentsPreference;
 
 import java.text.DecimalFormat;
 
@@ -33,13 +34,16 @@ public class DualRowSettings extends SettingsPreferenceFragment {
     static final String LANDSCAPE = "dual_statusbar_landscape";
     static final String CLEARANCE = "dual_statusbar_clearance";
     static final String GAP = "dual_statusbar_gap";
+    static final String TRAFFIC_PILL = "dual_statusbar_traffic_pill";
+    static final String BATTERY_LINE = "dual_statusbar_battery_line";
     static final int LEFT_ONLY = 1;
     static final int RIGHT_ONLY = 2;
     static final int ICONS_TOP = 1;
     static final int STACK = 2;
+    static final int SPEED_TOP = 2;
     static final int NETWORK_TOP = 3;
     private static final String[] KEYS = {ON, SIDES, LEFT_TOP, RIGHT_TOP, NOTIF_ICONS, CORNERS,
-            LOCKSCREEN, LANDSCAPE};
+            LOCKSCREEN, LANDSCAPE, TRAFFIC_PILL, BATTERY_LINE};
     private static final String[] SIZES = {CLEARANCE, "statusbar_extra_padding_top",
             "statusbar_extra_padding_start", "statusbar_extra_padding_end", GAP};
 
@@ -53,6 +57,9 @@ public class DualRowSettings extends SettingsPreferenceFragment {
     private final DualRowStepperPreference[] mSteppers =
             new DualRowStepperPreference[SIZES.length];
     private DualRowStagePreference mStage;
+    private DualRowPresetsPreference mPresets;
+    private IslandSegmentsPreference mSides;
+    private IslandSegmentsPreference mPill;
     private DualRowDeckPreference mLeftTop;
     private DualRowDeckPreference mRightTop;
     private DualRowStepperPreference mGap;
@@ -66,6 +73,9 @@ public class DualRowSettings extends SettingsPreferenceFragment {
         super.onCreate(icicle);
         addPreferencesFromResource(R.xml.remixer_dual_row);
         mStage = findPreference("dual_row_stage");
+        mPresets = findPreference("dual_row_presets");
+        mSides = findPreference(SIDES);
+        mPill = findPreference(TRAFFIC_PILL);
         mMaster = findPreference(ON);
         mLeftTop = findPreference(LEFT_TOP);
         mRightTop = findPreference(RIGHT_TOP);
@@ -131,9 +141,16 @@ public class DualRowSettings extends SettingsPreferenceFragment {
         mRightTop.setEnabled(look.sides != LEFT_ONLY);
         mRightTop.setSummary(look.sides == LEFT_ONLY ? R.string.dual_row_right_one
                 : R.string.dual_row_right_top_summary);
-        mLockscreen.setEnabled(look.sides != LEFT_ONLY);
+        mLockscreen.setEnabled(look.sides != LEFT_ONLY && look.right != SPEED_TOP);
         mLockscreen.setSummary(look.sides == LEFT_ONLY ? R.string.dual_row_lockscreen_needs_right
+                : look.right == SPEED_TOP ? R.string.dual_row_lockscreen_speed
                 : R.string.dual_row_lockscreen_summary);
+        mPill.setEnabled(look.sides != LEFT_ONLY);
+        mPill.setSummary(look.sides == LEFT_ONLY ? R.string.dual_row_lockscreen_needs_right
+                : look.traffic == DualRowLook.END ? R.string.dual_row_pill_summary
+                : R.string.dual_row_pill_off);
+        mSides.sync();
+        mPill.sync();
         mLandscape.setEnabled(landscape.fits);
         mLandscape.setSummary(landscape.fits ? R.string.dual_row_landscape_summary
                 : R.string.dual_row_landscape_too_short);
@@ -147,6 +164,7 @@ public class DualRowSettings extends SettingsPreferenceFragment {
         }
         mReset.setEnabled(sized);
         mStage.update(portrait, landscape, look);
+        mPresets.update(portrait, look);
         mLeftTop.update(portrait, look);
         mRightTop.update(portrait, look);
     }

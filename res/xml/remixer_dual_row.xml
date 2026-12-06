@@ -15,6 +15,14 @@
         android:defaultValue="false" />
 
     <PreferenceCategory
+        android:key="dual_row_presets_category"
+        android:title="@string/dual_row_presets"
+        android:dependency="use_dual_statusbar_mod">
+        <com.resurrection.settings.statusbar.DualRowPresetsPreference
+            android:key="dual_row_presets" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="dual_row_layout_category"
         android:title="@string/dual_row_layout"
         android:dependency="use_dual_statusbar_mod">
@@ -32,6 +40,21 @@
             android:title="@string/dual_row_right_top"
             android:entries="@array/dual_row_right_top_entries"
             android:entryValues="@array/dual_row_right_top_values" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="dual_row_style_category"
+        android:title="@string/dual_row_style"
+        android:dependency="use_dual_statusbar_mod">
+        <com.resurrection.settings.island.IslandSegmentsPreference
+            android:key="dual_statusbar_traffic_pill"
+            android:title="@string/dual_row_pill"
+            android:entries="@array/dual_row_pill_entries" />
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="dual_statusbar_battery_line"
+            android:title="@string/dual_row_line"
+            android:summary="@string/dual_row_line_summary"
+            android:defaultValue="false" />
     </PreferenceCategory>
 
     <PreferenceCategory

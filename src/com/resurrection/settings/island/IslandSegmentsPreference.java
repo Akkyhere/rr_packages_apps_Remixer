@@ -52,6 +52,13 @@ public class IslandSegmentsPreference extends Preference {
         return -1;
     }
 
+    public void sync() {
+        final int value = value();
+        for (int i = 0; i < mSegments.length; i++) {
+            mSegments[i].setSelected(i == value);
+        }
+    }
+
     private void pick(int entry) {
         Settings.System.putIntForUser(getContext().getContentResolver(), getKey(),
                 mValues[entry], UserHandle.USER_CURRENT);

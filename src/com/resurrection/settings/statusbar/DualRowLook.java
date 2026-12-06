@@ -24,6 +24,8 @@ final class DualRowLook {
     boolean landscape;
     int clearance;
     int gap;
+    int pill;
+    boolean line;
     int weather = NONE;
     int traffic = NONE;
 
@@ -39,6 +41,8 @@ final class DualRowLook {
         look.landscape = get(resolver, DualRowSettings.LANDSCAPE, 0) != 0;
         look.clearance = Math.max(0, get(resolver, DualRowSettings.CLEARANCE, 0));
         look.gap = get(resolver, DualRowSettings.GAP, 0);
+        look.pill = get(resolver, DualRowSettings.TRAFFIC_PILL, 0);
+        look.line = get(resolver, DualRowSettings.BATTERY_LINE, 0) != 0;
         look.weather = get(resolver, "status_bar_weather", 0) == 0 ? NONE
                 : get(resolver, "status_bar_weather_position", 0) == 0 ? START : END;
         final int traffic = LineageSettings.Secure.getInt(resolver, "network_traffic_position", 1);
@@ -63,6 +67,8 @@ final class DualRowLook {
         look.landscape = landscape;
         look.clearance = clearance;
         look.gap = gap;
+        look.pill = pill;
+        look.line = line;
         look.weather = weather;
         look.traffic = traffic;
         return look;
@@ -82,6 +88,7 @@ final class DualRowLook {
             case DualRowSettings.SIDES -> sides;
             case DualRowSettings.LEFT_TOP -> left;
             case DualRowSettings.RIGHT_TOP -> right;
+            case DualRowSettings.TRAFFIC_PILL -> pill;
             default -> 0;
         };
     }
@@ -91,6 +98,7 @@ final class DualRowLook {
             case DualRowSettings.SIDES -> sides = value;
             case DualRowSettings.LEFT_TOP -> left = value;
             case DualRowSettings.RIGHT_TOP -> right = value;
+            case DualRowSettings.TRAFFIC_PILL -> pill = value;
             default -> { }
         }
         return this;
@@ -105,6 +113,6 @@ final class DualRowLook {
     }
 
     boolean lockRows() {
-        return right() && lockscreen;
+        return right() && lockscreen && right != DualRowSettings.SPEED_TOP;
     }
 }

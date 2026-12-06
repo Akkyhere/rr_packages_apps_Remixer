@@ -10,6 +10,7 @@
     <string name="dual_row_too_short">This phone\'s %1$s dp bar is too short for two rows</string>
     <string name="dual_row_caption">This phone · %1$s dp bar</string>
     <string name="dual_row_try">Try it</string>
+    <string name="dual_row_presets">Presets</string>
     <string name="dual_row_layout">Rows and slots</string>
     <string name="dual_row_sides">Rows on</string>
     <string name="dual_row_sides_summary">Which side of the bar splits in two</string>
@@ -19,6 +20,12 @@
     <string name="dual_row_right_top">Right side</string>
     <string name="dual_row_right_top_summary">What sits in the upper row</string>
     <string name="dual_row_right_one">The right side keeps one row</string>
+    <string name="dual_row_style">Style</string>
+    <string name="dual_row_pill">Traffic pill</string>
+    <string name="dual_row_pill_summary">Network speed in a soft pill on the right</string>
+    <string name="dual_row_pill_off">Shows once network speed sits on the right of the bar</string>
+    <string name="dual_row_line">Battery line</string>
+    <string name="dual_row_line_summary">A thin battery level line along the bottom of the bar</string>
     <string name="dual_row_fit">Size and spacing</string>
     <string name="dual_row_notif_icons">Notification icons</string>
     <string name="dual_row_notif_icons_summary">Most shown before the dot, room allowing</string>
@@ -42,6 +49,7 @@
     <string name="dual_row_lockscreen">Lock screen</string>
     <string name="dual_row_lockscreen_summary">Battery and status icons in two rows there too</string>
     <string name="dual_row_lockscreen_needs_right">Needs two rows on the right</string>
+    <string name="dual_row_lockscreen_speed">Keeps one row there with Speed on top</string>
     <string name="dual_row_landscape">Landscape</string>
     <string name="dual_row_landscape_summary">Two rows when the phone is sideways</string>
     <string name="dual_row_landscape_too_short">Too short on this phone when sideways</string>
@@ -64,6 +72,20 @@
         <item>Busy</item>
         <item>On a call</item>
     </string-array>
+    <string-array name="dual_row_presets">
+        <item>Classic</item>
+        <item>Traffic pill</item>
+        <item>Stacked</item>
+        <item>Compact</item>
+        <item>Your mix</item>
+    </string-array>
+    <string-array name="dual_row_preset_summaries">
+        <item>Clock and battery up top</item>
+        <item>Speed and weather up top, in a pill</item>
+        <item>Time over date, status icons up top</item>
+        <item>Two rows on the right only</item>
+        <item>Your own mix of the choices below</item>
+    </string-array>
     <string-array name="dual_row_sides_entries">
         <item>Both sides</item>
         <item>Left</item>
@@ -77,12 +99,19 @@
     <string-array name="dual_row_right_top_entries">
         <item>Battery on top</item>
         <item>Icons on top</item>
+        <item>Speed on top</item>
         <item>Network on top</item>
     </string-array>
     <string-array name="dual_row_right_top_values" translatable="false">
         <item>0</item>
         <item>1</item>
+        <item>2</item>
         <item>3</item>
+    </string-array>
+    <string-array name="dual_row_pill_entries">
+        <item>Off</item>
+        <item>Glass</item>
+        <item>Accent</item>
     </string-array>
     <string-array name="dual_row_notif_icons_values" translatable="false">
         <item>4</item>

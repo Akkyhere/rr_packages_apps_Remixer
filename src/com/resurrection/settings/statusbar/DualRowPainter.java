@@ -17,6 +17,7 @@ import android.telephony.TelephonyManager;
 import android.text.TextUtils;
 import android.text.format.DateFormat;
 
+import androidx.core.graphics.ColorUtils;
 import androidx.core.graphics.PathParser;
 
 import com.resurrection.settings.island.IslandUi;
@@ -97,15 +98,18 @@ final class DualRowPainter {
     private final Context mContext;
     private final Paint mFill = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint mStroke = new Paint(Paint.ANTI_ALIAS_FLAG);
+    private final Paint mEdge = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint mText = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint mWall = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Path mPath = new Path();
     private final RectF mRect = new RectF();
     private final Path[][] mIcons = new Path[ICONS.length][3];
     private final int mWindow;
+    private final int mAccent;
     private final int[] mHomeWall;
     private final int[] mLockWall;
     private int mLevel;
+    private boolean mCharging;
     private String mTime = "";
     private String mDate = "";
     private String mCarrier = "";
@@ -115,6 +119,7 @@ final class DualRowPainter {
         mContext = context;
         final IslandUi ui = new IslandUi(context);
         mWindow = ui.hsl(0.25f, 0.02f);
+        mAccent = context.getColor(android.R.color.system_accent1_300);
         mHomeWall = new int[] {ui.hsl(0.47f, 0.2f), ui.hsl(0.35f, 0.11f), ui.hsl(0.29f, 0.055f)};
         mLockWall = new int[] {ui.hsl(0.24f, 0.16f), ui.hsl(0.22f, 0.08f), ui.hsl(0.2f, 0.04f)};
         for (int i = 0; i < ICONS.length; i++) {
@@ -132,12 +137,16 @@ final class DualRowPainter {
         mStroke.setStrokeJoin(Paint.Join.ROUND);
         mStroke.setStrokeWidth(2.2f);
         mStroke.setColor(WHITE);
+        mEdge.setStyle(Paint.Style.STROKE);
+        mEdge.setStrokeWidth(0.65f);
         refresh();
     }
 
     void refresh() {
-        mLevel = Math.max(0, Math.min(100, mContext.getSystemService(BatteryManager.class)
-                .getIntProperty(BatteryManager.BATTERY_PROPERTY_CAPACITY)));
+        final BatteryManager battery = mContext.getSystemService(BatteryManager.class);
+        mLevel = Math.max(0, Math.min(100,
+                battery.getIntProperty(BatteryManager.BATTERY_PROPERTY_CAPACITY)));
+        mCharging = battery.isCharging();
         final long now = System.currentTimeMillis();
         mTime = DateFormat.format(DateFormat.is24HourFormat(mContext) ? "H:mm" : "h:mm", now)
                 .toString();
@@ -168,6 +177,7 @@ final class DualRowPainter {
         final float lower = bar.top + half + gap;
         final boolean tall = frame.start && look.left == DualRowSettings.STACK;
         frame.gap = look.gap;
+        frame.line = look.line && !lock && (frame.start || frame.end);
         final float clear = !lock && bar.gap > 0 && (frame.start || frame.end)
                 ? look.clearance : 0;
         final float side = bar.side - clear;
@@ -188,7 +198,7 @@ final class DualRowPainter {
             frame.rows.add(new Row(bar.start, lower, side, half, false,
                     iconsTop ? clock(weather, false) : icons(scene, traffic, limit, side)));
         }
-        final List<Item> extras = extras(weather, traffic);
+        final List<Item> extras = extras(weather, traffic, frame.end ? look.pill : 0);
         if (!frame.end) {
             extras.addAll(endPad(status(scene), 6));
             extras.addAll(battery());
@@ -201,6 +211,10 @@ final class DualRowPainter {
                 case DualRowSettings.ICONS_TOP -> {
                     top = endPad(status(scene), 10);
                     bottom = endPad(append(extras, battery()), 4);
+                }
+                case DualRowSettings.SPEED_TOP -> {
+                    top = extras;
+                    bottom = endPad(append(endPad(status(scene), 6), battery()), 4);
                 }
                 case DualRowSettings.NETWORK_TOP -> {
                     top = endPad(append(endPad(network(scene), 6), battery()), 4);
@@ -250,7 +264,7 @@ final class DualRowPainter {
             items.add(chip);
             room -= chip.width + chip.mr;
         }
-        final Item speed = traffic == DualRowLook.START ? speed(4, 0) : null;
+        final Item speed = traffic == DualRowLook.START ? speed(4, 0, 0) : null;
         if (speed != null) {
             room -= speed.width + speed.ml;
         }
@@ -270,18 +284,19 @@ final class DualRowPainter {
         return items;
     }
 
-    private Item speed(float ml, float mr) {
+    private Item speed(float ml, float mr, int pill) {
         font(8.5f, 700);
-        return new Item(TRAFFIC, null, 8.5f, 700, 0, mText.measureText("MB/s"), ml, mr);
+        return new Item(TRAFFIC, null, 8.5f, 700, pill,
+                mText.measureText("MB/s") + (pill > 0 ? 9 : 0), ml, mr);
     }
 
-    private List<Item> extras(int weather, int traffic) {
+    private List<Item> extras(int weather, int traffic, int pill) {
         final List<Item> items = new ArrayList<>();
         if (weather == DualRowLook.END) {
             items.addAll(forecast());
         }
         if (traffic == DualRowLook.END) {
-            items.add(speed(0, 5));
+            items.add(speed(0, 5, pill));
         }
         return items;
     }
@@ -378,6 +393,14 @@ final class DualRowPainter {
             }
             canvas.restore();
         }
+        if (frame.line) {
+            mRect.set(4, bar.height - 2, bar.width - 4, bar.height - 0.4f);
+            mFill.setColor(0x48FFFFFF);
+            canvas.drawRoundRect(mRect, 0.8f, 0.8f, mFill);
+            mRect.right = mRect.left + (bar.width - 8) * mLevel / 100f;
+            mFill.setColor(mCharging ? mAccent : mLevel <= 15 ? 0xFFFF003F : WHITE);
+            canvas.drawRoundRect(mRect, 0.8f, 0.8f, mFill);
+        }
         canvas.restore();
     }
 
@@ -420,11 +443,22 @@ final class DualRowPainter {
                 canvas.drawText(item.text, x + 22, baseline(cy), mText);
             }
             case TRAFFIC -> {
+                final float right = x + item.width - (item.icon > 0 ? 4.5f : 0);
+                if (item.icon > 0) {
+                    final boolean accent = item.icon == 2;
+                    mRect.set(x, cy - 8.5f, x + item.width, cy + 8.5f);
+                    mFill.setColor(accent ? ColorUtils.setAlphaComponent(mAccent, 82)
+                            : 0x30FFFFFF);
+                    canvas.drawRoundRect(mRect, 5.5f, 5.5f, mFill);
+                    mEdge.setColor(accent ? ColorUtils.setAlphaComponent(mAccent, 153)
+                            : 0x2EFFFFFF);
+                    canvas.drawRoundRect(mRect, 5.5f, 5.5f, mEdge);
+                }
                 font(item.size, item.weight);
                 mText.setColor(WHITE);
                 mText.setTextAlign(Paint.Align.RIGHT);
-                canvas.drawText("1.2", x + item.width, baseline(cy - 4.5f), mText);
-                canvas.drawText("MB/s", x + item.width, baseline(cy + 4.5f), mText);
+                canvas.drawText("1.2", right, baseline(cy - 4.5f), mText);
+                canvas.drawText("MB/s", right, baseline(cy + 4.5f), mText);
                 mText.setTextAlign(Paint.Align.LEFT);
             }
             case STACK -> {
@@ -476,6 +510,7 @@ final class DualRowPainter {
         final List<Row> rows = new ArrayList<>();
         boolean start;
         boolean end;
+        boolean line;
         float gap;
 
         Frame(DualRowBar bar, Shader wall) {
