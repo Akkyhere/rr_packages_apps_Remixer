@@ -11,6 +11,10 @@ import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import android.provider.Settings
+import android.text.SpannableStringBuilder
+import android.text.Spanned
+import android.text.style.ForegroundColorSpan
+import android.text.style.RelativeSizeSpan
 import android.util.Log
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
@@ -93,7 +97,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
         addPreferencesFromResource(R.xml.play_integrity_fix)
 
         findPreference<Preference>("pif_fetch_beta")?.setOnPreferenceClickListener {
-            fetchDevicesForChannel()
+            showChannelDialog()
             true
         }
 
@@ -184,40 +188,23 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             requireContext().contentResolver, PIF_CONFIG_KEY
         )
         if (isManuallyImportedConfig(content)) return
+        val config = try { JSONObject(content ?: "") } catch (_: Exception) { JSONObject() }
 
-        val localMonth = try {
-            if (!content.isNullOrEmpty()) JSONObject(content).optString("_canary_month", "") else ""
-        } catch (_: Exception) { "" }
-        val localRelease = try {
-            if (!content.isNullOrEmpty()) JSONObject(content).optString("_canary_release_date", null) else null
-        } catch (_: Exception) { null }
-        val daysLeft = if (localMonth.isNotEmpty()) {
-            PixelDeviceRepository.getDaysUntilExpiry(localMonth, localRelease)
-        } else null
-
-        // Still comfortably valid — nothing to check yet, and don't burn the
-        // daily cooldown checking in for no reason.
-        if (daysLeft != null && daysLeft > REFETCH_WINDOW_DAYS) return
+        // Same rules as RrSpoofManager.refreshPixelFingerprintIfStale(): manual configs
+        // never, Canary once near expiry, Beta when a newer OTA is out, always on the
+        // config's own channel. Not due — don't burn the daily cooldown.
+        if (!PixelDeviceRepository.isRefreshDue(config)) return
 
         markAutoFetchDone()
         scope.launch {
             try {
-                val profiles = withContext(Dispatchers.IO) {
-                    PixelDeviceRepository.getProfiles(requireContext(), true)
-                }
-                val defaultCodename = PixelDeviceRepository.getDefaultPifCodename(profiles)
+                val ctx = requireContext()
                 val matched = withContext(Dispatchers.IO) {
-                    PixelDeviceRepository.getProfileByCodename(requireContext(), defaultCodename, false)
+                    PixelDeviceRepository.findRefreshProfile(ctx, config)
                 } ?: return@launch
 
-                if (!PixelDeviceRepository.isValidFingerprint(matched.fingerprint)) return@launch
-
-                // Same rule as RrSpoofManager.refreshPixelFingerprintIfStale(): nothing to do
-                // when it is already the current fingerprint (the daily cooldown has started).
-                val currentFingerprint = try {
-                    if (!content.isNullOrEmpty()) JSONObject(content).optString("FINGERPRINT", "") else ""
-                } catch (_: Exception) { "" }
-                if (matched.fingerprint == currentFingerprint) return@launch
+                // Nothing to do when it is already the current fingerprint.
+                if (matched.fingerprint == config.optString("FINGERPRINT", "")) return@launch
 
                 val toSave = buildProfileConfig(content, matched)
                 Settings.Secure.putString(
@@ -253,9 +240,16 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             val expiryStr = activeConfigData["_canary_month"]?.let { month ->
                 getCanaryExpiryString(month, activeConfigData["_canary_release_date"])
             }?.let { " · $it" } ?: ""
+            val channelStr = if (activeChannel() == PixelDeviceRepository.CHANNEL_BETA) {
+                " · ${getString(R.string.pif_channel_beta)}"
+            } else ""
+            val qpr = activeConfigData[PixelDeviceRepository.CONFIG_QPR_KEY]?.toIntOrNull() ?: 0
+            val releaseStr = activeConfigData[PixelDeviceRepository.CONFIG_ANDROID_VERSION_KEY]
+                ?.toIntOrNull()?.takeIf { it > 0 }
+                ?.let { " · ${releaseLabel(it, qpr)}" } ?: ""
             activePref?.title = PIF_CONFIG_NAME
             activePref?.summary = if (model.isNotEmpty()) {
-                "MODEL: $model$ageStr$expiryStr" +
+                "MODEL: $model$channelStr$releaseStr$ageStr$expiryStr" +
                 if (fingerprint.isNotEmpty()) "\nFINGERPRINT: $fingerprint" else ""
             } else {
                 getString(R.string.pif_config_loaded)
@@ -296,6 +290,55 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             }
         }
         findPreference<Preference>("pif_reset_advanced")?.isEnabled = exists
+    }
+
+    /** Channel the active config was fetched from; Canary when it names none. */
+    private fun activeChannel(): String =
+        if (activeConfigData[PixelDeviceRepository.CONFIG_CHANNEL_KEY] ==
+                PixelDeviceRepository.CHANNEL_BETA) {
+            PixelDeviceRepository.CHANNEL_BETA
+        } else {
+            PixelDeviceRepository.CHANNEL_CANARY
+        }
+
+    /** "Android 17" or "Android 17 QPR1". */
+    private fun releaseLabel(version: Int, qpr: Int): String =
+        if (qpr > 0) getString(R.string.pif_android_version_qpr, version, qpr)
+        else getString(R.string.pif_android_version, version)
+
+    /** Fetch channel picker (Canary, Beta), preselecting the active config's channel. */
+    private fun showChannelDialog() {
+        val rows = arrayOf(
+            twoLineRow(getString(R.string.pif_channel_canary),
+                getString(R.string.pif_channel_canary_summary)),
+            twoLineRow(getString(R.string.pif_channel_beta),
+                getString(R.string.pif_channel_beta_summary)),
+        )
+        val selected = CHANNELS.indexOf(activeChannel()).coerceAtLeast(0)
+        AlertDialog.Builder(requireContext())
+            .setTitle(R.string.pif_select_channel)
+            .setSingleChoiceItems(rows, selected) { dialog, which ->
+                dialog.dismiss()
+                fetchDevicesForChannel(
+                    CHANNELS.getOrElse(which) { PixelDeviceRepository.CHANNEL_CANARY })
+            }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
+    }
+
+    /** A dialog row: [title], with [summary] as a smaller second line when there is one. */
+    private fun twoLineRow(title: String, summary: String?): CharSequence {
+        if (summary.isNullOrEmpty()) return title
+        val attrs = requireContext().obtainStyledAttributes(
+            intArrayOf(android.R.attr.textColorSecondary))
+        val secondary = try { attrs.getColor(0, 0) } finally { attrs.recycle() }
+        return SpannableStringBuilder(title).append('\n').apply {
+            val start = length
+            append(summary)
+            setSpan(RelativeSizeSpan(0.85f), start, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            setSpan(ForegroundColorSpan(secondary), start, length,
+                Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        }
     }
 
     /** Drops every spoof* flag so the framework's defaults apply again. Keeps the fingerprint. */
@@ -415,15 +458,17 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             .show()
     }
 
-    private fun fetchDevicesForChannel() {
+    private fun fetchDevicesForChannel(channel: String) {
         val fetchPref = findPreference<Preference>("pif_fetch_beta") ?: return
         fetchPref.summary = getString(R.string.pif_fetching)
         fetchPref.isEnabled = false
+        val canary = channel != PixelDeviceRepository.CHANNEL_BETA
 
         scope.launch {
             try {
+                val ctx = requireContext()
                 val profiles = withContext(Dispatchers.IO) {
-                    PixelDeviceRepository.getProfiles(requireContext(), true)
+                    PixelDeviceRepository.getProfilesForChannel(ctx, channel, true)
                 }
 
                 if (profiles.isEmpty()) {
@@ -432,9 +477,10 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                 }
 
                 val currentDevice = android.os.SystemProperties.get(MATCH_DEVICE_PROP, "")
+                // The recommended device leads only on Canary, where it is the default.
                 val sortedProfiles = profiles.sortedWith(
                     compareByDescending<PixelDeviceRepository.PixelProfile> {
-                        it.codename == PixelDeviceRepository.PIF_DEFAULT_CODENAME
+                        canary && it.codename == PixelDeviceRepository.PIF_DEFAULT_CODENAME
                     }.thenByDescending {
                         it.device == currentDevice
                     }.thenBy {
@@ -442,20 +488,43 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                             .let { idx -> if (idx < 0) Int.MAX_VALUE else idx }
                     }
                 )
-                val modelNames = sortedProfiles.map {
-                    if (it.codename == PixelDeviceRepository.PIF_DEFAULT_CODENAME) {
+                // The release the channel is on goes in the title; a row only names its
+                // own when it differs (an older beta kept for a dropped device, or a stable
+                // build standing in for a device with no canary yet).
+                val newest = sortedProfiles.filter { it.androidVersion > 0 }
+                    .maxWithOrNull(compareBy({ it.androidVersion }, { it.qpr }))
+                val rows = sortedProfiles.map {
+                    val name = if (canary && it.codename == PixelDeviceRepository.PIF_DEFAULT_CODENAME) {
                         "${it.model} — ${getString(R.string.pif_recommended_suffix)}"
                     } else {
                         it.model
                     }
+                    val summary = when {
+                        it.source == PixelDeviceRepository.SOURCE_STABLE ->
+                            getString(R.string.pif_stable_build)
+                        it.androidVersion > 0 && newest != null &&
+                            (it.androidVersion != newest.androidVersion || it.qpr != newest.qpr) ->
+                            releaseLabel(it.androidVersion, it.qpr)
+                        else -> null
+                    }
+                    twoLineRow(name, summary)
                 }.toTypedArray()
+                // Preselect the device the active config already spoofs if it is on this
+                // channel and still offered; otherwise the recommended one on Canary.
                 val preselectedIndex = sortedProfiles
-                    .indexOfFirst { it.codename == PixelDeviceRepository.PIF_DEFAULT_CODENAME }
-                    .let { if (it < 0) 0 else it }
+                    .indexOfFirst { channel == activeChannel() && it.device == activeConfigData["DEVICE"] }
+                    .takeIf { it >= 0 }
+                    ?: if (canary) {
+                        sortedProfiles
+                            .indexOfFirst { it.codename == PixelDeviceRepository.PIF_DEFAULT_CODENAME }
+                            .let { if (it < 0) 0 else it }
+                    } else -1
+                val title = getString(R.string.pif_select_device) +
+                    (newest?.let { " · ${releaseLabel(it.androidVersion, it.qpr)}" } ?: "")
 
                 AlertDialog.Builder(requireContext())
-                    .setTitle(R.string.pif_select_device)
-                    .setSingleChoiceItems(modelNames, preselectedIndex) { dialog, which ->
+                    .setTitle(title)
+                    .setSingleChoiceItems(rows, preselectedIndex) { dialog, which ->
                         dialog.dismiss()
                         saveProfileAsPif(sortedProfiles[which])
                     }
@@ -538,7 +607,9 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                 // from the new one (PlayIntegritySpoofService.deriveFieldsFromFingerprint).
                 // MODEL and MANUFACTURER can't be derived and stay as edited.
                 listOf("BRAND", "PRODUCT", "DEVICE", "ID", "INCREMENTAL", "TYPE", "TAGS",
-                    "RELEASE", "_canary_month", "_canary_release_date").forEach { json.remove(it) }
+                    "RELEASE", "_canary_month", "_canary_release_date",
+                    PixelDeviceRepository.CONFIG_ANDROID_VERSION_KEY,
+                    PixelDeviceRepository.CONFIG_QPR_KEY).forEach { json.remove(it) }
             }
             // A hand-edited field must survive the auto-refresh, which skips manually_imported.
             if (manualEdit) json.put("manually_imported", true)
@@ -616,10 +687,15 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
         private const val CONTACT_KEYS_PACKAGE      = "com.google.android.contactkeys"
         private const val SAFETY_CORE_PACKAGE       = "com.google.android.safetycore"
         private const val VELVET_PACKAGE            = "com.google.android.googlequicksearchbox"
-        private const val REFETCH_WINDOW_DAYS = 15L
         private const val PIF_ENABLED_KEY = "spoof_pif_enabled"
         internal const val LAST_AUTO_FETCH_KEY = "spoof_pif_last_auto_fetch"
         private const val MATCH_DEVICE_PROP = "ro.rr.device"
+
+        /** Rows of the channel picker, in order. */
+        private val CHANNELS = listOf(
+            PixelDeviceRepository.CHANNEL_CANARY,
+            PixelDeviceRepository.CHANNEL_BETA,
+        )
 
         private data class Flag(val name: String, val default: Boolean)
 
@@ -654,7 +730,6 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             profile: PixelDeviceRepository.PixelProfile,
         ): JSONObject {
             val old = try { JSONObject(existing ?: "") } catch (_: Exception) { JSONObject() }
-            val canaryMonth = profile.securityPatch.take(7) // YYYY-MM from YYYY-MM-DD
             return JSONObject().apply {
                 old.keys().asSequence()
                     .filter { it.startsWith("spoof") || it == "verboseLogs" || it == "DEBUG" }
@@ -667,8 +742,8 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                 put("FINGERPRINT", profile.fingerprint)
                 put("SECURITY_PATCH", profile.securityPatch)
                 put("DEVICE_INITIAL_SDK_INT", PixelDeviceRepository.getInitialSdkInt(profile.device))
-                if (profile.isCanary && canaryMonth.length == 7) put("_canary_month", canaryMonth)
-                if (profile.isCanary) profile.releaseDate?.let { put("_canary_release_date", it) }
+                // Channel, release and canary expiry, shared with RrSpoofManager.
+                PixelDeviceRepository.putProfileMetadata(this, profile)
                 put("manually_imported", PixelPropsUtils.isMainlinePixelDevice())
             }
         }
