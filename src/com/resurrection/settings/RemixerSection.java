@@ -477,21 +477,31 @@ public class RemixerSection extends SettingsPreferenceFragment {
      * the switch stays available when that gesture exists.
      */
     public static boolean tapAmbientAvailable(Context context) {
-        if (new AmbientDisplayConfiguration(context).tapSensorAvailable()) {
+        if (new AmbientDisplayConfiguration(context).doubleTapSensorAvailable()) {
             return true;
         }
         try {
+            final android.hardware.SensorManager sm =
+                    context.getSystemService(android.hardware.SensorManager.class);
+            if (sm != null) {
+                for (android.hardware.Sensor s : sm.getSensorList(android.hardware.Sensor.TYPE_ALL)) {
+                    final String type = s.getStringType();
+                    if ("org.lineageos.sensor.double_tap".equals(type)
+                            || "com.motorola.sensor.double_tap".equals(type)) {
+                        return true;
+                    }
+                }
+            }
             final LineageHardwareManager hardware = LineageHardwareManager.getInstance(context);
-            if (!hardware.isSupported(LineageHardwareManager.FEATURE_TOUCHSCREEN_GESTURES)) {
-                return false;
-            }
-            final TouchscreenGesture[] gestures = hardware.getTouchscreenGestures();
-            if (gestures == null) {
-                return false;
-            }
-            for (TouchscreenGesture gesture : gestures) {
-                if ("Single tap".equals(gesture.name)) {
-                    return true;
+            if (hardware.isSupported(LineageHardwareManager.FEATURE_TOUCHSCREEN_GESTURES)) {
+                final TouchscreenGesture[] gestures = hardware.getTouchscreenGestures();
+                if (gestures != null) {
+                    for (TouchscreenGesture gesture : gestures) {
+                        if (gesture.name != null
+                                && gesture.name.toLowerCase(java.util.Locale.ROOT).contains("double tap")) {
+                            return true;
+                        }
+                    }
                 }
             }
         } catch (RuntimeException ignored) {
@@ -505,10 +515,10 @@ public class RemixerSection extends SettingsPreferenceFragment {
             return;
         }
         tap.setOnPreferenceChangeListener((preference, value) -> {
-            if (Boolean.TRUE.equals(value)) {
-                // The doze path only pulses when tap-to-check and doze itself are on.
-                Settings.Secure.putInt(getContext().getContentResolver(),
-                        Settings.Secure.DOZE_TAP_SCREEN_GESTURE, 1);
+            final boolean enabled = Boolean.TRUE.equals(value);
+            Settings.Secure.putInt(getContext().getContentResolver(),
+                    Settings.Secure.DOZE_PULSE_ON_DOUBLE_TAP, enabled ? 1 : 0);
+            if (enabled) {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         Settings.Secure.DOZE_ENABLED, 1);
             }
