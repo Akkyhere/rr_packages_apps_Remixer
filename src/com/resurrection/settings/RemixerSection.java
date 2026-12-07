@@ -517,7 +517,9 @@ public class RemixerSection extends SettingsPreferenceFragment {
         tap.setOnPreferenceChangeListener((preference, value) -> {
             final boolean enabled = Boolean.TRUE.equals(value);
             Settings.Secure.putInt(getContext().getContentResolver(),
-                    Settings.Secure.DOZE_PULSE_ON_DOUBLE_TAP, enabled ? 1 : 0);
+                    "doze_tap_gesture_ambient", enabled ? 1 : 0);
+            Settings.Secure.putInt(getContext().getContentResolver(),
+                    Settings.Secure.DOZE_DOUBLE_TAP_GESTURE, enabled ? 1 : 0);
             if (enabled) {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         Settings.Secure.DOZE_ENABLED, 1);
