@@ -31,6 +31,8 @@ public final class AccentController {
     static final int SATURATION_DEFAULT = 100;
     static final int SATURATION_MAX = 200;
     static final String WALLPAPER_FOLLOWS = "rr_wallpaper_accent";
+    /** Read by SystemUI's ThemeOverlayController; on unless 0. */
+    static final String VIVID = "rr_accent_vivid";
 
     private final Context mContext;
 
@@ -94,6 +96,16 @@ public final class AccentController {
     public void setWallpaperFollows(boolean follows) {
         if (!Settings.Secure.putInt(mContext.getContentResolver(), WALLPAPER_FOLLOWS,
                 follows ? 1 : 0)) {
+            throw new SecurityException("secure setting rejected");
+        }
+    }
+
+    public boolean vivid() {
+        return Settings.Secure.getInt(mContext.getContentResolver(), VIVID, 1) != 0;
+    }
+
+    public void setVivid(boolean vivid) {
+        if (!Settings.Secure.putInt(mContext.getContentResolver(), VIVID, vivid ? 1 : 0)) {
             throw new SecurityException("secure setting rejected");
         }
     }

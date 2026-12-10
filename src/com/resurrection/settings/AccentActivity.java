@@ -118,6 +118,19 @@ public class AccentActivity extends CollapsingToolbarBaseActivity {
         setupShade();
         setupSaturation();
         setupWallpaperFollow();
+        setupVivid();
+    }
+
+    private void setupVivid() {
+        MaterialSwitch vivid = findViewById(R.id.accent_vivid);
+        vivid.setChecked(mAccents.vivid());
+        vivid.setOnCheckedChangeListener((view, checked) -> {
+            try {
+                mAccents.setVivid(checked);
+            } catch (SecurityException e) {
+                Toast.makeText(this, R.string.accent_failed, Toast.LENGTH_SHORT).show();
+            }
+        });
     }
 
     private void setupWallpaperFollow() {

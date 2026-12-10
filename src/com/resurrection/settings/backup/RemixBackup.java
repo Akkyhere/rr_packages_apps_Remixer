@@ -91,7 +91,7 @@ public final class RemixBackup {
             "pulse_", "udfps_", "lockscreen_", "lock_screen_", "clock_", "screen_on_time",
             "pocket_", "network_traffic", "omni_", "header_", "pie_"};
     private static final String[] SECURE_KEYS = {THEME, "rr_accent_shade", "rr_accent_saturation",
-            "back_gesture_arrow", "back_gesture_haptic"};
+            "rr_accent_vivid", "back_gesture_arrow", "back_gesture_haptic"};
     /** The clock face page's settings. */
     private static final String SECURE_PREFIX = "lock_screen_custom_clock_";
     /**

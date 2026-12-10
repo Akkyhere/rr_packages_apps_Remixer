@@ -186,6 +186,8 @@
     <string name="accent_wallpaper_follow">Wallpaper follows accent color</string>
     <string name="accent_wallpaper_follow_summary">Works on the default wallpaper, plus the neon RR logo and grey Resurrection Remix wallpapers in Wallpapers. Photos and your own wallpapers keep their colors</string>
     <string name="accent_wallpaper_follow_hint">Pick an accent color below to use this</string>
+    <string name="accent_vivid">Vivid accent</string>
+    <string name="accent_vivid_summary">Presets and custom colors fill tiles, sliders and switches with their strongest shade, so reds stay red instead of going pink. Wallpaper colors stay as they are</string>
     <string name="remixer_qs_style">QS style</string>
     <string name="remixer_qs_style_section">Style</string>
     <string name="remixer_qs_style_preview">Preview \u00b7 %1$s</string>
