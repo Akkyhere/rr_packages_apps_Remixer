@@ -229,6 +229,11 @@ public class RemixerSection extends SettingsPreferenceFragment {
         if (bootAnimation != null) {
             bootAnimation.setSummary(BootAnimationActivity.currentName(getContext()));
         }
+        final Preference screenOff = findPreference("remixer_screen_off");
+        if (screenOff != null) {
+            screenOff.setSummary(com.resurrection.settings.screenoff.ScreenOffActivity
+                    .currentName(getContext()));
+        }
         final Preference clockFaces = findPreference("remixer_clock_faces");
         if (clockFaces != null) {
             clockFaces.setSummary(ClockFaceActivity.currentName(getContext()));
@@ -426,6 +431,9 @@ public class RemixerSection extends SettingsPreferenceFragment {
                 return new Intent(getContext(), HeaderActivity.class);
             case "remixer_boot_animation":
                 return new Intent(getContext(), BootAnimationActivity.class);
+            case "remixer_screen_off":
+                return new Intent(getContext(),
+                        com.resurrection.settings.screenoff.ScreenOffActivity.class);
             case "remixer_clock_faces":
                 return new Intent(getContext(), ClockFaceActivity.class);
             case "remixer_looks":

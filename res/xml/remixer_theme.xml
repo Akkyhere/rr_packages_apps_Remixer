@@ -64,6 +64,10 @@
         <Preference
             android:key="remixer_boot_animation"
             android:title="@string/remixer_boot_animation" />
+
+        <Preference
+            android:key="remixer_screen_off"
+            android:title="@string/screen_off_title" />
     </PreferenceCategory>
 
 </PreferenceScreen>
