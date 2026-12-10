@@ -3,6 +3,10 @@
     android:title="@string/remixer_navigation">
 
     <Preference
+        android:key="remixer_back_arrow"
+        android:title="@string/back_arrow_title" />
+
+    <Preference
         android:key="sidebar_page"
         android:title="@string/sidebar_settings_title"
         android:summary="@string/sidebar_settings_summary"

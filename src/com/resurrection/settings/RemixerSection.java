@@ -220,6 +220,11 @@ public class RemixerSection extends SettingsPreferenceFragment {
             qsMotion.setSummary(com.resurrection.settings.qsmotion.QsMotionActivity
                     .currentName(getContext()));
         }
+        final Preference backArrow = findPreference("remixer_back_arrow");
+        if (backArrow != null) {
+            backArrow.setSummary(com.resurrection.settings.backarrow.BackArrowActivity
+                    .currentName(getContext()));
+        }
         final Preference bootAnimation = findPreference("remixer_boot_animation");
         if (bootAnimation != null) {
             bootAnimation.setSummary(BootAnimationActivity.currentName(getContext()));
@@ -397,6 +402,9 @@ public class RemixerSection extends SettingsPreferenceFragment {
             case "remixer_qs_motion":
                 return new Intent(getContext(),
                         com.resurrection.settings.qsmotion.QsMotionActivity.class);
+            case "remixer_back_arrow":
+                return new Intent(getContext(),
+                        com.resurrection.settings.backarrow.BackArrowActivity.class);
             case "remixer_workbench":
                 return new Intent(getContext(),
                         com.resurrection.settings.workbench.WorkbenchActivity.class);

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back_arrow_title">Back arrow</string>
+    <string name="back_arrow_buttons">Shows with gesture navigation</string>
+    <string name="back_arrow_buttons_note">The arrow shows once gesture navigation is on.</string>
+    <string name="back_arrow_left">Left edge</string>
+    <string name="back_arrow_right">Right edge</string>
+    <string name="back_arrow_slow">Slow</string>
+    <string name="back_arrow_style">Style</string>
+    <string name="back_arrow_tint">Colour</string>
+    <string name="back_arrow_size">Size</string>
+    <string name="back_arrow_haptic">Vibrate when back is ready</string>
+    <string name="back_arrow_haptic_summary">One tick as the arrow arms</string>
+
+    <string name="back_arrow_stock">Stock</string>
+    <string name="back_arrow_classic">Classic</string>
+    <string name="back_arrow_ring">Ring</string>
+    <string name="back_arrow_wave">Wave</string>
+    <string name="back_arrow_glass">Glass</string>
+    <string name="back_arrow_neon">Neon</string>
+    <string name="back_arrow_arrow">Arrow</string>
+    <string name="back_arrow_wedge">Wedge</string>
+    <string name="back_arrow_dots">Dot Trail</string>
+    <string name="back_arrow_none">None</string>
+
+    <string name="back_arrow_stock_tag">The Android bubble</string>
+    <string name="back_arrow_classic_tag">A bare arrow that bends</string>
+    <string name="back_arrow_ring_tag">Fills as you pull</string>
+    <string name="back_arrow_wave_tag">The edge swells out</string>
+    <string name="back_arrow_glass_tag">A clear bubble</string>
+    <string name="back_arrow_neon_tag">A glowing line</string>
+    <string name="back_arrow_arrow_tag">A pill that stretches</string>
+    <string name="back_arrow_wedge_tag">A solid wedge</string>
+    <string name="back_arrow_dots_tag">Seven dots</string>
+    <string name="back_arrow_none_tag">The swipe still works</string>
+    <string name="back_arrow_none_stage">No arrow is drawn</string>
+
+    <string name="back_arrow_tint_auto">Auto</string>
+    <string name="back_arrow_tint_theme">Wallpaper</string>
+    <string name="back_arrow_tint_mono">Black &amp; white</string>
+    <string name="back_arrow_tint_rr">RR red</string>
+</resources>
