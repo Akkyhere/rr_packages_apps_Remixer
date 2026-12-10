@@ -89,7 +89,7 @@ public final class RemixBackup {
     private static final String[] SYSTEM_PREFIXES = {"rr_", "status_bar_", "statusbar_", "qs_",
             "edge_light", "now_bar", "fp_quick_launch", "charge_report_",
             "pulse_", "udfps_", "lockscreen_", "lock_screen_", "clock_", "screen_on_time",
-            "pocket_", "network_traffic", "omni_", "header_", "pie_"};
+            "screen_off_animation", "pocket_", "network_traffic", "omni_", "header_", "pie_"};
     private static final String[] SECURE_KEYS = {THEME, "rr_accent_shade", "rr_accent_saturation",
             "rr_accent_vivid", "back_gesture_arrow", "back_gesture_haptic"};
     /** The clock face page's settings. */
@@ -187,7 +187,8 @@ public final class RemixBackup {
             return R.string.backup_group_gestures;
         }
         if (key.equals(THEME) || key.startsWith("rr_accent") || key.equals(LOOKS)
-                || key.startsWith("berry_")) {
+                || key.startsWith("berry_") || key.startsWith("rr_screen_off")
+                || key.equals("screen_off_animation")) {
             return R.string.backup_group_theme;
         }
         return R.string.backup_group_other;
