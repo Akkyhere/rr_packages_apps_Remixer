@@ -6,6 +6,8 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="pie_title">Pie controls</string>
     <string name="pie_summary">Hold the lower part of an edge for a pie of shortcuts</string>
+    <string name="pie_category_where">Where it opens</string>
+    <string name="pie_category_look">Look</string>
     <string name="pie_edges">Edges</string>
     <string name="pie_zone">Part of the edge</string>
     <string name="pie_style">Style</string>

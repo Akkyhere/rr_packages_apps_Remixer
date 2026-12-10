@@ -131,4 +131,7 @@
     <string name="now_bar_show_page">What shows in the bar</string>
     <string name="now_bar_show_page_summary">Music and video, timers, calls and more</string>
     <string name="now_bar_where">Where else</string>
+    <string name="now_bar_show_activities">Activities</string>
+    <string name="now_bar_show_live">Live</string>
+    <string name="now_bar_show_device">Device</string>
 </resources>
