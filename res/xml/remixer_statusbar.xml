@@ -67,6 +67,10 @@
         android:title="@string/sb_icons_category">
 
         <Preference
+            android:key="remixer_icon_colors"
+            android:title="@string/icon_colors_title" />
+
+        <Preference
             android:key="remixer_signal_icon"
             android:title="@string/remixer_signal_icon" />
 

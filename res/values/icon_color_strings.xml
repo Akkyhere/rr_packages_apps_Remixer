@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The Resurrected Remix Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="icon_colors_title">Icon colors</string>
+    <string name="icon_colors_default">Default</string>
+    <string name="icon_colors_accent">Accent</string>
+    <string name="icon_colors_custom">Custom</string>
+    <string name="icon_colors_wallpaper">Wallpaper</string>
+    <string name="icon_colors_app">White app</string>
+    <string name="icon_colors_lock">Lock screen</string>
+    <string name="icon_colors_lock_summary">Icons, carrier name and battery on the lock screen</string>
+    <string name="icon_colors_shade">Shade header</string>
+    <string name="icon_colors_shade_summary">Clock, icons and battery above Quick Settings</string>
+    <string name="icon_colors_warnings">Battery warnings</string>
+    <string name="icon_colors_warnings_summary">Green charging, red low, amber saver</string>
+    <string name="icon_colors_hue">Hue</string>
+    <string name="icon_colors_pick">Pick any color</string>
+    <string name="icon_colors_pick_summary">Any color works. Dark and light bars each get a shade of it that stays easy to read.</string>
+    <string name="icon_colors_parts">Color these</string>
+    <string name="icon_colors_clock">Clock</string>
+    <string name="icon_colors_notifications">Notifications</string>
+    <string name="icon_colors_signal">Mobile signal</string>
+    <string name="icon_colors_wifi">Wi-Fi</string>
+    <string name="icon_colors_battery">Battery</string>
+    <string name="icon_colors_other">Other icons</string>
+    <string name="icon_colors_traffic">Network traffic</string>
+    <string name="icon_colors_note">Applies live, no System UI restart. Signal and Wi-Fi keep the style picked under Signal &amp; Wi-Fi icons.</string>
+</resources>
