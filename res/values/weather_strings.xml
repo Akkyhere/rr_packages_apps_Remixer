@@ -2,6 +2,7 @@
 <resources>
     <string name="lockscreen_weather_title">Weather on the lock screen</string>
     <string name="lockscreen_weather_details_category">Details</string>
+    <string name="weather_category_source">Source</string>
     <string name="lockscreen_weather_location_title">Location</string>
     <string name="lockscreen_weather_location_summary">Show the city name</string>
     <string name="lockscreen_weather_text_title">Condition</string>

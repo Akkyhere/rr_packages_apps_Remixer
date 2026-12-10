@@ -2,50 +2,65 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     android:title="@string/remixer_navigation">
 
-    <Preference
-        android:key="remixer_back_arrow"
-        android:title="@string/back_arrow_title" />
+    <PreferenceCategory
+        android:key="nav_category_gestures"
+        android:title="@string/nav_category_gestures">
 
-    <Preference
-        android:key="sidebar_page"
-        android:title="@string/sidebar_settings_title"
-        android:summary="@string/sidebar_settings_summary"
-        android:fragment="com.resurrection.settings.sidebar.SidebarSettings" />
+        <Preference
+            android:key="remixer_back_arrow"
+            android:title="@string/back_arrow_title" />
 
-    <Preference
-        android:key="pie_page"
-        android:title="@string/pie_title"
-        android:summary="@string/pie_summary"
-        android:fragment="com.resurrection.settings.gestures.PieSettings" />
+        <lineageos.preference.LineageSystemSettingListPreference
+            android:key="key_three_fingers_swipe_action"
+            android:title="@string/three_finger_swipe_title"
+            android:dialogTitle="@string/three_finger_swipe_title"
+            android:entries="@array/three_finger_swipe_entries"
+            android:entryValues="@array/three_finger_swipe_values"
+            android:summary="%s"
+            android:defaultValue="0" />
 
-    <Preference
-        android:key="remixer_workbench"
-        android:title="@string/workbench_settings_title"
-        android:summary="@string/workbench_settings_summary" />
+        <Preference
+            android:key="pie_page"
+            android:title="@string/pie_title"
+            android:summary="@string/pie_summary"
+            android:fragment="com.resurrection.settings.gestures.PieSettings" />
+    </PreferenceCategory>
 
-    <lineageos.preference.LineageSystemSettingListPreference
-        android:key="key_three_fingers_swipe_action"
-        android:title="@string/three_finger_swipe_title"
-        android:dialogTitle="@string/three_finger_swipe_title"
-        android:entries="@array/three_finger_swipe_entries"
-        android:entryValues="@array/three_finger_swipe_values"
-        android:summary="%s"
-        android:defaultValue="0" />
+    <PreferenceCategory
+        android:key="nav_category_multitasking"
+        android:title="@string/nav_category_multitasking">
 
-    <Preference
-        android:key="remixer_pulse"
-        android:title="@string/remixer_pulse"
-        android:summary="@string/remixer_pulse_summary" />
+        <Preference
+            android:key="sidebar_page"
+            android:title="@string/sidebar_settings_title"
+            android:summary="@string/sidebar_settings_summary"
+            android:fragment="com.resurrection.settings.sidebar.SidebarSettings" />
 
-    <lineageos.preference.LineagePartsPreference
-        android:key="button_settings" />
+        <Preference
+            android:key="remixer_workbench"
+            android:title="@string/workbench_settings_title"
+            android:summary="@string/workbench_settings_summary" />
+    </PreferenceCategory>
 
-    <Preference
-        android:key="remixer_navbar"
-        android:title="@string/remixer_navbar_category"
-        android:summary="@string/remixer_navbar_summary"
-        android:fragment="com.resurrection.settings.RemixerSection">
-        <extra android:name="section" android:value="navbar" />
-    </Preference>
+    <PreferenceCategory
+        android:key="nav_category_bar"
+        android:title="@string/nav_category_bar">
+
+        <Preference
+            android:key="remixer_navbar"
+            android:title="@string/remixer_navbar_category"
+            android:summary="@string/remixer_navbar_summary"
+            android:fragment="com.resurrection.settings.RemixerSection">
+            <extra android:name="section" android:value="navbar" />
+        </Preference>
+
+        <lineageos.preference.LineagePartsPreference
+            android:key="button_settings" />
+
+        <Preference
+            android:key="remixer_pulse"
+            android:title="@string/remixer_pulse"
+            android:summary="@string/remixer_pulse_summary" />
+    </PreferenceCategory>
 
 </PreferenceScreen>

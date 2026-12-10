@@ -47,9 +47,14 @@
 
     </PreferenceCategory>
 
-    <Preference
-        android:key="remixer_weather_service"
-        android:title="@string/remixer_weather_service"
-        android:summary="@string/remixer_weather_summary" />
+    <PreferenceCategory
+        android:key="lockscreen_weather_source"
+        android:title="@string/weather_category_source">
+
+        <Preference
+            android:key="remixer_weather_service"
+            android:title="@string/remixer_weather_service"
+            android:summary="@string/remixer_weather_summary" />
+    </PreferenceCategory>
 
 </PreferenceScreen>

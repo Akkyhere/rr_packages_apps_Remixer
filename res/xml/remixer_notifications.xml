@@ -2,11 +2,16 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     android:title="@string/remixer_notifications">
 
-    <Preference
-        android:key="edge_light"
-        android:title="@string/edge_light_title"
-        android:summary="@string/edge_light_summary"
-        android:fragment="com.resurrection.settings.edgelight.EdgeLightSettings" />
+    <PreferenceCategory
+        android:key="notification_alerts_category"
+        android:title="@string/notification_category_alerts">
+
+        <Preference
+            android:key="edge_light"
+            android:title="@string/edge_light_title"
+            android:summary="@string/edge_light_summary"
+            android:fragment="com.resurrection.settings.edgelight.EdgeLightSettings" />
+    </PreferenceCategory>
 
     <PreferenceCategory
         android:key="notification_icons_category"
@@ -20,7 +25,12 @@
 
     </PreferenceCategory>
 
-    <lineageos.preference.LineagePartsPreference
-        android:key="charging_sounds_settings" />
+    <PreferenceCategory
+        android:key="notification_sounds_category"
+        android:title="@string/notification_category_sounds">
+
+        <lineageos.preference.LineagePartsPreference
+            android:key="charging_sounds_settings" />
+    </PreferenceCategory>
 
 </PreferenceScreen>

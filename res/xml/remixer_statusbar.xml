@@ -3,14 +3,19 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:title="@string/remixer_statusbar">
 
-    <lineageos.preference.LineagePartsPreference
-        android:key="status_bar_settings" />
+    <PreferenceCategory
+        android:key="sb_general_category"
+        android:title="@string/sb_category_general">
 
-    <Preference
-        android:key="island_page"
-        android:title="@string/island_title"
-        android:summary="@string/island_summary"
-        android:fragment="com.resurrection.settings.island.IslandSettings" />
+        <lineageos.preference.LineagePartsPreference
+            android:key="status_bar_settings" />
+
+        <Preference
+            android:key="island_page"
+            android:title="@string/island_title"
+            android:summary="@string/island_summary"
+            android:fragment="com.resurrection.settings.island.IslandSettings" />
+    </PreferenceCategory>
 
     <PreferenceCategory
         android:key="sb_battery_category"
@@ -278,4 +283,5 @@
             android:summary="@string/sb_projection_indicator_summary"
             android:defaultValue="true" />
     </PreferenceCategory>
+
 </PreferenceScreen>

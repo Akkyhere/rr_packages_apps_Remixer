@@ -79,12 +79,20 @@
     <!-- Sections -->
     <string name="remixer_statusbar">Status bar</string>
     <string name="remixer_statusbar_summary">Clock, battery, icons, and network traffic</string>
+    <string name="sb_category_general">General</string>
     <string name="remixer_qs">Quick settings</string>
     <string name="remixer_qs_summary">Header image</string>
+    <string name="qs_category_look">Look</string>
+    <string name="qs_category_motion">Motion and gestures</string>
     <string name="remixer_notifications">Notifications</string>
     <string name="remixer_notifications_summary">Edge lighting, app icons and charging sounds</string>
+    <string name="notification_category_alerts">Alerts</string>
+    <string name="notification_category_sounds">Sounds</string>
     <string name="remixer_theme">Theme</string>
     <string name="remixer_theme_summary">Fonts, accents, and wallpapers</string>
+    <string name="theme_category_looks">Looks</string>
+    <string name="theme_category_style">Style</string>
+    <string name="theme_category_animations">Animations</string>
     <string name="remixer_lockscreen">Lock screen</string>
     <string name="remixer_lockscreen_summary">UDFPS, charging info and weather</string>
     <string name="lock_category_clock">Clock</string>
@@ -100,6 +108,9 @@
     <string name="remixer_udfps_animation_summary">Plays while your finger is on the sensor</string>
     <string name="remixer_navigation">Navigation</string>
     <string name="remixer_navigation_summary">Pulse, buttons and navigation bar</string>
+    <string name="nav_category_gestures">Gestures</string>
+    <string name="nav_category_multitasking">Multitasking</string>
+    <string name="nav_category_bar">Bar and buttons</string>
     <string name="remixer_misc">Miscellaneous</string>
     <string name="remixer_misc_summary">Volume, backup, spoofing, scrolling and USB</string>
     <string name="misc_category_volume">Volume</string>
@@ -347,6 +358,8 @@
     <!-- Navigation bar, drawn by the launcher's taskbar -->
     <string name="remixer_navbar_category">Navigation bar</string>
     <string name="remixer_navbar_summary">Pill length, thickness and layout</string>
+    <string name="navbar_category_pill">Gesture pill</string>
+    <string name="navbar_category_buttons">Buttons</string>
     <string name="remixer_navbar_pill_length">Gesture pill length</string>
     <string name="remixer_navbar_pill_thickness">Gesture pill thickness</string>
     <string name="remixer_navbar_pill_auto_hide">Fade out the gesture pill</string>

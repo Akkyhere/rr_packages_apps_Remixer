@@ -2,23 +2,33 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     android:title="@string/remixer_qs">
 
-    <Preference
-        android:key="remixer_qs_style"
-        android:title="@string/remixer_qs_style" />
+    <PreferenceCategory
+        android:key="qs_category_look"
+        android:title="@string/qs_category_look">
 
-    <Preference
-        android:key="remixer_qs_motion"
-        android:title="@string/qs_motion_title" />
+        <Preference
+            android:key="remixer_qs_style"
+            android:title="@string/remixer_qs_style" />
 
-    <Preference
-        android:key="remixer_headers"
-        android:title="@string/remixer_headers"
-        android:summary="@string/remixer_headers_summary" />
+        <Preference
+            android:key="remixer_headers"
+            android:title="@string/remixer_headers"
+            android:summary="@string/remixer_headers_summary" />
+    </PreferenceCategory>
 
-    <lineageos.preference.SystemSettingSwitchPreference
-        android:key="rr_qs_half_pulldown"
-        android:title="@string/remixer_qs_half_pulldown"
-        android:summary="@string/remixer_qs_half_pulldown_summary"
-        android:defaultValue="false" />
+    <PreferenceCategory
+        android:key="qs_category_motion"
+        android:title="@string/qs_category_motion">
+
+        <Preference
+            android:key="remixer_qs_motion"
+            android:title="@string/qs_motion_title" />
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_qs_half_pulldown"
+            android:title="@string/remixer_qs_half_pulldown"
+            android:summary="@string/remixer_qs_half_pulldown_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
 
 </PreferenceScreen>
