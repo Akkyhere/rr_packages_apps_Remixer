@@ -180,8 +180,10 @@ private fun PixelPropsContent(context: android.content.Context) {
     var showModelDropdown by remember { mutableStateOf(false) }
     var searchQuery by remember { mutableStateOf("") }
     var showSystemApps by remember { mutableStateOf(false) }
+    var reloadTrigger by remember { mutableStateOf(0) }
     var isLoading by remember { mutableStateOf(true) }
     val allApps = remember { mutableStateListOf<AppListEntry>() }
+    val targetsLock = remember { Any() }
 
     fun readTargetsSet(): Set<String> {
         val raw = Settings.Secure.getString(context.contentResolver, PP_TARGETS_KEY)
@@ -216,8 +218,8 @@ private fun PixelPropsContent(context: android.content.Context) {
         }
     }
 
-    // Load apps (re-runs when showSystemApps changes)
-    LaunchedEffect(showSystemApps) {
+    // Load apps (re-runs when showSystemApps changes or after reset)
+    LaunchedEffect(showSystemApps, reloadTrigger) {
         isLoading = true
         withContext(Dispatchers.IO) {
             val targetsSet = readTargetsSet().toMutableSet()
@@ -237,10 +239,23 @@ private fun PixelPropsContent(context: android.content.Context) {
                     )
                 }
 
-            // Prune stale package names
-            val installedPkgs = installed.map { it.packageName }.toSet()
-            val pruned = targetsSet.filter { it in installedPkgs }.toSet()
-            if (pruned.size < targetsSet.size) writeTargetsSet(pruned)
+            // Only prune uninstalled non-default packages when the user already has a saved list,
+            // keeping uninstalled default targets (e.g. Google Maps before Play Store install)
+            // intact and avoiding writing a pruned snapshot on a default-state screen open.
+            synchronized(targetsLock) {
+                val hasSavedTargets =
+                    Settings.Secure.getString(context.contentResolver, PP_TARGETS_KEY) != null
+                if (hasSavedTargets) {
+                    val installedPkgs = installed.map { it.packageName }.toSet()
+                    val currentTargets = readTargetsSet()
+                    val pruned = currentTargets.filter {
+                        it !in targetsSet ||
+                            it in installedPkgs ||
+                            it in PixelDeviceRepository.DEFAULT_PP_TARGETS
+                    }.toSet()
+                    if (pruned.size < currentTargets.size) writeTargetsSet(pruned)
+                }
+            }
 
             withContext(Dispatchers.Main) {
                 allApps.clear()
@@ -424,15 +439,18 @@ private fun PixelPropsContent(context: android.content.Context) {
                     ) {
                         FilledTonalButton(
                             onClick = {
+                                val added = filteredApps.map { it.packageName }.toSet()
                                 filteredApps.forEach { f ->
                                     val i = allApps.indexOfFirst { it.packageName == f.packageName }
                                     if (i >= 0 && !allApps[i].isSelected)
                                         allApps[i] = allApps[i].copy(isSelected = true)
                                 }
                                 scope.launch(Dispatchers.IO) {
-                                    val current = allApps.filter { it.isSelected }
-                                        .map { it.packageName }.toSet()
-                                    writeTargetsSet(current)
+                                    synchronized(targetsLock) {
+                                        val updated = readTargetsSet().toMutableSet()
+                                        updated.addAll(added)
+                                        writeTargetsSet(updated)
+                                    }
                                 }
                             },
                             modifier = Modifier.weight(1f),
@@ -446,19 +464,25 @@ private fun PixelPropsContent(context: android.content.Context) {
 
                         OutlinedButton(
                             onClick = {
-                                allApps.indices.forEach { i ->
-                                    allApps[i] = allApps[i].copy(
-                                        isSelected = allApps[i].packageName in PixelDeviceRepository.DEFAULT_PP_TARGETS,
-                                    )
-                                }
                                 scope.launch(Dispatchers.IO) {
+                                    val previousTargets = synchronized(targetsLock) {
+                                        val prev = readTargetsSet()
+                                        Settings.Secure.putString(
+                                            context.contentResolver,
+                                            PP_TARGETS_KEY,
+                                            null,
+                                        )
+                                        prev
+                                    }
                                     Settings.Secure.putString(
                                         context.contentResolver,
                                         PixelDeviceRepository.STABLE_CACHE_KEY,
                                         "",
                                     )
-                                    writeTargetsSet(PixelDeviceRepository.DEFAULT_PP_TARGETS)
-                                    killPackages(activityManager, PixelDeviceRepository.DEFAULT_PP_TARGETS)
+                                    killPackages(
+                                        activityManager,
+                                        previousTargets + PixelDeviceRepository.DEFAULT_PP_TARGETS,
+                                    )
                                     val fresh = PixelDeviceRepository.getStableProfiles(context, true)
                                     val resolved = fresh.ifEmpty { PixelDeviceRepository.FALLBACK_PROFILES }
                                     val defaultCodename = if (isTablet) "tangorpro"
@@ -471,6 +495,7 @@ private fun PixelPropsContent(context: android.content.Context) {
                                     withContext(Dispatchers.Main) {
                                         profiles = resolved
                                         selectedCodename = defaultCodename
+                                        reloadTrigger++
                                     }
                                 }
                             },
@@ -517,10 +542,13 @@ private fun PixelPropsContent(context: android.content.Context) {
                                             it.packageName == app.packageName }
                                         if (index < 0) return@AppPickerItem
                                         allApps[index] = allApps[index].copy(isSelected = nowTargeted)
-                                        val snapshot = allApps.filter { it.isSelected }
-                                            .map { it.packageName }.toSet()
                                         scope.launch(Dispatchers.IO) {
-                                            writeTargetsSet(snapshot)
+                                            synchronized(targetsLock) {
+                                                val updated = readTargetsSet().toMutableSet()
+                                                if (nowTargeted) updated.add(app.packageName)
+                                                else updated.remove(app.packageName)
+                                                writeTargetsSet(updated)
+                                            }
                                             stopPackage(activityManager, app.packageName)
                                         }
                                     },
