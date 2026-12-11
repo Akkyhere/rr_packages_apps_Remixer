@@ -104,6 +104,10 @@
             android:title="@string/now_bar_title"
             android:summary="@string/now_bar_summary"
             android:fragment="com.resurrection.settings.nowbar.NowBarSettings" />
+
+        <Preference
+            android:key="remixer_now_playing"
+            android:title="@string/now_playing_title" />
     </PreferenceCategory>
 
     <PreferenceCategory

@@ -30,6 +30,7 @@ import com.resurrection.settings.charging.ChargingAnimationActivity;
 import com.resurrection.settings.charging.ChargingEffectsActivity;
 import com.resurrection.settings.haptics.HapticRemixActivity;
 import com.resurrection.settings.homepage.HomepageStyle;
+import com.resurrection.settings.nowplaying.NowPlayingActivity;
 import com.resurrection.settings.volume.VolumePanelActivity;
 
 import lineageos.hardware.LineageHardwareManager;
@@ -111,6 +112,7 @@ public class RemixerSection extends SettingsPreferenceFragment {
                 com.android.internal.R.bool.config_pocketModeSupported));
         removeUnless("remixer_quick_launch", QuickLaunchActivity.isSupported(context));
         removeUnless("remixer_aod", AodSettings.isAvailable(context));
+        removeUnless("remixer_now_playing", NowPlayingActivity.isAvailable(context));
         removeUnless("doze_tap_gesture_ambient", tapAmbientAvailable(context));
         bindTapAmbient();
         removeUnless("misc_flash_call", context.getPackageManager()
@@ -262,6 +264,10 @@ public class RemixerSection extends SettingsPreferenceFragment {
         final Preference lockMedia = findPreference("remixer_lock_media_style");
         if (lockMedia != null) {
             lockMedia.setSummary(QsStyleActivity.currentLockMediaName(getContext()));
+        }
+        final Preference nowPlaying = findPreference("remixer_now_playing");
+        if (nowPlaying != null) {
+            nowPlaying.setSummary(NowPlayingActivity.currentName(getContext()));
         }
         final Preference settingsStyle = findPreference("remixer_settings_style");
         if (settingsStyle != null) {
@@ -420,6 +426,8 @@ public class RemixerSection extends SettingsPreferenceFragment {
                         com.resurrection.settings.workbench.WorkbenchActivity.class);
             case "remixer_lock_media_style":
                 return QsStyleActivity.lockMediaIntent(getContext());
+            case "remixer_now_playing":
+                return new Intent(getContext(), NowPlayingActivity.class);
             case "remixer_icon_colors":
                 return new Intent(getContext(),
                         com.resurrection.settings.iconcolor.IconColorsActivity.class);

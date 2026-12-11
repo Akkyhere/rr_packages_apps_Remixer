@@ -173,7 +173,8 @@ public final class RemixBackup {
             return R.string.backup_group_status_bar;
         }
         if (key.startsWith("lockscreen_") || key.startsWith("lock_screen_")
-                || key.startsWith("now_bar") || key.startsWith("rr_depth_")
+                || key.startsWith("now_bar") || key.startsWith("rr_now_playing")
+                || key.startsWith("rr_depth_")
                 || key.startsWith("udfps_") || key.startsWith("pocket_")
                 || key.startsWith("fp_quick_launch")) {
             return R.string.backup_group_lock_screen;
