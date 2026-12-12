@@ -15,17 +15,21 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.UserHandle;
 import android.provider.Settings;
+import android.view.DisplayCutout;
 import android.view.Menu;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.PopupMenu;
 import android.widget.TextView;
 
+import androidx.preference.Preference;
+
 import com.android.internal.logging.nano.MetricsProto.MetricsEvent;
 import com.android.settings.R;
 import com.android.settings.SettingsPreferenceFragment;
 import com.android.systemui.rr.island.render.IslandLens;
 import com.android.systemui.rr.island.render.IslandPreviewView;
+import com.android.systemui.rr.island.render.IslandRenderer;
 import com.resurrection.settings.preferences.SystemSettingSeekBarPreference;
 
 import java.util.Random;
@@ -41,8 +45,14 @@ public class IslandSettings extends SettingsPreferenceFragment {
     private static final String PILL = "rr_island_pill";
     private static final String LENS = "rr_island_lens";
     private static final String OFFSET_Y = "rr_island_offset_y";
+    private static final String RING = "rr_island_battery_ring";
+    private static final String RING_STYLE = "rr_island_battery_ring_style";
+    private static final String RING_WIDTH = "rr_island_battery_ring_width";
+    private static final String RING_GAP = "rr_island_battery_ring_gap";
+    private static final String[] RING_OPTIONS = {RING_STYLE, RING_WIDTH, RING_GAP};
     private static final String[] STAGE_KEYS = {
-            ENABLED, LOOK, RIM, DUO, CALM_BARS, PHOTO_FIRST, PILL, LENS, OFFSET_Y};
+            ENABLED, LOOK, RIM, DUO, CALM_BARS, PHOTO_FIRST, PILL, LENS, OFFSET_Y,
+            RING, RING_STYLE, RING_WIDTH, RING_GAP};
     /** The sample menu's first id, for all of them; each sample follows in order. */
     private static final int MENU_ALL = 1;
     private static final int STAGE_RIPPLE = 0x33FFFFFF;
@@ -74,6 +84,9 @@ public class IslandSettings extends SettingsPreferenceFragment {
         offset.setMin(range[0]);
         offset.setMax(range[1]);
         offset.setValue(Math.max(range[0], Math.min(range[1], offset.getValue())));
+        final DisplayCutout cutout = getContext().getDisplay().getCutout();
+        findPreference("island_battery_ring_category").setVisible(
+                cutout != null && !cutout.getBoundingRects().isEmpty());
     }
 
     @Override
@@ -143,6 +156,13 @@ public class IslandSettings extends SettingsPreferenceFragment {
 
     /** Plays the picked look and rim, and the switches that change what the island does. */
     private void updateStage() {
+        final int ring = get(RING, IslandRenderer.BATTERY_OFF);
+        for (String key : RING_OPTIONS) {
+            final Preference option = findPreference(key);
+            if (option != null) {
+                option.setEnabled(ring != IslandRenderer.BATTERY_OFF);
+            }
+        }
         if (mPreview == null) {
             return;
         }
@@ -153,6 +173,9 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mPreview.setPhotoFirst(get(PHOTO_FIRST, 1) != 0);
         mPreview.setSize(get(PILL, 100), get(LENS, 100));
         mPreview.setOffset(get(OFFSET_Y, 0));
+        mPreview.setBatteryRing(ring, get(RING_STYLE, IslandRenderer.BATTERY_LEVEL),
+                get(RING_WIDTH, IslandRenderer.BATTERY_WIDTH_DEFAULT),
+                get(RING_GAP, IslandRenderer.BATTERY_GAP_DEFAULT));
         mPreview.setAlpha(get(ENABLED, 1) != 0 ? 1f : 0.4f);
     }
 

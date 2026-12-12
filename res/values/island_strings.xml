@@ -19,6 +19,11 @@
     <string name="island_offset">Vertical position</string>
     <string name="island_offset_summary">Moves the island and its camera ring up or down to sit on your camera</string>
     <string name="island_dp_value">%1$d dp</string>
+    <string name="island_battery_ring">Battery ring</string>
+    <string name="island_battery_ring_show">Show</string>
+    <string name="island_battery_ring_style">Style</string>
+    <string name="island_battery_ring_width">Width</string>
+    <string name="island_battery_ring_gap">Gap from the camera</string>
     <string name="island_look">Look</string>
     <string name="island_rim">Rim colour</string>
     <string name="island_apply">Apply</string>
@@ -204,6 +209,28 @@
         <item>0</item>
         <item>1</item>
         <item>2</item>
+    </string-array>
+    <string-array name="island_battery_ring_entries">
+        <item>Off</item>
+        <item>Always</item>
+        <item>While charging</item>
+    </string-array>
+    <string-array name="island_battery_ring_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="island_battery_ring_style_entries">
+        <item>Level</item>
+        <item>Accent</item>
+        <item>Emerald</item>
+        <item>Mono</item>
+    </string-array>
+    <string-array name="island_battery_ring_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
     </string-array>
     <!-- The stage's samples, in the order of IslandPreviewView's SAMPLE_ constants -->
     <string-array name="island_samples">
