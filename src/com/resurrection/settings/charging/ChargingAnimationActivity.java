@@ -33,6 +33,7 @@ import com.android.settingslib.collapsingtoolbar.CollapsingToolbarBaseActivity;
 import com.android.systemui.bliss.charging.BlissChargingAnimationView;
 import com.android.systemui.rr.charging.DefibrillatorView;
 import com.android.systemui.rr.charging.HyperBubblesView;
+import com.android.systemui.rr.charging.LightningView;
 import com.android.systemui.rr.charging.NeonRevivalView;
 import com.android.systemui.rr.charging.OneUiCapsuleView;
 import com.android.systemui.rr.charging.OriginOrbView;
@@ -71,6 +72,8 @@ public class ChargingAnimationActivity extends CollapsingToolbarBaseActivity {
         new Style("rr_neon", RR, R.string.charging_style_rr_neon, R.string.charging_source_rr),
         new Style("rr_defib", RR, R.string.charging_style_rr_defib, R.string.charging_source_rr),
         new Style("rr_pulse", RR, R.string.charging_style_rr_pulse, R.string.charging_source_rr),
+        new Style("rr_lightning", RR, R.string.charging_style_rr_lightning,
+                R.string.charging_source_rr),
         new Style("pixel", MAKERS, R.string.charging_style_pixel, R.string.charging_source_android),
         new Style("oneplus", MAKERS, R.string.charging_style_oneplus, R.string.charging_source_oneplus),
         new Style("oneui", MAKERS, R.string.charging_style_oneui, R.string.charging_source_samsung),
@@ -435,6 +438,8 @@ public class ChargingAnimationActivity extends CollapsingToolbarBaseActivity {
                 return new DefibrillatorView(this);
             case "rr_pulse":
                 return new PulseRingView(this);
+            case "rr_lightning":
+                return new LightningView(this);
             case "oneui":
                 return new OneUiCapsuleView(this);
             case "hyperos":

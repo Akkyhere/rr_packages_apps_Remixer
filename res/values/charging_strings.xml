@@ -17,6 +17,7 @@
     <string name="charging_style_rr_neon">Neon revival</string>
     <string name="charging_style_rr_defib">Defibrillator</string>
     <string name="charging_style_rr_pulse">Pulse ring</string>
+    <string name="charging_style_rr_lightning">Lightning</string>
     <string name="charging_style_pixel">Pixel ripple</string>
     <string name="charging_style_oneplus">SuperVOOC</string>
     <string name="charging_style_oneui">One UI capsule</string>
