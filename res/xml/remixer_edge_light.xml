@@ -26,6 +26,12 @@
             android:dependency="edge_light_enabled" />
 
         <com.resurrection.settings.preferences.MomentPreference
+            android:key="edge_light_moment_alerts"
+            android:title="@string/edge_light_moment_alerts"
+            android:defaultValue="false"
+            android:dependency="edge_light_enabled" />
+
+        <com.resurrection.settings.preferences.MomentPreference
             android:key="edge_light_moment_calls"
             android:title="@string/edge_light_moment_calls"
             android:defaultValue="true"
@@ -52,6 +58,12 @@
         <com.resurrection.settings.preferences.MomentPreference
             android:key="edge_light_moment_unlock"
             android:title="@string/edge_light_moment_unlock"
+            android:defaultValue="false"
+            android:dependency="edge_light_enabled" />
+
+        <com.resurrection.settings.preferences.MomentPreference
+            android:key="edge_light_moment_media"
+            android:title="@string/edge_light_moment_media"
             android:defaultValue="false"
             android:dependency="edge_light_enabled" />
 

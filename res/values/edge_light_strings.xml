@@ -69,11 +69,13 @@
 
     <string name="edge_light_moments_title">Moments</string>
     <string name="edge_light_moment_notifications">Notifications</string>
+    <string name="edge_light_moment_alerts">Notifications while the screen is on</string>
     <string name="edge_light_moment_calls">Incoming calls</string>
     <string name="edge_light_moment_alarms">Alarm and timer</string>
     <string name="edge_light_moment_plugged">Plugged in</string>
     <string name="edge_light_moment_battery_low">Battery low</string>
     <string name="edge_light_moment_unlock">Unlocked</string>
+    <string name="edge_light_moment_media">A new track</string>
     <string name="edge_light_moment_color">Change color</string>
     <string name="edge_light_moments_footer">Tap a moment\'s dot to change its color. Calls and alarms light up while they ring, even in silent mode. The other moments don\'t play in Do Not Disturb.</string>
     <string name="edge_light_look_title">Look</string>
