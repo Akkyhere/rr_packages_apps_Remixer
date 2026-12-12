@@ -34,6 +34,7 @@ public class HubPreviewView extends View {
     public static final int LOCK_SCREEN = 4;
     public static final int NAVIGATION = 5;
     public static final int MISC = 6;
+    public static final int GAMING = 7;
 
     /** Pulse bar heights in dp, left to right. */
     private static final long FRAME_MS = 16;
@@ -176,6 +177,9 @@ public class HubPreviewView extends View {
                 break;
             case NAVIGATION:
                 drawNavigation(canvas, w, h);
+                break;
+            case GAMING:
+                drawGaming(canvas, w, h);
                 break;
             default:
                 drawMisc(canvas, w, h);
@@ -330,6 +334,32 @@ public class HubPreviewView extends View {
         }
         mRect.set(w / 2 - dp(22), h - dp(15), w / 2 + dp(22), h - dp(10));
         fill(canvas, mRect, dp(2.5f), 0xD9FFFFFF);
+    }
+
+    private void drawGaming(Canvas canvas, float w, float h) {
+        float cx = w / 2;
+        float cy = h / 2;
+        mRect.set(cx - dp(40), cy - dp(21), cx + dp(40), cy + dp(21));
+        float[][] halo = {{9, 0.14f}, {6, 0.24f}, {3.5f, 0.4f}};
+        for (float[] ring : halo) {
+            mLine.setStrokeWidth(dp(ring[0]));
+            mLine.setColor(ColorUtils.setAlphaComponent(mHi, Math.round(255 * ring[1])));
+            canvas.drawRoundRect(mRect, dp(11), dp(11), mLine);
+        }
+        fill(canvas, mRect, dp(11), Color.BLACK);
+        mLine.setStrokeWidth(dp(2));
+        mLine.setColor(mHi);
+        canvas.drawRoundRect(mRect, dp(11), dp(11), mLine);
+        float left = mRect.left;
+        float right = mRect.right;
+        mRect.set(left + dp(11), cy - dp(2.5f), left + dp(27), cy + dp(2.5f));
+        fill(canvas, mRect, dp(2), 0xD9FFFFFF);
+        mRect.set(left + dp(16.5f), cy - dp(8), left + dp(21.5f), cy + dp(8));
+        fill(canvas, mRect, dp(2), 0xD9FFFFFF);
+        mFill.setColor(mHi);
+        canvas.drawCircle(right - dp(14), cy - dp(5), dp(4), mFill);
+        mFill.setColor(0x8CFFFFFF);
+        canvas.drawCircle(right - dp(24), cy + dp(5), dp(4), mFill);
     }
 
     private void drawMisc(Canvas canvas, float w, float h) {

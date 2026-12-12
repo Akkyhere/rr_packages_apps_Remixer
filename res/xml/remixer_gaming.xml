@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The Resurrected Remix Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/remixer_gaming">
+
+    <PreferenceCategory
+        android:key="gaming_bypass"
+        android:title="@string/gaming_bypass_title">
+
+        <Preference
+            android:key="gaming_bypass_status"
+            android:title="@string/gaming_bypass_status"
+            android:summary="@string/gaming_bypass_state_off"
+            android:selectable="false" />
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_bypass_charge_enabled"
+            android:title="@string/gaming_bypass_hold_title"
+            android:summary="@string/gaming_bypass_hold_summary"
+            android:defaultValue="false" />
+
+        <com.resurrection.settings.preferences.SystemSettingSeekBarPreference
+            android:key="rr_bypass_charge_level"
+            android:title="@string/gaming_bypass_level_title"
+            android:defaultValue="80"
+            android:max="95"
+            app:min="50"
+            app:seekBarIncrement="5"
+            app:showSeekBarValue="true"
+            app:valueFormat="@string/gaming_bypass_level_value"
+            android:dependency="rr_bypass_charge_enabled" />
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="bypass_charge_enabled"
+            android:title="@string/gaming_bypass_game_title"
+            android:summary="@string/gaming_bypass_game_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_bypass_charge_hot"
+            android:title="@string/gaming_bypass_hot_title"
+            android:summary="@string/gaming_bypass_hot_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_bypass_charge_screen_off"
+            android:title="@string/gaming_bypass_screen_off_title"
+            android:summary="@string/gaming_bypass_screen_off_summary"
+            android:defaultValue="true" />
+
+        <com.android.settingslib.widget.FooterPreference
+            android:key="gaming_bypass_footer"
+            android:title="@string/gaming_bypass_footer"
+            android:selectable="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="gaming_profiles"
+        android:title="@string/gaming_profiles_title">
+
+        <com.resurrection.settings.preferences.SystemSettingListPreference
+            android:key="rr_game_profile_default"
+            android:title="@string/gaming_profile_default_title"
+            android:entries="@array/gaming_profile_entries"
+            android:entryValues="@array/gaming_profile_values"
+            android:defaultValue="1" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="gaming_refresh"
+        android:title="@string/gaming_refresh_title">
+
+        <com.resurrection.settings.preferences.SystemSettingListPreference
+            android:key="rr_game_refresh_default"
+            android:title="@string/gaming_refresh_default_title"
+            android:defaultValue="0" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="gaming_glow"
+        android:title="@string/gaming_glow_category">
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_game_glow"
+            android:title="@string/gaming_glow_title"
+            android:summary="@string/gaming_glow_summary"
+            android:defaultValue="false" />
+
+        <Preference
+            android:key="gaming_glow_preview"
+            android:title="@string/gaming_glow_preview_title"
+            android:summary="@string/gaming_glow_preview_summary" />
+
+        <com.android.settingslib.widget.FooterPreference
+            android:key="gaming_glow_footer"
+            android:title="@string/gaming_glow_footer"
+            android:selectable="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

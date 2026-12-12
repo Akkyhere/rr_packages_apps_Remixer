@@ -96,13 +96,8 @@ public class RemixerSection extends SettingsPreferenceFragment {
         super.onCreate(savedInstanceState);
         final Section section = section();
         final Context context = getPrefContext();
-        final LayoutPreference banner =
-                new LayoutPreference(context, R.layout.remixer_section_header);
-        banner.setKey("remixer_section_header");
-        banner.setOrder(-1);
-        banner.setSelectable(false);
-        bindStage(banner, section, context);
-        getPreferenceScreen().addPreference(banner);
+        getPreferenceScreen().addPreference(banner(context, section.title, section.summary,
+                section.kind, section.hueOffset));
 
         removeUnless("misc_launcher",
                 com.resurrection.settings.quickswitch.QuickSwitchSettings.isAvailable());
@@ -323,11 +318,23 @@ public class RemixerSection extends SettingsPreferenceFragment {
         return true;
     }
 
+    public static LayoutPreference banner(Context context, int title, int summary, int kind,
+            int hueOffset) {
+        final LayoutPreference banner =
+                new LayoutPreference(context, R.layout.remixer_section_header);
+        banner.setKey("remixer_section_header");
+        banner.setOrder(-1);
+        banner.setSelectable(false);
+        bindStage(banner, title, summary, kind, hueOffset, context);
+        return banner;
+    }
+
     /** The live stage: a glow in the hub card's hue under the section's own scene. */
-    private static void bindStage(LayoutPreference banner, Section section, Context context) {
+    private static void bindStage(LayoutPreference banner, int title, int summary, int kind,
+            int hueOffset, Context context) {
         float[] hsl = new float[3];
         ColorUtils.colorToHSL(context.getColor(android.R.color.system_accent1_500), hsl);
-        float hue = hsl[0] + section.hueOffset;
+        float hue = hsl[0] + hueOffset;
         // A grey accent keeps the stage grey, like the hub cards.
         float sat = hsl[1] < 0.12f ? 0 : 1;
         float density = context.getResources().getDisplayMetrics().density;
@@ -343,12 +350,12 @@ public class RemixerSection extends SettingsPreferenceFragment {
         card.setClipToOutline(true);
         HubPreviewView scene = banner.findViewById(R.id.remixer_section_stage);
         scene.setBackdrop(false);
-        scene.setKind(section.kind);
+        scene.setKind(kind);
         scene.setColors(RemixerHubView.hsl(hue, 0.95f * sat, 0.74f),
                 RemixerHubView.hsl(hue, 0.8f * sat, 0.52f),
                 RemixerHubView.hsl(hue, 0.7f * sat, 0.14f));
-        ((TextView) banner.findViewById(R.id.remixer_section_title)).setText(section.title);
-        ((TextView) banner.findViewById(R.id.remixer_section_summary)).setText(section.summary);
+        ((TextView) banner.findViewById(R.id.remixer_section_title)).setText(title);
+        ((TextView) banner.findViewById(R.id.remixer_section_summary)).setText(summary);
     }
 
     /**

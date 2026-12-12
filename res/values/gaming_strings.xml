@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The Resurrected Remix Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_gaming">Gaming</string>
+    <string name="remixer_gaming_summary">Bypass charging, game profiles and notification glow</string>
+    <string name="remixer_gaming_summary_plain">Game profiles and notification glow</string>
+
+    <string name="gaming_bypass_title">Bypass charging</string>
+    <string name="gaming_bypass_status">Status</string>
+    <string name="gaming_bypass_state_off">Not bypassing</string>
+    <string name="gaming_bypass_state_level">Bypassing to hold at <xliff:g id="level" example="80">%1$d</xliff:g>%%</string>
+    <string name="gaming_bypass_state_game">Bypassing for a game</string>
+    <string name="gaming_bypass_state_hot">Bypassing while the battery is hot</string>
+    <string name="gaming_bypass_state_external">Bypassing for a device app, also with the screen off</string>
+    <string name="gaming_bypass_hold_title">Hold at a level</string>
+    <string name="gaming_bypass_hold_summary">At the level below, the charger powers the phone and the battery stops charging</string>
+    <string name="gaming_bypass_level_title">Level</string>
+    <string name="gaming_bypass_level_value"><xliff:g id="level" example="80">%1$d</xliff:g>%%</string>
+    <string name="gaming_bypass_game_title">During games</string>
+    <string name="gaming_bypass_game_summary">The charger powers the phone while a Game Space game is open</string>
+    <string name="gaming_bypass_hot_title">When the battery is hot</string>
+    <string name="gaming_bypass_hot_summary">Starts at 42 °C and stops at 40 °C</string>
+    <string name="gaming_bypass_screen_off_title">Charge again after the screen turns off</string>
+    <string name="gaming_bypass_screen_off_summary">After 5 minutes with the screen off, the options above stop bypassing</string>
+    <string name="gaming_bypass_footer">While bypassing, the charger powers the phone and the battery is not charged. Bypass never runs below 20% or when the phone is unplugged.</string>
+
+    <string name="gaming_profiles_title">Game profiles</string>
+    <string name="gaming_profile_default_title">Default profile</string>
+    <string-array name="gaming_profile_entries">
+        <item>Eco</item>
+        <item>Balance</item>
+        <item>Rise</item>
+        <item>Overdrive</item>
+    </string-array>
+    <string-array name="gaming_profile_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+    <string-array name="gaming_profile_summaries">
+        <item>Eco: caps the frame rate to save power</item>
+        <item>Balance: the system default</item>
+        <item>Rise: asks the system for more performance</item>
+        <item>Overdrive: adds this phone\'s own boost and steps down when it gets hot</item>
+    </string-array>
+
+    <string name="gaming_refresh_title">Refresh rate in games</string>
+    <string name="gaming_refresh_default_title">Default refresh rate</string>
+    <string name="gaming_refresh_auto">Auto</string>
+    <string name="gaming_refresh_hz"><xliff:g id="rate" example="120">%1$d</xliff:g> Hz</string>
+
+    <string name="gaming_glow_category">Notification glow</string>
+    <string name="gaming_glow_title">Glow instead of pop-ups</string>
+    <string name="gaming_glow_summary">In a game, a notification lights the screen edges once instead of popping up</string>
+    <string name="gaming_glow_preview_title">Preview</string>
+    <string name="gaming_glow_preview_summary">Play the glow once</string>
+    <string name="gaming_glow_footer">Calls and alarms still pop up. The glow stays off in Do Not Disturb.</string>
+</resources>

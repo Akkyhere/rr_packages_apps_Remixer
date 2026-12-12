@@ -27,6 +27,7 @@ import androidx.core.graphics.ColorUtils;
 import com.android.settings.R;
 import com.android.settings.core.SubSettingLauncher;
 import com.android.settingslib.utils.ThreadUtils;
+import com.resurrection.settings.gaming.GamingSettings;
 
 /**
  * Remixer hub body: a row of quick shortcuts, then every section as a card with a live preview.
@@ -49,8 +50,12 @@ public class RemixerHubView extends LinearLayout {
         new Section("navigation", R.string.remixer_navigation,
                 R.string.remixer_navigation_summary, HubPreviewView.NAVIGATION, 96),
     };
+    private static final Section GAMING = new Section("gaming", R.string.remixer_gaming,
+            R.string.remixer_gaming_summary, HubPreviewView.GAMING, GamingSettings.HUE_OFFSET,
+            GamingSettings.class.getName());
     private static final Section MISC = new Section("misc", R.string.remixer_misc,
             R.string.remixer_misc_summary, HubPreviewView.MISC, 128);
+    private static final Section[] WIDE = {GAMING, MISC};
 
     private final boolean mNight;
     private final int mSurface;
@@ -166,12 +171,14 @@ public class RemixerHubView extends LinearLayout {
             bindCard(card, SECTIONS[i], accent);
             row.addView(card, lp);
         }
-        View misc = inflater.inflate(R.layout.remixer_hub_wide, grid, false);
-        LayoutParams lp = new LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
-                ViewGroup.LayoutParams.WRAP_CONTENT);
-        lp.topMargin = dp(10);
-        bindCard(misc, MISC, accent);
-        grid.addView(misc, lp);
+        for (Section section : WIDE) {
+            View wide = inflater.inflate(R.layout.remixer_hub_wide, grid, false);
+            LayoutParams lp = new LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT);
+            lp.topMargin = dp(10);
+            bindCard(wide, section, accent);
+            grid.addView(wide, lp);
+        }
     }
 
     private View quickTile(LinearLayout parent, int title, int summary, Class<?> activity) {
@@ -221,13 +228,14 @@ public class RemixerHubView extends LinearLayout {
             mThemePreview = preview;
         }
         ((TextView) card.findViewById(R.id.card_title)).setText(section.title);
-        ((TextView) card.findViewById(R.id.card_summary)).setText(section.summary);
+        ((TextView) card.findViewById(R.id.card_summary)).setText(
+                section == GAMING ? GamingSettings.summary(context) : section.summary);
         card.setContentDescription(context.getString(section.title));
         card.setOnClickListener(v -> {
             Bundle args = new Bundle();
             args.putString("section", section.key);
             new SubSettingLauncher(context)
-                    .setDestination(RemixerSection.class.getName())
+                    .setDestination(section.fragment)
                     .setArguments(args)
                     .setTitleRes(section.title)
                     .setSourceMetricsCategory(METRICS_CATEGORY)
@@ -268,13 +276,19 @@ public class RemixerHubView extends LinearLayout {
         final int summary;
         final int kind;
         final float hueOffset;
+        final String fragment;
 
         Section(String key, int title, int summary, int kind, float hueOffset) {
+            this(key, title, summary, kind, hueOffset, RemixerSection.class.getName());
+        }
+
+        Section(String key, int title, int summary, int kind, float hueOffset, String fragment) {
             this.key = key;
             this.title = title;
             this.summary = summary;
             this.kind = kind;
             this.hueOffset = hueOffset;
+            this.fragment = fragment;
         }
     }
 }
