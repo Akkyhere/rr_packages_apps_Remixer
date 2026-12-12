@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">Nathair</string>
+    <string name="snake_screen">Sgrìn</string>
+    <string name="snake_screen_blue">Gorm</string>
+    <string name="snake_screen_night">Oidhche</string>
+    <string name="snake_paused">’Na stad</string>
+    <string name="snake_continue">Air adhart</string>
+    <string name="snake_menu">Clàr-taice</string>
+    <string name="snake_key_left">Clì</string>
+    <string name="snake_key_right">Deas</string>
+    <string name="snake_key_ok">Ceart ma-thà</string>
+</resources>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Լիցքավորման անիմացիա</string>
+    <string name="charging_animation_summary">Նվագում է մեկ անգամ, երբ միացնում եք</string>
+    <string name="charging_animation_switch">Անիմացնել միացնելիս</string>
+    <string name="charging_previous">Նախորդ ոճը</string>
+    <string name="charging_next">Հաջորդ ոճը</string>
+    <string name="charging_try">Փորձել կողպէկրանին</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Արտադրողներ</string>
+    <string name="charging_tab_roms">Այլ ROM-ներ</string>
+    <string name="charging_apply">"Կիրառել"</string>
+    <string name="charging_applied">Կիրառված է</string>
+    <string name="charging_off">"Անջատված է"</string>
+    <string name="charging_off_source">Միացնելիս ոչինչ չի նվագում</string>
+    <string name="charging_style_rr_neon">Նեոնային վերածնունդ</string>
+    <string name="charging_style_rr_defib">Դեֆիբրիլյատոր</string>
+    <string name="charging_style_rr_pulse">Pulse-ի օղակ</string>
+    <string name="charging_style_pixel">Pixel-ի ալիք</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">One UI կապսուլ</string>
+    <string name="charging_style_hyperos">HyperOS պղպջակներ</string>
+    <string name="charging_style_originos">OriginOS գունդ</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Glyph ալիք</string>
+    <string name="charging_style_bliss_flash">"Լուսաթարթիչ"</string>
+    <string name="charging_style_bliss_glow">Փայլի զարկ</string>
+    <string name="charging_style_bliss_battery">Մարտկոցի լցում</string>
+    <string name="charging_source_rr">RR բնօրինակ</string>
+    <string name="charging_source_oneplus">OnePlus · բեմը ցույց է տալիս էսքիզ</string>
+    <string name="charging_source_samsung">Samsung ոճ</string>
+    <string name="charging_source_xiaomi">Xiaomi ոճ</string>
+    <string name="charging_source_vivo">vivo ոճ</string>
+    <string name="charging_source_huawei">Huawei ոճ</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"Ոչինչ"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Նորմալ</string>
+    <string name="charging_speed_fast">"Արագ"</string>
+    <string name="charging_speed_super">Շատ արագ</string>
+    <string name="charging_label_normal">"Լիցքավորում"</string>
+    <string name="charging_label_fast">"Արագ լիցքավորում"</string>
+    <string name="charging_label_super">Գերարագ լիցքավորում</string>
+    <string name="charging_effects_title">Կողպէկրանի էֆեկտներ</string>
+    <string name="charging_effects_switch">Լիցքավորման ժամանակ էֆեկտներ</string>
+    <string name="charging_effects_off">"Անջատված է"</string>
+    <string name="charging_effects_on">Միացված · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Էֆեկտները՝ Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> <xliff:g id="count" example="10">%2$d</xliff:g>-ից</string>
+    <string name="charging_effects_status">Լիցքավորում · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Կողպէկրան"</string>
+    <string name="charging_effects_aod">Միշտ միացված</string>
+    <string name="charging_effects_color">Գույն</string>
+    <string name="charging_effects_green">"Կանաչ"</string>
+    <string name="charging_effects_accent">Շեշտ</string>
+    <string name="charging_effects_rainbow">Ծիածան</string>
+    <string name="charging_effects_opacity">Անթափանցություն</string>
+    <string name="charging_effects_glow">Փայլ</string>
+    <string name="charging_effects_image_opacity">Պատկերի թափանցիկություն</string>
+    <string name="charging_effects_image_strength">Պատկերի հոսք</string>
+    <string name="charging_effects_image_n">Պատկեր <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Պղպջակների հոսք</string>
+    <string name="charging_effect_neon">Նեոնային սփրեյ</string>
+    <string name="charging_effect_beams">Ճառագայթներ</string>
+    <string name="charging_effect_plasma">"Պլազմա"</string>
+    <string name="charging_effect_sparks">Քվանտային կայծեր</string>
+    <string name="charging_effect_nebula">Միգամածություն</string>
+    <string name="charging_effect_matrix">Թվային մատրիցա</string>
+    <string name="charging_effect_geoflow">Գեոհոսք</string>
+    <string name="charging_effect_image_flow">Պատկերի հոսք</string>
+    <string name="charging_effect_image_lines">Պատկերի գծեր</string>
+</resources>

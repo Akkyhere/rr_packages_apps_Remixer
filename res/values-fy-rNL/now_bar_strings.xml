@@ -5,4 +5,5 @@
     <string name="now_bar_music_category">Muzyk</string>
     <string name="now_bar_buttons">Knoppen</string>
     <string name="now_bar_text">Tekst</string>
+    <string name="now_bar_show_device">Apparaat</string>
 </resources>

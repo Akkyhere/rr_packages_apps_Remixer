@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Simge renkleri</string>
+    <string name="icon_colors_default">"Varsayılan"</string>
+    <string name="icon_colors_accent">Vurgu</string>
+    <string name="icon_colors_custom">Özel</string>
+    <string name="icon_colors_wallpaper">"Duvar kağıdı"</string>
+    <string name="icon_colors_app">Beyaz uygulama</string>
+    <string name="icon_colors_lock">"Kilit ekranı"</string>
+    <string name="icon_colors_lock_summary">Kilit ekranında simgeler, operatör adı ve pil</string>
+    <string name="icon_colors_shade">Durum çubuğu başlığı</string>
+    <string name="icon_colors_shade_summary">Hızlı Ayarlar üstünde saat, simgeler ve pil</string>
+    <string name="icon_colors_warnings">Pil uyarıları</string>
+    <string name="icon_colors_warnings_summary">Şarjda yeşil, düşük pilde kırmızı, pil tasarrufunda kehribar</string>
+    <string name="icon_colors_hue">Renk tonu</string>
+    <string name="icon_colors_pick">Herhangi bir renk seçin</string>
+    <string name="icon_colors_pick_summary">Herhangi bir renk çalışır. Koyu ve açık çubuklar, okunabilir kalan bu rengin bir tonunu alır.</string>
+    <string name="icon_colors_parts">Bunları renklendir</string>
+    <string name="icon_colors_clock">Saat</string>
+    <string name="icon_colors_notifications">"Bildirimler"</string>
+    <string name="icon_colors_signal">Mobil sinyal</string>
+    <string name="icon_colors_wifi">"Kablosuz"</string>
+    <string name="icon_colors_battery">"Pil"</string>
+    <string name="icon_colors_other">Diğer simgeler</string>
+    <string name="icon_colors_traffic">Ağ trafiği</string>
+    <string name="icon_colors_note">Anında uygulanır, Sistem Arayüzü yeniden başlatılmaz. Sinyal ve Wi‑Fi, Sinyal ve Wi‑Fi simgeleri altında seçilen stili korur.</string>
+</resources>

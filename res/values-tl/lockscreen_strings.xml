@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Habang natatakpan ang proximity sensor, hindi mag-o-on ang screen at hindi papansinin ang mga touch</string>
     <string name="screen_on_time_title">Oras ng screen na naka-on</string>
     <string name="screen_on_time_summary">Ipakita sa lock screen habang nagcha-charge at sa tile ng Battery Saver ang oras ng screen na naka-on mula sa huling buong charge</string>
+    <string name="lockscreen_shortcut_swipe_title">Mag-swipe pataas sa mga shortcut</string>
+    <string name="lockscreen_shortcut_swipe_summary">I-drag pataas ang isang shortcut sa lock screen para magamit ito</string>
+    <string name="lockscreen_tap_ambient_title">Mag-tap para ipakita ang ambient</string>
+    <string name="lockscreen_tap_ambient_summary">Ang tap habang patay ang screen ay nagpapakita ng ambient display sa halip na gisingin ang phone</string>
+    <string name="lock_category_unlock">Pag-unlock</string>
+    <string name="unlock_to_home_title">Pagkatapos i-unlock</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Bumalik sa huling app</item>
+        <item>Pumunta sa home pagkatapos ng PIN, pattern o password</item>
+        <item>Laging pumunta sa home</item>
+    </string-array>
 </resources>

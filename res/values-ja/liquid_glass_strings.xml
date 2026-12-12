@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">バッテリー セーバー中は単色</string>
     <string name="liquid_glass_battery_saver_summary">バッテリー セーバーがオンの間はガラス効果をオフにする</string>
     <string name="liquid_glass_footer">端末が非常に熱くなっている間もガラス効果はオフになります。</string>
+    <string name="liquid_glass_island_title">RR アイランド</string>
+    <string name="liquid_glass_island_summary">アイランドの見た目がガラスの場合のピルとそのカード</string>
+    <string name="liquid_glass_folders_title">ホーム画面のフォルダ</string>
+    <string name="liquid_glass_folders_summary">開いているときのフォルダ</string>
+    <string name="liquid_glass_folder_cards_title">ホーム画面のフォルダカード</string>
+    <string name="liquid_glass_folder_cards_summary">ホーム画面とドックの閉じたフォルダ</string>
+    <string name="liquid_glass_folder_cards_category">フォルダカード</string>
+    <string name="liquid_glass_folder_card_opacity_title">不透明度</string>
+    <string name="liquid_glass_folder_card_opacity_summary">カードが壁紙をどれだけ覆うか（ガラス効果の有無を含む）</string>
 </resources>

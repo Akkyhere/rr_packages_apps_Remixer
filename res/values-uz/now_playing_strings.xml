@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Belgi"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klassik</string>
+    <string name="remixer_now_playing_classic_tag">Eski Pixel’lar</string>
+    <string name="remixer_now_playing_art">Albom muqovasi</string>
+    <string name="remixer_now_playing_art_tag">Qo‘shiq muqovasi</string>
+    <string name="remixer_now_playing_island">Orol ham uni ishlatadi</string>
+    <string name="remixer_now_playing_island_summary">Pill boshidagi va kartochkadagi rasm</string>
+    <string name="remixer_now_playing_note">Muqova har bir moslikdan keyin bir lahzadan so‘ng ko‘rinadi. U kelguncha yoki qo‘shiqda muqova bo‘lmasa, Pixel 2026 belgisi o‘rnida turadi.</string>
+</resources>

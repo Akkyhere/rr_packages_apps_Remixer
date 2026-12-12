@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">የሲግናል እና Wi-Fi አዶዎች</string>
+    <string name="remixer_signal_icon">የሞባይል ሲግናል</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">ሲግናል</string>
+    <string name="remixer_icon_style_stock">መደበኛ</string>
+    <string name="remixer_icon_style_signal_deck">የሲግናል ስብስብ</string>
+    <string name="remixer_icon_style_wifi_deck">የWi-Fi ስብስብ</string>
+    <string name="remixer_icon_style_deck_description">የ%1$s ስብስብ፡ %2$s</string>
+    <string name="remixer_icon_style_previous">ቀዳሚ ዘይቤ</string>
+    <string name="remixer_icon_style_next">ቀጣይ ዘይቤ</string>
+    <string name="remixer_icon_style_matched">የተጣመረ ጥንድ</string>
+    <string name="remixer_icon_style_mixed">ቀላቅል እና አዛምድ</string>
+    <string name="remixer_icon_style_link">የሲግናል እና Wi-Fi ተመሳሳይነት ጠብቅ</string>
+    <string name="remixer_icon_style_unlink">የሲግናል እና Wi-Fi ዘይቤዎችን ቀላቅል</string>
+    <string name="remixer_icon_style_level">ጥንካሬ %1$d</string>
+    <string name="remixer_icon_style_weaker">ደካማ ሲግናል</string>
+    <string name="remixer_icon_style_stronger">ጠንካራ ሲግናል</string>
+    <string name="remixer_icon_style_no_internet">በይነመረብ የለም አሳይ</string>
+    <string name="remixer_icon_style_apply">"ተግብር"</string>
+    <string name="remixer_icon_style_applied">ተተግብሯል</string>
+    <string name="remixer_icon_style_restart_title">የስርዓት UI ይጀመር?</string>
+    <string name="remixer_icon_style_restart_message">አዲሶቹን አዶዎች ለመጫን የሁኔታ አሞሌው እንደገና ይጀምራል።</string>
+    <string name="remixer_icon_style_sims_title">የተለያዩ የሲም አዶዎች</string>
+    <string name="remixer_icon_style_sims_summary">እያንዳንዱ ሲም በአንድሮይድ ከተደራረበው አዶ ይልቅ በእርስዎ ዘይቤ የራሱ አዶ ያገኛል</string>
+    <string name="remixer_icon_style_restart">"ዳግም ጀምር"</string>
+    <string name="remixer_icon_style_failed">አዶዎቹን መቀየር አልተቻለም</string>
+</resources>

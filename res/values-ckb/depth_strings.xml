@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">کاتژمێر</string>
+    <string name="depth_clock">کاتژمێر</string>
+    <string name="depth_adjust_done">تەواو</string>
+    <string name="depth_adjust_size">قەبارە</string>
+    <string name="depth_tilt_off">ناچالاک</string>
+    <string name="depth_retry">دووبارە هەوڵ بدەرەوە</string>
+    <string name="depth_reset">ڕێکخستنەوە</string>
+    <string name="depth_tool_erase">سڕینەوە</string>
+    <string name="depth_tool_move">جوڵاندن</string>
+    <string name="depth_tool_undo">پاشگەزبوونەوە</string>
+    <string name="depth_smaller">بچووکتر</string>
+    <string name="depth_import_image">وێنە</string>
+    <string name="depth_pick">کلۆک</string>
+    <string name="depth_replace">گۆڕین</string>
+    <string name="depth_apply">جێبەجێکردن</string>
+</resources>

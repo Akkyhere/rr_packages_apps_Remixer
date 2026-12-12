@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Verkfæraröð</string>
     <string name="sidebar_tools_summary">Skjámynd og vasaljós undir forritunum þínum</string>
     <string name="sidebar_footer">Handfangið er þunn lína í áherslulitnum þínum; dragðu það til að færa það eftir brúninni. Með yfirlitsbendingum nær það aðeins yfir sinn hluta brúnarinnar og til baka virkar annars staðar.</string>
+    <string name="pie_category_where">Hvar það opnast</string>
+    <string name="pie_category_look">Útlit</string>
+    <string name="three_finger_swipe_title">Strjúka niður með þremur fingrum</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Engin aðgerð</item>
+        <item>"Skjámynd"</item>
+        <item>Hluti skjámyndar</item>
+        <item>"Nýleg forrit"</item>
+        <item>Síðasta forrit</item>
+        <item>"Skjáskipting"</item>
+        <item>"Opna myndavél"</item>
+        <item>Spila eða gera hlé á tónlist</item>
+        <item>Breyta hringistillingu</item>
+        <item>"Slökkva á skjánum"</item>
+        <item>"Hjálpari"</item>
+    </string-array>
 </resources>

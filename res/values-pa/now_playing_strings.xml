@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"ਪ੍ਰਤੀਕ"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel ਕਲਾਸਿਕ</string>
+    <string name="remixer_now_playing_classic_tag">ਪੁਰਾਣੇ Pixel</string>
+    <string name="remixer_now_playing_art">ਐਲਬਮ ਆਰਟ</string>
+    <string name="remixer_now_playing_art_tag">ਗੀਤ ਦਾ ਕਵਰ</string>
+    <string name="remixer_now_playing_island">ਆਈਲੈਂਡ ਵੀ ਇਹ ਵਰਤਦਾ ਹੈ</string>
+    <string name="remixer_now_playing_island_summary">ਪਿਲ ਦੀ ਸ਼ੁਰੂਆਤ ਅਤੇ ਕਾਰਡ ਦੀ ਤਸਵੀਰ</string>
+    <string name="remixer_now_playing_note">ਹਰ ਮੇਲ ਤੋਂ ਬਾਅਦ ਐਲਬਮ ਆਰਟ ਇੱਕ ਪਲ ਬਾਅਦ ਦਿਖਦੀ ਹੈ। ਜਦ ਤੱਕ ਇਹ ਨਹੀਂ ਆਉਂਦੀ, ਜਾਂ ਗੀਤ ਦਾ ਕਵਰ ਨਾ ਹੋਵੇ, ਤਦ ਤੱਕ Pixel 2026 ਆਈਕਨ ਦਿਸਦਾ ਹੈ।</string>
+</resources>

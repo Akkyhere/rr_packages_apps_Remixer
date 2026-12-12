@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">ផ្ទាំងរូបភាពជម្រៅ</string>
+    <string name="depth_summary">ដាក់ប្រធានបទរូបថតរបស់អ្នកនៅពីមុខនាឡិកា</string>
+    <string name="depth_use">ប្រើផ្ទាំងរូបភាពជម្រៅ</string>
+    <string name="depth_stage_description">ការមើលជាមុនអេក្រង់ចាក់សោ។ ចុចដើម្បីចាក់ឡើងវិញ</string>
+    <string name="depth_remix">Remix វា</string>
+    <string name="depth_wake">ភ្ញាក់</string>
+    <string name="depth_tilt_stepper">ទំនោរ <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">ទំនោរតិច</string>
+    <string name="depth_tilt_more">ទំនោរច្រើន</string>
+    <string name="depth_live">ផ្ទាល់</string>
+    <string name="depth_legend_clock">"នាឡិកា"</string>
+    <string name="depth_legend_subject">ប្រធានបទ</string>
+    <string name="depth_legend_wall">ផ្ទៃខាងក្រោយ</string>
+    <string name="depth_legend_unit">dp ពេលទំនោរអតិបរមា</string>
+    <string name="depth_clock">"នាឡិកា"</string>
+    <string name="depth_clock_summary">នាឡិកាអេក្រង់ចាក់សោណាមួយ ត្រូវបានកែឱ្យសមនឹងប្រធានបទ</string>
+    <string name="depth_clock_behind">នៅក្រោយប្រធានបទ</string>
+    <string name="depth_tag_depth">ជម្រៅ</string>
+    <string name="depth_tag_yours">របស់អ្នក</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · នៅមុខ</string>
+    <string name="depth_adjust">កែតម្រូវនាឡិកា</string>
+    <string name="depth_adjust_none">កន្លែងដែលផ្ទាំងធម្មតាតាំង</string>
+    <string name="depth_adjust_down">ចុះក្រោម <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ឡើងលើ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">ទៅស្តាំ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ទៅឆ្វេង <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"រួចរាល់"</string>
+    <string name="depth_adjust_size">"ទំហំ"</string>
+    <string name="depth_adjust_fit">កែឱ្យសមនឹងប្រធានបទ</string>
+    <string name="depth_adjust_canvas">នាឡិកាអេក្រង់ចាក់សោ។ អូសដើម្បីផ្លាស់ទី ឬអូសគ្រាប់ជ្រុងដើម្បីប្តូរទំហំ</string>
+    <string name="depth_adjust_move_up">ផ្លាស់ទីនាឡិកាឡើងលើ</string>
+    <string name="depth_adjust_move_down">ផ្លាស់ទីនាឡិកាចុះក្រោម</string>
+    <string name="depth_adjust_move_left">ផ្លាស់ទីនាឡិកាទៅឆ្វេង</string>
+    <string name="depth_adjust_move_right">ផ្លាស់ទីនាឡិកាទៅស្តាំ</string>
+    <string name="depth_framing_stacked">ជាន់គ្នា</string>
+    <string name="depth_framing_framed">មានស៊ុម</string>
+    <string name="depth_framing_in_front">នៅមុខ</string>
+    <string name="depth_depth">ជម្រៅ</string>
+    <string name="depth_tilt">ទំនោរ 3D</string>
+    <string name="depth_tilt_summary">ជីរ៉ូស្កុបរំកិលនាឡិកានៅក្រោយប្រធានបទ</string>
+    <string name="depth_tilt_value">នាឡិកា ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"បិទ"</string>
+    <string name="depth_tilt_subtle">ស្រាល</string>
+    <string name="depth_tilt_strong">ខ្លាំង</string>
+    <string name="depth_fade">ស្រអាប់ខាងក្រោម</string>
+    <string name="depth_fade_summary">លាយប្រធានបទចូលតំបន់វិដ្ជិត · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">បិទ · ប្រធានបទដល់ខាងក្រោម</string>
+    <string name="depth_opacity">ភាពថ្លានៃប្រធានបទ</string>
+    <string name="depth_opacity_summary">បន្ថយដើម្បីឱ្យនាឡិកាបង្ហាញតាមរយៈ · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">ចលនា</string>
+    <string name="depth_aod_reveal">បង្ហាញ AOD</string>
+    <string name="depth_aod_reveal_summary">ប្រធានបទនៅជាពណ៌ស្រអាប់ជាមួយខ្សែពណ៌ដៃ; ការភ្ញាក់បង្ហាញរូបថតនៅជុំវិញវា</string>
+    <string name="depth_unlock_lift">លើកពេលដោះសោ</string>
+    <string name="depth_unlock_lift_summary">ផ្ទាំងកាត់ចេញលើកឡើង ហើយស្រអាប់ពេលអ្នកដោះសោ</string>
+    <string name="depth_subject">ប្រធានបទ</string>
+    <string name="depth_subject_ready">កាត់សម្រាប់ផ្ទាំងរូបភាពនេះ</string>
+    <string name="depth_subject_stale">កាត់សម្រាប់ផ្ទាំងរូបភាពចាស់</string>
+    <string name="depth_subject_none">ជ្រើសរូបភាពកាត់</string>
+    <string name="depth_remove">លុបប្រធានបទ</string>
+    <string name="depth_remove_summary">អេក្រង់ចាក់សោត្រឡប់ទៅរូបថតធម្មតា</string>
+    <string name="depth_remove_title">លុបប្រធានបទ?</string>
+    <string name="depth_remove_message">ផ្ទាំងរូបភាពជម្រៅនឹងបិទរហូតដល់អ្នកកាត់ប្រធានបទម្តងទៀត។</string>
+    <string name="depth_footer">វិដ្ជិត Now Bar និងការជូនដំណឹងតែងតែនៅពីលើប្រធានបទ។ ប្រធានបទនឹងស្រអាប់ពេលអ្នកទាញផ្ទាំងចុះ។</string>
+    <string name="depth_notice_none_title">ជ្រើសប្រធានបទជាមុនសិន</string>
+    <string name="depth_notice_none">កាត់ប្រធានបទចេញពីរូបថតអេក្រង់ចាក់សោរបស់អ្នក ដើម្បីដាក់វានៅមុខនាឡិកា។</string>
+    <string name="depth_notice_stale_title">ផ្ទាំងរូបភាពបានផ្លាស់ប្តូរ។</string>
+    <string name="depth_notice_stale">កាត់ប្រធានបទម្តងទៀត។</string>
+    <string name="depth_notice_unsupported_title">ជម្រៅមិនអាចប្រើបាន</string>
+    <string name="depth_notice_service_title">មិនអាចផ្ទុកអេក្រង់ចាក់សោបានទេ</string>
+    <string name="depth_retry">"ព្យាយាមម្ដងទៀត"</string>
+    <string name="depth_studio_title">កែប្រធានបទ</string>
+    <string name="depth_share_label">កំណត់ជាប្រធានបទជម្រៅ</string>
+    <string name="depth_studio_canvas">កម្មវិធីកែប្រធានបទ។ អូសដៃចាប់ដើម្បីប្រៀបធៀបមុន និងក្រោយ</string>
+    <string name="depth_close">បិទ</string>
+    <string name="depth_reset">"កំណត់​ឡើងវិញ"</string>
+    <string name="depth_before">មុន</string>
+    <string name="depth_after">បន្ទាប់</string>
+    <string name="depth_tool_auto">កាត់ស្វ័យប្រវត្តិ</string>
+    <string name="depth_tool_add">បន្ថែម</string>
+    <string name="depth_tool_erase">"លុប"</string>
+    <string name="depth_tool_soft">ភាពទន់</string>
+    <string name="depth_tool_move">"ផ្លាស់ទី"</string>
+    <string name="depth_tool_undo">"ត្រឡប់វិញ"</string>
+    <string name="depth_move_hint">អូសដើម្បីតម្រឹម</string>
+    <string name="depth_lined_up">តម្រឹមជាមួយរូបថត</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · ចាប់ជាប់ដើម្បីសម</string>
+    <string name="depth_move_empty">ជ្រើសរូបភាពកាត់ខាងក្រោមដើម្បីដាក់</string>
+    <string name="depth_smaller">"តូចជាង"</string>
+    <string name="depth_bigger">ធំជាង</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">បន្ថែមប្រដាប់គូរ</string>
+    <string name="depth_erase_brush">លុបប្រដាប់គូរ</string>
+    <string name="depth_softness">ភាពទន់គែម</string>
+    <string name="depth_import">ប្រើរូបភាពកាត់</string>
+    <string name="depth_import_none">PNG ដែលមានផ្ទៃក្រោយថ្លា</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · បានរកឃើញ alpha</string>
+    <string name="depth_import_current">ប្រធានបទបច្ចុប្បន្ន</string>
+    <string name="depth_import_image">"រូបភាព"</string>
+    <string name="depth_pick">ជ្រើស</string>
+    <string name="depth_replace">"ជំនួស"</string>
+    <string name="depth_apply">"ដាក់ប្រើ"</string>
+    <string name="depth_saving">កំពុងរក្សាទុក…</string>
+    <string name="depth_saved">បានរក្សាទុកប្រធានបទ</string>
+    <string name="depth_loading">កំពុងផ្ទុកផ្ទាំងរូបភាព…</string>
+    <string name="depth_canvas_empty">ជ្រើសរូបភាពកាត់ខាងក្រោម ឬគូរប្រធានបទដោយ បន្ថែម</string>
+    <string name="depth_canvas_empty_auto">ចុច កាត់ស្វ័យប្រវត្តិ ឬជ្រើសរូបភាពកាត់ខាងក្រោម</string>
+    <string name="depth_auto_working">កំពុងរកប្រធានបទ…</string>
+    <string name="depth_auto_none">រកមិនឃើញប្រធានបទទេ។ សាកល្បងរូបភាពកាត់។</string>
+    <string name="depth_auto_failed">កាត់ស្វ័យប្រវត្តិមិនបានដំណើរការ។ សាកល្បងរូបភាពកាត់។</string>
+    <string name="depth_no_alpha">រូបភាពនេះគ្មានផ្ទៃក្រោយថ្លា។ ប្រើរូបភាពកាត់៖ ចម្លងប្រធានបទនៅក្នុង Photos ឬ Gallery ឬលុបផ្ទៃក្រោយនៅក្នុងកម្មវិធីកែរូបណាមួយ</string>
+    <string name="depth_bad_image">មិនអាចបើករូបភាពនោះបានទេ</string>
+    <string name="depth_empty_image">រូបភាពនោះថ្លាទាំងស្រុង</string>
+    <string name="depth_error_invalid">មិនអាចរក្សាទុកប្រធានបទបានទេ។ សាកម្តងទៀត</string>
+    <string name="depth_error_empty">មិនទាន់មានអ្វីត្រូវបានជ្រើសទេ។ បន្ថែមផ្នែកខ្លះនៃរូបថតជាមុនសិន</string>
+    <string name="depth_error_stale">ផ្ទាំងរូបភាពបានផ្លាស់ប្តូរពេលកំពុងកែ។ បើក កែប្រធានបទ ម្តងទៀត</string>
+    <string name="depth_error_unsupported">ជម្រៅត្រូវការរូបថតជាផ្ទាំងរូបភាពអេក្រង់ចាក់សោ</string>
+    <string name="depth_error_service">System UI មិនបានឆ្លើយតប។ សាកម្តងទៀត</string>
+</resources>

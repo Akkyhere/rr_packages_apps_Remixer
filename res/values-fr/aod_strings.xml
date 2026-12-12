@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Mode Always-on"</string>
+    <string name="aod_mode">Quand il s\'affiche</string>
+    <string name="aod_mode_settings">Selon les réglages</string>
+    <string name="aod_mode_all_day">"Journée entière"</string>
+    <string name="aod_mode_scheduled">"Planifié"</string>
+    <string name="aod_mode_tap_lift">Appui ou soulèvement</string>
+    <string name="aod_mode_notifications">Nouvelles notifications uniquement</string>
+    <string name="aod_mode_scheduled_window">Programmé · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Début</string>
+    <string name="aod_to">Fin</string>
+    <string name="aod_face">"Visage"</string>
+    <string name="aod_minmode_title">Mode minimal permanent</string>
+    <string name="aod_minmode_summary">Autoriser les applications compatibles, comme Google Maps, à afficher un écran basse consommation au lieu de l\'écran toujours allumé</string>
+    <string name="aod_footer">Toute la journée, Appui ou soulèvement et Nouvelles notifications uniquement ne modifient les réglages de l\'écran toujours allumé qu\'une fois ; vous pourrez les changer plus tard dans les réglages. Programmé active l\'écran toujours allumé au début, à partir de la prochaine extinction de l\'écran, et le désactive à la fin. Il attend pendant que le Mode chevet fonctionne ou que l\'Économiseur de batterie met l\'écran toujours allumé en pause.</string>
+</resources>

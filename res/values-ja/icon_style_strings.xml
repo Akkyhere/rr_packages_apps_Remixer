@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">信号・Wi-Fi アイコン</string>
+    <string name="remixer_signal_icon">モバイル信号</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">信号</string>
+    <string name="remixer_icon_style_stock">標準</string>
+    <string name="remixer_icon_style_signal_deck">信号のデッキ</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi のデッキ</string>
+    <string name="remixer_icon_style_deck_description">%1$s のデッキ: %2$s</string>
+    <string name="remixer_icon_style_previous">前のスタイル</string>
+    <string name="remixer_icon_style_next">次のスタイル</string>
+    <string name="remixer_icon_style_matched">一致したペア</string>
+    <string name="remixer_icon_style_mixed">組み合わせ</string>
+    <string name="remixer_icon_style_link">信号と Wi-Fi を一致させたままにする</string>
+    <string name="remixer_icon_style_unlink">信号と Wi-Fi のスタイルを組み合わせる</string>
+    <string name="remixer_icon_style_level">強度 %1$d</string>
+    <string name="remixer_icon_style_weaker">信号が弱い</string>
+    <string name="remixer_icon_style_stronger">信号が強い</string>
+    <string name="remixer_icon_style_no_internet">インターネットなしを表示</string>
+    <string name="remixer_icon_style_apply">"適用"</string>
+    <string name="remixer_icon_style_applied">適用済み</string>
+    <string name="remixer_icon_style_restart_title">SystemUI を再起動しますか？</string>
+    <string name="remixer_icon_style_restart_message">新しいアイコンを読み込むため、ステータスバーを再起動します。</string>
+    <string name="remixer_icon_style_sims_title">SIM アイコンを分けて表示</string>
+    <string name="remixer_icon_style_sims_summary">Android のまとめ表示ではなく、SIM ごとに選択中のスタイルのアイコンを表示します</string>
+    <string name="remixer_icon_style_restart">"再起動"</string>
+    <string name="remixer_icon_style_failed">アイコンを変更できませんでした</string>
+</resources>

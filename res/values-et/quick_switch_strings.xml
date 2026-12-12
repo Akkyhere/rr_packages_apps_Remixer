@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Käivitaja</string>
+    <string name="quick_switch_title">Kiire vahetus</string>
+    <string name="quick_switch_intro">Avakuva ja hiljutised tulevad korraga ainult ühest käivitajast.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Kasutusel"</string>
+    <string name="quick_switch_selected">"Valitud"</string>
+    <string name="quick_switch_double_tap_title">Topeltpuudutusega uinumine</string>
+    <string name="quick_switch_double_tap_summary">Avakuva tühjal alal</string>
+    <string name="quick_switch_hide_pill_title">Peida žestipill</string>
+    <string name="quick_switch_foot">Igal käivitajal on oma avakuva. Neoonikoonid ning Slim ja Spin hiljutised jäävad RR Launcheri juurde.</string>
+    <string name="quick_switch_restart_into">Taaskäivita ja kasuta: <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Kas lülituda üle käivitajale <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Telefon taaskäivitab süsteemi ümberlülitamiseks. Avatud rakendused suletakse. Sinu <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> avakuva jääb salvestatuks, kui tagasi tuled.</string>
+    <string name="quick_switch_confirm_restart">"Taaskäivita"</string>
+</resources>

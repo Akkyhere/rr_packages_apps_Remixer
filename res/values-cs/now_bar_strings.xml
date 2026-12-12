@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Změnit"</string>
     <string name="now_bar_glance_settings">Nastavení aplikace Google</string>
     <string name="now_bar_glance_settings_summary">Kde se nastavují Na první pohled a jeho Sporty, pokud je Google aplikace na tomto zařízení nabízí</string>
+    <string name="now_bar_modes">Nerušit a režimy</string>
+    <string name="now_bar_modes_summary">Aktivní režim a kdy skončí</string>
+    <string name="now_bar_above_fingerprint">Nad čidlem otisku prstu</string>
+    <string name="now_bar_above_fingerprint_summary">Udržuje řádek mimo ikonu otisku prstu</string>
+    <string name="now_bar_show_activities">Aktivity</string>
+    <string name="now_bar_show_live">Živé</string>
+    <string name="now_bar_show_device">"Zařízení"</string>
 </resources>

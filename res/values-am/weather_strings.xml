@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">ቦታ ላላቸው የሰዓት ፊቶች ውስጥ የአየር ሁኔታን አሳይ</string>
     <string name="remixer_weather_service">የአየር ሁኔታ አገልግሎት</string>
     <string name="remixer_weather_page_summary">በማያ ገጽ ቁልፍ ላይ ያለው የአየር ሁኔታና የሚያሳየው</string>
+    <string name="weather_category_source">ምንጭ</string>
 </resources>

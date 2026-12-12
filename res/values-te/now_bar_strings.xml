@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"మార్చండి"</string>
     <string name="now_bar_glance_settings">Google యాప్ సెట్టింగ్స్</string>
     <string name="now_bar_glance_settings_summary">ఈ డివైస్‌లో Google యాప్ అందించినప్పుడు, At a Glance మరియు దాని Sports ఎక్కడ సెట్ చేయాలో</string>
+    <string name="now_bar_modes">డిస్టర్బ్ చేయవద్దు మరియు మోడ్‌లు</string>
+    <string name="now_bar_modes_summary">ప్రస్తుతం ఆన్‌లో ఉన్న మోడ్ మరియు అది ఎప్పుడు ముగుస్తుంది</string>
+    <string name="now_bar_above_fingerprint">ఫింగర్‌ప్రింట్ సెన్సార్ పైన</string>
+    <string name="now_bar_above_fingerprint_summary">బార్‌ను ఫింగర్‌ప్రింట్ ఐకాన్‌కు దూరంగా ఉంచుతుంది</string>
+    <string name="now_bar_show_activities">కార్యకలాపాలు</string>
+    <string name="now_bar_show_live">లైవ్</string>
+    <string name="now_bar_show_device">"డివైజ్"</string>
 </resources>

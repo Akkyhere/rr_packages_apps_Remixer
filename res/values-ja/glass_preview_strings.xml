@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"壁紙"</string>
+    <string name="glass_preview_background_light">ライト</string>
+    <string name="glass_preview_background_lines">ライン</string>
+    <string name="glass_preview_buttons">ボタン</string>
+    <string name="glass_preview_panels">"パネル"</string>
+    <string name="glass_preview_now_playing">"再生中"</string>
+    <string name="glass_preview_tile_internet">"インターネット"</string>
+    <string name="glass_preview_channel">Liquid Glass プレビュー</string>
+    <string name="glass_preview_sample_text">これはサンプルの通知です</string>
+    <string name="glass_melt_try_title">溶かしてみる</string>
+    <string name="glass_melt_try_hint">しずくをぶつけて混ぜ合わせてください。終わったら戻る</string>
+</resources>

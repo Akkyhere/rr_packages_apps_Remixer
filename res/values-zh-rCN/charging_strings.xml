@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">充电动画</string>
+    <string name="charging_animation_summary">插入电源时播放一次</string>
+    <string name="charging_animation_switch">充电时播放动画</string>
+    <string name="charging_previous">上一种样式</string>
+    <string name="charging_next">下一种样式</string>
+    <string name="charging_try">在锁定屏幕上试用</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">手机厂商</string>
+    <string name="charging_tab_roms">其他 ROM</string>
+    <string name="charging_apply">"应用"</string>
+    <string name="charging_applied">已应用</string>
+    <string name="charging_off">"已关闭"</string>
+    <string name="charging_off_source">插入电源时不播放任何内容</string>
+    <string name="charging_style_rr_neon">霓虹复兴</string>
+    <string name="charging_style_rr_defib">除颤器</string>
+    <string name="charging_style_rr_pulse">脉冲环</string>
+    <string name="charging_style_pixel">Pixel 涟漪</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">One UI 胶囊</string>
+    <string name="charging_style_hyperos">HyperOS 气泡</string>
+    <string name="charging_style_originos">OriginOS 光球</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Glyph 涟漪</string>
+    <string name="charging_style_bliss_flash">"闪光灯"</string>
+    <string name="charging_style_bliss_glow">光晕脉冲</string>
+    <string name="charging_style_bliss_battery">电量填充</string>
+    <string name="charging_source_rr">RR 原版</string>
+    <string name="charging_source_oneplus">OnePlus · 此样式显示草图</string>
+    <string name="charging_source_samsung">三星风格</string>
+    <string name="charging_source_xiaomi">小米风格</string>
+    <string name="charging_source_vivo">vivo 风格</string>
+    <string name="charging_source_huawei">华为风格</string>
+    <string name="charging_source_moto">摩托罗拉</string>
+    <string name="charging_source_nothing">"无"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">正常</string>
+    <string name="charging_speed_fast">快速</string>
+    <string name="charging_speed_super">极速</string>
+    <string name="charging_label_normal">"正在充电"</string>
+    <string name="charging_label_fast">"正在快速充电"</string>
+    <string name="charging_label_super">超级快充</string>
+    <string name="charging_effects_title">锁定屏幕效果</string>
+    <string name="charging_effects_switch">充电时效果</string>
+    <string name="charging_effects_off">"已关闭"</string>
+    <string name="charging_effects_on">已开启 · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">效果来自 Lunaris AOSP · 第 <xliff:g id="number" example="4">%1$d</xliff:g> 个，共 <xliff:g id="count" example="10">%2$d</xliff:g> 个</string>
+    <string name="charging_effects_status">充电中 · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"锁定屏幕"</string>
+    <string name="charging_effects_aod">息屏显示</string>
+    <string name="charging_effects_color">颜色</string>
+    <string name="charging_effects_green">"绿色"</string>
+    <string name="charging_effects_accent">强调色</string>
+    <string name="charging_effects_rainbow">彩虹</string>
+    <string name="charging_effects_opacity">不透明度</string>
+    <string name="charging_effects_glow">发光</string>
+    <string name="charging_effects_image_opacity">图像不透明度</string>
+    <string name="charging_effects_image_strength">图像流动</string>
+    <string name="charging_effects_image_n">图像 <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">气泡流</string>
+    <string name="charging_effect_neon">霓虹喷溅</string>
+    <string name="charging_effect_beams">光束</string>
+    <string name="charging_effect_plasma">"血浆"</string>
+    <string name="charging_effect_sparks">量子火花</string>
+    <string name="charging_effect_nebula">星云</string>
+    <string name="charging_effect_matrix">数字矩阵</string>
+    <string name="charging_effect_geoflow">Geoflow</string>
+    <string name="charging_effect_image_flow">图像流动</string>
+    <string name="charging_effect_image_lines">图像线条</string>
+</resources>

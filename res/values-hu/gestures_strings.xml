@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Eszközsor</string>
     <string name="sidebar_tools_summary">Képernyőkép és zseblámpa az alkalmazásai alatt</string>
     <string name="sidebar_footer">A fogantyú vékony, kiemelőszínű vonal; húzással mozgatható a szél mentén. Kézmozdulatos navigáció esetén csak a saját részét fedi le, a visszalépés máshol működik.</string>
+    <string name="pie_category_where">Hol nyílik meg</string>
+    <string name="pie_category_look">Stílus</string>
+    <string name="three_finger_swipe_title">Háromujjas lefelé húzás</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Nincs művelet</item>
+        <item>"Képernyőkép"</item>
+        <item>Részleges képernyőmentés</item>
+        <item>"Legutóbbi alkalmazások"</item>
+        <item>Utolsó alkalmazás</item>
+        <item>"Osztott képernyő"</item>
+        <item>"Kamera megnyitása"</item>
+        <item>Zene lejátszása vagy szüneteltetése</item>
+        <item>Csengésmód-változtatás</item>
+        <item>Képernyő kikapcsolása</item>
+        <item>"Segéd"</item>
+    </string-array>
 </resources>

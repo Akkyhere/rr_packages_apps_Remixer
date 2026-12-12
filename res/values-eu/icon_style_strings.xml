@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Seinale eta Wi-Fi ikonoak</string>
+    <string name="remixer_signal_icon">Telefonia-seinalea</string>
+    <string name="remixer_wifi_icon">"Wifia"</string>
+    <string name="remixer_icon_deck_signal">Seinalea</string>
+    <string name="remixer_icon_style_stock">Lehenetsia</string>
+    <string name="remixer_icon_style_signal_deck">Seinale-multzoa</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi multzoa</string>
+    <string name="remixer_icon_style_deck_description">%1$s multzoa: %2$s</string>
+    <string name="remixer_icon_style_previous">Aurreko estiloa</string>
+    <string name="remixer_icon_style_next">Hurrengo estiloa</string>
+    <string name="remixer_icon_style_matched">Bikote parekatua</string>
+    <string name="remixer_icon_style_mixed">Nahastu eta parekatu</string>
+    <string name="remixer_icon_style_link">Mantendu seinalea eta Wi-Fi parekatuta</string>
+    <string name="remixer_icon_style_unlink">Nahastu seinale eta Wi-Fi estiloak</string>
+    <string name="remixer_icon_style_level">Indarra %1$d</string>
+    <string name="remixer_icon_style_weaker">Seinale ahulagoa</string>
+    <string name="remixer_icon_style_stronger">Seinale indartsuagoa</string>
+    <string name="remixer_icon_style_no_internet">Erakutsi interneten konexiorik ez</string>
+    <string name="remixer_icon_style_apply">"Aplikatu"</string>
+    <string name="remixer_icon_style_applied">Aplikatuta</string>
+    <string name="remixer_icon_style_restart_title">Berrabiarazi SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Egoera-barra berrabiaraziko da ikono berriak kargatzeko.</string>
+    <string name="remixer_icon_style_sims_title">Bereizi SIM ikonoak</string>
+    <string name="remixer_icon_style_sims_summary">SIM bakoitzak bere ikonoa izango du zure estiloan, Androidek bilduta duenaren ordez</string>
+    <string name="remixer_icon_style_restart">"Berrabiarazi"</string>
+    <string name="remixer_icon_style_failed">Ezin izan dira ikonoak aldatu</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Połączenia przychodzące"</string>
+    <string name="flashlight_on_call_title">Migaj latarką podczas połączenia przychodzącego</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ignoruj nie przeszkadzać</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Migaj, nawet gdy tryb nie przeszkadzać jest aktywny</string>
+    <string name="flashlight_on_call_rate_title">Szybkość migania</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>Wyłączono</item>
+        <item>Podczas dzwonienia</item>
+        <item>Gdy dzwonek jest wyciszony</item>
+        <item>W stanie całkowitej ciszy (bez dzwonka i wibracji)</item>
+        <item>"Zawsze"</item>
+    </string-array>
+</resources>

@@ -3,4 +3,23 @@
     <string name="volume_page_title">Панель гучності</string>
     <string name="volume_page_summary">Неонове, скляне, пігулка або класичне RR</string>
     <string name="volume_timeout_title">Приховати після</string>
+    <string name="volume_previous">Попередній вигляд</string>
+    <string name="volume_next">Наступний вигляд</string>
+    <string name="volume_try">Спробувати</string>
+    <string name="volume_chip_left">"Ліворуч"</string>
+    <string name="volume_chip_ringer">Дзвінок</string>
+    <string name="volume_chip_ticks">Позначки</string>
+    <string name="volume_chip_percent">Відсоток</string>
+    <string-array name="volume_style_descriptions">
+        <item>Стандартна панель</item>
+        <item>Темна, з яскравим контуром кольору акценту</item>
+        <item>Матова та напівпрозора</item>
+        <item>Одна широка пігулка, яку можна перетягувати, без ручки</item>
+        <item>Зверху, з смужкою акценту</item>
+        <item>Як швидкі налаштування Bento</item>
+        <item>Як швидкі налаштування Shapes</item>
+        <item>Тонкі контури та лінійні значки</item>
+        <item>Дзвінок і повзунки у двох відтінках</item>
+        <item>Суцільна, з м\'якими контурами</item>
+    </string-array>
 </resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_apply">Àplica</string>
+    <string name="charging_off">Istudadu</string>
+    <string name="charging_source_nothing">Nudda</string>
+    <string name="charging_speed_fast">Lestru</string>
+    <string name="charging_speed_super">Lestra meda</string>
+    <string name="charging_label_normal">Carrighende</string>
+    <string name="charging_label_fast">Càrriga lestra</string>
+    <string name="charging_effects_off">Istudadu</string>
+    <string name="charging_effects_lockscreen">Ischermu de blocu</string>
+    <string name="charging_effects_green">Birde</string>
+</resources>

@@ -65,4 +65,8 @@
         <item>ਹਰ ਅਨਲਾਕ \'ਤੇ ਵੱਖਰੀ ਲੁੱਕ</item>
         <item>ਹਰ ਦਿਨ ਵੱਖਰੀ ਲੁੱਕ</item>
     </string-array>
+    <string name="looks_rename">"ਨਾਮ ਬਦਲੋ"</string>
+    <string name="looks_part_shortcuts">ਲਾਕ ਸਕ੍ਰੀਨ ਸ਼ਾਰਟਕੱਟ</string>
+    <string name="looks_shortcuts_swipe">ਵਰਤਣ ਲਈ ਉੱਪਰ ਸਵਾਈਪ ਕਰੋ ਜਾਂ ਦਬਾ ਕੇ ਰੱਖੋ</string>
+    <string name="looks_shortcuts_hold">ਵਰਤਣ ਲਈ ਦਬਾ ਕੇ ਰੱਖੋ</string>
 </resources>

@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Kamēr tuvuma sensors ir aizklāts, ekrāns neieslēdzas un ignorē pieskārienus</string>
     <string name="screen_on_time_title">Ekrāna ieslēgtais laiks</string>
     <string name="screen_on_time_summary">Rādīt ekrāna ieslēgto laiku kopš pēdējās pilnas uzlādes bloķēšanas ekrānā uzlādes laikā un akumulatora taupītāja kartītē</string>
+    <string name="lockscreen_shortcut_swipe_title">Velciet augšup uz saīsnēm</string>
+    <string name="lockscreen_shortcut_swipe_summary">Velciet bloķēšanas ekrāna saīsni augšup, lai to izmantotu</string>
+    <string name="lockscreen_tap_ambient_title">Pieskarieties, lai rādītu vides režīmu</string>
+    <string name="lockscreen_tap_ambient_summary">Pieskariens, kamēr ekrāns ir izslēgts, rāda vides displeju, nevis aktivizē tālruni</string>
+    <string name="lock_category_unlock">Atbloķēšana</string>
+    <string name="unlock_to_home_title">Pēc atbloķēšanas</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Atgriezties pie pēdējās lietotnes</item>
+        <item>Pēc PIN, zīmējuma vai paroles doties uz sākuma ekrānu</item>
+        <item>Vienmēr doties uz sākuma ekrānu</item>
+    </string-array>
 </resources>

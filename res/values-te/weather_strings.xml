@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">స్థలం ఉన్న క్లాక్ ఫేస్‌ల లోపల వాతావరణాన్ని చూపండి</string>
     <string name="remixer_weather_service">వాతావరణ సేవ</string>
     <string name="remixer_weather_page_summary">లాక్ స్క్రీన్ వాతావరణం మరియు అది చూపేవి</string>
+    <string name="weather_category_source">మూలం</string>
 </resources>

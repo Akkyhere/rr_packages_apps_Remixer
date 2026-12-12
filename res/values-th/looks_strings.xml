@@ -71,4 +71,8 @@
         <item>ลุคต่างกันทุกครั้งที่ปลดล็อก</item>
         <item>ลุคต่างกันทุกวัน</item>
     </string-array>
+    <string name="looks_rename">"เปลี่ยนชื่อ"</string>
+    <string name="looks_part_shortcuts">ทางลัดหน้าจอล็อก</string>
+    <string name="looks_shortcuts_swipe">ปัดขึ้นหรือแตะค้างเพื่อใช้</string>
+    <string name="looks_shortcuts_hold">แตะค้างเพื่อใช้</string>
 </resources>

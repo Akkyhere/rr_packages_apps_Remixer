@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Tambahkan notifikasi aplikasi</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · ketuk untuk mengubah, tahan untuk warna tepi</string>
     <string name="haptic_remix_no_contacts">Tidak ada nomor dari Kontak</string>
+    <string name="haptic_remix_app_edge_color">Cahaya tepi untuk <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

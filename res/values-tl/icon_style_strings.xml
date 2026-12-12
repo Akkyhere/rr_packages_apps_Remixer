@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Signal at Wi-Fi icon</string>
+    <string name="remixer_signal_icon">Mobile signal</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Signal</string>
+    <string name="remixer_icon_style_stock">Stock</string>
+    <string name="remixer_icon_style_signal_deck">Signal deck</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi deck</string>
+    <string name="remixer_icon_style_deck_description">%1$s deck: %2$s</string>
+    <string name="remixer_icon_style_previous">Nakaraang istilo</string>
+    <string name="remixer_icon_style_next">Susunod na istilo</string>
+    <string name="remixer_icon_style_matched">Magkatugmang pares</string>
+    <string name="remixer_icon_style_mixed">Paghaluin at itugma</string>
+    <string name="remixer_icon_style_link">Panatilihing magkatugma ang signal at Wi-Fi</string>
+    <string name="remixer_icon_style_unlink">Paghaluin ang istilo ng signal at Wi-Fi</string>
+    <string name="remixer_icon_style_level">Lakas %1$d</string>
+    <string name="remixer_icon_style_weaker">Mas mahinang signal</string>
+    <string name="remixer_icon_style_stronger">Mas malakas na signal</string>
+    <string name="remixer_icon_style_no_internet">Ipakita ang walang internet</string>
+    <string name="remixer_icon_style_apply">"Ilapat"</string>
+    <string name="remixer_icon_style_applied">Nailapat</string>
+    <string name="remixer_icon_style_restart_title">I-restart ang System UI?</string>
+    <string name="remixer_icon_style_restart_message">Magre-restart ang status bar para i-load ang mga bagong icon.</string>
+    <string name="remixer_icon_style_sims_title">Hiwalay na SIM icon</string>
+    <string name="remixer_icon_style_sims_summary">Bawat SIM ay may sariling icon sa iyong istilo, sa halip na pinagsamang icon ng Android</string>
+    <string name="remixer_icon_style_restart">"I-restart"</string>
+    <string name="remixer_icon_style_failed">Hindi mapalitan ang mga icon</string>
+</resources>

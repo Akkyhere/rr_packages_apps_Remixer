@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Simge"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klasik</string>
+    <string name="remixer_now_playing_classic_tag">Eski Pixel\'ler</string>
+    <string name="remixer_now_playing_art">Albüm kapağı</string>
+    <string name="remixer_now_playing_art_tag">Şarkının kapak görseli</string>
+    <string name="remixer_now_playing_island">Ada da bunu kullanır</string>
+    <string name="remixer_now_playing_island_summary">Hap\'ın başı ve kartın görseli</string>
+    <string name="remixer_now_playing_note">Albüm kapağı, her eşleşmeden kısa bir süre sonra gösterilir. Gelene kadar veya şarkının kapağı yoksa Pixel 2026 simgesi yer tutar.</string>
+</resources>

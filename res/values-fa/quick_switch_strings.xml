@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">لانچر</string>
+    <string name="quick_switch_title">تعویض سریع</string>
+    <string name="quick_switch_intro">صفحه اصلی و موارد اخیر هر بار از یک لانچر می‌آیند.</string>
+    <string name="quick_switch_rr_launcher">لانچر RR</string>
+    <string name="quick_switch_pixel_launcher">لانچر Pixel</string>
+    <string name="quick_switch_in_use">"در حال استفاده"</string>
+    <string name="quick_switch_selected">"انتخاب‌شده"</string>
+    <string name="quick_switch_double_tap_title">دو بار ضربه برای به خواب رفتن</string>
+    <string name="quick_switch_double_tap_summary">روی فضای خالی صفحه اصلی</string>
+    <string name="quick_switch_hide_pill_title">پنهان کردن نوار حرکات</string>
+    <string name="quick_switch_foot">هر لانچر صفحه اصلی خودش را دارد. نمادهای نئون، و Slim و Spin در موارد اخیر با لانچر RR می‌مانند.</string>
+    <string name="quick_switch_restart_into">بازراه‌اندازی و استفاده از <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">به <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> تغییر کند؟</string>
+    <string name="quick_switch_confirm_message">گوشی برای تغییر، سیستم خود را بازراه‌اندازی می‌کند. برنامه‌های باز بسته می‌شوند. صفحه اصلی <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> شما ذخیره می‌ماند تا وقتی برگشتید.</string>
+    <string name="quick_switch_confirm_restart">"بازراه‌اندازی"</string>
+</resources>

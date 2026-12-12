@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Sugea"</string>
+    <string name="snake_new_game">Joko berria</string>
+    <string name="snake_level">Maila</string>
+    <string name="snake_maze">Maze</string>
+    <string name="snake_screen">"Pantaila"</string>
+    <string name="snake_top_score">Puntuazio onena</string>
+    <string name="snake_maze_none">Labyrinthik ez</string>
+    <string name="snake_maze_box">Kutxa</string>
+    <string name="snake_maze_tunnel">Tunela</string>
+    <string name="snake_screen_classic">Klasikoa</string>
+    <string name="snake_screen_blue">"Urdina"</string>
+    <string name="snake_screen_night">Gaua</string>
+    <string name="snake_paused">"Pausatuta"</string>
+    <string name="snake_continue">"Egin aurrera"</string>
+    <string name="snake_game_over">Jokoa amaitu da!</string>
+    <string name="snake_your_score">Zure puntuazioa</string>
+    <string name="snake_new_top">Puntuazio onena berria</string>
+    <string name="snake_top">Goiko <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Jolastu berriro</string>
+    <string name="snake_menu">"Menua"</string>
+    <string name="snake_info"><xliff:g id="level" example="5">%1$d</xliff:g> maila · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Pantailan irristatu norabidea aldatzeko, edo erabili 2 4 6 8</string>
+    <string name="snake_back">Itzuli Ring sync-era</string>
+    <string name="snake_key_up">Gora</string>
+    <string name="snake_key_down">Behera</string>
+    <string name="snake_key_left">"Ezkerrekoa"</string>
+    <string name="snake_key_right">"Eskuinekoa"</string>
+    <string name="snake_key_ok">"Ados"</string>
+</resources>

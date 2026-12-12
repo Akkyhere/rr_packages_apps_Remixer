@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">省电模式下使用纯色</string>
     <string name="liquid_glass_battery_saver_summary">省电模式开启时关闭玻璃效果</string>
     <string name="liquid_glass_footer">手机过热时玻璃效果也会关闭。</string>
+    <string name="liquid_glass_island_title">RR 灵动岛</string>
+    <string name="liquid_glass_island_summary">当灵动岛样式为玻璃时，显示其栏和卡片</string>
+    <string name="liquid_glass_folders_title">主屏幕文件夹</string>
+    <string name="liquid_glass_folders_summary">文件夹打开时</string>
+    <string name="liquid_glass_folder_cards_title">主屏幕文件夹卡片</string>
+    <string name="liquid_glass_folder_cards_summary">主屏幕和底栏上的已关闭文件夹</string>
+    <string name="liquid_glass_folder_cards_category">文件夹卡片</string>
+    <string name="liquid_glass_folder_card_opacity_title">不透明度</string>
+    <string name="liquid_glass_folder_card_opacity_summary">卡片遮挡壁纸的程度，有无玻璃效果</string>
 </resources>

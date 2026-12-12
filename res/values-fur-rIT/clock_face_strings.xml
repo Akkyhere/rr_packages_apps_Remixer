@@ -5,4 +5,12 @@
     <string name="clock_faces_color_default">Predefinide</string>
     <string name="clock_faces_size">Dimension</string>
     <string name="clock_faces_restart">Torne invie</string>
+    <string name="clock_faces_color_hue">Tonalitât</string>
+    <string name="clock_faces_brightness">Luminositât</string>
+    <string name="clock_faces_text">Test</string>
+    <string name="clock_faces_grid_position">Posizion</string>
+    <string name="clock_faces_grid_left">Çampe</string>
+    <string name="clock_faces_grid_right">Diestre</string>
+    <string name="clock_faces_info_text">Test</string>
+    <string name="clock_faces_info_label_empty">Nissun</string>
 </resources>

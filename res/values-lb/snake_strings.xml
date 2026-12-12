@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">Schlaang</string>
+    <string name="snake_screen">Schierm</string>
+    <string name="snake_screen_blue">Blo</string>
+    <string name="snake_screen_night">Nuecht</string>
+    <string name="snake_continue">Weider</string>
+    <string name="snake_menu">Menü</string>
+</resources>

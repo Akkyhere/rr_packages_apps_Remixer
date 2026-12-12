@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Sügavustaustapilt</string>
+    <string name="depth_summary">Aseta foto subjekt kella ette</string>
+    <string name="depth_use">Kasuta sügavustaustapilti</string>
+    <string name="depth_stage_description">Lukustuskuva eelvaade. Puuduta, et ärkamine uuesti mängida</string>
+    <string name="depth_remix">Remiksi</string>
+    <string name="depth_wake">Ärkamine</string>
+    <string name="depth_tilt_stepper">Kallutus <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Vähem kallutust</string>
+    <string name="depth_tilt_more">Rohkem kallutust</string>
+    <string name="depth_live">Otse</string>
+    <string name="depth_legend_clock">"Kell"</string>
+    <string name="depth_legend_subject">Subjekt</string>
+    <string name="depth_legend_wall">Sein</string>
+    <string name="depth_legend_unit">dp täiskallutusel</string>
+    <string name="depth_clock">"Kell"</string>
+    <string name="depth_clock_summary">Mis tahes lukustuskuva kell, sobitatud subjektile</string>
+    <string name="depth_clock_behind">Subjekti taga</string>
+    <string name="depth_tag_depth">Sügavus</string>
+    <string name="depth_tag_yours">Sinu oma</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · ees</string>
+    <string name="depth_adjust">Kohanda kella</string>
+    <string name="depth_adjust_none">Kus kell tavaliselt asub</string>
+    <string name="depth_adjust_down">alla <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">üles <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">paremale <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">vasakule <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Valmis"</string>
+    <string name="depth_adjust_size">"Suurus"</string>
+    <string name="depth_adjust_fit">Sobita subjektile</string>
+    <string name="depth_adjust_canvas">Lukustuskuva kell. Lohista, et liigutada, või lohista nurganuppu suuruse muutmiseks</string>
+    <string name="depth_adjust_move_up">Liiguta kell üles</string>
+    <string name="depth_adjust_move_down">Liiguta kell alla</string>
+    <string name="depth_adjust_move_left">Liiguta kell vasakule</string>
+    <string name="depth_adjust_move_right">Liiguta kell paremale</string>
+    <string name="depth_framing_stacked">Virnastatud</string>
+    <string name="depth_framing_framed">Raamitud</string>
+    <string name="depth_framing_in_front">Ees</string>
+    <string name="depth_depth">Sügavus</string>
+    <string name="depth_tilt">3D kallutus</string>
+    <string name="depth_tilt_summary">Güroskoop libistab kella subjekti taha</string>
+    <string name="depth_tilt_value">kell ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Väljas"</string>
+    <string name="depth_tilt_subtle">Vaoshoitud</string>
+    <string name="depth_tilt_strong">Tugev</string>
+    <string name="depth_fade">Alumine hajumine</string>
+    <string name="depth_fade_summary">Sulandab subjekti vidinate alale · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Väljas · subjekt ulatub allservani</string>
+    <string name="depth_opacity">Subjekti läbipaistmatus</string>
+    <string name="depth_opacity_summary">Madalda, et kell paistaks läbi · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Liikumine</string>
+    <string name="depth_aod_reveal">AOD paljastamine</string>
+    <string name="depth_aod_reveal_summary">Subjekt jääb hämara tindina ja aktsendi õhukese joonega; ärkamisel paljastub ümbritsev foto</string>
+    <string name="depth_unlock_lift">Avamise tõstmine</string>
+    <string name="depth_unlock_lift_summary">Väljalõige tõuseb ja kaob avamisel</string>
+    <string name="depth_subject">Subjekt</string>
+    <string name="depth_subject_ready">Väljalõige sellele taustapildile</string>
+    <string name="depth_subject_stale">Väljalõige vanemale taustapildile</string>
+    <string name="depth_subject_none">Vali väljalõikepilt</string>
+    <string name="depth_remove">Eemalda subjekt</string>
+    <string name="depth_remove_summary">Lukustuskuva läheb tagasi tavalisele fotole</string>
+    <string name="depth_remove_title">Eemaldada subjekt?</string>
+    <string name="depth_remove_message">Sügavustaustapilt lülitub välja, kuni lõikad subjekti uuesti välja.</string>
+    <string name="depth_footer">Vidinad, Now Bar ja märguanded jäävad alati subjekti kohale. Subjekt kustub, kui tõmbad varju alla.</string>
+    <string name="depth_notice_none_title">Vali esmalt subjekt</string>
+    <string name="depth_notice_none">Lõika subjekt lukustuskuva fotost välja, et see paigutada kella ette.</string>
+    <string name="depth_notice_stale_title">Taustapilt muutus.</string>
+    <string name="depth_notice_stale">Lõika subjekt uuesti välja.</string>
+    <string name="depth_notice_unsupported_title">Sügavus pole saadaval</string>
+    <string name="depth_notice_service_title">Lukustuskuva laadimine ebaõnnestus</string>
+    <string name="depth_retry">"Proovi uuesti"</string>
+    <string name="depth_studio_title">Muuda subjekti</string>
+    <string name="depth_share_label">Määra sügavussubjektiks</string>
+    <string name="depth_studio_canvas">Subjekti redaktor. Lohista käepidet, et võrrelda enne ja pärast.</string>
+    <string name="depth_close">Sulge</string>
+    <string name="depth_reset">"Lähtesta"</string>
+    <string name="depth_before">Enne</string>
+    <string name="depth_after">Pärast</string>
+    <string name="depth_tool_auto">Automaatne lõikus</string>
+    <string name="depth_tool_add">Lisa</string>
+    <string name="depth_tool_erase">"Kustuta"</string>
+    <string name="depth_tool_soft">Pehmus</string>
+    <string name="depth_tool_move">"Teisalda"</string>
+    <string name="depth_tool_undo">"Võta tagasi"</string>
+    <string name="depth_move_hint">Lohista joondamiseks</string>
+    <string name="depth_lined_up">Joondatud fotoga</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · haakub sobivalt</string>
+    <string name="depth_move_empty">Asetamiseks vali allpool väljalõige</string>
+    <string name="depth_smaller">"Väiksem"</string>
+    <string name="depth_bigger">Suurem</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Lisa pintsel</string>
+    <string name="depth_erase_brush">Kustuta pintsel</string>
+    <string name="depth_softness">Serva pehmus</string>
+    <string name="depth_import">Kasuta väljalõikepilti</string>
+    <string name="depth_import_none">PNG läbipaistva taustaga</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa leitud</string>
+    <string name="depth_import_current">Praegune subjekt</string>
+    <string name="depth_import_image">"Pilt"</string>
+    <string name="depth_pick">Vali</string>
+    <string name="depth_replace">"Asenda"</string>
+    <string name="depth_apply">"Rakenda"</string>
+    <string name="depth_saving">Salvestan…</string>
+    <string name="depth_saved">Subjekt salvestatud</string>
+    <string name="depth_loading">Taustapilti laaditakse…</string>
+    <string name="depth_canvas_empty">Vali allpool väljalõikepilt või märgi subjekt lisamise pintsliga</string>
+    <string name="depth_canvas_empty_auto">Puuduta automaatset lõikust või vali allpool väljalõikepilt</string>
+    <string name="depth_auto_working">Subjekti otsimine…</string>
+    <string name="depth_auto_none">Subjekti ei leitud. Proovi väljalõikepilti.</string>
+    <string name="depth_auto_failed">Automaatne lõikus ei õnnestunud. Proovi väljalõikepilti.</string>
+    <string name="depth_no_alpha">See pilt ei ole läbipaistva taustaga. Kasuta väljalõiget: kopeeri subjekt Fotodes või Galeriis või eemalda taust mis tahes redaktoris</string>
+    <string name="depth_bad_image">Seda pilti ei õnnestunud avada</string>
+    <string name="depth_empty_image">See pilt on täielikult läbipaistev</string>
+    <string name="depth_error_invalid">Subjekti ei õnnestunud salvestada. Proovi uuesti</string>
+    <string name="depth_error_empty">Midagi pole valitud. Lisa esmalt osa fotost</string>
+    <string name="depth_error_stale">Taustapilt muutus redigeerimise ajal. Ava uuesti Muuda subjekti</string>
+    <string name="depth_error_unsupported">Sügavus vajab lukustuskuva taustaks fotot</string>
+    <string name="depth_error_service">Süsteemi kasutajaliides ei vastanud. Proovi uuesti</string>
+</resources>

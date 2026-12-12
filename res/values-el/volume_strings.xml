@@ -3,4 +3,23 @@
     <string name="volume_page_title">Πίνακας έντασης ήχου</string>
     <string name="volume_page_summary">Νέον, Γυαλί, Κάψουλα ή Κλασικό RR</string>
     <string name="volume_timeout_title">Απόκρυψη μετά από</string>
+    <string name="volume_previous">Προηγούμενο Look</string>
+    <string name="volume_next">Επόμενο Look</string>
+    <string name="volume_try">Δοκιμάστε το</string>
+    <string name="volume_chip_left">"Αριστερά"</string>
+    <string name="volume_chip_ringer">Κουδούνισμα</string>
+    <string name="volume_chip_ticks">Εγκοπές</string>
+    <string name="volume_chip_percent">Ποσοστό</string>
+    <string-array name="volume_style_descriptions">
+        <item>Το τυπικό πάνελ</item>
+        <item>Σκούρο, με λαμπερό περίγραμμα τονικού</item>
+        <item>Θολό και διάφανο</item>
+        <item>Μία φαρδιά κάψουλα που σύρετε, χωρίς λαβή</item>
+        <item>Στο πάνω μέρος, με γραμμή τονικού</item>
+        <item>Ταιριάζει με τις γρήγορες ρυθμίσεις Bento</item>
+        <item>Ταιριάζει με τις γρήγορες ρυθμίσεις Shapes</item>
+        <item>Λεπτά περιγράμματα και εικονίδια γραμμών</item>
+        <item>Κλήση και ρυθμιστικά σε δύο αποχρώσεις</item>
+        <item>Συμπαγές, με απαλά περιγράμματα</item>
+    </string-array>
 </resources>

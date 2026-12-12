@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Заўсёды ўключаны дысплэй"</string>
+    <string name="aod_mode">Калі паказваць</string>
+    <string name="aod_mode_settings">Як задана ў наладах</string>
+    <string name="aod_mode_all_day">"Увесь дзень"</string>
+    <string name="aod_mode_scheduled">"Запланавана"</string>
+    <string name="aod_mode_tap_lift">Націсканне або пад\'ём</string>
+    <string name="aod_mode_notifications">Толькі новыя апавяшчэнні</string>
+    <string name="aod_mode_scheduled_window">Па раскладзе · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Пачынаецца</string>
+    <string name="aod_to">Заканчваецца</string>
+    <string name="aod_face">"Твар"</string>
+    <string name="aod_minmode_title">Мінімальны рэжым заўсёды ўключанага экрана</string>
+    <string name="aod_minmode_summary">Дазволіць падтрымоўваным праграмам, такім як Google Maps, паказваць экран з нізкім энергаспажываннем замест экрана заўсёды ўключанага дысплэя</string>
+    <string name="aod_footer">«Увесь дзень», «Націсканне або пад\'ём» і «Толькі новыя апавяшчэнні» мяняюць налады экрана заўсёды ўключанага дысплэя адзін раз; потым іх можна змяніць у наладах. «Па раскладзе» ўключае экран заўсёды ўключаным у пачатку, пачынаючы з наступнага выключэння экрана, і выключае ў канцы. Ён чакае, пакуль працуе «Начны гадзіннік» або «Энергазберажэнне» прыпыняе экран заўсёды ўключаным.</string>
+</resources>

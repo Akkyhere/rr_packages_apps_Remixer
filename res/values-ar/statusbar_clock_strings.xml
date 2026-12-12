@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">خط Flatline بجوار الوقت</string>
     <string name="sb_clock_flatline_summary">خط نبض RR داخل الشريحة: ينبض مع الموسيقى ويرتفع عند وصول إشعار</string>
+    <string name="sb_privacy_indicators_category">مؤشرات الخصوصية</string>
+    <string name="sb_mic_camera_indicator_title">مؤشر الميكروفون والكاميرا</string>
+    <string name="sb_mic_camera_indicator_summary">إظهار مؤشر عند استخدام تطبيق للميكروفون أو الكاميرا</string>
+    <string name="sb_location_indicator_title">مؤشر الموقع</string>
+    <string name="sb_location_indicator_summary">إظهار مؤشر عند استخدام تطبيق للموقع</string>
+    <string name="sb_projection_indicator_title">مؤشر مشاركة الشاشة</string>
+    <string name="sb_projection_indicator_summary">إظهار مؤشر عند مشاركة الشاشة أو تسجيلها</string>
 </resources>

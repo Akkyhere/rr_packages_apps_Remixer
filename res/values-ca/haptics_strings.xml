@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Afegeix les notificacions d\'una aplicació</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · toca per canviar, mantén premut per al color de la vora</string>
     <string name="haptic_remix_no_contacts">Contactes no ha retornat cap número</string>
+    <string name="haptic_remix_app_edge_color">Llum de vora per a <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

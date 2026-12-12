@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"आयकन"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel क्लासिक</string>
+    <string name="remixer_now_playing_classic_tag">जुने Pixel</string>
+    <string name="remixer_now_playing_art">अल्बम आर्ट</string>
+    <string name="remixer_now_playing_art_tag">गाण्याचे कव्हर</string>
+    <string name="remixer_now_playing_island">आयलंड देखील वापरतो</string>
+    <string name="remixer_now_playing_island_summary">पिलचा लीड आणि कार्डचे चित्र</string>
+    <string name="remixer_now_playing_note">प्रत्येक जुळणीनंतर अल्बम आर्ट एक क्षणानंतर दिसते. ते येईपर्यंत, किंवा गाण्याला कव्हर नसेल तेव्हा, Pixel 2026 चिन्ह दाखवले जाते.</string>
+</resources>

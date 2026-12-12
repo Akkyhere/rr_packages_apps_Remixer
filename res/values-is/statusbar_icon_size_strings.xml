@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_signal_size_title">Stærð merkjatákns</string>
+    <string name="sb_wifi_size_title">Stærð Wi‑Fi táknsins</string>
+    <string name="sb_battery_size_title">Stærð rafhlöðu</string>
+</resources>

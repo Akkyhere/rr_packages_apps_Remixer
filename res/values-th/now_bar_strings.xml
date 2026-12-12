@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"เปลี่ยน"</string>
     <string name="now_bar_glance_settings">การตั้งค่าแอป Google</string>
     <string name="now_bar_glance_settings_summary">ตั้งค่า At a Glance และ Sports ที่นี่ เมื่อแอป Google มีให้ใช้งานบนอุปกรณ์นี้</string>
+    <string name="now_bar_modes">ห้ามรบกวนและโหมด</string>
+    <string name="now_bar_modes_summary">โหมดที่เปิดอยู่และเวลาสิ้นสุด</string>
+    <string name="now_bar_above_fingerprint">เหนือเซ็นเซอร์ลายนิ้วมือ</string>
+    <string name="now_bar_above_fingerprint_summary">เว้นแถบให้ว่างจากไอคอนลายนิ้วมือ</string>
+    <string name="now_bar_show_activities">กิจกรรม</string>
+    <string name="now_bar_show_live">สด</string>
+    <string name="now_bar_show_device">"อุปกรณ์"</string>
 </resources>

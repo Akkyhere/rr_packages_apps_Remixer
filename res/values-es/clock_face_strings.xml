@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">¿Reiniciar la pantalla de bloqueo?</string>
     <string name="clock_faces_restart_message">Cambiar entre el reloj del sistema y las esferas personalizadas reinicia SystemUI. La pantalla se oscurece un segundo.</string>
     <string name="clock_faces_note">SystemUI dibuja las vistas previas sobre el fondo de tu pantalla de bloqueo. Color, tamaño y posición cambian la pantalla de bloqueo al momento.</string>
+    <string name="clock_faces_grid">Relojes en cuadrícula</string>
+    <string name="clock_faces_grid_tower">La fecha sobre una línea alta.</string>
+    <string name="clock_faces_grid_pillar">Hora sobre minuto. El minuto toma el segundo color.</string>
+    <string name="clock_faces_grid_stagger">Cuatro dígitos, el par derecho 46 dp más arriba.</string>
+    <string name="clock_faces_grid_block">Como Tower, sin dos puntos y con esquinas cuadradas.</string>
+    <string name="clock_faces_grid_gala">Horas sobre minutos en dígitos serif anchos.</string>
+    <string name="clock_faces_grid_column">Cuatro dígitos apilados con la fecha en el centro.</string>
+    <string name="clock_faces_grid_marquee">La fecha sobre una hora grande centrada.</string>
+    <string name="clock_faces_grid_ledger">Fecha, línea de información y hora, todas en un borde.</string>
+    <string name="clock_faces_grid_stack">Hora sobre minuto en un solo borde.</string>
+    <string name="clock_faces_grid_ticker">Una fila: hora, día e información, y una fecha grande y ligera.</string>
+    <string name="clock_faces_grid_card">Día e información, la hora y luego una fecha grande.</string>
+    <string name="clock_faces_color_hue">Tono</string>
+    <string name="clock_faces_brightness">"Brillo"</string>
+    <string name="clock_faces_brightness_value">Brillo · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Texto</string>
+    <string name="clock_faces_weight">Grosor</string>
+    <string name="clock_faces_weight_value">Grosor · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Grosor · El propio de la tipografía</string>
+    <string name="clock_faces_weight_drawn">El grosor define el ancho del trazo de los dígitos dibujados.</string>
+    <string name="clock_faces_typeface">Tipografía</string>
+    <string name="clock_faces_grid_size_hint">Columnas × filas en la cuadrícula de la pantalla de bloqueo</string>
+    <string name="clock_faces_grid_position">Posición</string>
+    <string name="clock_faces_grid_left">Izquierda</string>
+    <string name="clock_faces_grid_center">Centrar</string>
+    <string name="clock_faces_grid_right">Derecha</string>
+    <string name="clock_faces_info">Línea de información</string>
+    <string name="clock_faces_info_off">"Desactivado"</string>
+    <string name="clock_faces_info_own">Tu texto</string>
+    <string name="clock_faces_info_countdown">Cuenta atrás</string>
+    <string name="clock_faces_info_text">Texto</string>
+    <string name="clock_faces_info_text_empty">Toca para escribir una línea bajo el reloj</string>
+    <string name="clock_faces_info_label">Etiqueta</string>
+    <string name="clock_faces_info_label_empty">"Ninguno"</string>
+    <string name="clock_faces_info_date">"Fecha"</string>
+    <string name="clock_faces_info_date_empty">Elige el día hasta el que contar</string>
+    <string name="clock_faces_give_way">Dejar espacio para las notificaciones</string>
+    <string name="clock_faces_give_way_summary">Se reduce mientras se muestran notificaciones o el reproductor multimedia, y se desliza hacia la pantalla de ambiente</string>
+    <string name="clock_faces_give_way_size">Tamaño con notificaciones</string>
+    <string name="clock_faces_give_way_size_value">Tamaño con notificaciones · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Los relojes en cuadrícula pasan a su siguiente tamaño más pequeño, cuando lo tienen.</string>
+    <string name="clock_faces_aod_title">Esfera de pantalla de ambiente</string>
+    <string name="clock_faces_aod_same">Igual que la pantalla de bloqueo</string>
+    <string name="clock_faces_aod_same_desc">Tu esfera de la pantalla de bloqueo, tal como la dibuja la pantalla de ambiente</string>
+    <string name="clock_faces_aod_system">El reloj del sistema mantiene su propio aspecto de ambiente. Elige una esfera personalizada en Esferas de reloj para usar una aquí.</string>
+    <string name="clock_faces_aod_note">Cada esfera se dibuja como la muestra la pantalla de ambiente: en blanco y algo atenuada. El tamaño, la posición, el grosor y la línea de información vienen de Esferas de reloj. La esfera cambia al pasar a la pantalla de ambiente y vuelve al despertar.</string>
 </resources>

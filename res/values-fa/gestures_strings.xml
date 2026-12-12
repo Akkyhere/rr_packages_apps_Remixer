@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">ردیف ابزارها</string>
     <string name="sidebar_tools_summary">نماگرفت و چراغ قوه زیر برنامه‌ها</string>
     <string name="sidebar_footer">دستگیره یک خط باریک با رنگ تأکیدی شماست؛ برای جابه‌جایی، آن را در امتداد لبه بکشید. با پیمایش حرکتی، فقط بخش خودش از لبه را می‌پوشاند و بازگشت در بقیه جاها کار می‌کند.</string>
+    <string name="pie_category_where">کجا باز می‌شود</string>
+    <string name="pie_category_look">ظاهر</string>
+    <string name="three_finger_swipe_title">کشیدن سه‌انگشتی به پایین</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>بدون کنش</item>
+        <item>"نماگرفت"</item>
+        <item>عکس بخشی از صفحه</item>
+        <item>"برنامه‌های اخیر"</item>
+        <item>آخرین کاره</item>
+        <item>"صفحهٔ دونیمه"</item>
+        <item>"بازکردن دوربین"</item>
+        <item>پخش یا مکث موسیقی</item>
+        <item>تغییر دادن حالت زنگ</item>
+        <item>خاموش کردن صفحه</item>
+        <item>"دستیار"</item>
+    </string-array>
 </resources>

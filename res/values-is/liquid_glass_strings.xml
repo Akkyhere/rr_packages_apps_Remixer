@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Traust í rafhlöðusparnaði</string>
     <string name="liquid_glass_battery_saver_summary">Slekkur á gleri meðan rafhlöðusparnaður er á</string>
     <string name="liquid_glass_footer">Glerið slekkur líka á sér meðan síminn er mjög heitur.</string>
+    <string name="liquid_glass_island_title">RR eyja</string>
+    <string name="liquid_glass_island_summary">Bendingastikan og spjöld hennar, þegar útlit eyjunnar er Glass</string>
+    <string name="liquid_glass_folders_title">Möppur á heimaskjá</string>
+    <string name="liquid_glass_folders_summary">Möppur meðan þær eru opnar</string>
+    <string name="liquid_glass_folder_cards_title">Spjöld fyrir möppur á heimaskjá</string>
+    <string name="liquid_glass_folder_cards_summary">Lokaðar möppur á heimaskjá og í bryggju</string>
+    <string name="liquid_glass_folder_cards_category">Möppuspjöld</string>
+    <string name="liquid_glass_folder_card_opacity_title">Ógegnsæi</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Hve mikið spjöldin hylja veggfóðrið, með eða án glers</string>
 </resources>

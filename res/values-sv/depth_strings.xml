@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Djupbakgrund</string>
+    <string name="depth_summary">Placera fotots motiv framför klockan</string>
+    <string name="depth_use">Använd djupbakgrund</string>
+    <string name="depth_stage_description">Förhandsvisning av låsskärmen. Tryck för att spela upp väckningen igen</string>
+    <string name="depth_remix">Remixa</string>
+    <string name="depth_wake">Väck</string>
+    <string name="depth_tilt_stepper">Luta <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Mindre lutning</string>
+    <string name="depth_tilt_more">Mer lutning</string>
+    <string name="depth_live">Live</string>
+    <string name="depth_legend_clock">Klocka</string>
+    <string name="depth_legend_subject">Motiv</string>
+    <string name="depth_legend_wall">Vägg</string>
+    <string name="depth_legend_unit">dp vid full lutning</string>
+    <string name="depth_clock">Klocka</string>
+    <string name="depth_clock_summary">Valfri låsskärmsklocka, anpassad efter motivet</string>
+    <string name="depth_clock_behind">Bakom motivet</string>
+    <string name="depth_tag_depth">Djup</string>
+    <string name="depth_tag_yours">Din</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · framför</string>
+    <string name="depth_adjust">Justera klockan</string>
+    <string name="depth_adjust_none">Där klockan normalt sitter</string>
+    <string name="depth_adjust_down">ned <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">upp <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">höger <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">vänster <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Klar"</string>
+    <string name="depth_adjust_size">"Storlek"</string>
+    <string name="depth_adjust_fit">Anpassa till motivet</string>
+    <string name="depth_adjust_canvas">Låsskärmsklocka. Dra för att flytta den, eller dra i hörnhandtaget för att ändra storlek</string>
+    <string name="depth_adjust_move_up">Flytta klockan uppåt</string>
+    <string name="depth_adjust_move_down">Flytta klockan nedåt</string>
+    <string name="depth_adjust_move_left">Flytta klockan åt vänster</string>
+    <string name="depth_adjust_move_right">Flytta klockan åt höger</string>
+    <string name="depth_framing_stacked">Staplad</string>
+    <string name="depth_framing_framed">Inramad</string>
+    <string name="depth_framing_in_front">Framför</string>
+    <string name="depth_depth">Djup</string>
+    <string name="depth_tilt">3D-lutning</string>
+    <string name="depth_tilt_summary">Gyrot för klockan bakom motivet</string>
+    <string name="depth_tilt_value">klocka ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Av"</string>
+    <string name="depth_tilt_subtle">Diskret</string>
+    <string name="depth_tilt_strong">Starkt</string>
+    <string name="depth_fade">Nedre toning</string>
+    <string name="depth_fade_summary">Blandar motivet med widgetytan · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Av · motivet går ner till botten</string>
+    <string name="depth_opacity">Motivets opacitet</string>
+    <string name="depth_opacity_summary">Sänk för att låta klockan synas igenom · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Rörelse</string>
+    <string name="depth_aod_reveal">AOD-avslöjande</string>
+    <string name="depth_aod_reveal_summary">Motivet visas som dämpad tusch med en accentfärgad linje; vid väckning visas fotot runt det</string>
+    <string name="depth_unlock_lift">Olåsningslyft</string>
+    <string name="depth_unlock_lift_summary">Urklippet lyfter och tonas bort när du låser upp</string>
+    <string name="depth_subject">Motiv</string>
+    <string name="depth_subject_ready">Urklipp för den här bakgrunden</string>
+    <string name="depth_subject_stale">Urklipp för en äldre bakgrund</string>
+    <string name="depth_subject_none">Välj en urklippsbild</string>
+    <string name="depth_remove">Ta bort motiv</string>
+    <string name="depth_remove_summary">Låsskärmen återgår till det vanliga fotot</string>
+    <string name="depth_remove_title">Ta bort motivet?</string>
+    <string name="depth_remove_message">Djupbakgrunden stängs av tills du klipper ut ett motiv igen.</string>
+    <string name="depth_footer">Widgetar, Now Bar och aviseringar ligger alltid ovanför motivet. Motivet tonas bort när du drar ner skuggan.</string>
+    <string name="depth_notice_none_title">Välj ett motiv först</string>
+    <string name="depth_notice_none">Klipp ut motivet från ditt låsskärmsfoto för att placera det framför klockan.</string>
+    <string name="depth_notice_stale_title">Bakgrunden har ändrats.</string>
+    <string name="depth_notice_stale">Klipp ut motivet igen.</string>
+    <string name="depth_notice_unsupported_title">Djup är inte tillgängligt</string>
+    <string name="depth_notice_service_title">Kunde inte läsa in låsskärmen</string>
+    <string name="depth_retry">"Försök igen"</string>
+    <string name="depth_studio_title">Redigera motiv</string>
+    <string name="depth_share_label">Ange som djupmotiv</string>
+    <string name="depth_studio_canvas">Motivredigerare. Dra handtaget för att jämföra före och efter</string>
+    <string name="depth_close">Stäng</string>
+    <string name="depth_reset">"Återställ"</string>
+    <string name="depth_before">Före</string>
+    <string name="depth_after">Efter</string>
+    <string name="depth_tool_auto">Automatisk klippning</string>
+    <string name="depth_tool_add">Lägg till</string>
+    <string name="depth_tool_erase">"Rensa"</string>
+    <string name="depth_tool_soft">Mjukhet</string>
+    <string name="depth_tool_move">"Flytta"</string>
+    <string name="depth_tool_undo">"Ångra"</string>
+    <string name="depth_move_hint">Dra för att rikta in</string>
+    <string name="depth_lined_up">Inriktad mot fotot</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · snappar till passform</string>
+    <string name="depth_move_empty">Välj ett urklipp nedan för att placera det</string>
+    <string name="depth_smaller">"Mindre"</string>
+    <string name="depth_bigger">Större</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Lägg till pensel</string>
+    <string name="depth_erase_brush">Radera pensel</string>
+    <string name="depth_softness">Kantmjukhet</string>
+    <string name="depth_import">Använd en urklippsbild</string>
+    <string name="depth_import_none">En PNG med transparent bakgrund</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa hittad</string>
+    <string name="depth_import_current">Nuvarande motiv</string>
+    <string name="depth_import_image">"Bild"</string>
+    <string name="depth_pick">Välj</string>
+    <string name="depth_replace">"Ersätt"</string>
+    <string name="depth_apply">"Använd"</string>
+    <string name="depth_saving">Sparar…</string>
+    <string name="depth_saved">Motiv sparat</string>
+    <string name="depth_loading">Läser in bakgrunden…</string>
+    <string name="depth_canvas_empty">Välj en urklippsbild nedan, eller måla motivet med Lägg till</string>
+    <string name="depth_canvas_empty_auto">Tryck på Automatisk klippning, eller välj en urklippsbild nedan</string>
+    <string name="depth_auto_working">Hittar motivet…</string>
+    <string name="depth_auto_none">Inget motiv hittades. Prova en urklippsbild.</string>
+    <string name="depth_auto_failed">Automatisk klippning fungerade inte. Prova en urklippsbild.</string>
+    <string name="depth_no_alpha">Bilden saknar transparent bakgrund. Använd ett urklipp: kopiera motivet i Foton eller Galleri, eller ta bort bakgrunden i valfri bildredigerare</string>
+    <string name="depth_bad_image">Kunde inte öppna den bilden</string>
+    <string name="depth_empty_image">Bilden är helt transparent</string>
+    <string name="depth_error_invalid">Kunde inte spara motivet. Försök igen</string>
+    <string name="depth_error_empty">Inget är markerat. Lägg till lite av fotot först</string>
+    <string name="depth_error_stale">Bakgrunden ändrades medan du redigerade. Öppna Redigera motiv igen</string>
+    <string name="depth_error_unsupported">Djup kräver ett foto som låsskärmsbakgrund</string>
+    <string name="depth_error_service">SystemUI svarade inte. Försök igen</string>
+</resources>

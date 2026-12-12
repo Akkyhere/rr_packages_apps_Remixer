@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">ಸಾಮೀಪ್ಯ ಸೆನ್ಸರ್ ಮುಚ್ಚಿದ್ದರೆ, ಸ್ಕ್ರೀನ್ ಆನ್ ಆಗುವುದಿಲ್ಲ ಮತ್ತು ಸ್ಪರ್ಶವನ್ನು ನಿರ್ಲಕ್ಷಿಸುತ್ತದೆ</string>
     <string name="screen_on_time_title">ಸ್ಕ್ರೀನ್ ಆನ್ ಸಮಯ</string>
     <string name="screen_on_time_summary">ಚಾರ್ಜ್ ಆಗುವಾಗ ಮತ್ತು ಬ್ಯಾಟರಿ ಸೇವರ್ ಟೈಲ್‌ನಲ್ಲಿ, ಕೊನೆಯ ಪೂರ್ಣ ಚಾರ್ಜ್‌ನಿಂದ ಸ್ಕ್ರೀನ್ ಆನ್ ಸಮಯವನ್ನು ಲಾಕ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ತೋರಿಸಿ</string>
+    <string name="lockscreen_shortcut_swipe_title">ಶಾರ್ಟ್‌ಕಟ್‌ಗಳ ಮೇಲೆ ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ</string>
+    <string name="lockscreen_shortcut_swipe_summary">ಬಳಸಲು ಲಾಕ್ ಸ್ಕ್ರೀನ್ ಶಾರ್ಟ್‌ಕಟ್ ಅನ್ನು ಮೇಲಕ್ಕೆ ಎಳೆಯಿರಿ</string>
+    <string name="lockscreen_tap_ambient_title">ಆಂಬಿಯೆಂಟ್ ತೋರಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="lockscreen_tap_ambient_summary">ಪರದೆ ಆಫ್ ಆಗಿರುವಾಗ ಟ್ಯಾಪ್ ಮಾಡಿದರೆ ಫೋನ್ ಎಚ್ಚರಗೊಳ್ಳದೆ ಆಂಬಿಯೆಂಟ್ ಪ್ರದರ್ಶನ ತೋರಿಸುತ್ತದೆ</string>
+    <string name="lock_category_unlock">ಅನ್‌ಲಾಕ್ ಮಾಡುತ್ತಿದೆ</string>
+    <string name="unlock_to_home_title">ಅನ್‌ಲಾಕ್ ಮಾಡಿದ ನಂತರ</string>
+    <string-array name="unlock_to_home_entries">
+        <item>ಕೊನೆಯ ಆ್ಯಪ್‌ಗೆ ಹಿಂತಿರುಗಿ</item>
+        <item>PIN, ಪ್ಯಾಟರ್ನ್ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ನಂತರ ಹೋಮ್‌ಗೆ ಹೋಗಿ</item>
+        <item>ಯಾವಾಗಲೂ ಹೋಮ್‌ಗೆ ಹೋಗಿ</item>
+    </string-array>
 </resources>

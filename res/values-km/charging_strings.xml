@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">ចលនាពេលសាកថ្ម</string>
+    <string name="charging_animation_summary">ចាក់មួយដងនៅពេលដោតខ្សែ</string>
+    <string name="charging_animation_switch">ចលនាពេលដោតខ្សែ</string>
+    <string name="charging_previous">រចនាប័ទ្មមុន</string>
+    <string name="charging_next">រចនាប័ទ្មបន្ទាប់</string>
+    <string name="charging_try">សាកល្បងនៅអេក្រង់ចាក់សោ</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">ក្រុមហ៊ុនផលិត</string>
+    <string name="charging_tab_roms">ROM ផ្សេងទៀត</string>
+    <string name="charging_apply">"ដាក់ប្រើ"</string>
+    <string name="charging_applied">បានអនុវត្ត</string>
+    <string name="charging_off">"បិទ"</string>
+    <string name="charging_off_source">គ្មានអ្វីចាក់នៅពេលដោតខ្សែ</string>
+    <string name="charging_style_rr_neon">ការរស់ឡើងវិញនៃពន្លឺនេអុង</string>
+    <string name="charging_style_rr_defib">ឧបករណ៍ដកកម្លាំងបេះដូង</string>
+    <string name="charging_style_rr_pulse">ចង្វាក់ចរន្ត</string>
+    <string name="charging_style_pixel">រលកភីកសែល</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">ប្រអប់ One UI</string>
+    <string name="charging_style_hyperos">ពពុះ HyperOS</string>
+    <string name="charging_style_originos">គ្រាប់ OriginOS</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">រលក Glyph</string>
+    <string name="charging_style_bliss_flash">"បាញ់​ពន្លឺ"</string>
+    <string name="charging_style_bliss_glow">ចង្វាក់ពន្លឺ</string>
+    <string name="charging_style_bliss_battery">ការបំពេញថ្ម</string>
+    <string name="charging_source_rr">RR ដើម</string>
+    <string name="charging_source_oneplus">OnePlus · ដំណាក់កាលបង្ហាញគំនូរព្រាង</string>
+    <string name="charging_source_samsung">រចនាប័ទ្ម Samsung</string>
+    <string name="charging_source_xiaomi">រចនាប័ទ្ម Xiaomi</string>
+    <string name="charging_source_vivo">រចនាប័ទ្ម vivo</string>
+    <string name="charging_source_huawei">រចនាប័ទ្ម Huawei</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"គ្មាន​អ្វីទេ"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">ធម្មតា</string>
+    <string name="charging_speed_fast">"លឿន"</string>
+    <string name="charging_speed_super">លឿនបំផុត</string>
+    <string name="charging_label_normal">"កំពុងសាកថ្ម"</string>
+    <string name="charging_label_fast">"ការសាកថ្មរហ័ស"</string>
+    <string name="charging_label_super">ការសាកលឿនខ្លាំង</string>
+    <string name="charging_effects_title">ឥទ្ធិពលអេក្រង់ចាក់សោ</string>
+    <string name="charging_effects_switch">ឥទ្ធិពលពេលសាកថ្ម</string>
+    <string name="charging_effects_off">"បិទ"</string>
+    <string name="charging_effects_on">បើក · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">ឥទ្ធិពលដោយ Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> នៃ <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">កំពុងសាក · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"អេក្រង់ចាក់សោ"</string>
+    <string name="charging_effects_aod">បើកជានិច្च</string>
+    <string name="charging_effects_color">ពណ៌</string>
+    <string name="charging_effects_green">"បៃតង"</string>
+    <string name="charging_effects_accent">ពណ៌សំខាន់</string>
+    <string name="charging_effects_rainbow">ឥន្ទធនូ</string>
+    <string name="charging_effects_opacity">ភាពថ្លា</string>
+    <string name="charging_effects_glow">ពន្លឺរលោង</string>
+    <string name="charging_effects_image_opacity">ភាពមើលឃើញរូបភាព</string>
+    <string name="charging_effects_image_strength">លំហូររូបភាព</string>
+    <string name="charging_effects_image_n">រូបភាព <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">ស្ទ្រីមពពុះ</string>
+    <string name="charging_effect_neon">ឆីតនេអុង</string>
+    <string name="charging_effect_beams">ធ្នឹមពន្លឺ</string>
+    <string name="charging_effect_plasma">"ប្លាស្មា"</string>
+    <string name="charging_effect_sparks">ផ្កាយខ្សែ Quantum</string>
+    <string name="charging_effect_nebula">ណេប៊ុល</string>
+    <string name="charging_effect_matrix">ម៉ាទ្រីសឌីជីថល</string>
+    <string name="charging_effect_geoflow">Geoflow</string>
+    <string name="charging_effect_image_flow">លំហូររូបភាព</string>
+    <string name="charging_effect_image_lines">បន្ទាត់រូបភាព</string>
+</resources>

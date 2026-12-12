@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"ਹਮੇਸ਼ਾਂ-ਚਾਲੂ ਡਿਸਪਲੇ"</string>
+    <string name="aod_mode">ਕਦੋਂ ਦਿਖਾਈ ਦੇਵੇ</string>
+    <string name="aod_mode_settings">ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਜਿਵੇਂ ਸੈੱਟ ਹੈ</string>
+    <string name="aod_mode_all_day">ਸਾਰਾ ਦਿਨ</string>
+    <string name="aod_mode_scheduled">"ਨਿਯਤ"</string>
+    <string name="aod_mode_tap_lift">ਟੈਪ ਜਾਂ ਚੁੱਕੋ</string>
+    <string name="aod_mode_notifications">ਸਿਰਫ਼ ਨਵੀਆਂ ਸੂਚਨਾਵਾਂ</string>
+    <string name="aod_mode_scheduled_window">ਤਹਿ ਕੀਤਾ · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">ਸ਼ੁਰੂ</string>
+    <string name="aod_to">ਖਤਮ</string>
+    <string name="aod_face">"ਫ਼ੇਸ"</string>
+    <string name="aod_minmode_title">ਘੱਟ ਤੋਂ ਘੱਟ ਹਮੇਸ਼ਾ-ਚਾਲੂ ਮੋਡ</string>
+    <string name="aod_minmode_summary">Google Maps ਵਰਗੀਆਂ ਸਹਾਇਕ ਐਪਾਂ ਨੂੰ ਹਮੇਸ਼ਾ-ਚਾਲੂ ਡਿਸਪਲੇ ਦੀ ਥਾਂ ਘੱਟ ਪਾਵਰ ਵਾਲੀ ਸਕ੍ਰੀਨ ਦਿਖਾਉਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="aod_footer">ਪੂਰਾ ਦਿਨ, ਟੈਪ ਜਾਂ ਚੁੱਕੋ ਅਤੇ ਸਿਰਫ਼ ਨਵੀਆਂ ਸੂਚਨਾਵਾਂ ਹਮੇਸ਼ਾ-ਚਾਲੂ ਡਿਸਪਲੇ ਸੈਟਿੰਗਾਂ ਨੂੰ ਇੱਕ ਵਾਰ ਬਦਲਦੇ ਹਨ; ਤੁਸੀਂ ਇ�them ਬਾਅਦ ਵਿੱਚ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਬਦਲ ਸਕਦੇ ਹੋ। ਤਹਿ ਕੀਤਾ ਸ਼ੁਰੂ ਹੋਣ ਸਮੇਂ ਹਮੇਸ਼ਾ-ਚਾਲੂ ਡਿਸਪਲੇ ਚਾਲੂ ਕਰਦਾ ਹੈ, ਅਗਲੀ ਵਾਰ ਸਕ੍ਰੀਨ ਬੰਦ ਹੋਣ ਤੋਂ, ਅਤੇ ਖਤਮ ਹੋਣ ਸਮੇਂ ਬੰਦ ਕਰਦਾ ਹੈ। ਨਾਈਟਸਟੈਂਡ ਜਾਂ ਬੈਟਰੀ ਸੇਵਰ ਹਮੇਸ਼ਾ-ਚਾਲੂ ਡਿਸਪਲੇ ਨੂੰ ਰੋਕਦਾ ਹੈ ਤਾਂ ਇਹ ਉਡੀਕ ਕਰਦਾ ਹੈ।</string>
+</resources>

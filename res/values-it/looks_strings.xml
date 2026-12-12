@@ -65,4 +65,8 @@
         <item>Un preset diverso a ogni sblocco</item>
         <item>Un preset diverso ogni giorno</item>
     </string-array>
+    <string name="looks_rename">"Rinomina"</string>
+    <string name="looks_part_shortcuts">Scorciatoie della schermata di blocco</string>
+    <string name="looks_shortcuts_swipe">Scorri verso l\'alto o tieni premuto per usare</string>
+    <string name="looks_shortcuts_hold">Tieni premuto per usare</string>
 </resources>

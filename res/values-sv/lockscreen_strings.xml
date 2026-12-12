@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Medan närhetssensorn är täckt vaknar inte skärmen och touchinmatning ignoreras</string>
     <string name="screen_on_time_title">Skärmpåslagen tid</string>
     <string name="screen_on_time_summary">Visa skärmpåslagen tid sedan senaste fulladdning på låsskärmen under laddning och på rutan för Batterisparläge</string>
+    <string name="lockscreen_shortcut_swipe_title">Svep uppåt på genvägar</string>
+    <string name="lockscreen_shortcut_swipe_summary">Dra en genväg på låsskärmen uppåt för att använda den</string>
+    <string name="lockscreen_tap_ambient_title">Tryck för att visa alltid på</string>
+    <string name="lockscreen_tap_ambient_summary">En knackning när skärmen är av visar alltid-på-skärmen i stället för att väcka telefonen</string>
+    <string name="lock_category_unlock">Upplåsning</string>
+    <string name="unlock_to_home_title">Efter upplåsning</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Återgå till senaste appen</item>
+        <item>Gå till startskärmen efter PIN-kod, mönster eller lösenord</item>
+        <item>Gå alltid till startskärmen</item>
+    </string-array>
 </resources>

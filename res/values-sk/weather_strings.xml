@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Zobraziť počasie v ciferníkoch hodín, kde je na to miesto</string>
     <string name="remixer_weather_service">Služba počasia</string>
     <string name="remixer_weather_page_summary">Počasie na uzamknutej obrazovke a čo zobrazuje</string>
+    <string name="weather_category_source">Zdroj</string>
 </resources>

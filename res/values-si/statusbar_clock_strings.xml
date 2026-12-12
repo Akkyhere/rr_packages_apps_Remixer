@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">වේලාව ළඟ Flatline</string>
     <string name="sb_clock_flatline_summary">චිප් එක ඇතුළේ RR හි හෘදයස්පන්දන රේඛාව: සංගීතයට ගැසේ, දැනුම්දීමක් ලැබෙන විට උච්චයට යයි</string>
+    <string name="sb_privacy_indicators_category">රහස්‍යතා දර්ශක</string>
+    <string name="sb_mic_camera_indicator_title">මයික්‍රෆෝන් සහ කැමරා දර්ශකය</string>
+    <string name="sb_mic_camera_indicator_summary">යෙදුමක් මයික්‍රෆෝනය හෝ කැමරාව භාවිත කරන විට දර්ශකයක් පෙන්වන්න</string>
+    <string name="sb_location_indicator_title">ස්ථාන දර්ශකය</string>
+    <string name="sb_location_indicator_summary">යෙදුමක් ස්ථානය භාවිත කරන විට දර්ශකයක් පෙන්වන්න</string>
+    <string name="sb_projection_indicator_title">තිර බෙදාගැනීමේ දර්ශකය</string>
+    <string name="sb_projection_indicator_summary">තිරය බෙදාගන්නා හෝ පටිගත කරන විට දර්ශකයක් පෙන්වන්න</string>
 </resources>

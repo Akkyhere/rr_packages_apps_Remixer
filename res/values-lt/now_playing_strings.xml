@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Piktograma"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Klasikinis Pixel</string>
+    <string name="remixer_now_playing_classic_tag">Senesni Pixel</string>
+    <string name="remixer_now_playing_art">Albumo viršelis</string>
+    <string name="remixer_now_playing_art_tag">Dainos viršelis</string>
+    <string name="remixer_now_playing_island">Sala taip pat naudoja</string>
+    <string name="remixer_now_playing_island_summary">Pill pradžia ir kortelės nuotrauka</string>
+    <string name="remixer_now_playing_note">Albumo viršelis parodomas praėjus akimirkai po kiekvieno atitikimo. Kol jis atkeliauja arba jei dainai viršelio nėra, vietoj jo rodoma Pixel 2026 piktograma.</string>
+</resources>

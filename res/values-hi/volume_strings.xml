@@ -3,4 +3,23 @@
     <string name="volume_page_title">वॉल्यूम पैनल</string>
     <string name="volume_page_summary">नियॉन, ग्लास, पिल या क्लासिक RR</string>
     <string name="volume_timeout_title">इसके बाद छिपाएं</string>
+    <string name="volume_previous">पिछला लुक</string>
+    <string name="volume_next">अगला लुक</string>
+    <string name="volume_try">आज़माएं</string>
+    <string name="volume_chip_left">"बायां"</string>
+    <string name="volume_chip_ringer">रिंगर</string>
+    <string name="volume_chip_ticks">टिक</string>
+    <string name="volume_chip_percent">प्रतिशत</string>
+    <string-array name="volume_style_descriptions">
+        <item>स्टॉक पैनल</item>
+        <item>गहरा, चमकती एक्सेंट रूपरेखा के साथ</item>
+        <item>धुंधला और पारदर्शी</item>
+        <item>एक चौड़ा पिल जिसे खींचें, कोई हैंडल नहीं</item>
+        <item>ऊपर की ओर, एक्सेंट बार के साथ</item>
+        <item>बेंटो क्विक सेटिंग जैसा</item>
+        <item>शेप्स क्विक सेटिंग जैसा</item>
+        <item>पतली रूपरेखा और लाइन आइकन</item>
+        <item>रिंगर और स्लाइडर दो शेड में</item>
+        <item>ठोस, हल्की रूपरेखा के साथ</item>
+    </string-array>
 </resources>

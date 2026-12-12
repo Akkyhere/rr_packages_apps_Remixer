@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Өзгерту"</string>
     <string name="now_bar_glance_settings">Google қолданбасының параметрлері</string>
     <string name="now_bar_glance_settings_summary">At a Glance және оның Sports бөлімін орнату орны, Google қолданбасы оларды осы құрылғыда ұсынған кезде</string>
+    <string name="now_bar_modes">Мазаламау және режимдер</string>
+    <string name="now_bar_modes_summary">Қосулы режим және оның аяқталу уақыты</string>
+    <string name="now_bar_above_fingerprint">Саусақ ізі сенсорының үстінде</string>
+    <string name="now_bar_above_fingerprint_summary">Жолақты саусақ ізі белгішесінен таza ұстайды</string>
+    <string name="now_bar_show_activities">Белсенділіктер</string>
+    <string name="now_bar_show_live">Тікелей</string>
+    <string name="now_bar_show_device">"Құрылғы"</string>
 </resources>

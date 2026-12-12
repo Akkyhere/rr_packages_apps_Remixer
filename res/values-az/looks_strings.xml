@@ -65,4 +65,8 @@
         <item>Hər kilidaçmada fərqli görünüş</item>
         <item>Hər gün fərqli görünüş</item>
     </string-array>
+    <string name="looks_rename">Yenidən adlandır</string>
+    <string name="looks_part_shortcuts">Ekran kilidi qısayolları</string>
+    <string name="looks_shortcuts_swipe">Yuxarı sürüşdürün və ya uzun basın</string>
+    <string name="looks_shortcuts_hold">İstifadə etmək üçün uzun basın</string>
 </resources>

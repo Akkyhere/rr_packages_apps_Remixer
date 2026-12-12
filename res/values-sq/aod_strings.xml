@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Ekrani gjithmonë aktiv"</string>
+    <string name="aod_mode">Kur shfaqet</string>
+    <string name="aod_mode_settings">Sipas cilësimeve</string>
+    <string name="aod_mode_all_day">Gjithë ditën</string>
+    <string name="aod_mode_scheduled">"Planifikuar"</string>
+    <string name="aod_mode_tap_lift">Prek ose ngri</string>
+    <string name="aod_mode_notifications">Vetëm njoftimet e reja</string>
+    <string name="aod_mode_scheduled_window">Me orar · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Fillon</string>
+    <string name="aod_to">Mbaron</string>
+    <string name="aod_face">"Fytyra"</string>
+    <string name="aod_minmode_title">Modaliteti minimal gjithmonë i ndezur</string>
+    <string name="aod_minmode_summary">Lejo aplikacionet e mbështetura si Google Maps të shfaqin një ekran me energji të ulët në vend të ekranit gjithmonë të ndezur</string>
+    <string name="aod_footer">Gjithë ditën, Prek ose ngri dhe Vetëm njoftimet e reja ndryshojnë cilësimet e ekranit gjithmonë të ndezur vetëm një herë; mund t\'i ndryshosh më vonë te Cilësimet. Me orar e ndez ekranin gjithmonë të ndezur në fillim, nga hera e radhës që fiket ekrani, dhe e fik në fund. Pret derisa të funksionojë Nightstand ose derisa Kursyesi i baterisë ta pezullojë.</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Εικονίδια σήματος και Wi-Fi</string>
+    <string name="remixer_signal_icon">Σήμα κινητής τηλεφωνίας</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Σήμα</string>
+    <string name="remixer_icon_style_stock">Τυπικό</string>
+    <string name="remixer_icon_style_signal_deck">Στοίχιση σήματος</string>
+    <string name="remixer_icon_style_wifi_deck">Στοίχιση Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Στοίχιση %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">Προηγούμενο στυλ</string>
+    <string name="remixer_icon_style_next">Επόμενο στυλ</string>
+    <string name="remixer_icon_style_matched">Ταιριαστό ζεύγος</string>
+    <string name="remixer_icon_style_mixed">Ανάμειξη και αντιστοίχιση</string>
+    <string name="remixer_icon_style_link">Διατήρηση ταιριαστού σήματος και Wi-Fi</string>
+    <string name="remixer_icon_style_unlink">Ανάμειξη στυλ σήματος και Wi-Fi</string>
+    <string name="remixer_icon_style_level">Ισχύς %1$d</string>
+    <string name="remixer_icon_style_weaker">Ασθενέστερο σήμα</string>
+    <string name="remixer_icon_style_stronger">Ισχυρότερο σήμα</string>
+    <string name="remixer_icon_style_no_internet">Εμφάνιση χωρίς internet</string>
+    <string name="remixer_icon_style_apply">"Εφαρμογή"</string>
+    <string name="remixer_icon_style_applied">Εφαρμόστηκε</string>
+    <string name="remixer_icon_style_restart_title">Επανεκκίνηση του System UI;</string>
+    <string name="remixer_icon_style_restart_message">Η γραμμή κατάστασης θα επανεκκινηθεί για τη φόρτωση των νέων εικονιδίων.</string>
+    <string name="remixer_icon_style_sims_title">Ξεχωριστά εικονίδια SIM</string>
+    <string name="remixer_icon_style_sims_summary">Κάθε SIM παίρνει το δικό της εικονίδιο στο στυλ σας, αντί για το στοιβαγμένο του Android</string>
+    <string name="remixer_icon_style_restart">"Επανεκκίνηση"</string>
+    <string name="remixer_icon_style_failed">Δεν ήταν δυνατή η αλλαγή των εικονιδίων</string>
+</resources>

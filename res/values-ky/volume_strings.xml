@@ -3,4 +3,23 @@
     <string name="volume_page_title">Үн панели</string>
     <string name="volume_page_summary">Неон, Айнек, Капсула же Классикалык RR</string>
     <string name="volume_timeout_title">Ушул убакыттан кийин жашыруу</string>
+    <string name="volume_previous">Мурунку көрүнүш</string>
+    <string name="volume_next">Кийинки көрүнүш</string>
+    <string name="volume_try">Сынап көрүү</string>
+    <string name="volume_chip_left">"Сол"</string>
+    <string name="volume_chip_ringer">Үнүн катуулугу</string>
+    <string name="volume_chip_ticks">Белгилер</string>
+    <string name="volume_chip_percent">Пайыз</string>
+    <string-array name="volume_style_descriptions">
+        <item>Стандарттуу панель</item>
+        <item>Караңгы, жаркыраган акцент контуру менен</item>
+        <item>Муздак жана мөлдүр</item>
+        <item>Сүйрөй турган бир кең кабык, туткасыз</item>
+        <item>Үстүндө, акцент тилкеси менен</item>
+        <item>Bento ыкчам параметрлерине дал келет</item>
+        <item>Shapes ыкчам параметрлерине дал келет</item>
+        <item>Жука контурлар жана сызык сүрөтчөлөр</item>
+        <item>Коңгуроо жана жылдыргычтар эки түстө</item>
+        <item>Катуу, жумшак контурлар менен</item>
+    </string-array>
 </resources>

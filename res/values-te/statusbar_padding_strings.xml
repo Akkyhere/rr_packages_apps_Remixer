@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="statusbar_extra_padding_category">అదనపు ప్యాడింగ్</string>
+    <string name="statusbar_extra_padding_start_title">ప్రారంభ ప్యాడింగ్</string>
+    <string name="statusbar_extra_padding_top_title">పై ప్యాడింగ్</string>
+    <string name="statusbar_extra_padding_end_title">ముగింపు ప్యాడింగ్</string>
+    <string name="statusbar_extra_padding_value">%1$d dp</string>
+</resources>

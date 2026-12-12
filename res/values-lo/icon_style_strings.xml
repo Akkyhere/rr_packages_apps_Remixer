@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">ໄອຄອນສັນຍານ &amp; Wi-Fi</string>
+    <string name="remixer_signal_icon">ສັນຍານມືຖື</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">ສັນຍານ</string>
+    <string name="remixer_icon_style_stock">ມາດຕະຖານ</string>
+    <string name="remixer_icon_style_signal_deck">ຊຸດສັນຍານ</string>
+    <string name="remixer_icon_style_wifi_deck">ຊຸດ Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">ຊຸດ %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">ແບບກ່ອນໜ້າ</string>
+    <string name="remixer_icon_style_next">ແບບຕໍ່ໄປ</string>
+    <string name="remixer_icon_style_matched">ຄູ່ທີ່ກົງກັນ</string>
+    <string name="remixer_icon_style_mixed">ປະສົມ &amp; ຈັບຄູ່</string>
+    <string name="remixer_icon_style_link">ໃຫ້ສັນຍານ ແລະ Wi-Fi ກົງກັນ</string>
+    <string name="remixer_icon_style_unlink">ປະສົມແບບສັນຍານ ແລະ Wi-Fi</string>
+    <string name="remixer_icon_style_level">ຄວາມແຮງ %1$d</string>
+    <string name="remixer_icon_style_weaker">ສັນຍານອ່ອນກວ່າ</string>
+    <string name="remixer_icon_style_stronger">ສັນຍານແຮງກວ່າ</string>
+    <string name="remixer_icon_style_no_internet">ສະແດງບໍ່ມີອິນເຕີເນັດ</string>
+    <string name="remixer_icon_style_apply">"ນຳໃຊ້"</string>
+    <string name="remixer_icon_style_applied">ນຳໃຊ້ແລ້ວ</string>
+    <string name="remixer_icon_style_restart_title">ເລີ່ມ SystemUI ໃໝ່ບໍ?</string>
+    <string name="remixer_icon_style_restart_message">ແຖບສະຖານະຈະເລີ່ມໃໝ່ເພື່ອໂຫຼດໄອຄອນໃໝ່.</string>
+    <string name="remixer_icon_style_sims_title">ແຍກໄອຄອນ SIM</string>
+    <string name="remixer_icon_style_sims_summary">ແຕ່ລະ SIM ມີໄອຄອນຕາມແບບຂອງທ່ານ ແທນໄອຄອນຊ້ອນຂອງ Android</string>
+    <string name="remixer_icon_style_restart">"ຣີສະຕາດ"</string>
+    <string name="remixer_icon_style_failed">ບໍ່ສາມາດປ່ຽນໄອຄອນໄດ້</string>
+</resources>

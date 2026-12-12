@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Ешқандай қолданба таңдалмады"</string>
     <string name="hide_developer_status_empty">Әзірлеуші опциялары немесе USB жөндеуі қосулы кезде жұмыс істемейтін қолданбаларды таңдаңыз</string>
     <string name="hide_developer_status_clear">Тазарту</string>
+    <string name="ts_import_keybox_summary">keybox XML файлын импорттаңыз немесе түсірілімнен шығарыңыз</string>
+    <string name="ts_keybox_extract_failed">Бұл файлдан keybox оқу мүмкін емес: %s</string>
+    <string name="ts_auto_target">Жаңа қолданбаларды автоматты түрде қосу</string>
+    <string name="ts_auto_target_summary">Жаңадан орнатылған қолданбаларды автоматты түрде нысана тізіміне қосу. Дүкендер, root және жүйелік құралдар мен прокси клиенттері әрқашан өткізіліп жіберіледі.</string>
 </resources>

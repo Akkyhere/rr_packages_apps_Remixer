@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Zeigt Wetter auf Zifferblättern, die Platz dafür haben</string>
     <string name="remixer_weather_service">Wetterdienst</string>
     <string name="remixer_weather_page_summary">Wetter auf dem Sperrbildschirm und was es zeigt</string>
+    <string name="weather_category_source">Quelle</string>
 </resources>

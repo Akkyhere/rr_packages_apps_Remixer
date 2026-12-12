@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">عند تغطية مستشعر القرب، لا تُضاء الشاشة وتُتجاهل اللمسات</string>
     <string name="screen_on_time_title">وقت تشغيل الشاشة</string>
     <string name="screen_on_time_summary">عرض وقت تشغيل الشاشة منذ آخر شحن كامل على شاشة القفل أثناء الشحن وفي مربّع توفير البطارية</string>
+    <string name="lockscreen_shortcut_swipe_title">مرّر لأعلى على الاختصارات</string>
+    <string name="lockscreen_shortcut_swipe_summary">اسحب اختصار شاشة القفل لأعلى لاستخدامه</string>
+    <string name="lockscreen_tap_ambient_title">انقر لإظهار العرض الدائم</string>
+    <string name="lockscreen_tap_ambient_summary">النقر أثناء إطفاء الشاشة يُظهر العرض الدائم بدلًا من تشغيل الهاتف</string>
+    <string name="lock_category_unlock">عند فتح القفل</string>
+    <string name="unlock_to_home_title">بعد فتح القفل</string>
+    <string-array name="unlock_to_home_entries">
+        <item>العودة إلى آخر تطبيق</item>
+        <item>الانتقال إلى الشاشة الرئيسية بعد رقم التعريف أو النمط أو كلمة المرور</item>
+        <item>الذهاب إلى الشاشة الرئيسية دائمًا</item>
+    </string-array>
 </resources>

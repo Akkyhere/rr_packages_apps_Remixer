@@ -3,4 +3,23 @@
     <string name="volume_page_title">Garsumo skydelis</string>
     <string name="volume_page_summary">Neoninis, stiklo, pilulės arba klasikinis RR</string>
     <string name="volume_timeout_title">Slėpti po</string>
+    <string name="volume_previous">Ankstesnis paruošimas</string>
+    <string name="volume_next">Kitas paruošimas</string>
+    <string name="volume_try">Išbandyti</string>
+    <string name="volume_chip_left">"Kairė"</string>
+    <string name="volume_chip_ringer">Signalas</string>
+    <string name="volume_chip_ticks">Brūkšneliai</string>
+    <string name="volume_chip_percent">Procentai</string>
+    <string-array name="volume_style_descriptions">
+        <item>Standartinis skydelis</item>
+        <item>Tamsus, su švytinčiu akcento kontūru</item>
+        <item>Matinis ir permatomas</item>
+        <item>Viena plati juosta, tempiama be rankenėlės</item>
+        <item>Viršuje su akcento juosta</item>
+        <item>Atitinka Bento spartiesiems nustatymams</item>
+        <item>Atitinka Shapes spartiesiems nustatymams</item>
+        <item>Plonas kontūras ir linijinės piktogramos</item>
+        <item>Skambėjimas ir slankikliai dviem atspalviais</item>
+        <item>Vientisas, su švelniais kontūrais</item>
+    </string-array>
 </resources>

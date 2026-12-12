@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Mandhari"</string>
+    <string name="glass_preview_background_light">"Mwepesi"</string>
+    <string name="glass_preview_background_lines">Mistari</string>
+    <string name="glass_preview_buttons">"Vitufe"</string>
+    <string name="glass_preview_panels">"Vidirisha"</string>
+    <string name="glass_preview_now_playing">"Inacheza sasa hivi"</string>
+    <string name="glass_preview_tile_internet">"Intaneti"</string>
+    <string name="glass_preview_channel">Onyesho la kukagua Liquid Glass</string>
+    <string name="glass_preview_sample_text">Hii ni arifa ya mfano</string>
+    <string name="glass_melt_try_title">Jaribu kuyeyusha</string>
+    <string name="glass_melt_try_hint">Vuta matone yaungane. Rudi nyuma ukimaliza</string>
+</resources>

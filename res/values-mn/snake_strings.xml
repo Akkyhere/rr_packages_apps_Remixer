@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Могой"</string>
+    <string name="snake_new_game">Шинэ тоглоом</string>
+    <string name="snake_level">Түвшин</string>
+    <string name="snake_maze">Төөрөгдөл</string>
+    <string name="snake_screen">"Дэлгэц"</string>
+    <string name="snake_top_score">Хамгийн өндөр оноо</string>
+    <string name="snake_maze_none">Төөрөгдөл байхгүй</string>
+    <string name="snake_maze_box">Хайрцаг</string>
+    <string name="snake_maze_tunnel">Хонгил</string>
+    <string name="snake_screen_classic">Сонгодог</string>
+    <string name="snake_screen_blue">"Цэнхэр"</string>
+    <string name="snake_screen_night">"Шөнө"</string>
+    <string name="snake_paused">"Түр зогсоосон"</string>
+    <string name="snake_continue">"Үргэлжлүүлэх"</string>
+    <string name="snake_game_over">Тоглоом дууслаа!</string>
+    <string name="snake_your_score">Таны оноо</string>
+    <string name="snake_new_top">Шинэ дээд оноо</string>
+    <string name="snake_top">Дээд <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Дахин тоглох</string>
+    <string name="snake_menu">"Цэс"</string>
+    <string name="snake_info">Түвшин <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Дэлгэц дээр шударч удирдах эсвэл 2 4 6 8 товчийг ашиглана уу</string>
+    <string name="snake_back">Ring sync руу буцах</string>
+    <string name="snake_key_up">Дээш</string>
+    <string name="snake_key_down">Доош</string>
+    <string name="snake_key_left">"Зүүн"</string>
+    <string name="snake_key_right">"Баруун"</string>
+    <string name="snake_key_ok">ЗА</string>
+</resources>

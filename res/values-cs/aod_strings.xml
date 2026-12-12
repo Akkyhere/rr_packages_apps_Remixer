@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Vždy zapnutý displej"</string>
+    <string name="aod_mode">Kdy se zobrazuje</string>
+    <string name="aod_mode_settings">Podle nastavení v Nastavení</string>
+    <string name="aod_mode_all_day">"Celý den"</string>
+    <string name="aod_mode_scheduled">"Naplánováno"</string>
+    <string name="aod_mode_tap_lift">Klepnutí nebo zvednutí</string>
+    <string name="aod_mode_notifications">Pouze nová oznámení</string>
+    <string name="aod_mode_scheduled_window">Naplánováno · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Začátek</string>
+    <string name="aod_to">Konec</string>
+    <string name="aod_face">"Obličej"</string>
+    <string name="aod_minmode_title">Minimální režim vždy zapnutého displeje</string>
+    <string name="aod_minmode_summary">Povolit podporovaným aplikacím, jako jsou Mapy Google, zobrazit úsporný displej místo režimu vždy zapnutého displeje</string>
+    <string name="aod_footer">Možnosti Po celý den, Klepnutí nebo zvednutí a Pouze nová oznámení změní nastavení vždy zapnutého displeje jen jednou; později je můžete změnit v Nastavení. Naplánováno zapne vždy zapnutý displej na začátku, od nejbližšího vypnutí obrazovky, a vypne ho na konci. Počká, dokud běží Nočný stolek, nebo dokud šetřič baterie nepozastaví vždy zapnutý displej.</string>
+</resources>

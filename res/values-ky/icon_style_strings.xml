@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Сигнал жана Wi-Fi сүрөтчөлөрү</string>
+    <string name="remixer_signal_icon">Мобилдик сигнал</string>
+    <string name="remixer_wifi_icon">"Wi‑Fi"</string>
+    <string name="remixer_icon_deck_signal">Сигнал</string>
+    <string name="remixer_icon_style_stock">Стандарттык</string>
+    <string name="remixer_icon_style_signal_deck">Сигнал тилкеси</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi тилкеси</string>
+    <string name="remixer_icon_style_deck_description">%1$s тилкеси: %2$s</string>
+    <string name="remixer_icon_style_previous">Мурунку стиль</string>
+    <string name="remixer_icon_style_next">Кийинки стиль</string>
+    <string name="remixer_icon_style_matched">Дал келген жуп</string>
+    <string name="remixer_icon_style_mixed">Аралаштыруу жана тууралоо</string>
+    <string name="remixer_icon_style_link">Сигнал менен Wi-Fi дал келип турсун</string>
+    <string name="remixer_icon_style_unlink">Сигнал менен Wi-Fi стилдерин аралаштыруу</string>
+    <string name="remixer_icon_style_level">Күчү %1$d</string>
+    <string name="remixer_icon_style_weaker">Алсыз сигнал</string>
+    <string name="remixer_icon_style_stronger">Күчтүү сигнал</string>
+    <string name="remixer_icon_style_no_internet">Интернет жок деп көрсөтүү</string>
+    <string name="remixer_icon_style_apply">"Колдонуу"</string>
+    <string name="remixer_icon_style_applied">Колдонулду</string>
+    <string name="remixer_icon_style_restart_title">System UI кайра иштетилсинби?</string>
+    <string name="remixer_icon_style_restart_message">Жаңы сүрөтчөлөрдү жүктөө үчүн абал тилкеси кайра иштетилет.</string>
+    <string name="remixer_icon_style_sims_title">SIM сүрөтчөлөрүн бөлүү</string>
+    <string name="remixer_icon_style_sims_summary">Ар бир SIM Android\'дин бириктирилген сүрөтчөсүнүн ордуна өз стилиңиздеги сүрөтчөгө ээ болот</string>
+    <string name="remixer_icon_style_restart">"Өчүрүп күйгүзүү"</string>
+    <string name="remixer_icon_style_failed">Сүрөтчөлөрдү өзгөртүү мүмкүн болгон жок</string>
+</resources>

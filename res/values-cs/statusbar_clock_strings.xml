@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Linka Flatline vedle času</string>
     <string name="sb_clock_flatline_summary">Srdeční linka RR uvnitř čipu: tepe s hudbou, při oznámení vystřelí</string>
+    <string name="sb_privacy_indicators_category">Indikátory ochrany soukromí</string>
+    <string name="sb_mic_camera_indicator_title">Indikátor mikrofonu a kamery</string>
+    <string name="sb_mic_camera_indicator_summary">Zobrazit indikátor, když aplikace použije mikrofon nebo kameru</string>
+    <string name="sb_location_indicator_title">Indikátor polohy</string>
+    <string name="sb_location_indicator_summary">Zobrazit indikátor, když aplikace použije polohu</string>
+    <string name="sb_projection_indicator_title">Indikátor sdílení obrazovky</string>
+    <string name="sb_projection_indicator_summary">Zobrazit indikátor, když se obrazovka sdílí nebo nahrává</string>
 </resources>

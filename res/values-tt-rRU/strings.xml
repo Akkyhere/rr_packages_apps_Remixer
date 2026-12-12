@@ -10,4 +10,6 @@
     <string name="accent_shade_default">Гадәти</string>
     <string name="font_default">Гадәти</string>
     <string name="font_filter_serif">Serif</string>
+    <string name="lock_category_clock">Cәгать</string>
+    <string name="lock_category_charging">Заряд җыя</string>
 </resources>

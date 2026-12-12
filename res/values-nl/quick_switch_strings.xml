@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">Snel wisselen</string>
+    <string name="quick_switch_intro">Je startscherm en recent gebruikte apps komen van één launcher tegelijk.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"In gebruik"</string>
+    <string name="quick_switch_selected">"Geselecteerd"</string>
+    <string name="quick_switch_double_tap_title">Dubbeltik om te slapen</string>
+    <string name="quick_switch_double_tap_summary">Op lege ruimte van het startscherm</string>
+    <string name="quick_switch_hide_pill_title">De gebaarbalk verbergen</string>
+    <string name="quick_switch_foot">Elke launcher houdt zijn eigen startscherm. Neonpictogrammen en Slim en Spin voor recent blijven bij RR Launcher.</string>
+    <string name="quick_switch_restart_into">Opnieuw starten en <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> gebruiken</string>
+    <string name="quick_switch_confirm_title">Overschakelen naar <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">De telefoon start zijn systeem opnieuw om over te schakelen. Geopende apps worden gesloten. Je <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g>-startscherm blijft opgeslagen voor wanneer je terugkomt.</string>
+    <string name="quick_switch_confirm_restart">"Opnieuw opstarten"</string>
+</resources>

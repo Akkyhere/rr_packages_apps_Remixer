@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">وقت کے ساتھ Flatline</string>
     <string name="sb_clock_flatline_summary">چِپ کے اندر RR کی دھڑکن کی لکیر: موسیقی کے ساتھ دھڑکتی ہے، اطلاع آنے پر اچھلتی ہے</string>
+    <string name="sb_privacy_indicators_category">پرائیویسی اشارے</string>
+    <string name="sb_mic_camera_indicator_title">مائیک اور کیمرہ اشارہ</string>
+    <string name="sb_mic_camera_indicator_summary">جب کوئی ایپ مائیک یا کیمرہ استعمال کرے تو اشارہ دکھائیں</string>
+    <string name="sb_location_indicator_title">مقام کا اشارہ</string>
+    <string name="sb_location_indicator_summary">جب کوئی ایپ مقام استعمال کرے تو اشارہ دکھائیں</string>
+    <string name="sb_projection_indicator_title">اسکرین شیئرنگ کا اشارہ</string>
+    <string name="sb_projection_indicator_summary">جب اسکرین شیئر یا ریکارڈ ہو تو اشارہ دکھائیں</string>
 </resources>

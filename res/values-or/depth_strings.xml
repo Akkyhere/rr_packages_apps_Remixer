@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">ଡେପ୍ଥ ୱାଲପେପର</string>
+    <string name="depth_summary">ଆପଣଙ୍କ ଫଟୋର ବିଷୟବସ୍ତୁକୁ ଘଣ୍ଟା ସାମନାରେ ରଖନ୍ତୁ</string>
+    <string name="depth_use">ଡେପ୍ଥ ୱାଲପେପର ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="depth_stage_description">ଲକ ସ୍କ୍ରିନ ପ୍ରିଭ୍ୟୁ। ଜାଗ୍ରତ ପୁନଃ ଦେଖିବାକୁ ଟ୍ୟାପ କରନ୍ତୁ</string>
+    <string name="depth_remix">ନୂଆ ରୂପ ଦିଅନ୍ତୁ</string>
+    <string name="depth_wake">ଜାଗ୍ରତ</string>
+    <string name="depth_tilt_stepper">ଟିଲ୍ଟ <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">କମ ଟିଲ୍ଟ</string>
+    <string name="depth_tilt_more">ଅଧିକ ଟିଲ୍ଟ</string>
+    <string name="depth_live">ଲାଇଭ</string>
+    <string name="depth_legend_clock">"ଘଣ୍ଟା"</string>
+    <string name="depth_legend_subject">ବିଷୟ</string>
+    <string name="depth_legend_wall">କାନ୍ଥ</string>
+    <string name="depth_legend_unit">dp ପୂର୍ଣ୍ଣ ଟିଲ୍ଟରେ</string>
+    <string name="depth_clock">"ଘଣ୍ଟା"</string>
+    <string name="depth_clock_summary">ଯେକୌଣସି ଲକ ସ୍କ୍ରିନ ଘଣ୍ଟା, ଆପଣଙ୍କ ବିଷୟବସ୍ତୁ ସହ ଫିଟ୍ ହେବ</string>
+    <string name="depth_clock_behind">ବିଷୟ ପଛରେ</string>
+    <string name="depth_tag_depth">ଗଭୀରତା</string>
+    <string name="depth_tag_yours">ଆପଣଙ୍କର</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · ସାମନାରେ</string>
+    <string name="depth_adjust">ଘଣ୍ଟା ସଜାଡ଼ନ୍ତୁ</string>
+    <string name="depth_adjust_none">ଘଣ୍ଟା ସାଧାରଣତଃ ଯେଉଁଠି ରହେ</string>
+    <string name="depth_adjust_down">ତଳକୁ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ଉପରକୁ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">ଡାହାଣକୁ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ବାମକୁ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"ହୋଇଗଲା"</string>
+    <string name="depth_adjust_size">"ଆକାର"</string>
+    <string name="depth_adjust_fit">ବିଷୟ ସହ ଫିଟ କରନ୍ତୁ</string>
+    <string name="depth_adjust_canvas">ଲକ ସ୍କ୍ରିନ ଘଣ୍ଟା। ସ୍ଥାନାନ୍ତର କରିବାକୁ ଟାଣନ୍ତୁ, କିମ୍ବା ଆକାର ବଦଳାଇବାକୁ କୋଣର ନବ ଟାଣନ୍ତୁ</string>
+    <string name="depth_adjust_move_up">ଘଣ୍ଟାକୁ ଉପରକୁ ନିଅନ୍ତୁ</string>
+    <string name="depth_adjust_move_down">ଘଣ୍ଟାକୁ ତଳକୁ ନିଅନ୍ତୁ</string>
+    <string name="depth_adjust_move_left">ଘଣ୍ଟାକୁ ବାମକୁ ନିଅନ୍ତୁ</string>
+    <string name="depth_adjust_move_right">ଘଣ୍ଟାକୁ ଡାହାଣକୁ ନିଅନ୍ତୁ</string>
+    <string name="depth_framing_stacked">ଉପରେ-ତଳେ</string>
+    <string name="depth_framing_framed">ଫ୍ରେମ ସହିତ</string>
+    <string name="depth_framing_in_front">ସାମନାରେ</string>
+    <string name="depth_depth">ଗଭୀରତା</string>
+    <string name="depth_tilt">3D ଟିଲ୍ଟ</string>
+    <string name="depth_tilt_summary">ଜାଇରୋ ଘଣ୍ଟାକୁ ବିଷୟ ପଛକୁ ସ୍ଲାଇଡ କରେ</string>
+    <string name="depth_tilt_value">ଘଣ୍ଟା ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"ବନ୍ଦ ଅଛି"</string>
+    <string name="depth_tilt_subtle">ସୂକ୍ଷ୍ମ</string>
+    <string name="depth_tilt_strong">ପ୍ରବଳ</string>
+    <string name="depth_fade">ତଳ ଫେଡ</string>
+    <string name="depth_fade_summary">ବିଷୟକୁ ୱିଜେଟ କ୍ଷେତ୍ର ସହ ମିଶାଏ · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">ବନ୍ଦ · ବିଷୟ ତଳ ପର୍ଯ୍ୟନ୍ତ ଯାଏ</string>
+    <string name="depth_opacity">ବିଷୟ ସ୍ୱଚ୍ଛତା</string>
+    <string name="depth_opacity_summary">ଘଣ୍ଟା ଦେଖାଇବା ପାଇଁ ଏହାକୁ କମ କରନ୍ତୁ · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">ଗତି</string>
+    <string name="depth_aod_reveal">AOD ପ୍ରକାଶ</string>
+    <string name="depth_aod_reveal_summary">ବିଷୟ ଏକ ଆକ୍ସେଣ୍ଟ ରେଖା ସହିତ ମଧୁର କାଳି ରୂପେ ରହେ; ଜାଗ୍ରତ ହେଲେ ଏହା ଚାରିପାଖର ଫଟୋ ପ୍ରକାଶ କରେ</string>
+    <string name="depth_unlock_lift">ଅନଲକ ଉଠାଣ</string>
+    <string name="depth_unlock_lift_summary">ଅନଲକ ସମୟରେ କଟା ଅଂଶ ଉଠି ଧୀରେ ଧୀରେ ଲୁପ୍ତ ହୁଏ</string>
+    <string name="depth_subject">ବିଷୟ</string>
+    <string name="depth_subject_ready">ଏହି ୱାଲପେପର ପାଇଁ କଟା</string>
+    <string name="depth_subject_stale">ପୁରୁଣା ୱାଲପେପର ପାଇଁ କଟା</string>
+    <string name="depth_subject_none">ଏକ କଟା ଛବି ବାଛନ୍ତୁ</string>
+    <string name="depth_remove">ବିଷୟ କାଢ଼ି ଦିଅନ୍ତୁ</string>
+    <string name="depth_remove_summary">ଲକ ସ୍କ୍ରିନ ସାଧାରଣ ଫଟୋକୁ ଫେରିବ</string>
+    <string name="depth_remove_title">ବିଷୟ କାଢ଼ିବେ କି?</string>
+    <string name="depth_remove_message">ପୁଣି ବିଷୟ କାଟିବା ଯାଏ ଡେପ୍ଥ ୱାଲପେପର ବନ୍ଦ ରହିବ।</string>
+    <string name="depth_footer">ୱିଜେଟ, Now Bar ଏବଂ ବିଜ୍ଞପ୍ତି ସବୁବେଳେ ବିଷୟ ଉପରେ ରହିବ। ଶେଡ ତଳକୁ ଟାଣିଲେ ବିଷୟ ଫିକା ହୋଇଯିବ।</string>
+    <string name="depth_notice_none_title">ପ୍ରଥମେ ଏକ ବିଷୟ ବାଛନ୍ତୁ</string>
+    <string name="depth_notice_none">ଘଣ୍ଟା ସାମନାରେ ରଖିବାକୁ ଲକ ସ୍କ୍ରିନ ଫଟୋରୁ ବିଷୟ କାଟନ୍ତୁ।</string>
+    <string name="depth_notice_stale_title">ୱାଲପେପର ବଦଳିଗଲା।</string>
+    <string name="depth_notice_stale">ପୁଣି ବିଷୟ କାଟନ୍ତୁ।</string>
+    <string name="depth_notice_unsupported_title">ଡେପ୍ଥ ଉପଲବ୍ଧ ନୁହେଁ</string>
+    <string name="depth_notice_service_title">ଲକ ସ୍କ୍ରିନ ଲୋଡ ହୋଇପାରିଲା ନାହିଁ</string>
+    <string name="depth_retry">"ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ"</string>
+    <string name="depth_studio_title">ବିଷୟ ସମ୍ପାଦନ କରନ୍ତୁ</string>
+    <string name="depth_share_label">ଡେପ୍ଥ ବିଷୟ ଭାବରେ ସେଟ କରନ୍ତୁ</string>
+    <string name="depth_studio_canvas">ବିଷୟ ସମ୍ପାଦକ। ପୂର୍ବ ଓ ପରେ ତୁଳନା ପାଇଁ ହ୍ୟାଣ୍ଡେଲ ଟାଣନ୍ତୁ</string>
+    <string name="depth_close">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="depth_reset">"ରିସେଟ କରନ୍ତୁ"</string>
+    <string name="depth_before">ପୂର୍ବ</string>
+    <string name="depth_after">ପରେ</string>
+    <string name="depth_tool_auto">ସ୍ୱୟଂ କାଟ</string>
+    <string name="depth_tool_add">ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="depth_tool_erase">"ଇରେଜ କରନ୍ତୁ"</string>
+    <string name="depth_tool_soft">ମୃଦୁତା</string>
+    <string name="depth_tool_move">"ମୁଭ କରନ୍ତୁ"</string>
+    <string name="depth_tool_undo">"ଅନଡୁ କରନ୍ତୁ"</string>
+    <string name="depth_move_hint">ଲାଇନ ଅପ କରିବାକୁ ଟାଣନ୍ତୁ</string>
+    <string name="depth_lined_up">ଫଟୋ ସହ ଲାଇନ ଅପ ହୋଇଛି</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · ଫିଟ ହେବା ପାଇଁ ସ୍ନାପ</string>
+    <string name="depth_move_empty">ରଖିବାକୁ ତଳୁ ଏକ କଟା ଅଂଶ ବାଛନ୍ତୁ</string>
+    <string name="depth_smaller">"ଛୋଟ"</string>
+    <string name="depth_bigger">ବଡ଼</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">ଯୋଗ ବ୍ରଶ</string>
+    <string name="depth_erase_brush">ଇରେଜ ବ୍ରଶ</string>
+    <string name="depth_softness">ଧାର ମୃଦୁତା</string>
+    <string name="depth_import">ଏକ କଟା ଛବି ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="depth_import_none">ସ୍ୱଚ୍ଛ ପୃଷ୍ଠଭୂମି ଥିବା PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · ଆଲଫା ମିଳିଲା</string>
+    <string name="depth_import_current">ବର୍ତ୍ତମାନର ବିଷୟ</string>
+    <string name="depth_import_image">"ଛବି"</string>
+    <string name="depth_pick">ବାଛନ୍ତୁ</string>
+    <string name="depth_replace">"ପରିବର୍ତ୍ତନ"</string>
+    <string name="depth_apply">"ଲାଗୁ କରନ୍ତୁ"</string>
+    <string name="depth_saving">ସେଭ ହେଉଛି…</string>
+    <string name="depth_saved">ବିଷୟ ସେଭ ହେଲା</string>
+    <string name="depth_loading">ୱାଲପେପର ଲୋଡ ହେଉଛି…</string>
+    <string name="depth_canvas_empty">ତଳୁ ଏକ କଟା ଛବି ବାଛନ୍ତୁ, କିମ୍ବା ଯୋଗ ସହ ଫଟୋରେ ବିଷୟ ରଙ୍ଗ କରନ୍ତୁ</string>
+    <string name="depth_canvas_empty_auto">ସ୍ୱୟଂ କାଟ ଟ୍ୟାପ କରନ୍ତୁ, କିମ୍ବା ତଳୁ ଏକ କଟା ଛବି ବାଛନ୍ତୁ</string>
+    <string name="depth_auto_working">ବିଷୟ ଖୋଜାଯାଉଛି…</string>
+    <string name="depth_auto_none">କୌଣସି ବିଷୟ ମିଳିଲା ନାହିଁ। ଏକ କଟା ଛବି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="depth_auto_failed">ସ୍ୱୟଂ କାଟ କାମ କଲା ନାହିଁ। ଏକ କଟା ଛବି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="depth_no_alpha">ଏହି ଛବିର ସ୍ୱଚ୍ଛ ପୃଷ୍ଠଭୂମି ନାହିଁ। ଏକ କଟା ଛବି ବ୍ୟବହାର କରନ୍ତୁ: ଫଟୋ ବା ଗ୍ୟାଲେରୀରେ ବିଷୟ କପି କରନ୍ତୁ, କିମ୍ବା କୌଣସି ସମ୍ପାଦକରେ ପୃଷ୍ଠଭୂମି କାଢ଼ନ୍ତୁ</string>
+    <string name="depth_bad_image">ସେହି ଛବି ଖୋଲିପାରିଲା ନାହିଁ</string>
+    <string name="depth_empty_image">ସେ ଛବି ସମ୍ପୂର୍ଣ୍ଣ ସ୍ୱଚ୍ଛ ଅଛି</string>
+    <string name="depth_error_invalid">ବିଷୟ ସେଭ ହେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ</string>
+    <string name="depth_error_empty">କିଛି ବାଛାଯାଇନାହିଁ। ପ୍ରଥମେ ଫଟୋରୁ କିଛି ଯୋଗ କରନ୍ତୁ</string>
+    <string name="depth_error_stale">ସମ୍ପାଦନ ସମୟରେ ୱାଲପେପର ବଦଳିଗଲା। ପୁଣି ବିଷୟ ସମ୍ପାଦନ ଖୋଲନ୍ତୁ</string>
+    <string name="depth_error_unsupported">ଡେପ୍ଥ ପାଇଁ ଲକ ସ୍କ୍ରିନ ୱାଲପେପର ଭାବରେ ଏକ ଫଟୋ ଆବଶ୍ୟକ</string>
+    <string name="depth_error_service">ସିଷ୍ଟମ UI ଉତ୍ତର ଦେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ</string>
+</resources>

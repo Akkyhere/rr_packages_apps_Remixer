@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Ikono-koloreak</string>
+    <string name="icon_colors_default">"Lehenetsia"</string>
+    <string name="icon_colors_accent">Azentua</string>
+    <string name="icon_colors_custom">Pertsonalizatua</string>
+    <string name="icon_colors_wallpaper">"Horma-papera"</string>
+    <string name="icon_colors_app">Aplikazio zuria</string>
+    <string name="icon_colors_lock">"Pantaila blokeatua"</string>
+    <string name="icon_colors_lock_summary">Pantaila blokeatuko ikonoak, operadorearen izena eta bateria</string>
+    <string name="icon_colors_shade">Jakinarazpen-goiburua</string>
+    <string name="icon_colors_shade_summary">Ordua, ikonoak eta bateria Ezarpen bizkorren gainean</string>
+    <string name="icon_colors_warnings">Bateria-abisuak</string>
+    <string name="icon_colors_warnings_summary">Berdea kargatzean, gorria baxua denean, anbarra aurrezten denean</string>
+    <string name="icon_colors_hue">"Ñabardura"</string>
+    <string name="icon_colors_pick">Aukeratu edozein kolore</string>
+    <string name="icon_colors_pick_summary">Edozein kolore erabil daiteke. Barra ilunek eta argiek irakurtzeko erraza den tonu bat izango dute.</string>
+    <string name="icon_colors_parts">Kolore hauek</string>
+    <string name="icon_colors_clock">"Erlojua"</string>
+    <string name="icon_colors_notifications">"Jakinarazpenak"</string>
+    <string name="icon_colors_signal">Telefonia-seinalea</string>
+    <string name="icon_colors_wifi">"Wifia"</string>
+    <string name="icon_colors_battery">"Bateria"</string>
+    <string name="icon_colors_other">Beste ikonoak</string>
+    <string name="icon_colors_traffic">Sarearen trafikoa</string>
+    <string name="icon_colors_note">Berehala aplikatzen da, System UI berrabiarazi gabe. Seinalea eta Wi-Fi-a Seinale eta Wi-Fi ikonoak atalean aukeratutako estiloari eusten diote.</string>
+</resources>

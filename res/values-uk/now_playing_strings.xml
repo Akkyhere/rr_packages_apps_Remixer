@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Значок"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel classic</string>
+    <string name="remixer_now_playing_classic_tag">Старіші Pixel</string>
+    <string name="remixer_now_playing_art">Обкладинка альбому</string>
+    <string name="remixer_now_playing_art_tag">Обкладинка пісні</string>
+    <string name="remixer_now_playing_island">Острівець також її використовує</string>
+    <string name="remixer_now_playing_island_summary">Початок пігулки та зображення картки</string>
+    <string name="remixer_now_playing_note">Обкладинка альбому з\'являється через мить після кожного збігу. Доки її немає або якщо в пісні немає обкладинки, замість неї відображається піктограма Pixel 2026.</string>
+</resources>

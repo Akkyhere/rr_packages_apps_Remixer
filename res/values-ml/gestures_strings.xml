@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">ടൂൾ വരി</string>
     <string name="sidebar_tools_summary">നിങ്ങളുടെ ആപ്പുകൾക്ക് താഴെ സ്ക്രീൻഷോട്ടും ടോർച്ചും</string>
     <string name="sidebar_footer">ഹാൻഡിൽ നിങ്ങളുടെ ആക്സന്റ് നിറത്തിലുള്ള നേർത്ത വരയാണ്; അരികിലൂടെ നീക്കാൻ വലിച്ചിടുക. ജെസ്ചർ നാവിഗേഷനോടൊപ്പം ഇത് അതിന്റെ ഭാഗത്തെ അരികിൽ മാത്രമേ ഉണ്ടാകൂ, മറ്റിടങ്ങളിൽ ബാക്ക് പ്രവർത്തിക്കും.</string>
+    <string name="pie_category_where">എവിടെ തുറക്കും</string>
+    <string name="pie_category_look">ലുക്ക്</string>
+    <string name="three_finger_swipe_title">മൂന്ന് വിരൽ കൊണ്ട് താഴേക്ക് സ്വൈപ്പ്</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>പ്രവർത്തനമില്ല</item>
+        <item>"സ്ക്രീൻഷോട്ട്"</item>
+        <item>ഭാഗിക സ്ക്രീൻഷോട്ട്</item>
+        <item>"സമീപകാല ആപ്പുകൾ"</item>
+        <item>അവസാന ആപ്പ്</item>
+        <item>"സ്‌ക്രീൻ വിഭജന മോഡ്"</item>
+        <item>"ക്യാമറ തുറക്കുക"</item>
+        <item>മ്യൂസിക് പ്ലേ അല്ലെങ്കിൽ പോസ് ചെയ്യുക</item>
+        <item>റിംഗർ മോഡ് മാറ്റുക</item>
+        <item>"സ്ക്രീൻ ഓഫാക്കുക"</item>
+        <item>അസിസ്റ്റന്റ്</item>
+    </string-array>
 </resources>

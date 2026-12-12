@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Hình nền Depth</string>
+    <string name="depth_summary">Đặt chủ thể ảnh phía trước đồng hồ</string>
+    <string name="depth_use">Dùng hình nền chiều sâu</string>
+    <string name="depth_stage_description">Xem trước màn hình khóa. Chạm để phát lại lúc đánh thức</string>
+    <string name="depth_remix">Phối lại</string>
+    <string name="depth_wake">Đánh thức</string>
+    <string name="depth_tilt_stepper">Nghiêng <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Nghiêng ít hơn</string>
+    <string name="depth_tilt_more">Nghiêng nhiều hơn</string>
+    <string name="depth_live">Trực tiếp</string>
+    <string name="depth_legend_clock">Đồng hồ</string>
+    <string name="depth_legend_subject">Chủ thể</string>
+    <string name="depth_legend_wall">Tường</string>
+    <string name="depth_legend_unit">dp khi nghiêng hết mức</string>
+    <string name="depth_clock">Đồng hồ</string>
+    <string name="depth_clock_summary">Đồng hồ màn hình khóa bất kỳ, vừa khít với chủ thể</string>
+    <string name="depth_clock_behind">Phía sau chủ thể</string>
+    <string name="depth_tag_depth">Độ sâu</string>
+    <string name="depth_tag_yours">Của bạn</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · phía trước</string>
+    <string name="depth_adjust">Điều chỉnh đồng hồ</string>
+    <string name="depth_adjust_none">Vị trí thường thấy của mặt đồng hồ</string>
+    <string name="depth_adjust_down">xuống <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">lên <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">phải <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">trái <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Xong"</string>
+    <string name="depth_adjust_size">"Kích thước"</string>
+    <string name="depth_adjust_fit">Vừa khít chủ thể</string>
+    <string name="depth_adjust_canvas">Đồng hồ màn hình khóa. Kéo để di chuyển, hoặc kéo núm ở góc để đổi kích thước</string>
+    <string name="depth_adjust_move_up">Di chuyển đồng hồ lên</string>
+    <string name="depth_adjust_move_down">Di chuyển đồng hồ xuống</string>
+    <string name="depth_adjust_move_left">Di chuyển đồng hồ sang trái</string>
+    <string name="depth_adjust_move_right">Di chuyển đồng hồ sang phải</string>
+    <string name="depth_framing_stacked">Xếp chồng</string>
+    <string name="depth_framing_framed">Có khung</string>
+    <string name="depth_framing_in_front">Phía trước</string>
+    <string name="depth_depth">Độ sâu</string>
+    <string name="depth_tilt">Nghiêng 3D</string>
+    <string name="depth_tilt_summary">Con quay hồi chuyển đẩy đồng hồ ra phía sau chủ thể</string>
+    <string name="depth_tilt_value">đồng hồ ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Đang tắt"</string>
+    <string name="depth_tilt_subtle">Nhẹ</string>
+    <string name="depth_tilt_strong">Mạnh</string>
+    <string name="depth_fade">Mờ dần phía dưới</string>
+    <string name="depth_fade_summary">Hòa chủ thể vào khu vực tiện ích · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Tắt · chủ thể kéo xuống đáy</string>
+    <string name="depth_opacity">Độ mờ chủ thể</string>
+    <string name="depth_opacity_summary">Giảm xuống để đồng hồ hiện xuyên qua · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Chuyển động</string>
+    <string name="depth_aod_reveal">Hiện ảnh khi tắt màn hình</string>
+    <string name="depth_aod_reveal_summary">Chủ thể giữ dạng mực tối với viền nhấn mờ; khi đánh thức, ảnh hiện ra xung quanh</string>
+    <string name="depth_unlock_lift">Nâng khi mở khóa</string>
+    <string name="depth_unlock_lift_summary">Phần cắt tách sẽ nhấc lên và mờ dần khi bạn mở khóa</string>
+    <string name="depth_subject">Chủ thể</string>
+    <string name="depth_subject_ready">Phần cắt cho hình nền này</string>
+    <string name="depth_subject_stale">Phần cắt cho hình nền cũ hơn</string>
+    <string name="depth_subject_none">Chọn ảnh đã cắt chủ thể</string>
+    <string name="depth_remove">Xoá chủ thể</string>
+    <string name="depth_remove_summary">Màn hình khóa sẽ trở về ảnh thường</string>
+    <string name="depth_remove_title">Xoá chủ thể?</string>
+    <string name="depth_remove_message">Hình nền chiều sâu sẽ tắt cho đến khi bạn cắt chủ thể lần nữa.</string>
+    <string name="depth_footer">Tiện ích, Now Bar và thông báo luôn nằm trên chủ thể. Chủ thể sẽ mờ đi khi bạn kéo thanh thông báo xuống.</string>
+    <string name="depth_notice_none_title">Hãy chọn chủ thể trước</string>
+    <string name="depth_notice_none">Cắt chủ thể khỏi ảnh màn hình khóa để đặt phía trước đồng hồ.</string>
+    <string name="depth_notice_stale_title">Hình nền đã thay đổi.</string>
+    <string name="depth_notice_stale">Hãy cắt lại chủ thể.</string>
+    <string name="depth_notice_unsupported_title">Không dùng được chế độ chiều sâu</string>
+    <string name="depth_notice_service_title">Không tải được màn hình khóa</string>
+    <string name="depth_retry">"Thử lại"</string>
+    <string name="depth_studio_title">Chỉnh sửa chủ thể</string>
+    <string name="depth_share_label">Đặt làm chủ thể chiều sâu</string>
+    <string name="depth_studio_canvas">Trình chỉnh sửa chủ thể. Kéo tay cầm để so sánh trước và sau</string>
+    <string name="depth_close">Đóng</string>
+    <string name="depth_reset">"Đặt lại"</string>
+    <string name="depth_before">Trước</string>
+    <string name="depth_after">Sau</string>
+    <string name="depth_tool_auto">Tự cắt</string>
+    <string name="depth_tool_add">Thêm</string>
+    <string name="depth_tool_erase">"Xóa"</string>
+    <string name="depth_tool_soft">Độ mềm</string>
+    <string name="depth_tool_move">"Di chuyển"</string>
+    <string name="depth_tool_undo">"Hủy"</string>
+    <string name="depth_move_hint">Kéo để căn chỉnh</string>
+    <string name="depth_lined_up">Đã căn chỉnh với ảnh</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · tự khớp vào vị trí</string>
+    <string name="depth_move_empty">Chọn một phần cắt bên dưới để đặt</string>
+    <string name="depth_smaller">"Nhỏ hơn"</string>
+    <string name="depth_bigger">Lớn hơn</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Cọ thêm</string>
+    <string name="depth_erase_brush">Cọ xoá</string>
+    <string name="depth_softness">Độ mềm viền</string>
+    <string name="depth_import">Dùng ảnh đã cắt</string>
+    <string name="depth_import_none">Tệp PNG có nền trong suốt</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · có kênh alpha</string>
+    <string name="depth_import_current">Chủ thể hiện tại</string>
+    <string name="depth_import_image">"Hình ảnh"</string>
+    <string name="depth_pick">Chọn</string>
+    <string name="depth_replace">"Thay thế"</string>
+    <string name="depth_apply">"Áp dụng"</string>
+    <string name="depth_saving">Đang lưu…</string>
+    <string name="depth_saved">Đã lưu chủ thể</string>
+    <string name="depth_loading">Đang tải hình nền…</string>
+    <string name="depth_canvas_empty">Chọn ảnh đã cắt bên dưới, hoặc tô chủ thể bằng Thêm</string>
+    <string name="depth_canvas_empty_auto">Nhấn Tự cắt, hoặc chọn ảnh đã cắt bên dưới</string>
+    <string name="depth_auto_working">Đang tìm chủ thể…</string>
+    <string name="depth_auto_none">Không tìm thấy chủ thể. Hãy thử ảnh đã cắt.</string>
+    <string name="depth_auto_failed">Tự cắt không thành công. Hãy thử ảnh đã cắt.</string>
+    <string name="depth_no_alpha">Ảnh này không có nền trong suốt. Hãy dùng ảnh đã cắt: sao chép chủ thể trong Ảnh hoặc Thư viện, hoặc xoá nền bằng bất kỳ trình chỉnh sửa nào</string>
+    <string name="depth_bad_image">Không mở được ảnh đó</string>
+    <string name="depth_empty_image">Ảnh đó hoàn toàn trong suốt</string>
+    <string name="depth_error_invalid">Không lưu được chủ thể. Hãy thử lại</string>
+    <string name="depth_error_empty">Chưa có gì được chọn. Hãy tô một phần ảnh trước</string>
+    <string name="depth_error_stale">Hình nền đã thay đổi trong lúc bạn chỉnh sửa. Hãy mở Chỉnh sửa chủ thể lại</string>
+    <string name="depth_error_unsupported">Chế độ chiều sâu cần ảnh làm hình nền màn hình khóa</string>
+    <string name="depth_error_service">System UI không phản hồi. Hãy thử lại</string>
+</resources>

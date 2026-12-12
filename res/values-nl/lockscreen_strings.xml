@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Zolang de nabijheidssensor bedekt is, wordt het scherm niet gewekt en worden aanrakingen genegeerd</string>
     <string name="screen_on_time_title">Schermaanwezigheid</string>
     <string name="screen_on_time_summary">Toon de schermaanwezigheid sinds de laatste volledige lading op het vergrendelscherm tijdens het opladen en op de tegel Batterijbesparing</string>
+    <string name="lockscreen_shortcut_swipe_title">Omhoog vegen op snelkoppelingen</string>
+    <string name="lockscreen_shortcut_swipe_summary">Sleep een snelkoppeling op het vergrendelscherm omhoog om hem te gebruiken</string>
+    <string name="lockscreen_tap_ambient_title">Tik om ambient te tonen</string>
+    <string name="lockscreen_tap_ambient_summary">Een tik terwijl het scherm uit is toont het ambient-scherm in plaats van de telefoon te wekken</string>
+    <string name="lock_category_unlock">Ontgrendelen</string>
+    <string name="unlock_to_home_title">Na ontgrendelen</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Ga terug naar de laatste app</item>
+        <item>Ga na pincode, patroon of wachtwoord naar het startscherm</item>
+        <item>Altijd naar startscherm</item>
+    </string-array>
 </resources>

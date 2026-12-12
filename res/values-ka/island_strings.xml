@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">კუნძული</string>
+    <string name="island_summary">ცოცხალი აქტივობები კამერის გარშემო</string>
+    <string name="island_show">კუნძულის ჩვენება</string>
+    <string name="island_preview">გადახედვა: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"ყველა"</string>
+    <string name="island_size">"ზომა"</string>
+    <string name="island_pill">ტაბლეტი</string>
+    <string name="island_pill_summary">კუნძულის სიგრძე. 100 სტანდარტულია</string>
+    <string name="island_thickness">სისქე</string>
+    <string name="island_thickness_summary">კუნძულის სიმაღლე. დაბალი მნიშვნელობა უფრო თხელს ხდის</string>
+    <string name="island_lens">კამერის ამოჭრილობა</string>
+    <string name="island_lens_summary">წრე კამერის ამოჭრილობის გარშემო. 100 ემთხვევა ამოჭრილობას და ყოველთვის იფარება</string>
+    <string name="island_look">ლუქი</string>
+    <string name="island_rim">კიდის ფერი</string>
+    <string name="island_apply">"გამოყენება"</string>
+    <string name="island_applied">გამოყენებულია</string>
+    <string name="island_sweep">მოძრავი ნათება</string>
+    <string name="island_surface">ზედაპირი</string>
+    <string name="island_rim_strength">კიდის ბზინვარების ძალა</string>
+    <string name="island_rim_strength_summary">კონტურის ინტენსივობა ზოლისა და გახსნილი ბარათის გარშემო</string>
+    <string name="island_card_density">ბარათის სიმკვრივე</string>
+    <string name="island_motion">მოძრაობა და ჟესტები</string>
+    <string name="island_motion_summary">როცა აპიდან მთავარ ეკრანზე დაბრუნდები</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">მეორე აქტივობა ბუშტად გამოიყოფა</string>
+    <string name="island_card_swipe">ბარათის გვერდითი გადაფურცვლა</string>
+    <string name="island_bubble_swipe">ბუშტის გვერდითი გადაფურცვლა</string>
+    <string name="island_tap_action">შეხების მოქმედება</string>
+    <string name="island_hold_action">ხანგრძლივი შეხების მოქმედება</string>
+    <string name="island_card_timeout">ბარათის ავტომატური ჩაკეცვა</string>
+    <string name="island_sweep_category">კიდის მოძრაობა</string>
+    <string name="island_sweep_glow">სტატუსის მოძრავი ნათება</string>
+    <string name="island_sweep_glow_summary">კუნძულის არჩეულ მოვლენებზე კიდეზე მოკლე სინათლის ორბიტა</string>
+    <string name="island_sweep_color">მოძრაობის ფერი</string>
+    <string name="island_sweep_style">მოძრაობის სტილი</string>
+    <string name="island_sweep_events">მოძრაობის ამგზნებები</string>
+    <string name="island_shows">რა გამოჩნდეს</string>
+    <string name="island_shows_ringer">ზარის ხმა</string>
+    <string name="island_calls_messages">ზარები და შეტყობინებები</string>
+    <string name="island_photo_first">ჯერ ფოტო</string>
+    <string name="island_photo_first_summary">დამრეკის ან გამგზავნის ფოტო 3 წამის განმავლობაში, შემდეგ აპის ხატულა</string>
+    <string name="island_messages_popup">შეტყობინებები ამომხტარი ფანჯრების ნაცვლად</string>
+    <string name="island_messages_popup_summary">მიმოწერები კუნძულზე ჩანს და არა როგორც თავსამაგრი შეტყობინება</string>
+    <string name="island_message_preview">შეტყობინების გადახედვა</string>
+    <string name="island_message_preview_summary">აჩვენე რას წერს შეტყობინება და არა მხოლოდ ვინ გამოგზავნა</string>
+    <string name="island_all_popups">ყველა ამომხტარი შეტყობინება</string>
+    <string name="island_all_popups_summary">თავსამაგრი შეტყობინებები უსაფრთხო ფილტრით გადაიგზავნოს კუნძულზე</string>
+    <string name="island_extras">ბარათის დამატებები</string>
+    <string name="island_music_art_blur">დაბინდული ალბომის ფონი</string>
+    <string name="island_music_art_blur_summary">სუსტი ალბომის ყდის ფერი მუსიკის ბარათის უკან</string>
+    <string name="island_charging_persistent">დატენვისას შენარჩუნება</string>
+    <string name="island_charging_persistent_summary">დარჩება სტატუსის ზოლში, სანამ არ გამოირთვება</string>
+    <string name="island_buds_persistent">ყურსასმენები კუნძულზე დარჩება</string>
+    <string name="island_buds_persistent_summary">გამორთულ მდგომარეობაში მოკლე შეტყობინება გამოჩნდება; ჩართულ მდგომარეობაში დარჩება დაკავშირებისას</string>
+    <string name="island_battery">"ბატარეა"</string>
+    <string name="island_calm_bars">მშვიდი ზოლები</string>
+    <string name="island_calm_bars_summary">მუსიკის ზოლები უძრავი რჩება ალბომის ფერში</string>
+    <string name="island_hide_fullscreen">დამალვა სრულეკრანიან აპებში</string>
+    <string name="island_hide_fullscreen_summary">თამაშები და ვიდეო მთელ ეკრანს იყენებს</string>
+    <string name="island_fullscreen_mode">სრულეკრანული ქცევა</string>
+    <string name="island_hide_landscape">ლანდშაფტში დამალვა</string>
+    <string name="island_footer">უცვლელობისას არაფერი იხატება. ტაიმერები წამში ერთხელ მოძრაობენ, მხოლოდ მაშინ, როცა ჩანან.</string>
+    <string-array name="island_looks">
+        <item>ჰალო</item>
+        <item>მინა</item>
+        <item>ნეონი</item>
+        <item>აჩრდილი</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"აქტივობა"</item>
+        <item>აქცენტი</item>
+        <item>"ნაცრისფერი"</item>
+        <item>"გამორთული"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>დინამიური Monet ელფერი</item>
+        <item>სუფთა AMOLED შავი</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>კომპაქტური</item>
+        <item>სტანდარტული</item>
+        <item>ფართო</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>შემოფრენა</item>
+        <item>ამაღლება</item>
+        <item>შთანთქმა</item>
+        <item>"გამორთული"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>ჭკვიანი (ერთის დახურვა, მრავლის გვერდების მიხედვით)</item>
+        <item>ყოველთვის დახურვა</item>
+        <item>მხოლოდ ბარათების გადართვა</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"დახურვა"</item>
+        <item>მთავარ ზოლთან გაცვლა</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>ღია ბარათი</item>
+        <item>"აპის გახსნა"</item>
+        <item>ძირითადი მოქმედება (დაკვრა/პაუზა)</item>
+        <item>რგოლში ჩაკეცვა</item>
+        <item>"დახურვა"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"გამორთული"</item>
+        <item>"5 წამი"</item>
+        <item>8 წამი</item>
+        <item>"15 წამი"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>აქტივობის / ალბომის ფერი</item>
+        <item>აქცენტის ფერი</item>
+        <item>პრიზმის სპექტრი</item>
+        <item>სუფთა თეთრი</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>მკვეთრი (0.9 წმ)</item>
+        <item>დაბალანსებული (1.2 წმ)</item>
+        <item>აბრეშუმისებური (1.8 წმ)</item>
+        <item>ორმაგი ორბიტა</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"ახალი გაფრთხილებები"</item>
+        <item>სიმღერის შეცვლა</item>
+        <item>"იტენება"</item>
+        <item>ბარათის გახსნა</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>ყველას დამალვა</item>
+        <item>მხოლოდ ზარები და კრიტიკული შეტყობინებები</item>
+        <item>მხოლოდ აჩრდილი კამერის რგოლი</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"მუსიკა"</item>
+        <item>შეტყობინება</item>
+        <item>ტაიმერი</item>
+        <item>ზარი</item>
+        <item>"იტენება"</item>
+        <item>ქულა</item>
+        <item>"განბლოკვა"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"მუსიკა"</item>
+        <item>"შეტყობინებები"</item>
+        <item>"ზარები"</item>
+        <item>ტაიმერები</item>
+        <item>წამმზომი</item>
+        <item>"ეკრანის ჩანაწერი"</item>
+        <item>"იტენება"</item>
+        <item>ცოცხალი ანგარიშები</item>
+        <item>სამოძრაო</item>
+        <item>ცოცხალი განახლებები</item>
+        <item>ხმის ჩაწერა</item>
+        <item>"განბლოკვა"</item>
+        <item>გაფრთხილების სრიალა</item>
+        <item>"ფანარი"</item>
+        <item>"ჩამოტვირთვები"</item>
+        <item>ყურსასმენები</item>
+        <item>"წვდომის წერტილი"</item>
+        <item>VPN</item>
+        <item>"რა უკრავს"</item>
+        <item>"ტრანსლირება"</item>
+        <item>"ბატარეის დაბალი მუხტი"</item>
+        <item>"არ შემაწუხოთ"</item>
+        <item>"გაცვლის ბუფერი"</item>
+    </string-array>
+</resources>

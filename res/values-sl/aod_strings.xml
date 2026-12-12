@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Stalno vklopljen zaslon"</string>
+    <string name="aod_mode">Kdaj se prikaže</string>
+    <string name="aod_mode_settings">Kot je nastavljeno v nastavitvah</string>
+    <string name="aod_mode_all_day">"Ves dan"</string>
+    <string name="aod_mode_scheduled">"Načrtovano"</string>
+    <string name="aod_mode_tap_lift">Tapni ali dvigni</string>
+    <string name="aod_mode_notifications">Samo nova obvestila</string>
+    <string name="aod_mode_scheduled_window">Načrtovano · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Začetek</string>
+    <string name="aod_to">Konec</string>
+    <string name="aod_face">"Obraz"</string>
+    <string name="aod_minmode_title">Minimalen način vedno vklopljenega zaslona</string>
+    <string name="aod_minmode_summary">Dovoli podprtim aplikacijam, kot je Google Zemljevidi, da namesto vedno vklopljenega zaslona prikažejo zaslon z majhno porabo</string>
+    <string name="aod_footer">Ves dan, Tapni ali dvigni in Samo nova obvestila spremenijo nastavitve vedno vklopljenega zaslona samo enkrat; kasneje jih lahko spremeniš v nastavitvah. Načrtovano ob začetku vklopi vedno vklopljen zaslon, od naslednjega izklopa zaslona, ob koncu pa ga izklopi. Počaka, medtem ko teče Nočna omarica, ali ko Varčevanje z energijo ustavi vedno vklopljen zaslon.</string>
+</resources>

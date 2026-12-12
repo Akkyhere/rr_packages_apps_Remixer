@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Signal- och Wi-Fi-ikoner</string>
+    <string name="remixer_signal_icon">Mobilsignal</string>
+    <string name="remixer_wifi_icon">"Wifi"</string>
+    <string name="remixer_icon_deck_signal">Signal</string>
+    <string name="remixer_icon_style_stock">Standard</string>
+    <string name="remixer_icon_style_signal_deck">Signalsats</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi-sats</string>
+    <string name="remixer_icon_style_deck_description">%1$s-sats: %2$s</string>
+    <string name="remixer_icon_style_previous">Föregående stil</string>
+    <string name="remixer_icon_style_next">Nästa stil</string>
+    <string name="remixer_icon_style_matched">Matchande par</string>
+    <string name="remixer_icon_style_mixed">Blanda och matcha</string>
+    <string name="remixer_icon_style_link">Behåll signal och Wi-Fi matchade</string>
+    <string name="remixer_icon_style_unlink">Blanda signal- och Wi-Fi-stilar</string>
+    <string name="remixer_icon_style_level">Styrka %1$d</string>
+    <string name="remixer_icon_style_weaker">Svagare signal</string>
+    <string name="remixer_icon_style_stronger">Starkare signal</string>
+    <string name="remixer_icon_style_no_internet">Visa ingen internetanslutning</string>
+    <string name="remixer_icon_style_apply">"Använd"</string>
+    <string name="remixer_icon_style_applied">Tillämpad</string>
+    <string name="remixer_icon_style_restart_title">Starta om systemgränssnittet?</string>
+    <string name="remixer_icon_style_restart_message">Statusfältet startar om för att läsa in de nya ikonerna.</string>
+    <string name="remixer_icon_style_sims_title">Separata SIM-ikoner</string>
+    <string name="remixer_icon_style_sims_summary">Varje SIM får en egen ikon i din stil, i stället för Androids sammanslagna</string>
+    <string name="remixer_icon_style_restart">"Starta om"</string>
+    <string name="remixer_icon_style_failed">Det gick inte att ändra ikonerna</string>
+</resources>

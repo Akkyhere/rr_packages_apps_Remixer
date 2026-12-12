@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Altid aktiv skærm"</string>
+    <string name="aod_mode">Hvornår den vises</string>
+    <string name="aod_mode_settings">Som angivet i Indstillinger</string>
+    <string name="aod_mode_all_day">"Hele dagen"</string>
+    <string name="aod_mode_scheduled">"Planlagt"</string>
+    <string name="aod_mode_tap_lift">Tryk eller løft</string>
+    <string name="aod_mode_notifications">Kun nye notifikationer</string>
+    <string name="aod_mode_scheduled_window">Planlagt · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Starter</string>
+    <string name="aod_to">Slutter</string>
+    <string name="aod_face">"Ansigt"</string>
+    <string name="aod_minmode_title">Minimal altid-tændt-tilstand</string>
+    <string name="aod_minmode_summary">Tillad understøttede apps som Google Maps at vise en skærm med lavt strømforbrug i stedet for skærmen, der altid er tændt</string>
+    <string name="aod_footer">Hele dagen, Tryk eller løft og Kun nye notifikationer ændrer kun indstillingerne for skærmen, der altid er tændt, én gang; du kan ændre dem senere under Indstillinger. Planlagt tænder skærmen, der altid er tændt, ved starttidspunktet, fra næste gang skærmen slukkes, og slukker den ved sluttidspunktet. Den venter, mens Nattebord kører, eller mens Batterisparefunktion sætter skærmen, der altid er tændt, på pause.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">आइकन के रंग</string>
+    <string name="icon_colors_default">"डिफ़ॉल्ट"</string>
+    <string name="icon_colors_accent">एक्सेंट</string>
+    <string name="icon_colors_custom">कस्टम</string>
+    <string name="icon_colors_wallpaper">"वॉलपेपर"</string>
+    <string name="icon_colors_app">सफ़ेद ऐप</string>
+    <string name="icon_colors_lock">"लॉक स्क्रीन"</string>
+    <string name="icon_colors_lock_summary">लॉक स्क्रीन पर आइकन, कैरियर नाम और बैटरी</string>
+    <string name="icon_colors_shade">शेड हेडर</string>
+    <string name="icon_colors_shade_summary">क्विक सेटिंग्स के ऊपर घड़ी, आइकन और बैटरी</string>
+    <string name="icon_colors_warnings">बैटरी चेतावनियां</string>
+    <string name="icon_colors_warnings_summary">चार्जिंग पर हरा, कम होने पर लाल, सेवर पर नारंगी</string>
+    <string name="icon_colors_hue">"ह्यू"</string>
+    <string name="icon_colors_pick">कोई भी रंग चुनें</string>
+    <string name="icon_colors_pick_summary">कोई भी रंग काम करता है। गहरे और हल्के बार को उसी का एक शेड मिलता है जो पढ़ने में आसान रहे।</string>
+    <string name="icon_colors_parts">इन्हें रंग दें</string>
+    <string name="icon_colors_clock">"घड़ी"</string>
+    <string name="icon_colors_notifications">"सूचनाएं"</string>
+    <string name="icon_colors_signal">मोबाइल सिग्नल</string>
+    <string name="icon_colors_wifi">"वाई-फ़ाई"</string>
+    <string name="icon_colors_battery">"बैटरी"</string>
+    <string name="icon_colors_other">अन्य आइकन</string>
+    <string name="icon_colors_traffic">नेटवर्क ट्रैफ़िक</string>
+    <string name="icon_colors_note">तुरंत लागू होता है, सिस्टम UI को दोबारा शुरू नहीं करना पड़ता। सिग्नल और Wi-Fi के लिए वही स्टाइल रहेगी जो सिग्नल और Wi-Fi आइकन के अंतर्गत चुनी गई है।</string>
+</resources>

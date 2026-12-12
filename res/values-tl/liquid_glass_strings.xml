@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Solid sa Battery Saver</string>
     <string name="liquid_glass_battery_saver_summary">Pinapatay ang salamin habang naka-on ang Battery Saver</string>
     <string name="liquid_glass_footer">Pinapatay din ang salamin kapag sobrang init ng telepono.</string>
+    <string name="liquid_glass_island_title">RR Island</string>
+    <string name="liquid_glass_island_summary">Ang pill at mga card nito, kapag ang itsura ng island ay Glass</string>
+    <string name="liquid_glass_folders_title">Mga folder sa home screen</string>
+    <string name="liquid_glass_folders_summary">Mga folder habang bukas ang mga ito</string>
+    <string name="liquid_glass_folder_cards_title">Mga folder card sa home screen</string>
+    <string name="liquid_glass_folder_cards_summary">Mga nakasarang folder sa home screen at dock</string>
+    <string name="liquid_glass_folder_cards_category">Mga folder card</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opacity</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Gaano kalaki tinatakpan ng mga card ang wallpaper, may o walang glass</string>
 </resources>

@@ -65,4 +65,8 @@
         <item>Ob vsakem odklepu drug videz</item>
         <item>Vsak dan drug videz</item>
     </string-array>
+    <string name="looks_rename">"Preimenuj"</string>
+    <string name="looks_part_shortcuts">Bližnjice zaklenjenega zaslona</string>
+    <string name="looks_shortcuts_swipe">Potegnite navzgor ali se dotaknite in držite za uporabo</string>
+    <string name="looks_shortcuts_hold">Dotaknite se in držite za uporabo</string>
 </resources>

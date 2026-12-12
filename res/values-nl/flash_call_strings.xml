@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Inkomende gesprekken"</string>
+    <string name="flashlight_on_call_title">Zaklamp laten knipperen bij inkomende oproep</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Negeer Niet storen</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Ook laten knipperen wanneer Niet storen actief is</string>
+    <string name="flashlight_on_call_rate_title">Knipper frequentie</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Uitgezet"</item>
+        <item>Wanneer rinkelt</item>
+        <item>Wanneer beltoon stil is</item>
+        <item>Wanneer volledig stil (geen belsignaal of trilling)</item>
+        <item>"Altijd"</item>
+    </string-array>
+</resources>

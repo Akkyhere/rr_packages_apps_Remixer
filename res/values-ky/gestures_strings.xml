@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Тийүүчү таблица</string>
     <string name="sidebar_tools_summary">Колдонмолордун астында скриншот жана кол чырак</string>
     <string name="sidebar_footer">Тутқыч акцент түсүндөгү жука сызык; аны чети боюнча жылдыруу үчүн сүйрөңүз. Жаңсоо менен чабыттоодо ал өз бөлүгүн гана каптайт, ал эми артка кайтуу башка жерлерде иштейт.</string>
+    <string name="pie_category_where">Кайда ачылат</string>
+    <string name="pie_category_look">Көрүнүш</string>
+    <string name="three_finger_swipe_title">Үч манжа менен ылдый сыдыруу</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Аракет жок</item>
+        <item>"Скриншот"</item>
+        <item>Экрандын бир бөлүгүнүн скриншоту</item>
+        <item>"Акыркы колдонмолор"</item>
+        <item>Акыркы колдонмо</item>
+        <item>"Экранды бөлүү"</item>
+        <item>"Камераны ачуу"</item>
+        <item>Музыканы ойнотуу же тындыруу</item>
+        <item>Коңгуроо режимин өзгөртүү</item>
+        <item>"Экранды өчүрүү"</item>
+        <item>"Жардамчы"</item>
+    </string-array>
 </resources>

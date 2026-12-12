@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">ພື້ນທີ່ເຮັດວຽກ</string>
+    <string name="workbench_settings_summary">ເຖິງ 5 ແອັບຫຼ້າສຸດໃນໜ້າຈໍດຽວ</string>
+    <string name="workbench_feature">ພື້ນທີ່ເຮັດວຽກ</string>
+    <string name="workbench_feature_summary">ໃຊ້ແອັບຫຼ້າສຸດນຳກັນໃນໜ້າຈໍດຽວ</string>
+    <string name="workbench_stage_off">Workbench ປິດຢູ່</string>
+    <string name="workbench_stage_left">ແຖບຢູ່ດ້ານຊ້າຍ</string>
+    <string name="workbench_stage_top">ແຖບຢູ່ດ້ານເທິງ</string>
+    <string name="workbench_stage_flat">ໜ້າຕ່າງນ້ອຍແບບແບນ</string>
+    <string name="workbench_stage_clipped">ໜ້າຕ່າງນ້ອຍທີ່ຖືກຕັດ</string>
+    <string name="workbench_stage_tilted">ໜ້າຕ່າງນ້ອຍທີ່ອຽງ</string>
+    <string name="workbench_layout">ຮູບແບບເລີ່ມຕົ້ນ</string>
+    <string name="workbench_layout_left">ຢູ່ດ້ານຊ້າຍ</string>
+    <string name="workbench_layout_left_summary">ໜ້າຕ່າງນ້ອຍເປັນຖັນ</string>
+    <string name="workbench_layout_top">ຢູ່ດ້ານເທິງ</string>
+    <string name="workbench_layout_top_summary">ໜ້າຕ່າງນ້ອຍເປັນແຖວ</string>
+    <string name="workbench_windows">ໜ້າຕ່າງນ້ອຍ</string>
+    <string name="workbench_windows_flat">ແບນ</string>
+    <string name="workbench_windows_clipped">ຖືກຕັດ</string>
+    <string name="workbench_windows_tilted">ອຽງ</string>
+    <string name="workbench_ways_in">ວິທີເຂົ້າເຖິງ</string>
+    <string name="workbench_recents_menu">ເມນູແອັບຫຼ້າສຸດ</string>
+    <string name="workbench_recents_menu_summary">ສົ່ງໄປ workbench ໃນເມນູຂອງແອັບ</string>
+    <string name="workbench_tile_title">ແຜ່ນການຕັ້ງຄ່າດ່ວນ</string>
+    <string name="workbench_tile_summary">ແຜ່ນ Workbench ໃນການຕັ້ງຄ່າດ່ວນ</string>
+    <string name="workbench_shortcut_title">ທາງລັດໜ້າຈໍຫຼັກ</string>
+    <string name="workbench_shortcut_summary">ໄອຄອນ Workbench ໃນໜ້າຈໍຫຼັກ</string>
+    <string name="workbench_shortcut_unavailable">ຕົວເປີດໜ້າຈໍນີ້ບໍ່ສາມາດປັກໝຸດທາງລັດໄດ້</string>
+    <string name="workbench_add">ເພີ່ມ</string>
+    <string name="workbench_added">ເພີ່ມ</string>
+    <string name="workbench_tile_adding">ເພີ່ມ Workbench ເຂົ້າການຕັ້ງຄ່າດ່ວນ</string>
+    <string name="workbench_shortcut_off">Workbench ປິດຢູ່</string>
+    <string name="workbench_shortcut_request">ເລືອກບ່ອນວາງທາງລັດ Workbench</string>
+    <string name="workbench_add_failed">ບໍ່ສາມາດເພີ່ມດ້ວຍວິທີນັ້ນໄດ້</string>
+    <string name="workbench_save_failed">ບໍ່ສາມາດບັນທຶກການຕັ້ງຄ່າ Workbench ນັ້ນໄດ້</string>
+</resources>

@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">టూల్స్ వరుస</string>
     <string name="sidebar_tools_summary">మీ యాప్‌ల కింద స్క్రీన్‌షాట్ మరియు ఫ్లాష్‌లైట్</string>
     <string name="sidebar_footer">హ్యాండిల్ మీ యాక్సెంట్ రంగులో సన్నని గీతగా ఉంటుంది; దాన్ని అంచు వెంట కదపడానికి లాగండి. జెశ్చర్ నావిగేషన్‌తో ఇది తన భాగంలో మాత్రమే ఉంటుంది, మిగతా చోట్ల వెనక్కి వెళ్లడం పని చేస్తుంది.</string>
+    <string name="pie_category_where">ఎక్కడ తెరుచుకుంటుంది</string>
+    <string name="pie_category_look">లుక్</string>
+    <string name="three_finger_swipe_title">మూడు వేళ్లతో కిందికి స్వైప్</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>చర్య లేదు</item>
+        <item>"స్క్రీన్‌షాట్"</item>
+        <item>పాక్షిక స్క్రీన్‌షాట్</item>
+        <item>"ఇటీవలి యాప్‌లు"</item>
+        <item>చివరి యాప్</item>
+        <item>"స్ప్లిట్ స్క్రీన్"</item>
+        <item>"కెమెరాను తెరవండి"</item>
+        <item>మ్యూజిక్‌ను ప్లే లేదా పాజ్ చేయండి</item>
+        <item>రింగర్ మోడ్‌ను మార్చండి</item>
+        <item>"స్క్రీన్‌ని ఆఫ్ చేయి"</item>
+        <item>అసిస్టెంట్</item>
+    </string-array>
 </resources>

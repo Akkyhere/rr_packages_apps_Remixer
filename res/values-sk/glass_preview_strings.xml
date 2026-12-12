@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Tapeta"</string>
+    <string name="glass_preview_background_light">Svetlý</string>
+    <string name="glass_preview_background_lines">Čiary</string>
+    <string name="glass_preview_buttons">Tlačidlá</string>
+    <string name="glass_preview_panels">"Panely"</string>
+    <string name="glass_preview_now_playing">"Práve sa prehráva"</string>
+    <string name="glass_preview_tile_internet">"Internet"</string>
+    <string name="glass_preview_channel">Ukážka Liquid Glass</string>
+    <string name="glass_preview_sample_text">Toto je vzorové upozornenie</string>
+    <string name="glass_melt_try_title">Skúste roztápanie</string>
+    <string name="glass_melt_try_hint">Presúvajte kvapky do seba. Keď skončíte, vráťte sa späť</string>
+</resources>

@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">ଜାଗା ଥିବା ଘଡ଼ି ଫେସ ଭିତରେ ପାଗ ଦେଖାନ୍ତୁ</string>
     <string name="remixer_weather_service">ପାଗ ସେବା</string>
     <string name="remixer_weather_page_summary">ଲକ ସ୍କ୍ରିନ ପାଗ ଓ ଏହା କ\'ଣ ଦେଖାଏ</string>
+    <string name="weather_category_source">ଉତ୍ସ</string>
 </resources>

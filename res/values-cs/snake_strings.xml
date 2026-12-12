@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Had"</string>
+    <string name="snake_new_game">Nová hra</string>
+    <string name="snake_level">Úroveň</string>
+    <string name="snake_maze">Bludiště</string>
+    <string name="snake_screen">"Displej"</string>
+    <string name="snake_top_score">Nejlepší skóre</string>
+    <string name="snake_maze_none">Bez bludiště</string>
+    <string name="snake_maze_box">Krabice</string>
+    <string name="snake_maze_tunnel">Tunel</string>
+    <string name="snake_screen_classic">Klasický</string>
+    <string name="snake_screen_blue">"Modrá"</string>
+    <string name="snake_screen_night">Noc</string>
+    <string name="snake_paused">Pozastaveno</string>
+    <string name="snake_continue">"Pokračovat"</string>
+    <string name="snake_game_over">Konec hry!</string>
+    <string name="snake_your_score">Vaše skóre</string>
+    <string name="snake_new_top">Nové nejlepší skóre</string>
+    <string name="snake_top">Nejlepší <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Hrát znovu</string>
+    <string name="snake_menu">"Nabídka"</string>
+    <string name="snake_info">Úroveň <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Přejetím po obrazovce řiďte, nebo použijte 2 4 6 8</string>
+    <string name="snake_back">Zpět na Ring sync</string>
+    <string name="snake_key_up">Nahoru</string>
+    <string name="snake_key_down">Dolů</string>
+    <string name="snake_key_left">"Vlevo"</string>
+    <string name="snake_key_right">"Vpravo"</string>
+    <string name="snake_key_ok">OK</string>
+</resources>

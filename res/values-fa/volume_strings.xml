@@ -3,4 +3,23 @@
     <string name="volume_page_title">پنل صدا</string>
     <string name="volume_page_summary">نئونی، شیشه‌ای، قرص یا RR کلاسیک</string>
     <string name="volume_timeout_title">پنهان شدن پس از</string>
+    <string name="volume_previous">ظاهر قبلی</string>
+    <string name="volume_next">ظاهر بعدی</string>
+    <string name="volume_try">امتحانش کن</string>
+    <string name="volume_chip_left">"چپ"</string>
+    <string name="volume_chip_ringer">زنگ</string>
+    <string name="volume_chip_ticks">علامت‌ها</string>
+    <string name="volume_chip_percent">درصد</string>
+    <string-array name="volume_style_descriptions">
+        <item>پنل استاندارد</item>
+        <item>تیره، با حاشیهٔ تأکیدی درخشان</item>
+        <item>مات و نیمه‌شفاف</item>
+        <item>یک کپسول پهن که می‌کشید، بدون دستگیره</item>
+        <item>در بالا، با نوار تأکیدی</item>
+        <item>مطابق تنظیمات فوری Bento</item>
+        <item>مطابق تنظیمات فوری Shapes</item>
+        <item>حاشیه‌های نازک و نمادهای خطی</item>
+        <item>زنگ و کشویی‌ها در دو سایه</item>
+        <item>توپر، با حاشیه‌های نرم</item>
+    </string-array>
 </resources>

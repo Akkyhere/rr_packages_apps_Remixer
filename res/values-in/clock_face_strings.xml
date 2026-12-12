@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Mulai ulang layar kunci?</string>
     <string name="clock_faces_restart_message">Beralih antara jam sistem dan tampilan kustom memulai ulang SystemUI. Layar menjadi gelap sedetik.</string>
     <string name="clock_faces_note">Pratinjau digambar oleh SystemUI di wallpaper layar kunci. Warna, ukuran, dan posisi langsung mengubah layar kunci.</string>
+    <string name="clock_faces_grid">Jam kisi</string>
+    <string name="clock_faces_grid_tower">Tanggal di atas satu baris tinggi.</string>
+    <string name="clock_faces_grid_pillar">Jam di atas menit. Menit memakai warna kedua.</string>
+    <string name="clock_faces_grid_stagger">Empat digit, pasangan kanan diatur 46 dp lebih tinggi.</string>
+    <string name="clock_faces_grid_block">Seperti Tower tanpa titik dua dan sudut persegi.</string>
+    <string name="clock_faces_grid_gala">Jam di atas menit dengan angka serif lebar.</string>
+    <string name="clock_faces_grid_column">Empat digit bertumpuk dengan tanggal di tengah.</string>
+    <string name="clock_faces_grid_marquee">Tanggal di atas waktu besar di tengah.</string>
+    <string name="clock_faces_grid_ledger">Tanggal, baris info, dan waktu, semua di satu tepi.</string>
+    <string name="clock_faces_grid_stack">Jam di atas menit pada satu tepi.</string>
+    <string name="clock_faces_grid_ticker">Satu baris: waktu, hari, dan info, dengan tanggal besar tipis.</string>
+    <string name="clock_faces_grid_card">Hari dan info, waktu, lalu tanggal besar.</string>
+    <string name="clock_faces_color_hue">"Rona"</string>
+    <string name="clock_faces_brightness">"Kecerahan"</string>
+    <string name="clock_faces_brightness_value">Kecerahan · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Teks</string>
+    <string name="clock_faces_weight">Ketebalan</string>
+    <string name="clock_faces_weight_value">Ketebalan · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Ketebalan · Bawaan font</string>
+    <string name="clock_faces_weight_drawn">Ketebalan mengatur lebar goresan pada digit yang digambar.</string>
+    <string name="clock_faces_typeface">Jenis huruf</string>
+    <string name="clock_faces_grid_size_hint">Kolom × baris pada kisi layar kunci</string>
+    <string name="clock_faces_grid_position">Posisi</string>
+    <string name="clock_faces_grid_left">"Kiri"</string>
+    <string name="clock_faces_grid_center">Tengah</string>
+    <string name="clock_faces_grid_right">"Kanan"</string>
+    <string name="clock_faces_info">Baris info</string>
+    <string name="clock_faces_info_off">"Nonaktif"</string>
+    <string name="clock_faces_info_own">Teks Anda</string>
+    <string name="clock_faces_info_countdown">Hitung mundur</string>
+    <string name="clock_faces_info_text">Teks</string>
+    <string name="clock_faces_info_text_empty">Ketuk untuk menulis baris di bawah jam</string>
+    <string name="clock_faces_info_label">Label</string>
+    <string name="clock_faces_info_label_empty">"Tidak ada"</string>
+    <string name="clock_faces_info_date">"Tanggal"</string>
+    <string name="clock_faces_info_date_empty">Pilih hari yang akan dihitung</string>
+    <string name="clock_faces_give_way">Beri ruang untuk notifikasi</string>
+    <string name="clock_faces_give_way_summary">Mengecil saat notifikasi atau pemutar media muncul, dan meluncur ke tampilan selalu aktif</string>
+    <string name="clock_faces_give_way_size">Ukuran dengan notifikasi</string>
+    <string name="clock_faces_give_way_size_value">Ukuran dengan notifikasi · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Jam kisi akan turun ke ukuran berikutnya yang lebih kecil, jika ada.</string>
+    <string name="clock_faces_aod_title">Wajah selalu aktif</string>
+    <string name="clock_faces_aod_same">Sama seperti layar kunci</string>
+    <string name="clock_faces_aod_same_desc">Wajah layar kunci Anda, seperti yang ditampilkan tampilan selalu aktif</string>
+    <string name="clock_faces_aod_system">Jam sistem tetap memiliki tampilan selalu aktif sendiri. Pilih wajah kustom di Wajah jam untuk menggunakannya di sini.</string>
+    <string name="clock_faces_aod_note">Setiap wajah ditampilkan seperti yang tampil di tampilan selalu aktif: putih dan sedikit redup. Ukuran, posisi, ketebalan, dan baris info berasal dari Wajah jam. Wajah akan berganti ke tampilan selalu aktif saat layar masuk mode tersebut, dan kembali saat layar menyala.</string>
 </resources>

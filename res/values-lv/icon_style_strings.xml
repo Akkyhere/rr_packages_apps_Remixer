@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Signāla un Wi-Fi ikonas</string>
+    <string name="remixer_signal_icon">Mobilais signāls</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Signāls</string>
+    <string name="remixer_icon_style_stock">Standarta</string>
+    <string name="remixer_icon_style_signal_deck">Signāla panelis</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi panelis</string>
+    <string name="remixer_icon_style_deck_description">%1$s panelis: %2$s</string>
+    <string name="remixer_icon_style_previous">Iepriekšējais stils</string>
+    <string name="remixer_icon_style_next">Nākamais stils</string>
+    <string name="remixer_icon_style_matched">Saskaņots pāris</string>
+    <string name="remixer_icon_style_mixed">Jaukt un saskaņot</string>
+    <string name="remixer_icon_style_link">Saglabāt signāla un Wi-Fi saskaņotību</string>
+    <string name="remixer_icon_style_unlink">Jaukt signāla un Wi-Fi stilus</string>
+    <string name="remixer_icon_style_level">Stiprums %1$d</string>
+    <string name="remixer_icon_style_weaker">Vājāks signāls</string>
+    <string name="remixer_icon_style_stronger">Stiprāks signāls</string>
+    <string name="remixer_icon_style_no_internet">Rādīt bez interneta</string>
+    <string name="remixer_icon_style_apply">"Lietot"</string>
+    <string name="remixer_icon_style_applied">Piemērots</string>
+    <string name="remixer_icon_style_restart_title">Restartēt sistēmas UI?</string>
+    <string name="remixer_icon_style_restart_message">Statusa josla tiks restartēta, lai ielādētu jaunās ikonas.</string>
+    <string name="remixer_icon_style_sims_title">Atsevišķas SIM ikonas</string>
+    <string name="remixer_icon_style_sims_summary">Katrai SIM kartei ir sava ikona jūsu stilā, nevis Android sakrautā ikona</string>
+    <string name="remixer_icon_style_restart">"Restartēt"</string>
+    <string name="remixer_icon_style_failed">Neizdevās mainīt ikonas</string>
+</resources>

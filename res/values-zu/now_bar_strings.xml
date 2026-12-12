@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Shintsha"</string>
     <string name="now_bar_glance_settings">Izilungiselelo zohlelo lokusebenza lweGoogle</string>
     <string name="now_bar_glance_settings_summary">Lapho i-At a Glance nezindaba zayo zisethwa khona, uma uhlelo lokusebenza lweGoogle lubanikeza kule divayisi</string>
+    <string name="now_bar_modes">Ungaphazamisi nezimo</string>
+    <string name="now_bar_modes_summary">Imodi evuliwe nokuthi iphela nini</string>
+    <string name="now_bar_above_fingerprint">Phezu kwesensa yomunwe</string>
+    <string name="now_bar_above_fingerprint_summary">Igcina ibha icacile kusithonjana sesensa yomunwe</string>
+    <string name="now_bar_show_activities">Imisebenzi</string>
+    <string name="now_bar_show_live">Okuqondile</string>
+    <string name="now_bar_show_device">"Idivayisi"</string>
 </resources>

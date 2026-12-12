@@ -182,4 +182,8 @@
     <string name="hide_developer_status_none">"Ingen apper er valgt"</string>
     <string name="hide_developer_status_empty">Velg appene som ikke fungerer når utvikleralternativer eller USB-feilsøking er på</string>
     <string name="hide_developer_status_clear">Tøm</string>
+    <string name="ts_import_keybox_summary">Importer en keybox-XML-fil, eller hent ut en fra en opptak</string>
+    <string name="ts_keybox_extract_failed">Kunne ikke lese en keybox fra den filen: %s</string>
+    <string name="ts_auto_target">Legg til nye apper automatisk</string>
+    <string name="ts_auto_target_summary">Legg automatisk til nylig installerte apper i målslisten. Butikker, rot- og systemverktøy og proxy-klienter hoppes alltid over.</string>
 </resources>

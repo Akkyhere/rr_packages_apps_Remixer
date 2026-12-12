@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">బ్యాటరీ సేవర్‌లో సాలిడ్</string>
     <string name="liquid_glass_battery_saver_summary">బ్యాటరీ సేవర్ ఆన్‌లో ఉన్నప్పుడు గ్లాస్ ఆఫ్ అవుతుంది</string>
     <string name="liquid_glass_footer">ఫోన్ చాలా వేడిగా ఉన్నప్పుడు కూడా గ్లాస్ ఆఫ్ అవుతుంది.</string>
+    <string name="liquid_glass_island_title">RR ఐలాండ్</string>
+    <string name="liquid_glass_island_summary">గ్లాస్ శైలిలో ఉన్నప్పుడు పిల్ మరియు దాని కార్డులు</string>
+    <string name="liquid_glass_folders_title">మొదటి స్క్రీన్ ఫోల్డర్లు</string>
+    <string name="liquid_glass_folders_summary">తెరిచి ఉన్నప్పుడు ఫోల్డర్లు</string>
+    <string name="liquid_glass_folder_cards_title">మొదటి స్క్రీన్ ఫోల్డర్ కార్డులు</string>
+    <string name="liquid_glass_folder_cards_summary">మొదటి స్క్రీన్ మరియు డాక్‌లో మూసి ఉన్న ఫోల్డర్లు</string>
+    <string name="liquid_glass_folder_cards_category">ఫోల్డర్ కార్డులు</string>
+    <string name="liquid_glass_folder_card_opacity_title">అపారదర్శకత</string>
+    <string name="liquid_glass_folder_card_opacity_summary">కార్డులు వాల్‌పేపర్‌ను ఎంతగా కప్పుతాయి, గ్లాస్‌తో లేదా లేకుండా</string>
 </resources>

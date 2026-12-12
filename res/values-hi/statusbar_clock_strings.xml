@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">समय के बगल में Flatline</string>
     <string name="sb_clock_flatline_summary">चिप के अंदर RR की धड़कन वाली रेखा: संगीत के साथ धड़कती है, सूचना आने पर उछलती है</string>
+    <string name="sb_privacy_indicators_category">गोपनीयता संकेतक</string>
+    <string name="sb_mic_camera_indicator_title">माइक और कैमरा संकेतक</string>
+    <string name="sb_mic_camera_indicator_summary">जब कोई ऐप माइक या कैमरा इस्तेमाल करे, तो संकेतक दिखाएं</string>
+    <string name="sb_location_indicator_title">लोकेशन संकेतक</string>
+    <string name="sb_location_indicator_summary">जब कोई ऐप लोकेशन इस्तेमाल करे, तो संकेतक दिखाएं</string>
+    <string name="sb_projection_indicator_title">स्क्रीन शेयरिंग संकेतक</string>
+    <string name="sb_projection_indicator_summary">जब स्क्रीन शेयर या रिकॉर्ड हो, तो संकेतक दिखाएं</string>
 </resources>

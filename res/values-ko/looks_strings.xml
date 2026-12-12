@@ -65,4 +65,8 @@
         <item>잠금 해제할 때마다 다른 룩</item>
         <item>매일 다른 룩</item>
     </string-array>
+    <string name="looks_rename">"이름 바꾸기"</string>
+    <string name="looks_part_shortcuts">잠금 화면 바로가기</string>
+    <string name="looks_shortcuts_swipe">위로 스와이프하거나 길게 눌러 사용</string>
+    <string name="looks_shortcuts_hold">길게 눌러 사용</string>
 </resources>

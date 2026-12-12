@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Riavviare la schermata di blocco?</string>
     <string name="clock_faces_restart_message">Passando dall\'orologio di sistema ai quadranti personalizzati, SystemUI viene riavviato. Lo schermo si spegne per un secondo.</string>
     <string name="clock_faces_note">Le anteprime sono disegnate da SystemUI sullo sfondo della schermata di blocco. Colore, dimensione e posizione modificano subito la schermata di blocco.</string>
+    <string name="clock_faces_grid">Orologi a griglia</string>
+    <string name="clock_faces_grid_tower">La data sopra una riga alta.</string>
+    <string name="clock_faces_grid_pillar">Ore sopra i minuti. Il minuto usa il secondo colore.</string>
+    <string name="clock_faces_grid_stagger">Quattro cifre, la coppia giusta spostata 46 dp più in alto.</string>
+    <string name="clock_faces_grid_block">Come Tower, senza i due punti e con angoli squadrati.</string>
+    <string name="clock_faces_grid_gala">Ore sopra i minuti in cifre larghe con grazie.</string>
+    <string name="clock_faces_grid_column">Quattro cifre impilate con la data al centro.</string>
+    <string name="clock_faces_grid_marquee">La data sopra un orario grande e centrato.</string>
+    <string name="clock_faces_grid_ledger">Data, riga info e orario, tutti su un bordo.</string>
+    <string name="clock_faces_grid_stack">Ore sopra minuti su un bordo.</string>
+    <string name="clock_faces_grid_ticker">Una riga: orario, giorno e info, una data grande e leggera.</string>
+    <string name="clock_faces_grid_card">Giorno e info, poi l\'ora, poi una data grande.</string>
+    <string name="clock_faces_color_hue">"Tonalità"</string>
+    <string name="clock_faces_brightness">"Luminosità"</string>
+    <string name="clock_faces_brightness_value">Luminosità · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Testo</string>
+    <string name="clock_faces_weight">Spessore</string>
+    <string name="clock_faces_weight_value">Spessore · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Peso · Quello del quadrante</string>
+    <string name="clock_faces_weight_drawn">Lo spessore imposta la larghezza del tratto delle cifre disegnate.</string>
+    <string name="clock_faces_typeface">Carattere</string>
+    <string name="clock_faces_grid_size_hint">Colonne × righe sulla griglia della schermata di blocco</string>
+    <string name="clock_faces_grid_position">Posizione</string>
+    <string name="clock_faces_grid_left">"Sinistra"</string>
+    <string name="clock_faces_grid_center">Centro</string>
+    <string name="clock_faces_grid_right">"Destra"</string>
+    <string name="clock_faces_info">Riga info</string>
+    <string name="clock_faces_info_off">Disattivato</string>
+    <string name="clock_faces_info_own">Il tuo testo</string>
+    <string name="clock_faces_info_countdown">Conto alla rovescia</string>
+    <string name="clock_faces_info_text">Testo</string>
+    <string name="clock_faces_info_text_empty">Tocca per scrivere una riga sotto l\'orologio</string>
+    <string name="clock_faces_info_label">Etichetta</string>
+    <string name="clock_faces_info_label_empty">"Nessuno"</string>
+    <string name="clock_faces_info_date">"Data"</string>
+    <string name="clock_faces_info_date_empty">Scegli il giorno da contare</string>
+    <string name="clock_faces_give_way">Fai spazio alle notifiche</string>
+    <string name="clock_faces_give_way_summary">Si riduce quando compaiono notifiche o il lettore multimediale e scivola nel display sempre attivo</string>
+    <string name="clock_faces_give_way_size">Dimensione con le notifiche</string>
+    <string name="clock_faces_give_way_size_value">Dimensione con le notifiche · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Gli orologi a griglia passano alla dimensione successiva più piccola, quando esiste.</string>
+    <string name="clock_faces_aod_title">Quadrante sempre attivo</string>
+    <string name="clock_faces_aod_same">Uguale alla schermata di blocco</string>
+    <string name="clock_faces_aod_same_desc">Il volto della schermata di blocco, come lo mostra il display sempre attivo</string>
+    <string name="clock_faces_aod_system">L\'orologio di sistema mantiene il suo aspetto sempre attivo. Scegli un volto personalizzato in Volti orologio per usarne uno qui.</string>
+    <string name="clock_faces_aod_note">Ogni volto viene disegnato come lo mostra il display sempre attivo: bianco e un po\' attenuato. Dimensione, posizione, spessore e riga info provengono da Volti orologio. Il volto compare quando lo schermo passa al display sempre attivo e torna quando si riattiva.</string>
 </resources>

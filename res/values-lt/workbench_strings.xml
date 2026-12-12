@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Darbastalis</string>
+    <string name="workbench_settings_summary">Iki penkių naujausių programų viename ekrane</string>
+    <string name="workbench_feature">Darbastalis</string>
+    <string name="workbench_feature_summary">Naudoti naujausias programas kartu viename ekrane</string>
+    <string name="workbench_stage_off">Darbastalis išjungtas</string>
+    <string name="workbench_stage_left">Juosta kairėje</string>
+    <string name="workbench_stage_top">Juosta viršuje</string>
+    <string name="workbench_stage_flat">Plokšti maži langai</string>
+    <string name="workbench_stage_clipped">Iškirpti maži langai</string>
+    <string name="workbench_stage_tilted">Pasvirę maži langai</string>
+    <string name="workbench_layout">Numatytasis išdėstymas</string>
+    <string name="workbench_layout_left">Kairėje</string>
+    <string name="workbench_layout_left_summary">Maži langai stulpeliu</string>
+    <string name="workbench_layout_top">Viršuje</string>
+    <string name="workbench_layout_top_summary">Maži langai eilute</string>
+    <string name="workbench_windows">Maži langai</string>
+    <string name="workbench_windows_flat">Plokščias</string>
+    <string name="workbench_windows_clipped">Iškirpti</string>
+    <string name="workbench_windows_tilted">Pasvirę</string>
+    <string name="workbench_ways_in">Būdai patekti</string>
+    <string name="workbench_recents_menu">Naujausių meniu</string>
+    <string name="workbench_recents_menu_summary">Siųsti į darbastalį programos meniu</string>
+    <string name="workbench_tile_title">Spartiųjų nustatymų plytelė</string>
+    <string name="workbench_tile_summary">Darbastalio plytelė spartiesiems nustatymams</string>
+    <string name="workbench_shortcut_title">Pagrindinio ekrano spartusis klavišas</string>
+    <string name="workbench_shortcut_summary">Darbastalio piktograma pagrindiniame ekrane</string>
+    <string name="workbench_shortcut_unavailable">Šis paleidimo priemonė negali prisegti spartiųjų klavišų</string>
+    <string name="workbench_add">Pridėti</string>
+    <string name="workbench_added">Pridėta</string>
+    <string name="workbench_tile_adding">Darbastalis pridedamas prie spartiųjų nustatymų</string>
+    <string name="workbench_shortcut_off">Darbastalis išjungtas</string>
+    <string name="workbench_shortcut_request">Pasirinkite, kur dėti Darbastalio nuorodą</string>
+    <string name="workbench_add_failed">Nepavyko pridėti to būdo</string>
+    <string name="workbench_save_failed">Nepavyko išsaugoti to Darbastalio nustatymo</string>
+</resources>

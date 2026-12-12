@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline kellaaja kõrval</string>
     <string name="sb_clock_flatline_summary">RR-i südamelöögijoon sildi sees: lööb muusika taktis ja tõuseb, kui saabub märguanne</string>
+    <string name="sb_privacy_indicators_category">Privaatsusnäidikud</string>
+    <string name="sb_mic_camera_indicator_title">Mikrofoni ja kaamera näidik</string>
+    <string name="sb_mic_camera_indicator_summary">Näita näidikut, kui rakendus kasutab mikrofoni või kaamerat</string>
+    <string name="sb_location_indicator_title">Asukohanäidik</string>
+    <string name="sb_location_indicator_summary">Näita näidikut, kui rakendus kasutab asukohta</string>
+    <string name="sb_projection_indicator_title">Ekraanijagamise näidik</string>
+    <string name="sb_projection_indicator_summary">Näita näidikut, kui ekraani jagatakse või salvestatakse</string>
 </resources>

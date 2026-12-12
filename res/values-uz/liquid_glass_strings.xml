@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Batareya tejamkorligida qattiq</string>
     <string name="liquid_glass_battery_saver_summary">Batareya tejamkorligi yoqilganda shishani o\'chiradi</string>
     <string name="liquid_glass_footer">Telefon juda qizib ketganda ham shisha o\'chadi.</string>
+    <string name="liquid_glass_island_title">RR oroli</string>
+    <string name="liquid_glass_island_summary">Orol va uning kartochkalari, orolning ko‘rinishi Shisha bo‘lganda</string>
+    <string name="liquid_glass_folders_title">Bosh ekran papkalari</string>
+    <string name="liquid_glass_folders_summary">Ochiq papkalar</string>
+    <string name="liquid_glass_folder_cards_title">Bosh ekrandagi jild kartochkalari</string>
+    <string name="liquid_glass_folder_cards_summary">Bosh ekran va dokdagi yopiq jildlar</string>
+    <string name="liquid_glass_folder_cards_category">Jild kartochkalari</string>
+    <string name="liquid_glass_folder_card_opacity_title">Shaffoflik</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Kartochkalar fon rasmini qanchalik yopishi, shisha effekti bilan yoki undan holda</string>
 </resources>

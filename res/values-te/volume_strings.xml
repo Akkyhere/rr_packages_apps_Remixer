@@ -3,4 +3,23 @@
     <string name="volume_page_title">వాల్యూమ్ ప్యానెల్</string>
     <string name="volume_page_summary">నియాన్, గ్లాస్, పిల్ లేదా క్లాసిక్ RR</string>
     <string name="volume_timeout_title">తర్వాత దాచు</string>
+    <string name="volume_previous">మునుపటి లుక్</string>
+    <string name="volume_next">తదుపరి లుక్</string>
+    <string name="volume_try">ప్రయత్నించండి</string>
+    <string name="volume_chip_left">"ఎడమ"</string>
+    <string name="volume_chip_ringer">రింగర్</string>
+    <string name="volume_chip_ticks">టిక్స్</string>
+    <string name="volume_chip_percent">శాతం</string>
+    <string-array name="volume_style_descriptions">
+        <item>స్టాక్ ప్యానెల్</item>
+        <item>ముదురు రంగు, మెరిసే యాక్సెంట్ అంచుతో</item>
+        <item>మంచు లాంటి, పారదర్శకంగా</item>
+        <item>లాగడానికి ఒకే వెడల్పు పిల్, హ్యాండిల్ లేదు</item>
+        <item>పై భాగంలో, యాక్సెంట్ బార్‌తో</item>
+        <item>Bento క్విక్ సెట్టింగ్స్‌తో సరిపోలుతుంది</item>
+        <item>Shapes క్విక్ సెట్టింగ్స్‌తో సరిపోలుతుంది</item>
+        <item>సన్నని అవుట్‌లైన్‌లు మరియు లైన్ ఐకాన్‌లు</item>
+        <item>రింగర్ మరియు స్లయిడర్‌లు రెండు షేడ్స్‌లో</item>
+        <item>ఘనమైనది, మృదువైన అవుట్‌లైన్‌లతో</item>
+    </string-array>
 </resources>

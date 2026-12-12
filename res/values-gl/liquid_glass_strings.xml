@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Sólido con aforro de batería</string>
     <string name="liquid_glass_battery_saver_summary">Desactiva o vidro mentres o aforro de batería está activo</string>
     <string name="liquid_glass_footer">O vidro tamén se desactiva cando o teléfono está moi quente.</string>
+    <string name="liquid_glass_island_title">Illa RR</string>
+    <string name="liquid_glass_island_summary">A pílula e as súas tarxetas, cando o aspecto da illa é Cristal</string>
+    <string name="liquid_glass_folders_title">Cartafoles da pantalla de inicio</string>
+    <string name="liquid_glass_folders_summary">Cartafoles mentres están abertos</string>
+    <string name="liquid_glass_folder_cards_title">Tarxetas das carpetas da pantalla de inicio</string>
+    <string name="liquid_glass_folder_cards_summary">Carpetas pechadas na pantalla de inicio e na base</string>
+    <string name="liquid_glass_folder_cards_category">Tarxetas das carpetas</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opacidade</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Canto cobren as tarxetas o fondo de pantalla, con ou sen cristal</string>
 </resources>

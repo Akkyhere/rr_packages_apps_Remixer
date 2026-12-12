@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">أيقونات الإشارة والواي فاي</string>
+    <string name="remixer_signal_icon">إشارة الجوال</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">الإشارة</string>
+    <string name="remixer_icon_style_stock">الافتراضي</string>
+    <string name="remixer_icon_style_signal_deck">مجموعة الإشارة</string>
+    <string name="remixer_icon_style_wifi_deck">مجموعة الواي فاي</string>
+    <string name="remixer_icon_style_deck_description">مجموعة %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">النمط السابق</string>
+    <string name="remixer_icon_style_next">النمط التالي</string>
+    <string name="remixer_icon_style_matched">زوج متطابق</string>
+    <string name="remixer_icon_style_mixed">خلط وتطابق</string>
+    <string name="remixer_icon_style_link">إبقاء الإشارة والواي فاي متطابقتين</string>
+    <string name="remixer_icon_style_unlink">خلط أنماط الإشارة والواي فاي</string>
+    <string name="remixer_icon_style_level">القوة %1$d</string>
+    <string name="remixer_icon_style_weaker">إشارة أضعف</string>
+    <string name="remixer_icon_style_stronger">إشارة أقوى</string>
+    <string name="remixer_icon_style_no_internet">إظهار عدم وجود إنترنت</string>
+    <string name="remixer_icon_style_apply">"تطبيق"</string>
+    <string name="remixer_icon_style_applied">مُطبَّق</string>
+    <string name="remixer_icon_style_restart_title">إعادة تشغيل System UI؟</string>
+    <string name="remixer_icon_style_restart_message">سيُعاد تشغيل شريط الحالة لتحميل الأيقونات الجديدة.</string>
+    <string name="remixer_icon_style_sims_title">فصل أيقونات الشرائح</string>
+    <string name="remixer_icon_style_sims_summary">تحصل كل شريحة SIM على أيقونتها بنمطك، بدلًا من الأيقونة المكدّسة في Android</string>
+    <string name="remixer_icon_style_restart">"إعادة التشغيل"</string>
+    <string name="remixer_icon_style_failed">تعذّر تغيير الأيقونات</string>
+</resources>

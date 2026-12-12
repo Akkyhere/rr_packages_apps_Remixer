@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Térhatású Háttérkép</string>
+    <string name="depth_summary">Helyezd a fényképed alanyát az óra elé</string>
+    <string name="depth_use">Mélységi háttérkép használata</string>
+    <string name="depth_stage_description">Lezárási képernyő előnézete. Koppintással újra lejátszható az ébredés</string>
+    <string name="depth_remix">Remixeld</string>
+    <string name="depth_wake">Ébresztés</string>
+    <string name="depth_tilt_stepper">Dőlés <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Kevesebb dőlés</string>
+    <string name="depth_tilt_more">Több dőlés</string>
+    <string name="depth_live">Élő</string>
+    <string name="depth_legend_clock">Óra</string>
+    <string name="depth_legend_subject">Alany</string>
+    <string name="depth_legend_wall">Fal</string>
+    <string name="depth_legend_unit">dp teljes dőlésnél</string>
+    <string name="depth_clock">Óra</string>
+    <string name="depth_clock_summary">Bármely lezárási képernyő-óra, az alanyhoz igazítva</string>
+    <string name="depth_clock_behind">Alany mögött</string>
+    <string name="depth_tag_depth">Mélység</string>
+    <string name="depth_tag_yours">Saját</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · elöl</string>
+    <string name="depth_adjust">Óra igazítása</string>
+    <string name="depth_adjust_none">Ahol az óra általában megjelenik</string>
+    <string name="depth_adjust_down">lefelé <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">felfelé <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">jobbra <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">balra <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Kész"</string>
+    <string name="depth_adjust_size">"Méret"</string>
+    <string name="depth_adjust_fit">Igazítás az alanyhoz</string>
+    <string name="depth_adjust_canvas">Lezárási képernyő órája. Húzd a mozgatáshoz, vagy a sarkánál fogva húzd az átméretezéshez</string>
+    <string name="depth_adjust_move_up">Óra mozgatása felfelé</string>
+    <string name="depth_adjust_move_down">Óra mozgatása lefelé</string>
+    <string name="depth_adjust_move_left">Óra mozgatása balra</string>
+    <string name="depth_adjust_move_right">Óra mozgatása jobbra</string>
+    <string name="depth_framing_stacked">Egymásra helyezett</string>
+    <string name="depth_framing_framed">Keretezett</string>
+    <string name="depth_framing_in_front">Elöl</string>
+    <string name="depth_depth">Mélység</string>
+    <string name="depth_tilt">3D dőlés</string>
+    <string name="depth_tilt_summary">A giroszkóp az órát az alany mögé csúsztatja</string>
+    <string name="depth_tilt_value">óra ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Ki"</string>
+    <string name="depth_tilt_subtle">Finom</string>
+    <string name="depth_tilt_strong">Erős</string>
+    <string name="depth_fade">Alsó áttűnés</string>
+    <string name="depth_fade_summary">Az alany beleolvad a widgetek területébe · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Ki · az alany az aljára fut</string>
+    <string name="depth_opacity">Alany átlátszatlansága</string>
+    <string name="depth_opacity_summary">Csökkentsd, hogy az óra átlátszon · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Mozgás</string>
+    <string name="depth_aod_reveal">AOD felfedés</string>
+    <string name="depth_aod_reveal_summary">Az alany halvány tintaként marad, kiemelő vonallal; ébredéskor a fénykép a körülötte lévő részen megjelenik</string>
+    <string name="depth_unlock_lift">Feloldási emelés</string>
+    <string name="depth_unlock_lift_summary">A kivágás felemelkedik és elhalványul feloldáskor</string>
+    <string name="depth_subject">Alany</string>
+    <string name="depth_subject_ready">Kivágás ehhez a háttérképhez</string>
+    <string name="depth_subject_stale">Kivágás egy régebbi háttérképhez</string>
+    <string name="depth_subject_none">Válassz kivágott képet</string>
+    <string name="depth_remove">Alany eltávolítása</string>
+    <string name="depth_remove_summary">A lezárási képernyő visszatér a sima fényképhez</string>
+    <string name="depth_remove_title">Eltávolítod az alanyt?</string>
+    <string name="depth_remove_message">A mélységi háttérkép kikapcsol, amíg újra nem vágsz ki egy alanyt.</string>
+    <string name="depth_footer">A widgetek, a Now Bar és az értesítések mindig a tárgy fölött maradnak. A tárgy elhalványul, amikor lehúzza az értesítési sávot.</string>
+    <string name="depth_notice_none_title">Előbb válassz alanyt</string>
+    <string name="depth_notice_none">Vágd ki az alanyt a lezárási képernyő fotójából, hogy az óra elé kerüljön.</string>
+    <string name="depth_notice_stale_title">A háttérkép megváltozott.</string>
+    <string name="depth_notice_stale">Vágd ki újra az alanyt.</string>
+    <string name="depth_notice_unsupported_title">A mélység nem érhető el</string>
+    <string name="depth_notice_service_title">A lezárási képernyő nem tölthető be</string>
+    <string name="depth_retry">"Újra"</string>
+    <string name="depth_studio_title">Alany szerkesztése</string>
+    <string name="depth_share_label">Beállítás mélységi alanyként</string>
+    <string name="depth_studio_canvas">Alanyszerkesztő. Húzd a fogantyút az előtte és utána összehasonlításához</string>
+    <string name="depth_close">Bezárás</string>
+    <string name="depth_reset">"Visszaállítás"</string>
+    <string name="depth_before">Előtte</string>
+    <string name="depth_after">Utána</string>
+    <string name="depth_tool_auto">Automatikus kivágás</string>
+    <string name="depth_tool_add">Hozzáadás</string>
+    <string name="depth_tool_erase">"Törlés"</string>
+    <string name="depth_tool_soft">Lágyság</string>
+    <string name="depth_tool_move">"Áthelyezés"</string>
+    <string name="depth_tool_undo">"Visszavonás"</string>
+    <string name="depth_move_hint">Húzd az igazításhoz</string>
+    <string name="depth_lined_up">A fényképhez igazítva</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · illeszkedik a helyére</string>
+    <string name="depth_move_empty">Alul válassz kivágást az elhelyezéshez</string>
+    <string name="depth_smaller">"Kisebb"</string>
+    <string name="depth_bigger">Nagyobb</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Hozzáadó ecset</string>
+    <string name="depth_erase_brush">Törlő ecset</string>
+    <string name="depth_softness">Szél lágysága</string>
+    <string name="depth_import">Kivágott kép használata</string>
+    <string name="depth_import_none">PNG átlátszó háttérrel</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · átlátszóság észlelve</string>
+    <string name="depth_import_current">Jelenlegi alany</string>
+    <string name="depth_import_image">"Kép"</string>
+    <string name="depth_pick">Kiválasztás</string>
+    <string name="depth_replace">"Csere"</string>
+    <string name="depth_apply">"Alkalmaz"</string>
+    <string name="depth_saving">Mentés…</string>
+    <string name="depth_saved">Alany mentve</string>
+    <string name="depth_loading">Háttérkép betöltése…</string>
+    <string name="depth_canvas_empty">Alul válassz kivágott képet, vagy fesd be az alanyt a Hozzáadás ecsettel</string>
+    <string name="depth_canvas_empty_auto">Koppints az Automatikus kivágásra, vagy válassz alul kivágott képet</string>
+    <string name="depth_auto_working">Alany keresése…</string>
+    <string name="depth_auto_none">Nem található alany. Próbálj kivágott képet.</string>
+    <string name="depth_auto_failed">Az automatikus kivágás nem sikerült. Próbálj kivágott képet.</string>
+    <string name="depth_no_alpha">Ez a kép nem rendelkezik átlátszó háttérrel. Használj kivágott képet: másold ki az alanyt a Fotókból vagy a Galériából, vagy távolítsd el a hátteret bármely szerkesztőben</string>
+    <string name="depth_bad_image">Ez a kép nem nyitható meg</string>
+    <string name="depth_empty_image">Ez a kép teljesen átlátszó</string>
+    <string name="depth_error_invalid">Az alany mentése nem sikerült. Próbáld újra</string>
+    <string name="depth_error_empty">Nincs kijelölt rész. Előbb emelj ki a fotóból valamennyit</string>
+    <string name="depth_error_stale">A háttérkép megváltozott a szerkesztés közben. Nyisd meg újra az Alany szerkesztése menüt</string>
+    <string name="depth_error_unsupported">A mélységhez fényképre van szükség lezárási háttérképként</string>
+    <string name="depth_error_service">A Rendszer UI nem válaszolt. Próbáld újra</string>
+</resources>

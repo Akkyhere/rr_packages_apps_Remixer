@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">ಟೂಲ್ಸ್ ಸಾಲು</string>
     <string name="sidebar_tools_summary">ನಿಮ್ಮ ಆ್ಯಪ್‌ಗಳ ಕೆಳಗೆ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಮತ್ತು ಫ್ಲಾಶ್‌ಲೈಟ್</string>
     <string name="sidebar_footer">ಹ್ಯಾಂಡಲ್ ನಿಮ್ಮ ಆಕ್ಸೆಂಟ್ ಬಣ್ಣದ ತೆಳುವಾದ ಗೆರೆಯಾಗಿರುತ್ತದೆ; ಅಂಚಿನ ಉದ್ದಕ್ಕೂ ಚಲಿಸಲು ಅದನ್ನು ಎಳೆಯಿರಿ. ಸನ್ನೆ ನ್ಯಾವಿಗೇಷನ್ ಇದ್ದಾಗ ಅದು ತನ್ನದೇ ಭಾಗದ ಅಂಚನ್ನು ಮಾತ್ರ ಆವರಿಸುತ್ತದೆ, ಉಳಿದ ಕಡೆಗಳಲ್ಲಿ ಹಿಂದಕ್ಕೆ ಹೋಗುವುದು ಕೆಲಸ ಮಾಡುತ್ತದೆ.</string>
+    <string name="pie_category_where">ಅದು ಎಲ್ಲಿ ತೆರೆಯುತ್ತದೆ</string>
+    <string name="pie_category_look">ಲುಕ್</string>
+    <string name="three_finger_swipe_title">ಮೂರು-ಬೆರಳಿನ ಕೆಳಮುಖ ಸ್ವೈಪ್</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>ನಿಷ್ಕ್ರಿಯ</item>
+        <item>"ಸ್ಕ್ರೀನ್‌ಶಾಟ್"</item>
+        <item>ಭಾಗಶಃ ಸ್ಕ್ರೀನ್‌ಶಾಟ್</item>
+        <item>"ಇತ್ತೀಚಿನ ಆ್ಯಪ್‌ಗಳು"</item>
+        <item>ಕೊನೆಯ ಆಪ್</item>
+        <item>"ಸ್ಪ್ಲಿಟ್ ಸ್ಕ್ರೀನ್"</item>
+        <item>"ಕ್ಯಾಮರಾ ತೆರೆಯಿರಿ"</item>
+        <item>ಸಂಗೀತ ಪ್ಲೇ ಅಥವಾ ವಿರಾಮ</item>
+        <item>ರಿಂಗರ್ ಮೋಡ್ ಬದಲಾಯಿಸಿ</item>
+        <item>"ಸ್ಕ್ರೀನ್ ಆಫ್‌ ಮಾಡಿ"</item>
+        <item>ಅಸಿಸ್ಟೆಂಟ್</item>
+    </string-array>
 </resources>

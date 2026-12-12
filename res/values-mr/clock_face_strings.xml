@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">लॉक स्क्रीन रीस्टार्ट करायची?</string>
     <string name="clock_faces_restart_message">सिस्टम घड्याळ आणि कस्टम चेहऱ्यांमध्ये बदल केल्यास SystemUI रीस्टार्ट होईल. स्क्रीन एक सेकंदासाठी काळी होईल.</string>
     <string name="clock_faces_note">पूर्वावलोकने तुमच्या लॉक स्क्रीन वॉलपेपरवर SystemUI द्वारे काढली जातात. रंग, आकार आणि स्थान बदलल्यास लॉक स्क्रीन लगेच बदलते.</string>
+    <string name="clock_faces_grid">ग्रिड घड्याळे</string>
+    <string name="clock_faces_grid_tower">तारीख एका उंच रेषेवर.</string>
+    <string name="clock_faces_grid_pillar">तास over मिनिट. मिनिटाला दुसरा रंग मिळतो.</string>
+    <string name="clock_faces_grid_stagger">चार अंक, उजवी जोडी 46 dp वर.</string>
+    <string name="clock_faces_grid_block">कोलन नसलेले टॉवर सारखे, चौकोनी कोपरे.</string>
+    <string name="clock_faces_grid_gala">तास over मिनिट, रुंद सेरिफ अंकांमध्ये.</string>
+    <string name="clock_faces_grid_column">चार थरांचे अंक, मध्यभागी तारीख.</string>
+    <string name="clock_faces_grid_marquee">तारीख वर आणि मोठी मध्यवर्ती वेळ.</string>
+    <string name="clock_faces_grid_ledger">तारीख, माहिती ओळ आणि वेळ, सर्व एका कडेला.</string>
+    <string name="clock_faces_grid_stack">तास over मिनिट एका कडेला.</string>
+    <string name="clock_faces_grid_ticker">एक ओळ: वेळ, दिवस आणि माहिती, मोठी हलकी तारीख.</string>
+    <string name="clock_faces_grid_card">दिवस आणि माहिती, वेळ, नंतर मोठी तारीख.</string>
+    <string name="clock_faces_color_hue">"रंगछटा"</string>
+    <string name="clock_faces_brightness">"चमक"</string>
+    <string name="clock_faces_brightness_value">ब्राइटनेस · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"मजकूर"</string>
+    <string name="clock_faces_weight">जाडी</string>
+    <string name="clock_faces_weight_value">जाडी · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">जाडी · फेसची स्वतःची</string>
+    <string name="clock_faces_weight_drawn">जाडी ही काढलेल्या अंकांच्या रेषेची रुंदी ठरवते.</string>
+    <string name="clock_faces_typeface">टायपफेस</string>
+    <string name="clock_faces_grid_size_hint">लॉक स्क्रीन ग्रिडवरील स्तंभ × ओळी</string>
+    <string name="clock_faces_grid_position">स्थिती</string>
+    <string name="clock_faces_grid_left">"डावे"</string>
+    <string name="clock_faces_grid_center">मध्यभागी</string>
+    <string name="clock_faces_grid_right">"उजवे"</string>
+    <string name="clock_faces_info">माहिती ओळ</string>
+    <string name="clock_faces_info_off">"बंद आहे"</string>
+    <string name="clock_faces_info_own">तुमचा मजकूर</string>
+    <string name="clock_faces_info_countdown">उलटी गणती</string>
+    <string name="clock_faces_info_text">"मजकूर"</string>
+    <string name="clock_faces_info_text_empty">घड्याळाखाली एक ओळ लिहिण्यासाठी टॅप करा</string>
+    <string name="clock_faces_info_label">लेबल</string>
+    <string name="clock_faces_info_label_empty">"काहीही नाही"</string>
+    <string name="clock_faces_info_date">"तारीख"</string>
+    <string name="clock_faces_info_date_empty">मोजण्यासाठी दिवस निवडा</string>
+    <string name="clock_faces_give_way">सूचनांसाठी जागा करा</string>
+    <string name="clock_faces_give_way_summary">सूचना किंवा मीडिया प्लेयर दिसत असताना आकार कमी होतो आणि ॲम्बियंट डिस्प्लेमध्ये सरकतो</string>
+    <string name="clock_faces_give_way_size">सूचनांसह आकार</string>
+    <string name="clock_faces_give_way_size_value">सूचनांसह आकार · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ग्रिड घड्याळे पुढील लहान आकारात जातात, जर तो उपलब्ध असेल.</string>
+    <string name="clock_faces_aod_title">ॲम्बियंट फेस</string>
+    <string name="clock_faces_aod_same">लॉक स्क्रीनसारखेच</string>
+    <string name="clock_faces_aod_same_desc">तुमचा लॉक स्क्रीन फेस, ॲम्बियंट डिस्प्लेवर दिसतो तसा</string>
+    <string name="clock_faces_aod_system">सिस्टीम घड्याळाचे स्वतःचे ॲम्बियंट रूप कायम राहते. येथे वापरण्यासाठी घड्याळ फेस्समध्ये सानुकूल फेस निवडा.</string>
+    <string name="clock_faces_aod_note">प्रत्येक फेस ॲम्बियंट डिस्प्लेवर दिसतो तसा काढला जातो: पांढरा आणि थोडा मंद. आकार, स्थान, जाडी आणि माहिती ओळ घड्याळ फेस्समधून येतात. स्क्रीन ॲम्बियंट डिस्प्लेवर जाताना फेस बदलतो आणि जागा होताना परत बदलतो.</string>
 </resources>

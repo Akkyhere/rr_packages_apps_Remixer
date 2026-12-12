@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"아이콘"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel 클래식</string>
+    <string name="remixer_now_playing_classic_tag">이전 Pixel</string>
+    <string name="remixer_now_playing_art">앨범 아트</string>
+    <string name="remixer_now_playing_art_tag">곡의 커버</string>
+    <string name="remixer_now_playing_island">아일랜드에도 사용</string>
+    <string name="remixer_now_playing_island_summary">필의 아이콘과 카드의 사진</string>
+    <string name="remixer_now_playing_note">앨범 아트는 일치할 때마다 잠시 후 표시됩니다. 도착하기 전이나 곡에 커버가 없으면 Pixel 2026 아이콘이 대신 표시됩니다.</string>
+</resources>

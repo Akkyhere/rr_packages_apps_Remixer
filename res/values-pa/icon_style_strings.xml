@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">ਸਿਗਨਲ ਅਤੇ Wi-Fi ਆਈਕਨ</string>
+    <string name="remixer_signal_icon">ਮੋਬਾਈਲ ਸਿਗਨਲ</string>
+    <string name="remixer_wifi_icon">"ਵਾਈ-ਫਾਈ"</string>
+    <string name="remixer_icon_deck_signal">ਸਿਗਨਲ</string>
+    <string name="remixer_icon_style_stock">ਸਟਾਕ</string>
+    <string name="remixer_icon_style_signal_deck">ਸਿਗਨਲ ਡੈੱਕ</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi ਡੈੱਕ</string>
+    <string name="remixer_icon_style_deck_description">%1$s ਡੈੱਕ: %2$s</string>
+    <string name="remixer_icon_style_previous">ਪਿਛਲੀ ਸ਼ੈਲੀ</string>
+    <string name="remixer_icon_style_next">ਅਗਲੀ ਸ਼ੈਲੀ</string>
+    <string name="remixer_icon_style_matched">ਮੇਲ ਖਾਂਦੀ ਜੋੜੀ</string>
+    <string name="remixer_icon_style_mixed">ਮਿਲਾਓ ਅਤੇ ਮੇਲ ਕਰੋ</string>
+    <string name="remixer_icon_style_link">ਸਿਗਨਲ ਅਤੇ Wi-Fi ਨੂੰ ਮੇਲ ਖਾਂਦਾ ਰੱਖੋ</string>
+    <string name="remixer_icon_style_unlink">ਸਿਗਨਲ ਅਤੇ Wi-Fi ਸ਼ੈਲੀਆਂ ਮਿਲਾਓ</string>
+    <string name="remixer_icon_style_level">ਤਾਕਤ %1$d</string>
+    <string name="remixer_icon_style_weaker">ਕਮਜ਼ੋਰ ਸਿਗਨਲ</string>
+    <string name="remixer_icon_style_stronger">ਮਜ਼ਬੂਤ ਸਿਗਨਲ</string>
+    <string name="remixer_icon_style_no_internet">ਇੰਟਰਨੈੱਟ ਨਾ ਦਿਖਾਓ</string>
+    <string name="remixer_icon_style_apply">"ਲਾਗੂ ਕਰੋ"</string>
+    <string name="remixer_icon_style_applied">ਲਾਗੂ ਕੀਤਾ ਗਿਆ</string>
+    <string name="remixer_icon_style_restart_title">ਸਿਸਟਮ UI ਰੀਸਟਾਰਟ ਕਰੀਏ?</string>
+    <string name="remixer_icon_style_restart_message">ਨਵੇਂ ਆਈਕਨ ਲੋਡ ਕਰਨ ਲਈ ਸਥਿਤੀ ਪੱਟੀ ਰੀਸਟਾਰਟ ਹੋਵੇਗੀ।</string>
+    <string name="remixer_icon_style_sims_title">ਵੱਖਰੇ SIM ਆਈਕਨ</string>
+    <string name="remixer_icon_style_sims_summary">ਹਰੇਕ SIM ਨੂੰ ਤੁਹਾਡੀ ਸ਼ੈਲੀ ਵਿੱਚ ਆਪਣਾ ਆਈਕਨ ਮਿਲਦਾ ਹੈ, Android ਦੇ ਇਕੱਠੇ ਆਈਕਨ ਦੀ ਥਾਂ</string>
+    <string name="remixer_icon_style_restart">"ਮੁੜ-ਸ਼ੁਰੂ ਕਰੋ"</string>
+    <string name="remixer_icon_style_failed">ਆਈਕਨ ਬਦਲੇ ਨਹੀਂ ਜਾ ਸਕੇ</string>
+</resources>

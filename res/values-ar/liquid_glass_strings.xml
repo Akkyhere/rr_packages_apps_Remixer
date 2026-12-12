@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">صلب في موفّر البطارية</string>
     <string name="liquid_glass_battery_saver_summary">يُلغي الزجاج عند تشغيل موفّر البطارية</string>
     <string name="liquid_glass_footer">يُلغى الزجاج أيضًا عندما يكون الهاتف ساخنًا جدًا.</string>
+    <string name="liquid_glass_island_title">جزيرة RR</string>
+    <string name="liquid_glass_island_summary">الشريط وبطاقاته، عندما يكون مظهر الجزيرة Glass</string>
+    <string name="liquid_glass_folders_title">مجلدات الشاشة الرئيسية</string>
+    <string name="liquid_glass_folders_summary">المجلدات أثناء فتحها</string>
+    <string name="liquid_glass_folder_cards_title">بطاقات مجلدات الشاشة الرئيسية</string>
+    <string name="liquid_glass_folder_cards_summary">المجلدات المغلقة في الشاشة الرئيسية والمرساة</string>
+    <string name="liquid_glass_folder_cards_category">بطاقات المجلدات</string>
+    <string name="liquid_glass_folder_card_opacity_title">العتامة</string>
+    <string name="liquid_glass_folder_card_opacity_summary">مدى تغطية البطاقات للخلفية، مع الزجاج أو بدونه</string>
 </resources>

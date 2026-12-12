@@ -3,4 +3,23 @@
     <string name="volume_page_title">Lydstyrkepanel</string>
     <string name="volume_page_summary">Neon, Glas, Pille eller Klassisk RR</string>
     <string name="volume_timeout_title">Skjul efter</string>
+    <string name="volume_previous">Forrige look</string>
+    <string name="volume_next">Næste look</string>
+    <string name="volume_try">Prøv det</string>
+    <string name="volume_chip_left">"Venstre"</string>
+    <string name="volume_chip_ringer">Ringning</string>
+    <string name="volume_chip_ticks">Kradsstreger</string>
+    <string name="volume_chip_percent">Procent</string>
+    <string-array name="volume_style_descriptions">
+        <item>Det almindelige panel</item>
+        <item>Mørkt, med en lysende accentkant</item>
+        <item>Mat og gennemsigtig</item>
+        <item>Én bred kapsel, du trækker i, uden håndtag</item>
+        <item>Øverst, med en accentlinje</item>
+        <item>Matcher Bento-kvikmenuen</item>
+        <item>Matcher Shapes-kvikmenuen</item>
+        <item>Tynde konturer og linjeikoner</item>
+        <item>Ringetone og skydere i to nuancer</item>
+        <item>Massiv, med bløde konturer</item>
+    </string-array>
 </resources>

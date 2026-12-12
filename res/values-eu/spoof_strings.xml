@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Ez da hautatu aplikaziorik"</string>
     <string name="hide_developer_status_empty">Hautatu garatzaile-aukerak edo USB arazketa aktibatuta daudenean ondo funtzionatzen ez duten aplikazioak</string>
     <string name="hide_developer_status_clear">Garbitu</string>
+    <string name="ts_import_keybox_summary">Inportatu keybox XML fitxategi bat, edo atera bat harrapaketa batetik</string>
+    <string name="ts_keybox_extract_failed">Ezin izan da keybox bat irakurri fitxategi horretatik: %s</string>
+    <string name="ts_auto_target">Gehitu aplikazio berriak automatikoki</string>
+    <string name="ts_auto_target_summary">Instalatutako aplikazio berriak automatikoki gehitu helburu-zerrendara. Dendak, root eta sistema-tresnak eta proxy-bezeroak beti salto egiten dira.</string>
 </resources>

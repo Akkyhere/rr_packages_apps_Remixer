@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">مقفل اسکرین دوبارہ شروع کریں؟</string>
     <string name="clock_faces_restart_message">سسٹم گھڑی اور حسب ضرورت ڈیزائنز کے درمیان بدلنے پر SystemUI دوبارہ شروع ہوتا ہے۔ اسکرین ایک سیکنڈ کے لیے بند ہو جائے گی۔</string>
     <string name="clock_faces_note">پیش نظارے آپ کے مقفل اسکرین وال پیپر پر SystemUI بناتا ہے۔ رنگ، سائز اور مقام مقفل اسکرین پر فوراً تبدیل ہو جاتے ہیں۔</string>
+    <string name="clock_faces_grid">گرڈ گھڑیاں</string>
+    <string name="clock_faces_grid_tower">تاریخ ایک لمبی لکیر پر۔</string>
+    <string name="clock_faces_grid_pillar">گھنٹہ، منٹ پر۔ منٹ دوسرا رنگ لیتا ہے۔</string>
+    <string name="clock_faces_grid_stagger">چار ہندسے، دائیں جوڑا 46 dp اوپر سیٹ۔</string>
+    <string name="clock_faces_grid_block">Tower جیسا، بغیر کولن اور چوکور کونے۔</string>
+    <string name="clock_faces_grid_gala">گھنٹے منٹوں کے اوپر، چوڑے serif ہندسوں میں۔</string>
+    <string name="clock_faces_grid_column">چار تہہ شدہ ہندسے، درمیان میں تاریخ کے ساتھ۔</string>
+    <string name="clock_faces_grid_marquee">تاریخ ایک بڑے مرکزی وقت کے اوپر۔</string>
+    <string name="clock_faces_grid_ledger">تاریخ، معلومات کی لائن اور وقت، سب ایک کنارے پر۔</string>
+    <string name="clock_faces_grid_stack">گھنٹہ، منٹ کے اوپر، ایک کنارے پر۔</string>
+    <string name="clock_faces_grid_ticker">ایک قطار: وقت، دن اور معلومات، ایک بڑی ہلکی تاریخ۔</string>
+    <string name="clock_faces_grid_card">دن اور معلومات، پھر وقت، پھر ایک بڑی تاریخ۔</string>
+    <string name="clock_faces_color_hue">"ہیو"</string>
+    <string name="clock_faces_brightness">"چمکیلا پن"</string>
+    <string name="clock_faces_brightness_value">چمک · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"ٹیکسٹ بھیجیں"</string>
+    <string name="clock_faces_weight">وزن</string>
+    <string name="clock_faces_weight_value">وزن · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">وزن · چہرے کا اپنا</string>
+    <string name="clock_faces_weight_drawn">وزن کھینچے گئے ہندسوں کی لکیر کی موٹائی طے کرتا ہے۔</string>
+    <string name="clock_faces_typeface">ٹائپ فیس</string>
+    <string name="clock_faces_grid_size_hint">مقفل اسکرین گرڈ پر کالم × قطاریں</string>
+    <string name="clock_faces_grid_position">مقام</string>
+    <string name="clock_faces_grid_left">"بائیں"</string>
+    <string name="clock_faces_grid_center">درمیان</string>
+    <string name="clock_faces_grid_right">"دائیں"</string>
+    <string name="clock_faces_info">معلومات کی لائن</string>
+    <string name="clock_faces_info_off">"آف"</string>
+    <string name="clock_faces_info_own">آپ کا متن</string>
+    <string name="clock_faces_info_countdown">الٹی گنتی</string>
+    <string name="clock_faces_info_text">"ٹیکسٹ بھیجیں"</string>
+    <string name="clock_faces_info_text_empty">گھڑی کے نیچے ایک لائن لکھنے کے لیے ٹیپ کریں</string>
+    <string name="clock_faces_info_label">لیبل</string>
+    <string name="clock_faces_info_label_empty">"کوئی نہیں"</string>
+    <string name="clock_faces_info_date">"تاریخ"</string>
+    <string name="clock_faces_info_date_empty">وہ دن چنیں جس تک گننا ہے</string>
+    <string name="clock_faces_give_way">اطلاعات کے لیے جگہ بنائیں</string>
+    <string name="clock_faces_give_way_summary">اطلاعات یا میڈیا پلیئر دکھاتے وقت سکڑتا ہے، اور ambient ڈسپلے میں سرک جاتا ہے</string>
+    <string name="clock_faces_give_way_size">اطلاعات کے ساتھ سائز</string>
+    <string name="clock_faces_give_way_size_value">اطلاعات کے ساتھ سائز · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">گرڈ گھڑیاں، اگر ان کا اگلا چھوٹا سائز ہو، تو اس پر چلی جاتی ہیں۔</string>
+    <string name="clock_faces_aod_title">ہمیشہ آن چہرہ</string>
+    <string name="clock_faces_aod_same">لاک اسکرین جیسا</string>
+    <string name="clock_faces_aod_same_desc">آپ کا لاک اسکرین والا فیس، جیسا کہ ہمیشہ آن ڈسپلے دکھاتا ہے</string>
+    <string name="clock_faces_aod_system">سسٹم کلاک اپنا ہمیشہ آن والا انداز برقرار رکھتی ہے۔ یہاں استعمال کرنے کے لیے کسٹم فیس کلاک فیسز میں منتخب کریں۔</string>
+    <string name="clock_faces_aod_note">ہر فیس ویسے ہی دکھائی جاتی ہے جیسے ہمیشہ آن ڈسپلے دکھاتا ہے: سفید اور قدرے مدھم۔ سائز، پوزیشن، وزن اور معلوماتی لائن کلاک فیسز سے آتے ہیں۔ اسکرین ہمیشہ آن موڈ میں جاتے وقت فیس بدل جاتا ہے اور جاگنے پر واپس آ جاتا ہے۔</string>
 </resources>

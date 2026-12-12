@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">심도 배경화면</string>
+    <string name="depth_summary">사진 속 피사체를 시계 앞에 배치</string>
+    <string name="depth_use">깊이 배경화면 사용</string>
+    <string name="depth_stage_description">잠금 화면 미리보기. 탭하면 깨우기 동작을 다시 재생합니다</string>
+    <string name="depth_remix">리믹스하기</string>
+    <string name="depth_wake">깨우기</string>
+    <string name="depth_tilt_stepper">기울기 <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">기울기 줄이기</string>
+    <string name="depth_tilt_more">기울기 늘리기</string>
+    <string name="depth_live">실시간</string>
+    <string name="depth_legend_clock">시계</string>
+    <string name="depth_legend_subject">피사체</string>
+    <string name="depth_legend_wall">벽</string>
+    <string name="depth_legend_unit">최대 기울기에서 dp</string>
+    <string name="depth_clock">시계</string>
+    <string name="depth_clock_summary">피사체에 맞춘 잠금 화면 시계</string>
+    <string name="depth_clock_behind">피사체 뒤</string>
+    <string name="depth_tag_depth">깊이</string>
+    <string name="depth_tag_yours">직접 설정</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · 앞쪽</string>
+    <string name="depth_adjust">시계 조정</string>
+    <string name="depth_adjust_none">시계가 보통 위치한 곳</string>
+    <string name="depth_adjust_down">아래로 <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">위로 <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">오른쪽 <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">왼쪽으로 <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"완료"</string>
+    <string name="depth_adjust_size">"크기"</string>
+    <string name="depth_adjust_fit">피사체에 맞춤</string>
+    <string name="depth_adjust_canvas">잠금 화면 시계. 드래그하여 이동하거나 모서리 손잡이를 드래그하여 크기를 조절하세요</string>
+    <string name="depth_adjust_move_up">시계를 위로 이동</string>
+    <string name="depth_adjust_move_down">시계를 아래로 이동</string>
+    <string name="depth_adjust_move_left">시계를 왼쪽으로 이동</string>
+    <string name="depth_adjust_move_right">시계를 오른쪽으로 이동</string>
+    <string name="depth_framing_stacked">쌓기</string>
+    <string name="depth_framing_framed">테두리</string>
+    <string name="depth_framing_in_front">앞쪽</string>
+    <string name="depth_depth">깊이</string>
+    <string name="depth_tilt">3D 기울기</string>
+    <string name="depth_tilt_summary">자이로 센서가 시계를 피사체 뒤로 밀어 넣습니다</string>
+    <string name="depth_tilt_value">시계 ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"사용 안함"</string>
+    <string name="depth_tilt_subtle">은은하게</string>
+    <string name="depth_tilt_strong">강하게</string>
+    <string name="depth_fade">하단 페이드</string>
+    <string name="depth_fade_summary">피사체를 위젯 영역에 섞습니다 · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">끔 · 피사체가 하단까지 내려갑니다</string>
+    <string name="depth_opacity">피사체 불투명도</string>
+    <string name="depth_opacity_summary">낮추면 시계가 비쳐 보입니다 · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">동작</string>
+    <string name="depth_aod_reveal">AOD 표시</string>
+    <string name="depth_aod_reveal_summary">피사체는 강조 색상의 얇은 선이 있는 어두운 윤곽으로 표시되며, 깨어나면 주변 사진이 드러납니다</string>
+    <string name="depth_unlock_lift">잠금 해제 들어올리기</string>
+    <string name="depth_unlock_lift_summary">잠금을 해제하면 잘라낸 피사체가 떠오르며 사라집니다</string>
+    <string name="depth_subject">피사체</string>
+    <string name="depth_subject_ready">이 배경화면용 잘라낸 이미지</string>
+    <string name="depth_subject_stale">이전 배경화면용 잘라낸 이미지</string>
+    <string name="depth_subject_none">잘라낸 이미지 선택</string>
+    <string name="depth_remove">피사체 제거</string>
+    <string name="depth_remove_summary">잠금 화면이 일반 사진으로 돌아갑니다</string>
+    <string name="depth_remove_title">피사체를 제거할까요?</string>
+    <string name="depth_remove_message">다시 피사체를 잘라낼 때까지 심도 배경화면이 꺼집니다.</string>
+    <string name="depth_footer">위젯, Now Bar, 알림은 항상 피사체 위에 표시됩니다. 알림 패널을 내리면 피사체가 사라집니다.</string>
+    <string name="depth_notice_none_title">먼저 피사체를 선택하세요</string>
+    <string name="depth_notice_none">잠금 화면 사진에서 피사체를 잘라내면 시계 앞에 배치할 수 있습니다.</string>
+    <string name="depth_notice_stale_title">배경화면이 변경되었습니다.</string>
+    <string name="depth_notice_stale">피사체를 다시 잘라내세요.</string>
+    <string name="depth_notice_unsupported_title">심도를 사용할 수 없습니다</string>
+    <string name="depth_notice_service_title">잠금 화면을 불러올 수 없습니다</string>
+    <string name="depth_retry">"다시 시도"</string>
+    <string name="depth_studio_title">피사체 편집</string>
+    <string name="depth_share_label">깊이 피사체로 설정</string>
+    <string name="depth_studio_canvas">피사체 편집기. 손잡이를 드래그하여 적용 전후를 비교하세요</string>
+    <string name="depth_close">닫기</string>
+    <string name="depth_reset">"재설정"</string>
+    <string name="depth_before">이전</string>
+    <string name="depth_after">이후</string>
+    <string name="depth_tool_auto">자동 자르기</string>
+    <string name="depth_tool_add">추가</string>
+    <string name="depth_tool_erase">"삭제"</string>
+    <string name="depth_tool_soft">부드러움</string>
+    <string name="depth_tool_move">"이동"</string>
+    <string name="depth_tool_undo">"실행취소"</string>
+    <string name="depth_move_hint">드래그하여 정렬</string>
+    <string name="depth_lined_up">사진에 맞춰 정렬됨</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · 맞춤에 스냅</string>
+    <string name="depth_move_empty">아래에서 잘라낸 이미지를 선택해 배치하세요</string>
+    <string name="depth_smaller">"더 작게"</string>
+    <string name="depth_bigger">크게</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">추가 브러시</string>
+    <string name="depth_erase_brush">지우개 브러시</string>
+    <string name="depth_softness">가장자리 부드러움</string>
+    <string name="depth_import">잘라낸 이미지 사용</string>
+    <string name="depth_import_none">투명 배경의 PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · 알파 채널 확인됨</string>
+    <string name="depth_import_current">현재 피사체</string>
+    <string name="depth_import_image">"이미지"</string>
+    <string name="depth_pick">선택</string>
+    <string name="depth_replace">"교체"</string>
+    <string name="depth_apply">"적용"</string>
+    <string name="depth_saving">저장 중…</string>
+    <string name="depth_saved">피사체 저장됨</string>
+    <string name="depth_loading">배경화면 불러오는 중…</string>
+    <string name="depth_canvas_empty">아래에서 누끼 이미지를 선택하거나 추가로 피사체를 칠하세요</string>
+    <string name="depth_canvas_empty_auto">자동 잘라내기를 누르거나 아래에서 잘라낸 이미지를 고르세요</string>
+    <string name="depth_auto_working">피사체를 찾는 중…</string>
+    <string name="depth_auto_none">피사체를 찾지 못했습니다. 누끼 이미지를 사용해 보세요.</string>
+    <string name="depth_auto_failed">자동 잘라내기가 작동하지 않았습니다. 잘라낸 이미지를 사용해 보세요.</string>
+    <string name="depth_no_alpha">이 이미지에는 투명한 배경이 없습니다. 누끼 이미지를 사용하세요. 사진이나 갤러리에서 피사체를 복사하거나 아무 편집기에서 배경을 제거하세요</string>
+    <string name="depth_bad_image">이미지를 열 수 없습니다</string>
+    <string name="depth_empty_image">이 이미지는 완전히 투명합니다</string>
+    <string name="depth_error_invalid">피사체를 저장할 수 없습니다. 다시 시도하세요</string>
+    <string name="depth_error_empty">선택된 영역이 없습니다. 먼저 사진의 일부를 추가하세요</string>
+    <string name="depth_error_stale">편집 중에 배경화면이 변경되었습니다. 피사체 편집을 다시 여세요</string>
+    <string name="depth_error_unsupported">심도를 사용하려면 잠금 화면 배경화면이 사진이어야 합니다</string>
+    <string name="depth_error_service">System UI가 응답하지 않았습니다. 다시 시도하세요</string>
+</resources>

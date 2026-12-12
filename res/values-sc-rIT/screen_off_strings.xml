@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="screen_off_speed_slow">Lentu</string>
+    <string name="screen_off_equalizer">Ecualizadore</string>
+    <string name="screen_off_scan">Iscansiona</string>
+    <string name="screen_off_blink">Lampìgia</string>
+    <string name="screen_off_scale">Iscala</string>
+    <string name="screen_off_shutter">Oturadore</string>
+</resources>

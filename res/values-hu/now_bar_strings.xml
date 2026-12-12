@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Módosítás"</string>
     <string name="now_bar_glance_settings">Google-alkalmazás beállításai</string>
     <string name="now_bar_glance_settings_summary">Ahol a Pillanatnyi nézet és a Sportok beállíthatók, ha a Google-alkalmazás felajánlja ezen az eszközön</string>
+    <string name="now_bar_modes">Ne zavarjanak és módok</string>
+    <string name="now_bar_modes_summary">A bekapcsolt mód és annak befejezési ideje</string>
+    <string name="now_bar_above_fingerprint">Az ujjlenyomat-érzékelő felett</string>
+    <string name="now_bar_above_fingerprint_summary">Az állapotsort tisztán tartja az ujjlenyomat-ikontól</string>
+    <string name="now_bar_show_activities">Tevékenységek</string>
+    <string name="now_bar_show_live">Élő</string>
+    <string name="now_bar_show_device">"Eszköz"</string>
 </resources>

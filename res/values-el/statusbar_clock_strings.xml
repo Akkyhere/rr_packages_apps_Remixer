@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline δίπλα στην ώρα</string>
     <string name="sb_clock_flatline_summary">Η γραμμή καρδιακού ρυθμού του RR μέσα στο chip: χτυπά με τη μουσική, κάνει αιχμή όταν έρχεται ειδοποίηση</string>
+    <string name="sb_privacy_indicators_category">Ενδείξεις απορρήτου</string>
+    <string name="sb_mic_camera_indicator_title">Ένδειξη μικροφώνου και κάμερας</string>
+    <string name="sb_mic_camera_indicator_summary">Εμφάνιση ένδειξης όταν μια εφαρμογή χρησιμοποιεί το μικρόφωνο ή την κάμερα</string>
+    <string name="sb_location_indicator_title">Ένδειξη τοποθεσίας</string>
+    <string name="sb_location_indicator_summary">Εμφάνιση ένδειξης όταν μια εφαρμογή χρησιμοποιεί την τοποθεσία</string>
+    <string name="sb_projection_indicator_title">Ένδειξη κοινής χρήσης οθόνης</string>
+    <string name="sb_projection_indicator_summary">Εμφάνιση ένδειξης όταν η οθόνη κοινοποιείται ή εγγράφεται</string>
 </resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">सिग्नल र Wi-Fi आइकनहरू</string>
+    <string name="remixer_signal_icon">मोबाइल सिग्नल</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">सिग्नल</string>
+    <string name="remixer_icon_style_stock">स्टक</string>
+    <string name="remixer_icon_style_signal_deck">सिग्नल डेक</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi डेक</string>
+    <string name="remixer_icon_style_deck_description">%1$s डेक: %2$s</string>
+    <string name="remixer_icon_style_previous">अघिल्लो शैली</string>
+    <string name="remixer_icon_style_next">अर्को शैली</string>
+    <string name="remixer_icon_style_matched">मिल्दो जोडी</string>
+    <string name="remixer_icon_style_mixed">मिलाउनुहोस् र मेल खाने बनाउनुहोस्</string>
+    <string name="remixer_icon_style_link">सिग्नल र Wi-Fi मिलाइराख्नुहोस्</string>
+    <string name="remixer_icon_style_unlink">सिग्नल र Wi-Fi शैली मिलाउनुहोस्</string>
+    <string name="remixer_icon_style_level">बल %1$d</string>
+    <string name="remixer_icon_style_weaker">कमजोर सिग्नल</string>
+    <string name="remixer_icon_style_stronger">बलियो सिग्नल</string>
+    <string name="remixer_icon_style_no_internet">इन्टरनेट नभएको देखाउनुहोस्</string>
+    <string name="remixer_icon_style_apply">"लागू गर्नुहोस्"</string>
+    <string name="remixer_icon_style_applied">लागू भयो</string>
+    <string name="remixer_icon_style_restart_title">System UI पुनः सुरु गर्ने हो?</string>
+    <string name="remixer_icon_style_restart_message">नयाँ आइकनहरू लोड गर्न स्थिति पट्टी पुनः सुरु हुन्छ।</string>
+    <string name="remixer_icon_style_sims_title">छुट्टाछुट्टै SIM आइकनहरू</string>
+    <string name="remixer_icon_style_sims_summary">Android को थुप्रिएको आइकनको सट्टा प्रत्येक SIM ले आफ्नै शैलीमा आइकन पाउँछ</string>
+    <string name="remixer_icon_style_restart">"रिस्टार्ट गर्नुहोस्"</string>
+    <string name="remixer_icon_style_failed">आइकनहरू बदल्न सकिएन</string>
+</resources>

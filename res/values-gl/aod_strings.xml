@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Pantalla sempre activa"</string>
+    <string name="aod_mode">Cando se mostra</string>
+    <string name="aod_mode_settings">Como se configurou en Axustes</string>
+    <string name="aod_mode_all_day">Todo o día</string>
+    <string name="aod_mode_scheduled">"Planificado"</string>
+    <string name="aod_mode_tap_lift">Tocar ou levantar</string>
+    <string name="aod_mode_notifications">Só notificacións novas</string>
+    <string name="aod_mode_scheduled_window">Programado · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Inicio</string>
+    <string name="aod_to">Fin</string>
+    <string name="aod_face">"Cara"</string>
+    <string name="aod_minmode_title">Modo mínimo sempre activo</string>
+    <string name="aod_minmode_summary">Permitir que as aplicacións compatibles, como Google Maps, mostren unha pantalla de baixo consumo en lugar da pantalla sempre activa</string>
+    <string name="aod_footer">Todo o día, Tocar ou levantar e Só notificacións novas cambian a configuración da pantalla sempre activa unha soa vez; podes cambiala máis tarde en Axustes. Programado activa a pantalla sempre activa ao inicio, desde a próxima vez que se apague a pantalla, e desactívaa ao final. Espera mentres está activo Nightstand ou mentres o Aforro de batería pausa a pantalla sempre activa.</string>
+</resources>

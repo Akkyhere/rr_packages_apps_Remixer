@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline ժամի կողքին</string>
     <string name="sb_clock_flatline_summary">RR-ի սրտի ռիթմի գիծը չիպի մեջ՝ զարկվում է երաժշտությանը, սուր է դառնում ծանուցման դեպքում</string>
+    <string name="sb_privacy_indicators_category">Գաղտնիության ցուցիչներ</string>
+    <string name="sb_mic_camera_indicator_title">Խոսափողի և տեսախցիկի ցուցիչ</string>
+    <string name="sb_mic_camera_indicator_summary">Ցույց տալ ցուցիչ, երբ հավելվածը օգտագործում է խոսափողը կամ տեսախցիկը</string>
+    <string name="sb_location_indicator_title">Գտնվելու վայրի ցուցիչ</string>
+    <string name="sb_location_indicator_summary">Ցույց տալ ցուցիչ, երբ որևէ հավելված օգտագործում է տեղորոշումը</string>
+    <string name="sb_projection_indicator_title">Էկրանի համօգտագործման ցուցիչ</string>
+    <string name="sb_projection_indicator_summary">Ցույց տալ ցուցիչ, երբ էկրանը համօգտագործվում է կամ ձայնագրվում</string>
 </resources>

@@ -69,4 +69,8 @@
         <item>ପ୍ରତି ଅନଲକରେ ଭିନ୍ନ ଲୁକ</item>
         <item>ପ୍ରତିଦିନ ଭିନ୍ନ ଲୁକ</item>
     </string-array>
+    <string name="looks_rename">"ରିନେମ କରନ୍ତୁ"</string>
+    <string name="looks_part_shortcuts">ଲକ ସ୍କ୍ରିନ ସର୍ଟକଟ</string>
+    <string name="looks_shortcuts_swipe">ବ୍ୟବହାର କରିବାକୁ ଉପରକୁ ସ୍ୱାଇପ କରନ୍ତୁ ବା ଧରି ରଖନ୍ତୁ</string>
+    <string name="looks_shortcuts_hold">ବ୍ୟବହାର କରିବାକୁ ଦୀର୍ଘ ସମୟ ଚାପନ୍ତୁ</string>
 </resources>

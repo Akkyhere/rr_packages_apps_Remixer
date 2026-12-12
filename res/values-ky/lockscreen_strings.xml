@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Жакындык сенсору жабылганда экран күйбөйт жана басууларга жооп бербейт</string>
     <string name="screen_on_time_title">Экранды күйгүзүлгөн убакыт</string>
     <string name="screen_on_time_summary">Кубатталып жатканда жана Battery Saver картасында кулпуланган экранда толук кубаттоодон бери экран күйгөн убакытты көрсөтүү</string>
+    <string name="lockscreen_shortcut_swipe_title">Ыкчам баскычтарды жогору сыпыруу</string>
+    <string name="lockscreen_shortcut_swipe_summary">Кулпуланган экрандын ыкчам баскычын колдонуу үчүн жогору сүйрөңүз</string>
+    <string name="lockscreen_tap_ambient_title">Басуу менен фондук режимди көрсөтүү</string>
+    <string name="lockscreen_tap_ambient_summary">Экран өчүк болгондо басуу телефонду ойготпостон, фондук дисплейди көрсөтөт</string>
+    <string name="lock_category_unlock">Кулпусун ачуу</string>
+    <string name="unlock_to_home_title">Кулпусу ачылгандан кийин</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Акыркы колдонмого кайтуу</item>
+        <item>PIN, үлгү же сырсөз киргизилгенден кийин башкы экранга өтүү</item>
+        <item>Ар дайым башкы экранга өтүү</item>
+    </string-array>
 </resources>

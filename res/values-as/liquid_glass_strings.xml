@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">বেটাৰী সঞ্চয়ত সলিড</string>
     <string name="liquid_glass_battery_saver_summary">বেটাৰী সঞ্চয় অন থকাৰ সময়ত কাচ বন্ধ হয়</string>
     <string name="liquid_glass_footer">ফোন অতি গৰম হ\'লেও কাচ বন্ধ হয়।</string>
+    <string name="liquid_glass_island_title">RR দ্বীপ</string>
+    <string name="liquid_glass_island_summary">পিল আৰু ইয়াৰ কাৰ্ডবোৰ, দ্বীপৰ ৰূপ Glass হ\'লে</string>
+    <string name="liquid_glass_folders_title">গৃহ স্ক্ৰীনৰ ফোল্ডাৰ</string>
+    <string name="liquid_glass_folders_summary">খোলা অৱস্থাত ফোল্ডাৰ</string>
+    <string name="liquid_glass_folder_cards_title">গৃহ স্ক্ৰীনৰ ফোল্ডাৰ কাৰ্ড</string>
+    <string name="liquid_glass_folder_cards_summary">গৃহ স্ক্ৰীন আৰু ডকত বন্ধ থকা ফোল্ডাৰ</string>
+    <string name="liquid_glass_folder_cards_category">ফোল্ডাৰ কাৰ্ড</string>
+    <string name="liquid_glass_folder_card_opacity_title">অস্বচ্ছতা</string>
+    <string name="liquid_glass_folder_card_opacity_summary">কাৰ্ডবোৰে ৱালপেপাৰ কিমান ঢাকে, গ্লাচৰ সৈতে বা অবিহনে</string>
 </resources>

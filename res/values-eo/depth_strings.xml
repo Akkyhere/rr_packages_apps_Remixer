@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">Horloĝo</string>
+    <string name="depth_clock">Horloĝo</string>
+    <string name="depth_adjust_done">Farite</string>
+    <string name="depth_retry">Reprovi</string>
+    <string name="depth_reset">Restarigi</string>
+</resources>

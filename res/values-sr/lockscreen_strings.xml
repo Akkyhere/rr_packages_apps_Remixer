@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Док сензор близине је прекривен, екран се не буди и занемарује додир</string>
     <string name="screen_on_time_title">Време укљученог екрана</string>
     <string name="screen_on_time_summary">Приказуј време укљученог екрана од последњег потпуног пуњења на закључаном екрану током пуњења и на плочици Штедње батерије</string>
+    <string name="lockscreen_shortcut_swipe_title">Превуците нагоре на пречицама</string>
+    <string name="lockscreen_shortcut_swipe_summary">Превуците пречицу са закључаног екрана нагоре да је користите</string>
+    <string name="lockscreen_tap_ambient_title">Додирните за амбијент</string>
+    <string name="lockscreen_tap_ambient_summary">Додир при искљученом екрану приказује амбијентални приказ уместо буђења телефона</string>
+    <string name="lock_category_unlock">Откључавање</string>
+    <string name="unlock_to_home_title">Након откључавања</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Врати се на последњу апликацију</item>
+        <item>Иди на почетни екран после ПИН-а, обрасца или лозинке</item>
+        <item>Увек иди на почетни екран</item>
+    </string-array>
 </resources>

@@ -3,4 +3,23 @@
     <string name="volume_page_title">音量面板</string>
     <string name="volume_page_summary">霓虹、玻璃、橫條或經典 RR</string>
     <string name="volume_timeout_title">多久後隱藏</string>
+    <string name="volume_previous">上一個外觀</string>
+    <string name="volume_next">下一個外觀</string>
+    <string name="volume_try">試一試</string>
+    <string name="volume_chip_left">"左"</string>
+    <string name="volume_chip_ringer">鈴聲</string>
+    <string name="volume_chip_ticks">刻度</string>
+    <string name="volume_chip_percent">百分比</string>
+    <string-array name="volume_style_descriptions">
+        <item>原生面板</item>
+        <item>深色，帶發光的強調色輪廓</item>
+        <item>磨砂且通透</item>
+        <item>一個可拖動的寬條，無把手</item>
+        <item>位於頂部，帶強調色條</item>
+        <item>與 Bento 快速設定一致</item>
+        <item>與 Shapes 快速設定一致</item>
+        <item>細輪廓和線條圖示</item>
+        <item>鈴聲和滑塊採用兩種色調</item>
+        <item>實心，帶柔和輪廓</item>
+    </string-array>
 </resources>

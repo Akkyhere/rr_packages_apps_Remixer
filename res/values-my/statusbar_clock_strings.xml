@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">အချိန်ဘေးရှိ Flatline</string>
     <string name="sb_clock_flatline_summary">RR ၏ နှလုံးခုန်လိုင်းသည် အကွက်အတွင်း၌ သီချင်းနှင့်အတူ ခုန်ပြီး အကြောင်းကြားချက် ရောက်သောအခါ တက်လာသည်</string>
+    <string name="sb_privacy_indicators_category">ပုဂ္ဂိုလ်ရေးလုံခြုံမှု အညွှန်းများ</string>
+    <string name="sb_mic_camera_indicator_title">မိုက်ခရိုဖုန်း နှင့် ကင်မရာ အညွှန်း</string>
+    <string name="sb_mic_camera_indicator_summary">အက်ပ်တစ်ခုက မိုက်ခရိုဖုန်း သို့မဟုတ် ကင်မရာ သုံးသည့်အခါ အညွှန်းပြပါ</string>
+    <string name="sb_location_indicator_title">တည်နေရာ အညွှန်း</string>
+    <string name="sb_location_indicator_summary">အက်ပ်တစ်ခုက တည်နေရာ သုံးသည့်အခါ အညွှန်းပြပါ</string>
+    <string name="sb_projection_indicator_title">ဖန်သားပြင် မျှဝေမှု အညွှန်း</string>
+    <string name="sb_projection_indicator_summary">ဖန်သားပြင် မျှဝေသည် သို့မဟုတ် ရိုက်ကူးသည့်အခါ အညွှန်းပြပါ</string>
 </resources>

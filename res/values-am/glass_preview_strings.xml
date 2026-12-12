@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"ልጣፍ"</string>
+    <string name="glass_preview_background_light">"ቀላል"</string>
+    <string name="glass_preview_background_lines">መስመሮች</string>
+    <string name="glass_preview_buttons">"አዝራሮች"</string>
+    <string name="glass_preview_panels">"ፓነሎች"</string>
+    <string name="glass_preview_now_playing">"አሁን እየተጫወተ ያለ"</string>
+    <string name="glass_preview_tile_internet">"በይነመረብ"</string>
+    <string name="glass_preview_channel">የLiquid Glass ቅድመ-ዕይታ</string>
+    <string name="glass_preview_sample_text">ይህ ምሳሌ ማሳወቂያ ነው</string>
+    <string name="glass_melt_try_title">ለመቅለጥ ሞክር</string>
+    <string name="glass_melt_try_hint">ጠብታዎቹን እርስ በእርስ ጎትት። ሲጨርሱ ተመለስ</string>
+</resources>

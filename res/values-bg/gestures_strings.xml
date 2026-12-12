@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Ред с инструменти</string>
     <string name="sidebar_tools_summary">Екранна снимка и фенерче под приложенията ви</string>
     <string name="sidebar_footer">Дръжката е тънка линия в акцентния ви цвят; плъзнете я, за да я преместите по ръба. При жестова навигация заема само своята част от ръба, а връщането работи навсякъде другаде.</string>
+    <string name="pie_category_where">Къде се отваря</string>
+    <string name="pie_category_look">Профил</string>
+    <string name="three_finger_swipe_title">Плъзване с три пръста надолу</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Няма действие</item>
+        <item>"Екранна снимка"</item>
+        <item>Частична екранна снимка</item>
+        <item>"Скорошни приложения"</item>
+        <item>Последното приложение</item>
+        <item>"Разделен екран"</item>
+        <item>"Отваряне на камерата"</item>
+        <item>Пускане или пауза на музиката</item>
+        <item>Промяна на режима на звънене</item>
+        <item>Изключи екрана</item>
+        <item>"Асистент"</item>
+    </string-array>
 </resources>

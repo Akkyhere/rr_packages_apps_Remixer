@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Цвета значков</string>
+    <string name="icon_colors_default">"По умолчанию"</string>
+    <string name="icon_colors_accent">Акцент</string>
+    <string name="icon_colors_custom">Свой</string>
+    <string name="icon_colors_wallpaper">"Обои"</string>
+    <string name="icon_colors_app">Белое приложение</string>
+    <string name="icon_colors_lock">"Заблокированный экран"</string>
+    <string name="icon_colors_lock_summary">Значки, оператор связи и батарея на заблокированном экране</string>
+    <string name="icon_colors_shade">Заголовок шторки</string>
+    <string name="icon_colors_shade_summary">Часы, значки и батарея над быстрыми настройками</string>
+    <string name="icon_colors_warnings">Предупреждения о батарее</string>
+    <string name="icon_colors_warnings_summary">Зелёный — зарядка, красный — мало, жёлтый — экономия</string>
+    <string name="icon_colors_hue">"Оттенок"</string>
+    <string name="icon_colors_pick">Выберите любой цвет</string>
+    <string name="icon_colors_pick_summary">Подойдёт любой цвет. Для тёмных и светлых полос подберутся оттенки, которые хорошо читаются.</string>
+    <string name="icon_colors_parts">Раскрасить</string>
+    <string name="icon_colors_clock">Часы</string>
+    <string name="icon_colors_notifications">"Уведомления"</string>
+    <string name="icon_colors_signal">Мобильная связь</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Батарея"</string>
+    <string name="icon_colors_other">Другие значки</string>
+    <string name="icon_colors_traffic">Трафик сети</string>
+    <string name="icon_colors_note">Применяется сразу, перезапуск System UI не нужен. Сигнал и Wi-Fi сохраняют стиль, выбранный в разделе «Значки сигнала и Wi-Fi».</string>
+</resources>

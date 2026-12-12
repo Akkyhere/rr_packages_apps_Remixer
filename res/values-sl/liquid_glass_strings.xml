@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Neprosojno v varčevanju z baterijo</string>
     <string name="liquid_glass_battery_saver_summary">Izklopi steklo, ko je vklopljeno varčevanje z baterijo</string>
     <string name="liquid_glass_footer">Steklo se izklopi tudi, ko je telefon zelo vroč.</string>
+    <string name="liquid_glass_island_title">RR otok</string>
+    <string name="liquid_glass_island_summary">Vrstica in njene kartice, ko je videz otoka Steklo</string>
+    <string name="liquid_glass_folders_title">Mape na začetnem zaslonu</string>
+    <string name="liquid_glass_folders_summary">Mape, ko so odprte</string>
+    <string name="liquid_glass_folder_cards_title">Kartice map na začetnem zaslonu</string>
+    <string name="liquid_glass_folder_cards_summary">Zaprte mape na začetnem zaslonu in v pripeti vrstici</string>
+    <string name="liquid_glass_folder_cards_category">Kartice map</string>
+    <string name="liquid_glass_folder_card_opacity_title">Neprosojnost</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Kolikšen del ozadja pokrivajo kartice, s steklom ali brez</string>
 </resources>

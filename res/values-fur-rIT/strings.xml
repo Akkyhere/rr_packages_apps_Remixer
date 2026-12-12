@@ -66,4 +66,16 @@
     <string name="wallpaper_apply_home">Schermade di inizi</string>
     <string name="wallpaper_apply_lock">Schermade di bloc</string>
     <string name="remixer_navbar_category">Sbare di navigazion</string>
+    <string name="sb_category_general">Gjenerâls</string>
+    <string name="notification_category_alerts">Alertis</string>
+    <string name="notification_category_sounds">Suns</string>
+    <string name="theme_category_style">Stîl</string>
+    <string name="lock_category_clock">Orloi</string>
+    <string name="lock_category_fingerprint">Impront digjitâl</string>
+    <string name="lock_category_media">Multimedia</string>
+    <string name="lock_category_shortcuts">Scurtis</string>
+    <string name="lock_category_charging">In cjarie</string>
+    <string name="nav_category_gestures">Mots</string>
+    <string name="misc_category_screenshots">Schermadis</string>
+    <string name="navbar_category_buttons">Botons</string>
 </resources>

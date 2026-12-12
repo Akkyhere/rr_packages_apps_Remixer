@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">שורת כלים</string>
     <string name="sidebar_tools_summary">צילום מסך ופנס מתחת לאפליקציות שלכם</string>
     <string name="sidebar_footer">הידית היא קו דק בצבע הראשי שלכם; גררו אותה כדי להזיז אותה לאורך הקצה. עם ניווט במחוות היא מכסה רק את החלק שלה בקצה, והחזרה פועלת בכל שאר המקומות.</string>
+    <string name="pie_category_where">היכן נפתח</string>
+    <string name="pie_category_look">תבנית</string>
+    <string name="three_finger_swipe_title">החלקה כלפי מטה עם שלוש אצבעות</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>ללא פעולה</item>
+        <item>"צילום מסך"</item>
+        <item>צילום מסך חלקי</item>
+        <item>"האפליקציות האחרונות"</item>
+        <item>מעבר ליישום אחרון</item>
+        <item>"מסך מפוצל"</item>
+        <item>"פתיחת המצלמה"</item>
+        <item>הפעלה או השהיה של מוזיקה</item>
+        <item>החלף מצבי צלצול</item>
+        <item>כיבוי המסך</item>
+        <item>עוזר</item>
+    </string-array>
 </resources>

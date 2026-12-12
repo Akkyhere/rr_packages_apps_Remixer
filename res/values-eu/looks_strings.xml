@@ -65,4 +65,8 @@
         <item>Look desberdin bat desblokeo bakoitzean</item>
         <item>Look desberdin bat egunero</item>
     </string-array>
+    <string name="looks_rename">"Aldatu izena"</string>
+    <string name="looks_part_shortcuts">Pantaila blokeatuaren lasterbideak</string>
+    <string name="looks_shortcuts_swipe">Keinu egin gora edo luze sakatu erabiltzeko</string>
+    <string name="looks_shortcuts_hold">Luze sakatu erabiltzeko</string>
 </resources>

@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Батарея үнемдегіште қатты</string>
     <string name="liquid_glass_battery_saver_summary">Батарея үнемдегіш қосулы болғанда шынысын өшіреді</string>
     <string name="liquid_glass_footer">Телефон өте қызғанда да шыны өшеді.</string>
+    <string name="liquid_glass_island_title">RR Island</string>
+    <string name="liquid_glass_island_summary">Island көрінісі Glass болғанда, пилл мен оның карточкалары</string>
+    <string name="liquid_glass_folders_title">Негізгі экран қалталары</string>
+    <string name="liquid_glass_folders_summary">Ашық тұрғандағы қалталар</string>
+    <string name="liquid_glass_folder_cards_title">Негізгі экран қалта карточкалары</string>
+    <string name="liquid_glass_folder_cards_summary">Негізгі экран мен док жабық қалталары</string>
+    <string name="liquid_glass_folder_cards_category">Қалта карточкалары</string>
+    <string name="liquid_glass_folder_card_opacity_title">Мөлдірлік</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Карточкалар тұсқағазды қаншалық жауып тұрады, шыны әсерімен немесе онсыз</string>
 </resources>

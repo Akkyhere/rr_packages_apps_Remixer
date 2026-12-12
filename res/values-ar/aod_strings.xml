@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"تشغيل الشاشة دائمًا"</string>
+    <string name="aod_mode">متى تظهر</string>
+    <string name="aod_mode_settings">كما هو مضبوط في الإعدادات</string>
+    <string name="aod_mode_all_day">اليوم بأكمله</string>
+    <string name="aod_mode_scheduled">"مُجدوَل"</string>
+    <string name="aod_mode_tap_lift">النقر أو الرفع</string>
+    <string name="aod_mode_notifications">الإشعارات الجديدة فقط</string>
+    <string name="aod_mode_scheduled_window">مجدول · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">يبدأ</string>
+    <string name="aod_to">ينتهي</string>
+    <string name="aod_face">"بصمة الوجه"</string>
+    <string name="aod_minmode_title">وضع الحد الأدنى الدائم للعرض</string>
+    <string name="aod_minmode_summary">السماح للتطبيقات المدعومة مثل خرائط Google بعرض شاشة منخفضة الطاقة بدلًا من شاشة العرض الدائم</string>
+    <string name="aod_footer">طوال اليوم، والنقر أو الرفع، والإشعارات الجديدة فقط تغيّر إعدادات العرض الدائم مرة واحدة؛ يمكنك تغييرها لاحقًا من الإعدادات. الوضع المجدول يُشغّل العرض الدائم عند البداية، من المرة التالية التي تُطفأ فيها الشاشة، ويُطفئه عند النهاية. ينتظر أثناء تشغيل وضع الساعة الليلية، أو عندما يوقفه توفير البطارية مؤقتًا.</string>
+</resources>

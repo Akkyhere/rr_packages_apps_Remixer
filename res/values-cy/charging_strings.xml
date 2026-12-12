@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_apply">Gosod</string>
+    <string name="charging_off">I ffwrdd</string>
+    <string name="charging_style_bliss_flash">Fflach</string>
+    <string name="charging_source_nothing">Dim byd</string>
+    <string name="charging_speed_fast">Cyflym</string>
+    <string name="charging_label_normal">Yn gwefru</string>
+    <string name="charging_label_fast">Gwefru cyflym</string>
+    <string name="charging_effects_off">I ffwrdd</string>
+    <string name="charging_effects_lockscreen">Sgrin glo</string>
+    <string name="charging_effects_green">Gwyrdd</string>
+</resources>

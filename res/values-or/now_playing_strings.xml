@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"ଆଇକନ"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel କ୍ଲାସିକ</string>
+    <string name="remixer_now_playing_classic_tag">ପୁରୁଣା Pixel ଗୁଡ଼ିକ</string>
+    <string name="remixer_now_playing_art">ଆଲବମ ଆର୍ଟ</string>
+    <string name="remixer_now_playing_art_tag">ଗୀତର କଭର</string>
+    <string name="remixer_now_playing_island">ଆଇଲ୍ୟାଣ୍ଡ ମଧ୍ୟ ଏହା ବ୍ୟବହାର କରେ</string>
+    <string name="remixer_now_playing_island_summary">ପିଲର ଆଗ ଏବଂ କାର୍ଡର ଛବି</string>
+    <string name="remixer_now_playing_note">ପ୍ରତ୍ୟେକ ମେଳ ପରେ ଆଲବମ ଆର୍ଟ ଟିକିଏ ପରେ ଦେଖାଯାଏ। ଆସିବା ପର୍ଯ୍ୟନ୍ତ, କିମ୍ବା ଗୀତର କଭର ନ ଥିଲେ, Pixel 2026 ଆଇକନ ଦେଖାଯିବ।</string>
+</resources>

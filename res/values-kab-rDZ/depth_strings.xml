@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">Tamrint</string>
+    <string name="depth_clock">Tamrint</string>
+    <string name="depth_adjust_done">Immed</string>
+    <string name="depth_adjust_size">Tiddi</string>
+    <string name="depth_tilt_off">Insa</string>
+    <string name="depth_retry">Ɛreḍ tikkelt nniḍen</string>
+    <string name="depth_reset">Wennez</string>
+    <string name="depth_tool_erase">Effacer</string>
+    <string name="depth_tool_move">Senkez</string>
+    <string name="depth_tool_undo">Err-d</string>
+    <string name="depth_smaller">D ameẓẓyan nezzeh</string>
+    <string name="depth_import_image">Tugna</string>
+    <string name="depth_replace">Semselsi</string>
+    <string name="depth_apply">Snes</string>
+</resources>

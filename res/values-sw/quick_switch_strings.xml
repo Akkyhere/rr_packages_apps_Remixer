@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Kizindua</string>
+    <string name="quick_switch_title">Kubadili haraka</string>
+    <string name="quick_switch_intro">Skrini yako ya kwanza na zilizotumika majuzi zinatoka kwa kizindua kimoja kwa wakati mmoja.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Inatumika"</string>
+    <string name="quick_switch_selected">"Umechagua"</string>
+    <string name="quick_switch_double_tap_title">Gusa mara mbili ili kulala</string>
+    <string name="quick_switch_double_tap_summary">Kwenye nafasi tupu ya skrini ya kwanza</string>
+    <string name="quick_switch_hide_pill_title">Ficha sehemu ya miguso ya kuvuta</string>
+    <string name="quick_switch_foot">Kila kizindua huhifadhi skrini yake ya kwanza. Aikoni za neon, Slim na Spin za zilizotumika majuzi zitabaki na RR Launcher.</string>
+    <string name="quick_switch_restart_into">Anzisha upya na utumie <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Badili hadi <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Simu itaanzisha upya mfumo wake ili kubadili. Programu zilizofunguliwa zitafungwa. Skrini yako ya kwanza ya <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> itahifadhiwa utakaporudi.</string>
+    <string name="quick_switch_confirm_restart">"Zima kisha uwashe"</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"ຮູບພື້ນຫຼັງ"</string>
+    <string name="glass_preview_background_light">"ໜ້ອຍ"</string>
+    <string name="glass_preview_background_lines">ເສັ້ນ</string>
+    <string name="glass_preview_buttons">"ປຸ່ມ"</string>
+    <string name="glass_preview_panels">"ແຜງ"</string>
+    <string name="glass_preview_now_playing">ກຳລັງຫຼິ້ນ</string>
+    <string name="glass_preview_tile_internet">"ອິນເຕີເນັດ"</string>
+    <string name="glass_preview_channel">ຕົວຢ່າງ Liquid Glass</string>
+    <string name="glass_preview_sample_text">ນີ້ແມ່ນການແຈ້ງເຕືອນຕົວຢ່າງ</string>
+    <string name="glass_melt_try_title">ລອງລະລາຍ</string>
+    <string name="glass_melt_try_hint">ລາກຢົດນ້ຳໃສ່ກັນ ເມື່ອສຳເລັດໃຫ້ກັບຄືນ</string>
+</resources>

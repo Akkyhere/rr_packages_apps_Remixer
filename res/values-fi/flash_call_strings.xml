@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Saapuvat puhelut"</string>
+    <string name="flashlight_on_call_title">Vilkuta taskulamppua saapuvasta puhelusta</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ohita Älä häiritse</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Vilkuta, vaikka Älä häiritse on päällä</string>
+    <string name="flashlight_on_call_rate_title">Vilkkumisen tahti</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Ei käytössä"</item>
+        <item>Soidessa</item>
+        <item>Kun soittoääni on äänetön</item>
+        <item>Kun täysin hiljaa (ei soittoa eikä värinää)</item>
+        <item>"Aina"</item>
+    </string-array>
+</resources>

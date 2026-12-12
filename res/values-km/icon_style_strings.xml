@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">រូបតំណាងសញ្ញា &amp; Wi-Fi</string>
+    <string name="remixer_signal_icon">សញ្ញាទូរស័ព្ទ</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">សញ្ញា</string>
+    <string name="remixer_icon_style_stock">ស្តង់ដារ</string>
+    <string name="remixer_icon_style_signal_deck">ផ្ទាំងសញ្ញា</string>
+    <string name="remixer_icon_style_wifi_deck">ផ្ទាំង Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">ផ្ទាំង %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">រចនាប័ទ្មមុន</string>
+    <string name="remixer_icon_style_next">រចនាប័ទ្មបន្ទាប់</string>
+    <string name="remixer_icon_style_matched">គូដូចគ្នា</string>
+    <string name="remixer_icon_style_mixed">លាយ &amp; ផ្គូផ្គង</string>
+    <string name="remixer_icon_style_link">រក្សាសញ្ញា និង Wi-Fi ឱ្យដូចគ្នា</string>
+    <string name="remixer_icon_style_unlink">លាយរចនាប័ទ្មសញ្ញា និង Wi-Fi</string>
+    <string name="remixer_icon_style_level">កម្លាំង %1$d</string>
+    <string name="remixer_icon_style_weaker">សញ្ញាខ្សោយជាង</string>
+    <string name="remixer_icon_style_stronger">សញ្ញាខ្លាំងជាង</string>
+    <string name="remixer_icon_style_no_internet">បង្ហាញគ្មានអ៊ីនធឺណិត</string>
+    <string name="remixer_icon_style_apply">"ដាក់ប្រើ"</string>
+    <string name="remixer_icon_style_applied">បានអនុវត្ត</string>
+    <string name="remixer_icon_style_restart_title">ចាប់ផ្ដើមឡើងវិញ SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">របារស្ថានភាពចាប់ផ្ដើមឡើងវិញ ដើម្បីផ្ទុករូបតំណាងថ្មី។</string>
+    <string name="remixer_icon_style_sims_title">រូបតំណាងស៊ីមដាច់ដោយឡែក</string>
+    <string name="remixer_icon_style_sims_summary">ស៊ីមនីមួយៗមានរូបតំណាងរបស់ខ្លួនតាមរចនាប័ទ្មរបស់អ្នក ជំនួសឱ្យរូបតំណាង Android ដែលជាប់គ្នា</string>
+    <string name="remixer_icon_style_restart">"ចាប់ផ្ដើមឡើងវិញ"</string>
+    <string name="remixer_icon_style_failed">មិនអាចប្ដូររូបតំណាងបានទេ</string>
+</resources>

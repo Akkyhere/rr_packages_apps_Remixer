@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Информация на заблокированном экране"</string>
+    <string name="aod_mode">Когда показывать</string>
+    <string name="aod_mode_settings">Как задано в настройках</string>
+    <string name="aod_mode_all_day">"Целый день"</string>
+    <string name="aod_mode_scheduled">"По расписанию"</string>
+    <string name="aod_mode_tap_lift">Нажатием или поднятием</string>
+    <string name="aod_mode_notifications">Только новые уведомления</string>
+    <string name="aod_mode_scheduled_window">По расписанию · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Начало</string>
+    <string name="aod_to">Конец</string>
+    <string name="aod_face">"Модель лица"</string>
+    <string name="aod_minmode_title">Минимальный режим «всегда на экране»</string>
+    <string name="aod_minmode_summary">Разрешить поддерживаемым приложениям, например Google Maps, показывать экран с низким энергопотреблением вместо режима «Всегда на экране»</string>
+    <string name="aod_footer">Параметры «Весь день», «Нажатием или поднятием» и «Только новые уведомления» однократно меняют настройки режима «Всегда на экране»; их можно изменить позже в настройках. «По расписанию» включает режим в начале, начиная со следующего выключения экрана, и выключает в конце. Режим ждёт, пока работает «Ночной режим», или пока «Экономия заряда» приостанавливает «Всегда на экране».</string>
+</resources>

@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"કોઈ ઍપ પસંદ કરેલી નથી"</string>
     <string name="hide_developer_status_empty">એવી ઍપ્સ પસંદ કરો જે ડેવલપર વિકલ્પો અથવા USB ડિબગિંગ ચાલુ હોય ત્યારે કામ કરવાનો ઇનકાર કરે છે</string>
     <string name="hide_developer_status_clear">સાફ કરો</string>
+    <string name="ts_import_keybox_summary">કીબોક્સ XML ફાઇલ આયાત કરો, અથવા કૅપ્ચરમાંથી એક કાઢો</string>
+    <string name="ts_keybox_extract_failed">તે ફાઇલમાંથી કીબોક્સ વાંચી શકાયું નથી: %s</string>
+    <string name="ts_auto_target">નવી ઍપ આપોઆપ ઉમેરો</string>
+    <string name="ts_auto_target_summary">નવી ઇન્સ્ટૉલ થયેલી ઍપ આપોઆપ લક્ષ્ય સૂચિમાં ઉમેરો. સ્ટોર, root અને સિસ્ટમ ટૂલ્સ તથા પ્રૉક્સી ક્લાયન્ટ્સ હંમેશાં છોડાય છે.</string>
 </resources>

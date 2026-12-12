@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Pracovný stôl</string>
+    <string name="workbench_settings_summary">Až päť nedávnych aplikácií na jednej obrazovke</string>
+    <string name="workbench_feature">Pracovný stôl</string>
+    <string name="workbench_feature_summary">Používať nedávne aplikácie spoločne na jednej obrazovke</string>
+    <string name="workbench_stage_off">Pracovný stôl je vypnutý</string>
+    <string name="workbench_stage_left">Pás vľavo</string>
+    <string name="workbench_stage_top">Pás hore</string>
+    <string name="workbench_stage_flat">Ploché malé okná</string>
+    <string name="workbench_stage_clipped">Orezané malé okná</string>
+    <string name="workbench_stage_tilted">Naklonené malé okná</string>
+    <string name="workbench_layout">Predvolené rozloženie</string>
+    <string name="workbench_layout_left">Vľavo</string>
+    <string name="workbench_layout_left_summary">Malé okná v stĺpci</string>
+    <string name="workbench_layout_top">Hore</string>
+    <string name="workbench_layout_top_summary">Malé okná v riadku</string>
+    <string name="workbench_windows">Malé okná</string>
+    <string name="workbench_windows_flat">Plochý</string>
+    <string name="workbench_windows_clipped">Orezané</string>
+    <string name="workbench_windows_tilted">Naklonené</string>
+    <string name="workbench_ways_in">Spôsoby vstupu</string>
+    <string name="workbench_recents_menu">Ponuka nedávnych</string>
+    <string name="workbench_recents_menu_summary">Odoslať do pracovného stola v ponuke aplikácie</string>
+    <string name="workbench_tile_title">Dlaždica rýchlych nastavení</string>
+    <string name="workbench_tile_summary">Dlaždica pracovného stola v rýchlych nastaveniach</string>
+    <string name="workbench_shortcut_title">Odkaz na ploche</string>
+    <string name="workbench_shortcut_summary">Ikona Workbench na ploche</string>
+    <string name="workbench_shortcut_unavailable">Tento spúšťač nemôže pripnúť skratky</string>
+    <string name="workbench_add">Pridať</string>
+    <string name="workbench_added">Pridané</string>
+    <string name="workbench_tile_adding">Pridávanie Workbench do rýchlych nastavení</string>
+    <string name="workbench_shortcut_off">Workbench je vypnutý</string>
+    <string name="workbench_shortcut_request">Vyberte, kam umiestniť skratku Workbench</string>
+    <string name="workbench_add_failed">Nepodarilo sa pridať tadiaľto</string>
+    <string name="workbench_save_failed">Nepodarilo sa uložiť toto nastavenie Workbench</string>
+</resources>

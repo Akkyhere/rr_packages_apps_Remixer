@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Beérkező hívások"</string>
+    <string name="flashlight_on_call_title">Zseblámpa villogtatása bejövő híváskor</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ne zavarjanak mód figyelmen kívül hagyása</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Villogás aktív Ne zavarjanak mód esetén is</string>
+    <string name="flashlight_on_call_rate_title">A villogás intenzitása</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Letiltva"</item>
+        <item>Csörgés közben</item>
+        <item>Lenémított csörgéskor</item>
+        <item>Teljesen néma módban (csengés és rezgés nélkül)</item>
+        <item>"Mindig"</item>
+    </string-array>
+</resources>

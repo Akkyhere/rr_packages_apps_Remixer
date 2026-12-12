@@ -3,4 +3,23 @@
     <string name="volume_page_title">વૉલ્યુમ પૅનલ</string>
     <string name="volume_page_summary">Neon, Glass, Pill અથવા Classic RR</string>
     <string name="volume_timeout_title">પછી છુપાવો</string>
+    <string name="volume_previous">પાછલો લૂક</string>
+    <string name="volume_next">આગલો લૂક</string>
+    <string name="volume_try">અજમાવો</string>
+    <string name="volume_chip_left">"ડાબે"</string>
+    <string name="volume_chip_ringer">રિંગર</string>
+    <string name="volume_chip_ticks">ટિક્સ</string>
+    <string name="volume_chip_percent">ટકા</string>
+    <string-array name="volume_style_descriptions">
+        <item>સ્ટૉક પૅનલ</item>
+        <item>ઘાટો, ચમકતી ઍક્સેન્ટ કિનારી સાથે</item>
+        <item>ફ્રોસ્ટેડ અને પારદર્શક</item>
+        <item>એક પહોળી પિલ જેને તમે ખેંચો છો, કોઈ હૅન્ડલ નહીં</item>
+        <item>ઉપર, ઍક્સેન્ટ બાર સાથે</item>
+        <item>Bento ઝડપી સેટિંગ જેવું</item>
+        <item>Shapes ઝડપી સેટિંગ જેવું</item>
+        <item>પાતળી કિનારીઓ અને લાઇન આઇકન</item>
+        <item>રિંગર અને સ્લાઇડર બે શેડમાં</item>
+        <item>ઘન, નરમ કિનારીઓ સાથે</item>
+    </string-array>
 </resources>

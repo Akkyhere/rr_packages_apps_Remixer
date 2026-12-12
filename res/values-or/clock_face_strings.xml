@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">ଲକ ସ୍କ୍ରିନ ପୁନଃଆରମ୍ଭ କରିବେ?</string>
     <string name="clock_faces_restart_message">ସିଷ୍ଟମ ଘଡ଼ି ଓ କଷ୍ଟମ ଡିଜାଇନ ମଧ୍ୟରେ ବଦଳାଇଲେ SystemUI ପୁନଃଆରମ୍ଭ ହେବ। ସ୍କ୍ରିନ ଏକ ସେକେଣ୍ଡ ପାଇଁ କଳା ହେବ।</string>
     <string name="clock_faces_note">ପୂର୍ବାବଲୋକନ SystemUI ଦ୍ୱାରା ଆପଣଙ୍କ ଲକ ସ୍କ୍ରିନ ୱାଲପେପରରେ ଅଙ୍କିତ ହୁଏ। ରଙ୍ଗ, ଆକାର ଓ ସ୍ଥିତି ତୁରନ୍ତ ଲକ ସ୍କ୍ରିନ ବଦଳାଏ।</string>
+    <string name="clock_faces_grid">ଗ୍ରିଡ ଘଡ଼ି</string>
+    <string name="clock_faces_grid_tower">ତାରିଖ ଏକ ଲମ୍ବା ଲାଇନ ଉପରେ।</string>
+    <string name="clock_faces_grid_pillar">ଘଣ୍ଟା ମିନିଟ ଉପରେ। ମିନିଟ ଦ୍ୱିତୀୟ ରଙ୍ଗ ନିଏ।</string>
+    <string name="clock_faces_grid_stagger">ଚାରି ଅଙ୍କ, ଡାହାଣ ଯୋଡ଼ି 46 dp ଉପରକୁ।</string>
+    <string name="clock_faces_grid_block">କୋଲନ ବିନା ଓ ବର୍ଗାକାର କୋଣ ସହିତ Tower ପରି।</string>
+    <string name="clock_faces_grid_gala">ବଡ଼ ସେରିଫ ଅଙ୍କରେ ଘଣ୍ଟା ଉପରେ ମିନିଟ।</string>
+    <string name="clock_faces_grid_column">ମଝିରେ ତାରିଖ ସହିତ ଚାରି ଅଙ୍କ ଉପରେ ଉପରେ।</string>
+    <string name="clock_faces_grid_marquee">ବଡ଼ କେନ୍ଦ୍ରିତ ସମୟ ଉପରେ ତାରିଖ।</string>
+    <string name="clock_faces_grid_ledger">ତାରିଖ, ସୂଚନା ଧାଡ଼ି ଓ ସମୟ, ସବୁ ଗୋଟିଏ ଧାରରେ।</string>
+    <string name="clock_faces_grid_stack">ଏକ ଧାରରେ ଘଣ୍ଟା ଉପରେ ମିନିଟ।</string>
+    <string name="clock_faces_grid_ticker">ଗୋଟିଏ ଧାଡ଼ି: ସମୟ, ଦିନ ଓ ସୂଚନା, ଏବଂ ଏକ ବଡ଼ ହାଲୁକା ତାରିଖ।</string>
+    <string name="clock_faces_grid_card">ଦିନ ଓ ସୂଚନା, ସମୟ, ତା\'ପରେ ଏକ ବଡ଼ ତାରିଖ।</string>
+    <string name="clock_faces_color_hue">ହ୍ୟୁ</string>
+    <string name="clock_faces_brightness">"ଉଜ୍ଜ୍ୱଳତା"</string>
+    <string name="clock_faces_brightness_value">ଉଜ୍ଜ୍ୱଳତା · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"SMS"</string>
+    <string name="clock_faces_weight">ଓଜନ</string>
+    <string name="clock_faces_weight_value">ଓଜନ · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">ଓଜନ · ଘଡ଼ିର ନିଜସ୍ୱ</string>
+    <string name="clock_faces_weight_drawn">ଓଜନ ଅଙ୍କଗୁଡ଼ିକର ରେଖାର ପ୍ରସ୍ଥ ସ୍ଥିର କରେ।</string>
+    <string name="clock_faces_typeface">ଟାଇପଫେସ</string>
+    <string name="clock_faces_grid_size_hint">ଲକ ସ୍କ୍ରିନ ଗ୍ରିଡର କଲମ × ଧାଡି</string>
+    <string name="clock_faces_grid_position">ସ୍ଥିତି</string>
+    <string name="clock_faces_grid_left">"ବାମ"</string>
+    <string name="clock_faces_grid_center">ମଝି</string>
+    <string name="clock_faces_grid_right">"ଡାହାଣ"</string>
+    <string name="clock_faces_info">ସୂଚନା ଲାଇନ</string>
+    <string name="clock_faces_info_off">"ବନ୍ଦ ଅଛି"</string>
+    <string name="clock_faces_info_own">ଆପଣଙ୍କ ଲେଖା</string>
+    <string name="clock_faces_info_countdown">କାଉଣ୍ଟଡାଉନ</string>
+    <string name="clock_faces_info_text">"SMS"</string>
+    <string name="clock_faces_info_text_empty">ଘଡ଼ି ତଳେ ଲାଇନ ଲେଖିବାକୁ ଟ୍ୟାପ କରନ୍ତୁ</string>
+    <string name="clock_faces_info_label">ଲେବଲ</string>
+    <string name="clock_faces_info_label_empty">"କିଛି ନାହିଁ"</string>
+    <string name="clock_faces_info_date">"ତାରିଖ"</string>
+    <string name="clock_faces_info_date_empty">ଗଣନା ପାଇଁ ଦିନ ବାଛନ୍ତୁ</string>
+    <string name="clock_faces_give_way">ବିଜ୍ଞପ୍ତି ପାଇଁ ଜାଗା ଛାଡ଼ନ୍ତୁ</string>
+    <string name="clock_faces_give_way_summary">ବିଜ୍ଞପ୍ତି ବା ମିଡିଆ ପ୍ଲେୟାର ଦେଖାଗଲେ ଛୋଟ ହୁଏ ଏବଂ ଆଲୱେଜ୍-ଅନ୍ ଡିସପ୍ଲେକୁ ସ୍ଲାଇଡ୍ ହୁଏ</string>
+    <string name="clock_faces_give_way_size">ବିଜ୍ଞପ୍ତି ସହିତ ଆକାର</string>
+    <string name="clock_faces_give_way_size_value">ବିଜ୍ଞପ୍ତି ସହିତ ଆକାର · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ଗ୍ରିଡ ଘଡ଼ି ଥିଲେ ପରବର୍ତ୍ତୀ ଛୋଟ ଆକାରକୁ ଯାଏ।</string>
+    <string name="clock_faces_aod_title">ଆଲୱେଜ୍-ଅନ୍ ଫେସ</string>
+    <string name="clock_faces_aod_same">ଲକ ସ୍କ୍ରିନ ପରି</string>
+    <string name="clock_faces_aod_same_desc">ଆପଣଙ୍କ ଲକ ସ୍କ୍ରିନ ଫେସ, ଆଲୱେଜ୍-ଅନ୍ ଡିସପ୍ଲେରେ ଯେପରି ଦେଖାଯାଏ</string>
+    <string name="clock_faces_aod_system">ସିଷ୍ଟମ ଘଡ଼ି ନିଜର ସର୍ବଦା ଦୃଶ୍ୟମାନ ରୂପ ରଖେ। ଏଠାରେ ବ୍ୟବହାର କରିବାକୁ କ୍ଲକ ଫେସରେ ଏକ କଷ୍ଟମ ଫେସ ବାଛନ୍ତୁ।</string>
+    <string name="clock_faces_aod_note">ପ୍ରତ୍ୟେକ ଫେସ ସର୍ବଦା ଦୃଶ୍ୟମାନ ଡିସପ୍ଲେରେ ଯେପରି ଦେଖାଯାଏ ସେପରି ଆଙ୍କାଯାଏ: ଧଳା ଏବଂ ଟିକିଏ ମଳିନ। ଆକାର, ସ୍ଥାନ, ଓଜନ ଓ ସୂଚନା ଲାଇନ କ୍ଲକ ଫେସରୁ ଆସେ। ସ୍କ୍ରିନ ସର୍ବଦା ଦୃଶ୍ୟମାନ ମୋଡକୁ ଯିବା ସମୟରେ ଫେସ ବଦଳେ ଏବଂ ଜାଗ୍ରତ ହେଲେ ଫେରେ।</string>
 </resources>

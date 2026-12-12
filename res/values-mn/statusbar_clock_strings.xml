@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Цагны хажуугийн Flatline</string>
     <string name="sb_clock_flatline_summary">RR-ийн зүрхний цохилтын шугам тэмдгийн дотор: хөгжимтэй хамт цохилж, мэдэгдэл ирэхэд оргилдог</string>
+    <string name="sb_privacy_indicators_category">Нууцлалын үзүүлэлт</string>
+    <string name="sb_mic_camera_indicator_title">Микрофон ба камерын үзүүлэлт</string>
+    <string name="sb_mic_camera_indicator_summary">Апп микрофон эсвэл камер ашиглах үед үзүүлэлт харуулна</string>
+    <string name="sb_location_indicator_title">Байршлын үзүүлэлт</string>
+    <string name="sb_location_indicator_summary">Апп байршил ашиглах үед үзүүлэлт харуулна</string>
+    <string name="sb_projection_indicator_title">Дэлгэцийн хуваалцах үзүүлэлт</string>
+    <string name="sb_projection_indicator_summary">Дэлгэц хуваалцагдах эсвэл бичигдэх үед үзүүлэлт харуулна</string>
 </resources>

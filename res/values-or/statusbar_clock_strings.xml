@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">ସମୟ ପାଖରେ Flatline</string>
     <string name="sb_clock_flatline_summary">ଚିପ ଭିତରେ RR ର ହୃତସ୍ପନ୍ଦନ ରେଖା: ସଙ୍ଗୀତ ସହ ଧଡ଼କନ, ବିଜ୍ଞପ୍ତି ଆସିଲେ ଉପରକୁ ଉଠେ</string>
+    <string name="sb_privacy_indicators_category">ଗୋପନୀୟତା ସୂଚକ</string>
+    <string name="sb_mic_camera_indicator_title">ମାଇକ ଏବଂ କ୍ୟାମେରା ସୂଚକ</string>
+    <string name="sb_mic_camera_indicator_summary">କୌଣସି ଆପ ମାଇକ ବା କ୍ୟାମେରା ବ୍ୟବହାର କଲେ ସୂଚକ ଦେଖାନ୍ତୁ</string>
+    <string name="sb_location_indicator_title">ଲୋକେସନ ସୂଚକ</string>
+    <string name="sb_location_indicator_summary">କୌଣସି ଆପ ଲୋକେସନ ବ୍ୟବହାର କଲେ ସୂଚକ ଦେଖାନ୍ତୁ</string>
+    <string name="sb_projection_indicator_title">ସ୍କ୍ରିନ ସେୟାରିଂ ସୂଚକ</string>
+    <string name="sb_projection_indicator_summary">ସ୍କ୍ରିନ ସେୟାର ବା ରେକର୍ଡ ହେଲେ ସୂଚକ ଦେଖାନ୍ତୁ</string>
 </resources>

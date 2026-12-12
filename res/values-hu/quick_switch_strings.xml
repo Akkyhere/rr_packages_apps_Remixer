@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Kezdőképernyő-indító</string>
+    <string name="quick_switch_title">Gyors váltás</string>
+    <string name="quick_switch_intro">A kezdőképernyő és a legutóbbiak egyszerre csak egy indítóból származnak.</string>
+    <string name="quick_switch_rr_launcher">RR indító</string>
+    <string name="quick_switch_pixel_launcher">Pixel indító</string>
+    <string name="quick_switch_in_use">"Használatban"</string>
+    <string name="quick_switch_selected">"Kijelölve"</string>
+    <string name="quick_switch_double_tap_title">Dupla érintésre alvó mód</string>
+    <string name="quick_switch_double_tap_summary">A kezdőképernyő üres területén</string>
+    <string name="quick_switch_hide_pill_title">A kézmozdulat-sáv elrejtése</string>
+    <string name="quick_switch_foot">Minden indítónak saját kezdőképernyője van. A neon ikonok, a Slim és a Spin legutóbbiak az RR indítónál maradnak.</string>
+    <string name="quick_switch_restart_into">Újraindítás és váltás: <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Váltás erre: <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">A telefon újraindítja a rendszerét a váltáshoz. A nyitott alkalmazások bezáródnak. A <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> kezdőképernyője mentve marad, amikor visszatér.</string>
+    <string name="quick_switch_confirm_restart">"Újraindítás"</string>
+</resources>

@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">ஒரு செயலியின் அறிவிப்புகளைச் சேர்</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · மாற்ற தட்டவும், விளிம்பு நிறத்திற்கு அழுத்திப் பிடிக்கவும்</string>
     <string name="haptic_remix_no_contacts">தொடர்புகளிலிருந்து எண் கிடைக்கவில்லை</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g>க்கான விளிம்பு ஒளி</string>
 </resources>

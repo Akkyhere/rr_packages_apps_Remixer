@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Sala</string>
+    <string name="island_summary">Gyvos veiklos aplink kamerą</string>
+    <string name="island_show">Rodyti salą</string>
+    <string name="island_preview">Peržiūra: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Viskas"</string>
+    <string name="island_size">"Dydis"</string>
+    <string name="island_pill">Piliulė</string>
+    <string name="island_pill_summary">Kiek ilga yra sala. 100 – standartinė</string>
+    <string name="island_thickness">Storis</string>
+    <string name="island_thickness_summary">Kokia aukšta yra sala. Mažesnė reikšmė daro ją plonesnę</string>
+    <string name="island_lens">Kameros išpjova</string>
+    <string name="island_lens_summary">Apskritimas aplink kameros išpjovą. 100 atitinka išpjovą, ir ji lieka uždengta</string>
+    <string name="island_look">Išvaizda</string>
+    <string name="island_rim">Kraštelio spalva</string>
+    <string name="island_apply">"Taikyti"</string>
+    <string name="island_applied">Pritaikyta</string>
+    <string name="island_sweep">Perbėgimas</string>
+    <string name="island_surface">Paviršius</string>
+    <string name="island_rim_strength">Kraštelio švytėjimo stiprumas</string>
+    <string name="island_rim_strength_summary">Kontūro intensyvumas aplink pill ir atvirą kortelę</string>
+    <string name="island_card_density">Kortelės tankumas</string>
+    <string name="island_motion">Judesiai ir gestai</string>
+    <string name="island_motion_summary">Kai grįžtate į pagrindinį ekraną iš jos programos</string>
+    <string name="island_duo">Duetas</string>
+    <string name="island_duo_summary">Antrasis veiksmas atsiskiria kaip burbulas</string>
+    <string name="island_card_swipe">Kortelės braukimas į šonus</string>
+    <string name="island_bubble_swipe">Burbulo braukimas į šonus</string>
+    <string name="island_tap_action">Bakstelėjimo veiksmas</string>
+    <string name="island_hold_action">Ilgo paspaudimo veiksmas</string>
+    <string name="island_card_timeout">Automatinis kortelės suskleidimas</string>
+    <string name="island_sweep_category">Krašto perbėgimas</string>
+    <string name="island_sweep_glow">Būsenos perbėgimo švytėjimas</string>
+    <string name="island_sweep_glow_summary">Trumpas krašto šviesos apskritimas pasirinktų salos įvykių metu</string>
+    <string name="island_sweep_color">Perbėgimo spalva</string>
+    <string name="island_sweep_style">Perbėgimo stilius</string>
+    <string name="island_sweep_events">Perbėgimo paleidikliai</string>
+    <string name="island_shows">Ką rodyti</string>
+    <string name="island_shows_ringer">Signalas</string>
+    <string name="island_calls_messages">Skambučiai ir žinutės</string>
+    <string name="island_photo_first">Pirmiausia nuotrauka</string>
+    <string name="island_photo_first_summary">Skambinančiojo ar siuntėjo nuotrauka 3 s, tada programos piktograma</string>
+    <string name="island_messages_popup">Žinutės vietoj iškylančių langų</string>
+    <string name="island_messages_popup_summary">Pokalbiai rodomi saloje, o ne kaip iškylantys pranešimai</string>
+    <string name="island_message_preview">Žinutės peržiūra</string>
+    <string name="island_message_preview_summary">Rodyti, ką sako žinutė, o ne tik kas siuntė</string>
+    <string name="island_all_popups">Visi iškylantys pranešimai</string>
+    <string name="island_all_popups_summary">Iškylantys pranešimai nukreipiami į salą pagal saugų filtrą</string>
+    <string name="island_extras">Papildomos kortelės</string>
+    <string name="island_music_art_blur">Suliejtas albumo fonas</string>
+    <string name="island_music_art_blur_summary">Švelni viršelio spalva už muzikos kortelės</string>
+    <string name="island_charging_persistent">Likti kraunant</string>
+    <string name="island_charging_persistent_summary">Likti būsenos juostoje, kol neatjungta</string>
+    <string name="island_buds_persistent">Laikyti ausines saloje</string>
+    <string name="island_buds_persistent_summary">Išjungta: rodomas trumpas prijungimo pranešimas; įjungta: lieka, kol prijungta</string>
+    <string name="island_battery">"Akumuliatorius"</string>
+    <string name="island_calm_bars">Ramios juostos</string>
+    <string name="island_calm_bars_summary">Muzikos juostos stovi vietoje albumo spalva</string>
+    <string name="island_hide_fullscreen">Slėpti pilno ekrano programose</string>
+    <string name="island_hide_fullscreen_summary">Žaidimai ir vaizdo įrašai užima visą ekraną</string>
+    <string name="island_fullscreen_mode">Pilno ekrano elgsena</string>
+    <string name="island_hide_landscape">Slėpti horizontaliai</string>
+    <string name="island_footer">Nieko nepiešiama, kai nieko nekinta. Laikmačiai tiksi kas sekundę, ir tik tada, kai juos matote.</string>
+    <string-array name="island_looks">
+        <item>Aureolė</item>
+        <item>Stiklas</item>
+        <item>Neoninis</item>
+        <item>Vaiduoklis</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Veikla"</item>
+        <item>Akcentas</item>
+        <item>"Pilka"</item>
+        <item>"Išjungta"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dinaminis Monet atspalvis</item>
+        <item>Ryškiai juodas AMOLED</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Kompaktiškas</item>
+        <item>Standartinė</item>
+        <item>Erdvu</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Įskrydis</item>
+        <item>Pakėlimas</item>
+        <item>Sugėrimas</item>
+        <item>"Išjungta"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Protingas (atmesti vieną, puslapiuoti kelias)</item>
+        <item>Visada atmesti</item>
+        <item>Perjungti tik korteles</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Atsisakyti"</item>
+        <item>Pakeisti pagrindine pill</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Atidaryta kortelė</item>
+        <item>"Atidaryti programą"</item>
+        <item>Pagrindinis veiksmas (groti / pauzė)</item>
+        <item>Suskleisti į žiedą</item>
+        <item>"Atsisakyti"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Išjungta"</item>
+        <item>"5 sek."</item>
+        <item>8 sekundės</item>
+        <item>"15 sek."</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Veiklos / albumo spalva</item>
+        <item>Akcento spalva</item>
+        <item>Prizminis spektras</item>
+        <item>Grynai balta</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Aiškus (0,9 s)</item>
+        <item>Subalansuotas (1,2 s)</item>
+        <item>Švelnus (1,8 s)</item>
+        <item>Dviguba orbita</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Nauji įspėjimai"</item>
+        <item>Takelio keitimas</item>
+        <item>"Įkraunama"</item>
+        <item>Kortelės atidarymas</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Slėpti visus</item>
+        <item>Tik skambučiai ir kritiniai įspėjimai</item>
+        <item>Tik vaiduoklio kameros žiedas</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Muzika"</item>
+        <item>"Pranešimas"</item>
+        <item>Laikmatis</item>
+        <item>Skambutis</item>
+        <item>"Įkraunama"</item>
+        <item>Balas</item>
+        <item>"Atblokuoti"</item>
+        <item>Duetas</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Muzika"</item>
+        <item>"Pranešimai"</item>
+        <item>"Skambučiai"</item>
+        <item>Laikmačiai</item>
+        <item>Chronometras</item>
+        <item>"Ekrano įrašas"</item>
+        <item>"Įkraunama"</item>
+        <item>Tiesioginiai rezultatai</item>
+        <item>Naršymas</item>
+        <item>Tiesioginiai atnaujinimai</item>
+        <item>Balso įrašas</item>
+        <item>"Atblokuoti"</item>
+        <item>Įspėjimo perjungiklis</item>
+        <item>"Žibintuvėlis"</item>
+        <item>"Atsisiuntimai"</item>
+        <item>Ausinės</item>
+        <item>"Viešosios interneto prieigos taškas"</item>
+        <item>VPN</item>
+        <item>"Dabar leidžiama"</item>
+        <item>"Perdavimas"</item>
+        <item>"Senka akumuliatorius"</item>
+        <item>"Netrukdymo režimas"</item>
+        <item>"Iškarpinė"</item>
+    </string-array>
+</resources>

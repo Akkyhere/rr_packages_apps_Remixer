@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Espace de travail</string>
+    <string name="workbench_settings_summary">Jusqu\'à cinq applis récentes sur un seul écran</string>
+    <string name="workbench_feature">Espace de travail</string>
+    <string name="workbench_feature_summary">Utiliser les applis récentes ensemble sur un seul écran</string>
+    <string name="workbench_stage_off">Espace de travail désactivé</string>
+    <string name="workbench_stage_left">Bande à gauche</string>
+    <string name="workbench_stage_top">Bande en haut</string>
+    <string name="workbench_stage_flat">Petites fenêtres à plat</string>
+    <string name="workbench_stage_clipped">Petites fenêtres rognées</string>
+    <string name="workbench_stage_tilted">Petites fenêtres inclinées</string>
+    <string name="workbench_layout">Disposition par défaut</string>
+    <string name="workbench_layout_left">À gauche</string>
+    <string name="workbench_layout_left_summary">Petites fenêtres en colonne</string>
+    <string name="workbench_layout_top">En haut</string>
+    <string name="workbench_layout_top_summary">Petites fenêtres en ligne</string>
+    <string name="workbench_windows">Petites fenêtres</string>
+    <string name="workbench_windows_flat">Plat</string>
+    <string name="workbench_windows_clipped">Rognées</string>
+    <string name="workbench_windows_tilted">Inclinées</string>
+    <string name="workbench_ways_in">Points d\'accès</string>
+    <string name="workbench_recents_menu">Menu des récents</string>
+    <string name="workbench_recents_menu_summary">Envoyer vers l\'espace de travail depuis le menu d\'une appli</string>
+    <string name="workbench_tile_title">Vignette des réglages rapides</string>
+    <string name="workbench_tile_summary">Une vignette Espace de travail dans les réglages rapides</string>
+    <string name="workbench_shortcut_title">Raccourci sur l\'écran d\'accueil</string>
+    <string name="workbench_shortcut_summary">Une icône Espace de travail sur l\'écran d\'accueil</string>
+    <string name="workbench_shortcut_unavailable">Ce lanceur ne peut pas épingler de raccourcis</string>
+    <string name="workbench_add">Ajouter</string>
+    <string name="workbench_added">Ajouté</string>
+    <string name="workbench_tile_adding">Ajout de l\'espace de travail aux réglages rapides</string>
+    <string name="workbench_shortcut_off">L\'espace de travail est désactivé</string>
+    <string name="workbench_shortcut_request">Choisissez où placer le raccourci de l\'espace de travail</string>
+    <string name="workbench_add_failed">Impossible d\'ajouter par ce point d\'accès</string>
+    <string name="workbench_save_failed">Impossible d\'enregistrer ce réglage de l\'espace de travail</string>
+</resources>

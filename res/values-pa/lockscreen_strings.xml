@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">ਜਦੋਂ ਪ੍ਰੌਕਸੀਮਿਟੀ ਸੈਂਸਰ ਢੱਕਿਆ ਹੋਵੇ, ਸਕ੍ਰੀਨ ਚਾਲੂ ਨਹੀਂ ਹੁੰਦੀ ਅਤੇ ਟੱਚ ਨੂੰ ਨਜ਼ਰਅੰਦਾਜ਼ ਕੀਤਾ ਜਾਂਦਾ ਹੈ</string>
     <string name="screen_on_time_title">ਸਕ੍ਰੀਨ-ਚਾਲੂ ਸਮਾਂ</string>
     <string name="screen_on_time_summary">ਚਾਰਜ ਹੋਣ ਦੌਰਾਨ ਲਾਕ ਸਕ੍ਰੀਨ ਅਤੇ ਬੈਟਰੀ ਸੇਵਰ ਟਾਈਲ \'ਤੇ ਪਿਛਲੇ ਪੂਰੇ ਚਾਰਜ ਤੋਂ ਬਾਅਦ ਦਾ ਸਕ੍ਰੀਨ-ਚਾਲੂ ਸਮਾਂ ਦਿਖਾਓ</string>
+    <string name="lockscreen_shortcut_swipe_title">ਸ਼ਾਰਟਕੱਟਾਂ ਉੱਤੇ ਉੱਪਰ ਸਵਾਈਪ ਕਰੋ</string>
+    <string name="lockscreen_shortcut_swipe_summary">ਵਰਤਣ ਲਈ ਲਾਕ ਸਕ੍ਰੀਨ ਸ਼ਾਰਟਕੱਟ ਨੂੰ ਉੱਪਰ ਖਿੱਚੋ</string>
+    <string name="lockscreen_tap_ambient_title">ਐਮਬੀਐਂਟ ਦਿਖਾਉਣ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="lockscreen_tap_ambient_summary">ਸਕ੍ਰੀਨ ਬੰਦ ਹੋਣ ਉੱਤੇ ਟੈਪ ਕਰਨ ਨਾਲ ਫ਼ੋਨ ਜਾਗਣ ਦੀ ਥਾਂ ਐਮਬੀਐਂਟ ਡਿਸਪਲੇ ਦਿਖਦਾ ਹੈ</string>
+    <string name="lock_category_unlock">ਅਨਲੌਕ ਹੋ ਰਿਹਾ ਹੈ</string>
+    <string name="unlock_to_home_title">ਅਨਲੌਕ ਕਰਨ ਤੋਂ ਬਾਅਦ</string>
+    <string-array name="unlock_to_home_entries">
+        <item>ਆਖਰੀ ਐਪ ਉੱਤੇ ਵਾਪਸ ਜਾਓ</item>
+        <item>PIN, ਪੈਟਰਨ ਜਾਂ ਪਾਸਵਰਡ ਤੋਂ ਬਾਅਦ ਹੋਮ ਉੱਤੇ ਜਾਓ</item>
+        <item>ਹਮੇਸ਼ਾ ਹੋਮ ਉੱਤੇ ਜਾਓ</item>
+    </string-array>
 </resources>

@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">在有空間的錶盤上顯示天氣</string>
     <string name="remixer_weather_service">天氣服務</string>
     <string name="remixer_weather_page_summary">鎖定螢幕天氣及其顯示內容</string>
+    <string name="weather_category_source">來源</string>
 </resources>

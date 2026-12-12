@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">ಡೆಪ್ತ್ ವಾಲ್‌ಪೇಪರ್</string>
+    <string name="depth_summary">ನಿಮ್ಮ ಫೋಟೋದ ವಿಷಯವನ್ನು ಗಡಿಯಾರದ ಮುಂದೆ ಇರಿಸಿ</string>
+    <string name="depth_use">ಡೆಪ್ತ್ ವಾಲ್‌ಪೇಪರ್ ಬಳಸಿ</string>
+    <string name="depth_stage_description">ಲಾಕ್ ಸ್ಕ್ರೀನ್ ಪೂರ್ವವೀಕ್ಷಣೆ. ಮರುಪ್ಲೇ ಮಾಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="depth_remix">Remix ಮಾಡಿ</string>
+    <string name="depth_wake">ಎಚ್ಚರ</string>
+    <string name="depth_tilt_stepper">ಓರೆ <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">ಕಡಿಮೆ ಓರೆ</string>
+    <string name="depth_tilt_more">ಹೆಚ್ಚು ಓರೆ</string>
+    <string name="depth_live">ಲೈವ್</string>
+    <string name="depth_legend_clock">"ಗಡಿಯಾರ"</string>
+    <string name="depth_legend_subject">ವಿಷಯ</string>
+    <string name="depth_legend_wall">ಗೋಡೆ</string>
+    <string name="depth_legend_unit">dp ಪೂರ್ಣ ಓರೆಯಲ್ಲಿ</string>
+    <string name="depth_clock">"ಗಡಿಯಾರ"</string>
+    <string name="depth_clock_summary">ಯಾವುದೇ ಲಾಕ್ ಸ್ಕ್ರೀನ್ ಗಡಿಯಾರ, ವಿಷಯಕ್ಕೆ ಹೊಂದಿಸಲಾಗಿದೆ</string>
+    <string name="depth_clock_behind">ವಿಷಯದ ಹಿಂದೆ</string>
+    <string name="depth_tag_depth">ಆಳ</string>
+    <string name="depth_tag_yours">ನಿಮ್ಮದು</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · ಮುಂದೆ</string>
+    <string name="depth_adjust">ಗಡಿಯಾರ ಹೊಂದಿಸಿ</string>
+    <string name="depth_adjust_none">ಮುಖ ಸಾಮಾನ್ಯವಾಗಿ ಇರುವ ಸ್ಥಳ</string>
+    <string name="depth_adjust_down">ಕೆಳಗೆ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ಮೇಲೆ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">ಬಲಕ್ಕೆ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ಎಡಕ್ಕೆ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"ಮುಗಿದಿದೆ"</string>
+    <string name="depth_adjust_size">"ಗಾತ್ರ"</string>
+    <string name="depth_adjust_fit">ವಿಷಯಕ್ಕೆ ಹೊಂದಿಸಿ</string>
+    <string name="depth_adjust_canvas">ಲಾಕ್ ಸ್ಕ್ರೀನ್ ಗಡಿಯಾರ. ಚಲಿಸಲು ಎಳೆಯಿರಿ, ಗಾತ್ರ ಬದಲಿಸಲು ಮೂಲೆಯ ನಾಬ್ ಎಳೆಯಿರಿ</string>
+    <string name="depth_adjust_move_up">ಗಡಿಯಾರವನ್ನು ಮೇಲಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="depth_adjust_move_down">ಗಡಿಯಾರವನ್ನು ಕೆಳಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="depth_adjust_move_left">ಗಡಿಯಾರವನ್ನು ಎಡಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="depth_adjust_move_right">ಗಡಿಯಾರವನ್ನು ಬಲಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="depth_framing_stacked">ಒಂದರ ಮೇಲೊಂದು</string>
+    <string name="depth_framing_framed">ಚೌಕಟ್ಟು</string>
+    <string name="depth_framing_in_front">ಮುಂದೆ</string>
+    <string name="depth_depth">ಆಳ</string>
+    <string name="depth_tilt">3D ಓರೆ</string>
+    <string name="depth_tilt_summary">ಗೈರೋ ಗಡಿಯಾರವನ್ನು ವಿಷಯದ ಹಿಂದೆ ಸರಿಸುತ್ತದೆ</string>
+    <string name="depth_tilt_value">ಗಡಿಯಾರ ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"ಆಫ್"</string>
+    <string name="depth_tilt_subtle">ಸೂಕ್ಷ್ಮ</string>
+    <string name="depth_tilt_strong">ಬಲವಾದ</string>
+    <string name="depth_fade">ಕೆಳಭಾಗದ ಮಸುಕು</string>
+    <string name="depth_fade_summary">ವಿಷಯವನ್ನು ವಿಜೆಟ್ ಪ್ರದೇಶದೊಂದಿಗೆ ಬೆರೆಸುತ್ತದೆ · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">ಆಫ್ · ವಿಷಯ ಕೆಳಭಾಗಕ್ಕೆ ಹೋಗುತ್ತದೆ</string>
+    <string name="depth_opacity">ವಿಷಯದ ಅಪಾರದರ್ಶಕತೆ</string>
+    <string name="depth_opacity_summary">ಗಡಿಯಾರ ಕಾಣಲು ಇದನ್ನು ಕಡಿಮೆ ಮಾಡಿ · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">ಚಲನೆ</string>
+    <string name="depth_aod_reveal">AOD ಬಹಿರಂಗ</string>
+    <string name="depth_aod_reveal_summary">ವಿಷಯ ಮಂದ ಶಾಯಿಯಾಗಿ ಉಳಿಯುತ್ತದೆ ಮತ್ತು ಆಕ್ಸೆಂಟ್ ಗೆರೆ; ಎಚ್ಚರವಾದಾಗ ಸುತ್ತಲಿನ ಫೋಟೋ ಕಾಣುತ್ತದೆ</string>
+    <string name="depth_unlock_lift">ಅನ್‌ಲಾಕ್ ಎತ್ತುವಿಕೆ</string>
+    <string name="depth_unlock_lift_summary">ಅನ್‌ಲಾಕ್ ಮಾಡುವಾಗ ಕಟ್-ಔಟ್ ಮೇಲೆ ಏಳುತ್ತಾ ಮಸುಕಾಗುತ್ತದೆ</string>
+    <string name="depth_subject">ವಿಷಯ</string>
+    <string name="depth_subject_ready">ಈ ವಾಲ್‌ಪೇಪರ್‌ಗಾಗಿ ಕಟ್ ಔಟ್</string>
+    <string name="depth_subject_stale">ಹಳೆಯ ವಾಲ್‌ಪೇಪರ್‌ಗಾಗಿ ಕಟ್ ಔಟ್</string>
+    <string name="depth_subject_none">ಕಟ್-ಔಟ್ ಚಿತ್ರ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="depth_remove">ವಿಷಯವನ್ನು ತೆಗೆದುಹಾಕಿ</string>
+    <string name="depth_remove_summary">ಲಾಕ್ ಸ್ಕ್ರೀನ್ ಸಾಮಾನ್ಯ ಫೋಟೋಗೆ ಮರಳುತ್ತದೆ</string>
+    <string name="depth_remove_title">ವಿಷಯವನ್ನು ತೆಗೆದುಹಾಕಬೇಕೇ?</string>
+    <string name="depth_remove_message">ಮತ್ತೆ ವಿಷಯವನ್ನು ಕಟ್ ಮಾಡುವವರೆಗೆ ಡೆಪ್ತ್ ವಾಲ್‌ಪೇಪರ್ ಆಫ್ ಆಗಿರುತ್ತದೆ.</string>
+    <string name="depth_footer">ವಿಜೆಟ್‌ಗಳು, Now Bar ಮತ್ತು ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ಯಾವಾಗಲೂ ವಿಷಯದ ಮೇಲೆ ಇರುತ್ತವೆ. ನೀವು ಶೇಡ್ ಅನ್ನು ಕೆಳಗೆ ಎಳೆದಾಗ ವಿಷಯ ಮಸುಕಾಗುತ್ತದೆ.</string>
+    <string name="depth_notice_none_title">ಮೊದಲು ವಿಷಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="depth_notice_none">ಗಡಿಯಾರದ ಮುಂದೆ ಇರಿಸಲು ಲಾಕ್ ಸ್ಕ್ರೀನ್ ಫೋಟೋದಿಂದ ವಿಷಯವನ್ನು ಕಟ್ ಮಾಡಿ.</string>
+    <string name="depth_notice_stale_title">ವಾಲ್‌ಪೇಪರ್ ಬದಲಾಯಿತು.</string>
+    <string name="depth_notice_stale">ಮತ್ತೆ ವಿಷಯವನ್ನು ಕಟ್ ಮಾಡಿ.</string>
+    <string name="depth_notice_unsupported_title">ಡೆಪ್ತ್ ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="depth_notice_service_title">ಲಾಕ್ ಸ್ಕ್ರೀನ್ ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="depth_retry">"ಪುನಃ ಪ್ರಯತ್ನಿಸಿ"</string>
+    <string name="depth_studio_title">ವಿಷಯ ಸಂಪಾದಿಸಿ</string>
+    <string name="depth_share_label">ಡೆಪ್ತ್ ವಿಷಯವಾಗಿ ಹೊಂದಿಸಿ</string>
+    <string name="depth_studio_canvas">ವಿಷಯ ಸಂಪಾದಕ. ಮೊದಲು ಮತ್ತು ನಂತರ ಹೋಲಿಸಲು ಹ್ಯಾಂಡಲ್ ಎಳೆಯಿರಿ</string>
+    <string name="depth_close">ಮುಚ್ಚಿ</string>
+    <string name="depth_reset">"ರೀಸೆಟ್ ಮಾಡಿ"</string>
+    <string name="depth_before">ಮೊದಲು</string>
+    <string name="depth_after">ನಂತರ</string>
+    <string name="depth_tool_auto">ಸ್ವಯಂ ಕಟ್</string>
+    <string name="depth_tool_add">ಸೇರಿಸಿ</string>
+    <string name="depth_tool_erase">"ಅಳಿಸಿ"</string>
+    <string name="depth_tool_soft">ಮೃದುತ್ವ</string>
+    <string name="depth_tool_move">"ಮೂವ್"</string>
+    <string name="depth_tool_undo">"ರದ್ದುಗೊಳಿಸಿ"</string>
+    <string name="depth_move_hint">ಸಾಲಿಗೆ ತರಲು ಎಳೆಯಿರಿ</string>
+    <string name="depth_lined_up">ಫೋಟೋದೊಂದಿಗೆ ಸಾಲಿನಲ್ಲಿದೆ</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · ಹೊಂದಲು ಅಂಟಿಕೊಳ್ಳುತ್ತದೆ</string>
+    <string name="depth_move_empty">ಇರಿಸಲು ಕೆಳಗಿನ ಕಟ್-ಔಟ್ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="depth_smaller">"ಚಿಕ್ಕದು"</string>
+    <string name="depth_bigger">ದೊಡ್ಡದು</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">ಸೇರಿಸುವ ಬ್ರಷ್</string>
+    <string name="depth_erase_brush">ಅಳಿಸುವ ಬ್ರಷ್</string>
+    <string name="depth_softness">ಅಂಚಿನ ಮೃದುತ್ವ</string>
+    <string name="depth_import">ಕಟ್-ಔಟ್ ಚಿತ್ರ ಬಳಸಿ</string>
+    <string name="depth_import_none">ಪಾರದರ್ಶಕ ಹಿನ್ನೆಲೆಯ PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · ಆಲ್ಫಾ ಕಂಡುಬಂದಿದೆ</string>
+    <string name="depth_import_current">ಪ್ರಸ್ತುತ ವಿಷಯ</string>
+    <string name="depth_import_image">"ಚಿತ್ರ"</string>
+    <string name="depth_pick">ಆಯ್ಕೆ</string>
+    <string name="depth_replace">"ಸ್ಥಾನಾಂತರಿಸು"</string>
+    <string name="depth_apply">"ಅನ್ವಯಿಸಿ"</string>
+    <string name="depth_saving">ಉಳಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="depth_saved">ವಿಷಯ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="depth_loading">ವಾಲ್‌ಪೇಪರ್ ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="depth_canvas_empty">ಕೆಳಗೆ ಕಟ್-ಔಟ್ ಚಿತ್ರ ಆಯ್ಕೆಮಾಡಿ, ಅಥವಾ ಸೇರಿಸು ಮೂಲಕ ಫೋಟೋಗೆ ಬಣ್ಣ ಹಚ್ಚಿ</string>
+    <string name="depth_canvas_empty_auto">ಸ್ವಯಂ ಕಟ್ ಟ್ಯಾಪ್ ಮಾಡಿ, ಅಥವಾ ಕೆಳಗೆ ಕಟ್-ಔಟ್ ಚಿತ್ರ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="depth_auto_working">ವಿಷಯ ಹುಡುಕಲಾಗುತ್ತಿದೆ…</string>
+    <string name="depth_auto_none">ವಿಷಯ ಸಿಗಲಿಲ್ಲ. ಕಟ್-ಔಟ್ ಚಿತ್ರ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="depth_auto_failed">ಸ್ವಯಂ ಕಟ್ ಕೆಲಸ ಮಾಡಲಿಲ್ಲ. ಕಟ್-ಔಟ್ ಚಿತ್ರ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="depth_no_alpha">ಈ ಚಿತ್ರಕ್ಕೆ ಪಾರದರ್ಶಕ ಹಿನ್ನೆಲೆ ಇಲ್ಲ. ಕಟ್-ಔಟ್ ಬಳಸಿ: ಫೋಟೋ�ಸ್ ಅಥವಾ ಗ್ಯಾಲರಿಯಲ್ಲಿ ವಿಷಯವನ್ನು ನಕಲಿಸಿ, ಅಥವಾ ಯಾವುದೇ ಎಡಿಟರ್‌ನಲ್ಲಿ ಹಿನ್ನೆಲೆ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="depth_bad_image">ಆ ಚಿತ್ರ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="depth_empty_image">ಆ ಚಿತ್ರ ಸಂಪೂರ್ಣ ಪಾರದರ್ಶಕವಾಗಿದೆ</string>
+    <string name="depth_error_invalid">ವಿಷಯ ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="depth_error_empty">ಏನೂ ಆಯ್ಕೆಯಾಗಿಲ್ಲ. ಮೊದಲು ಫೋಟೋದ ಕೆಲವು ಭಾಗವನ್ನು ಸೇರಿಸಿ</string>
+    <string name="depth_error_stale">ಸಂಪಾದಿಸುವಾಗ ವಾಲ್‌ಪೇಪರ್ ಬದಲಾಯಿತು. ವಿಷಯ ಸಂಪಾದಿಸಿ ಅನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ</string>
+    <string name="depth_error_unsupported">ಡೆಪ್ತ್‌ಗೆ ಲಾಕ್ ಸ್ಕ್ರೀನ್ ವಾಲ್‌ಪೇಪರ್ ಆಗಿ ಫೋಟೋ ಬೇಕು</string>
+    <string name="depth_error_service">ಸಿಸ್ಟಂUI ಪ್ರತಿಕ್ರಿಯಿಸಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+</resources>

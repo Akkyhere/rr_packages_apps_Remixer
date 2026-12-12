@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Stanowisko pracy</string>
+    <string name="workbench_settings_summary">Do pięciu ostatnich aplikacji na jednym ekranie</string>
+    <string name="workbench_feature">Stanowisko pracy</string>
+    <string name="workbench_feature_summary">Używaj ostatnich aplikacji razem na jednym ekranie</string>
+    <string name="workbench_stage_off">Stanowisko pracy jest wyłączone</string>
+    <string name="workbench_stage_left">Pasek po lewej</string>
+    <string name="workbench_stage_top">Pasek u góry</string>
+    <string name="workbench_stage_flat">Płaskie małe okna</string>
+    <string name="workbench_stage_clipped">Przycięte małe okna</string>
+    <string name="workbench_stage_tilted">Pochylone małe okna</string>
+    <string name="workbench_layout">Układ domyślny</string>
+    <string name="workbench_layout_left">Po lewej</string>
+    <string name="workbench_layout_left_summary">Małe okna w kolumnie</string>
+    <string name="workbench_layout_top">U góry</string>
+    <string name="workbench_layout_top_summary">Małe okna w rzędzie</string>
+    <string name="workbench_windows">Małe okna</string>
+    <string name="workbench_windows_flat">Płaski</string>
+    <string name="workbench_windows_clipped">Przycięte</string>
+    <string name="workbench_windows_tilted">Pochylone</string>
+    <string name="workbench_ways_in">Sposoby dostępu</string>
+    <string name="workbench_recents_menu">Menu ostatnich</string>
+    <string name="workbench_recents_menu_summary">Wyślij na stanowisko pracy z menu aplikacji</string>
+    <string name="workbench_tile_title">Kafelek szybkiego ustawienia</string>
+    <string name="workbench_tile_summary">Kafelek Stanowiska pracy w szybkich ustawieniach</string>
+    <string name="workbench_shortcut_title">Skrót na ekranie głównym</string>
+    <string name="workbench_shortcut_summary">Ikona Stanowiska pracy na ekranie głównym</string>
+    <string name="workbench_shortcut_unavailable">Ten launcher nie obsługuje przypinania skrótów</string>
+    <string name="workbench_add">Dodaj</string>
+    <string name="workbench_added">Dodano</string>
+    <string name="workbench_tile_adding">Dodawanie Stanowiska pracy do szybkich ustawień</string>
+    <string name="workbench_shortcut_off">Stanowisko pracy jest wyłączone</string>
+    <string name="workbench_shortcut_request">Wybierz miejsce dla skrótu Stanowiska pracy</string>
+    <string name="workbench_add_failed">Nie udało się dodać tym sposobem</string>
+    <string name="workbench_save_failed">Nie udało się zapisać tego ustawienia Stanowiska pracy</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Уваходныя выклікі"</string>
+    <string name="flashlight_on_call_title">Міргаць ліхтарыкам пры ўваходным выкліку</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ігнараваць рэжым «Не турбаваць»</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Міргаць, нават калі ўключаны рэжым «Не турбаваць»</string>
+    <string name="flashlight_on_call_rate_title">Частата мігцення</string>
+    <string name="flashlight_on_call_rate_value">%1$d Гц</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>Адключана</item>
+        <item>Пры званку</item>
+        <item>Калі званок бязгучны</item>
+        <item>Калі поўная цішыня (без званка і вібрацыі)</item>
+        <item>"Заўсёды"</item>
+    </string-array>
+</resources>

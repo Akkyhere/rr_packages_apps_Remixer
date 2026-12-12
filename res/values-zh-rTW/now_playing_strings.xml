@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"圖示"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel 經典版</string>
+    <string name="remixer_now_playing_classic_tag">舊款 Pixel</string>
+    <string name="remixer_now_playing_art">專輯封面</string>
+    <string name="remixer_now_playing_art_tag">歌曲封面</string>
+    <string name="remixer_now_playing_island">靈動島也會使用</string>
+    <string name="remixer_now_playing_island_summary">膠囊的前景圖與卡片圖片</string>
+    <string name="remixer_now_playing_note">專輯封面會在每次匹配後稍後顯示。在此之前，或歌曲沒有封面時，將顯示 Pixel 2026 圖示。</string>
+</resources>

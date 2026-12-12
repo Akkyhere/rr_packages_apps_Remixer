@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Vždy zapnutá obrazovka"</string>
+    <string name="aod_mode">Kedy sa zobrazuje</string>
+    <string name="aod_mode_settings">Podľa nastavení</string>
+    <string name="aod_mode_all_day">"Celý deň"</string>
+    <string name="aod_mode_scheduled">"Naplánované"</string>
+    <string name="aod_mode_tap_lift">Ťuknutie alebo zdvihnutie</string>
+    <string name="aod_mode_notifications">Iba nové upozornenia</string>
+    <string name="aod_mode_scheduled_window">Naplánované · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Začiatok</string>
+    <string name="aod_to">Koniec</string>
+    <string name="aod_face">"Tvár"</string>
+    <string name="aod_minmode_title">Minimálny režim stálého zobrazenia</string>
+    <string name="aod_minmode_summary">Povoliť podporovaným aplikáciám, ako sú Google Maps, zobrazovať nízkoenergetickú obrazovku namiesto stáleho zobrazenia</string>
+    <string name="aod_footer">Možnosti Celý deň, Ťuknutie alebo zdvihnutie a Iba nové upozornenia zmenia nastavenia stáleho zobrazenia iba raz; neskôr ich môžete zmeniť v Nastaveniach. Naplánované zapne stále zobrazenie na začiatku, od najbližšieho vypnutia obrazovky, a vypne ho na konci. Počká, kým beží Nočný stolík, alebo kým Šetrič batérie pozastaví stále zobrazenie.</string>
+</resources>

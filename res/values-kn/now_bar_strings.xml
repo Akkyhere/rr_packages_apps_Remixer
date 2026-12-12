@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"ಬದಲಾಯಿಸಿ"</string>
     <string name="now_bar_glance_settings">Google ಆ್ಯಪ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="now_bar_glance_settings_summary">ಈ ಸಾಧನದಲ್ಲಿ Google ಆ್ಯಪ್ ಅವುಗಳನ್ನು ನೀಡಿದಾಗ, At a Glance ಮತ್ತು ಅದರ Sports ಅನ್ನು ಎಲ್ಲಿ ಸೆಟ್ ಅಪ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="now_bar_modes">ಅಡಚಣೆ ಮಾಡಬೇಡಿ ಮತ್ತು ಮೋಡ್‌ಗಳು</string>
+    <string name="now_bar_modes_summary">ಆನ್ ಆಗಿರುವ ಮೋಡ್ ಮತ್ತು ಅದು ಯಾವಾಗ ಮುಗಿಯುತ್ತದೆ</string>
+    <string name="now_bar_above_fingerprint">ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಸೆನ್ಸರ್‌ಗಿಂತ ಮೇಲೆ</string>
+    <string name="now_bar_above_fingerprint_summary">ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಐಕಾನ್ ಇಲ್ಲದಂತೆ ಪಟ್ಟಿಯನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಇರಿಸುತ್ತದೆ</string>
+    <string name="now_bar_show_activities">ಚಟುವಟಿಕೆಗಳು</string>
+    <string name="now_bar_show_live">ಲೈವ್</string>
+    <string name="now_bar_show_device">"ಸಾಧನ"</string>
 </resources>

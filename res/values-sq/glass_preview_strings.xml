@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Imazhi i sfondit"</string>
+    <string name="glass_preview_background_light">"E ndriçuar"</string>
+    <string name="glass_preview_background_lines">Vija</string>
+    <string name="glass_preview_buttons">Butonat</string>
+    <string name="glass_preview_panels">"Panelet"</string>
+    <string name="glass_preview_now_playing">Duke luajtur</string>
+    <string name="glass_preview_tile_internet">"Interneti"</string>
+    <string name="glass_preview_channel">Pamja paraprake e Liquid Glass</string>
+    <string name="glass_preview_sample_text">Ky është një njoftim shembull</string>
+    <string name="glass_melt_try_title">Provo shkrirjen</string>
+    <string name="glass_melt_try_hint">Tërhiq pikat që të bashkohen me njëra-tjetrën. Kthehu kur të mbarosh</string>
+</resources>

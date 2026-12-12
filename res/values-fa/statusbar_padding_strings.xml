@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="statusbar_extra_padding_category">بالشتک اضافی</string>
+    <string name="statusbar_extra_padding_start_title">بالشتک شروع</string>
+    <string name="statusbar_extra_padding_top_title">بالشتک بالا</string>
+    <string name="statusbar_extra_padding_end_title">بالشتک آخر</string>
+    <string name="statusbar_extra_padding_value">%1$d dp</string>
+</resources>

@@ -107,4 +107,11 @@
     <string name="now_bar_show_page_summary">Musik und Video, Timer, Anrufe und mehr</string>
     <string name="now_bar_where">Wo sonst</string>
     <string name="now_bar_pin_change">"Ändern"</string>
+    <string name="now_bar_modes">Bitte nicht stören und Modi</string>
+    <string name="now_bar_modes_summary">Der aktive Modus und wann er endet</string>
+    <string name="now_bar_above_fingerprint">Über dem Fingerabdrucksensor</string>
+    <string name="now_bar_above_fingerprint_summary">Hält die Leiste frei vom Fingerabdrucksymbol</string>
+    <string name="now_bar_show_activities">Aktivitäten</string>
+    <string name="now_bar_show_live">Live</string>
+    <string name="now_bar_show_device">"Gerät"</string>
 </resources>

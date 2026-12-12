@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Symbolfarben</string>
+    <string name="icon_colors_default">"Standard"</string>
+    <string name="icon_colors_accent">Akzent</string>
+    <string name="icon_colors_custom">Benutzerdefiniert</string>
+    <string name="icon_colors_wallpaper">"Hintergrund"</string>
+    <string name="icon_colors_app">Weiße App</string>
+    <string name="icon_colors_lock">"Sperrbildschirm"</string>
+    <string name="icon_colors_lock_summary">Symbole, Netzbetreiber und Akku auf dem Sperrbildschirm</string>
+    <string name="icon_colors_shade">Kopfzeile der Benachrichtigungsleiste</string>
+    <string name="icon_colors_shade_summary">Uhr, Symbole und Akku über den Schnelleinstellungen</string>
+    <string name="icon_colors_warnings">Akkuwarnungen</string>
+    <string name="icon_colors_warnings_summary">Grün beim Laden, Rot bei niedrig, Bernstein bei Energiesparmodus</string>
+    <string name="icon_colors_hue">"Farbton"</string>
+    <string name="icon_colors_pick">Beliebige Farbe wählen</string>
+    <string name="icon_colors_pick_summary">Jede Farbe funktioniert. Dunkle und helle Leisten erhalten jeweils eine Schattierung davon, die gut lesbar bleibt.</string>
+    <string name="icon_colors_parts">Diese Farben einfärben</string>
+    <string name="icon_colors_clock">Uhr</string>
+    <string name="icon_colors_notifications">"Benachrichtigungen"</string>
+    <string name="icon_colors_signal">Mobilfunksignal</string>
+    <string name="icon_colors_wifi">"WLAN"</string>
+    <string name="icon_colors_battery">"Akku"</string>
+    <string name="icon_colors_other">Weitere Symbole</string>
+    <string name="icon_colors_traffic">Netzwerkdatenverkehr</string>
+    <string name="icon_colors_note">Wird sofort angewendet, ohne Neustart der SystemUI. Signal und WLAN behalten den Stil unter „Signal- &amp; WLAN-Symbole“.</string>
+</resources>

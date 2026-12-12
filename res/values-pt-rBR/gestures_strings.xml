@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Linha de ferramentas</string>
     <string name="sidebar_tools_summary">Captura de tela e lanterna abaixo dos seus apps</string>
     <string name="sidebar_footer">A alça é uma linha fina na sua cor de destaque; arraste-a para movê-la pela borda. Com a navegação por gestos, ela cobre só a própria parte da borda, e voltar funciona em todo o resto.</string>
+    <string name="pie_category_where">Onde abre</string>
+    <string name="pie_category_look">Aparência</string>
+    <string name="three_finger_swipe_title">Deslizar para baixo com três dedos</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Nenhuma ação</item>
+        <item>"Capturar tela"</item>
+        <item>Captura de tela parcial</item>
+        <item>"Apps recentes"</item>
+        <item>Último app</item>
+        <item>"Tela dividida"</item>
+        <item>"Abrir a câmera"</item>
+        <item>Reproduzir ou pausar música</item>
+        <item>Alterar modo de toque</item>
+        <item>Desligar a tela</item>
+        <item>"Google Assistente"</item>
+    </string-array>
 </resources>

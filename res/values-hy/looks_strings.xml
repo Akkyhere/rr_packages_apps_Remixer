@@ -65,4 +65,8 @@
         <item>Յուրաքանչյուր ապակողպումից նոր Look</item>
         <item>Յուրաքանչյուր օր նոր Look</item>
     </string-array>
+    <string name="looks_rename">"Վերանվանել"</string>
+    <string name="looks_part_shortcuts">Կողպէկրանի դյուրանցումներ</string>
+    <string name="looks_shortcuts_swipe">Սահեցրեք վերև կամ պահեք՝ օգտագործելու համար</string>
+    <string name="looks_shortcuts_hold">Պահեք՝ օգտագործելու համար</string>
 </resources>

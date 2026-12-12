@@ -8,4 +8,6 @@
     <string name="now_bar_width">Breet</string>
     <string name="now_bar_text_size">Textgréisst</string>
     <string name="now_bar_pin_change">Änneren</string>
+    <string name="now_bar_music_category">Musek</string>
+    <string name="now_bar_show_device">Apparat</string>
 </resources>

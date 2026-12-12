@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">טפט עומק</string>
+    <string name="depth_summary">הציבו את נושא התמונה שלכם מול השעון</string>
+    <string name="depth_use">השתמשו בטפט עומק</string>
+    <string name="depth_stage_description">תצוגה מקדימה של מסך הנעילה. הקישו כדי להפעיל מחדש את ההתעוררות</string>
+    <string name="depth_remix">עצב מחדש</string>
+    <string name="depth_wake">התעוררות</string>
+    <string name="depth_tilt_stepper">הטיה <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">פחות הטיה</string>
+    <string name="depth_tilt_more">יותר הטיה</string>
+    <string name="depth_live">חי</string>
+    <string name="depth_legend_clock">שעון</string>
+    <string name="depth_legend_subject">נושא</string>
+    <string name="depth_legend_wall">קיר</string>
+    <string name="depth_legend_unit">dp בהטיה מלאה</string>
+    <string name="depth_clock">שעון</string>
+    <string name="depth_clock_summary">כל שעון של מסך הנעילה, מותאם לנושא שלכם</string>
+    <string name="depth_clock_behind">מאחורי הנושא</string>
+    <string name="depth_tag_depth">עומק</string>
+    <string name="depth_tag_yours">שלכם</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · מלפנים</string>
+    <string name="depth_adjust">התאמת השעון</string>
+    <string name="depth_adjust_none">המקום שבו השעון נמצא בדרך כלל</string>
+    <string name="depth_adjust_down">למטה <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">למעלה <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">ימינה <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">שמאלה <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"סיום"</string>
+    <string name="depth_adjust_size">"גודל"</string>
+    <string name="depth_adjust_fit">התאמה לנושא</string>
+    <string name="depth_adjust_canvas">שעון מסך הנעילה. גררו כדי להזיז, או גררו את הידית בפינה כדי לשנות את הגודל</string>
+    <string name="depth_adjust_move_up">הזיזו את השעון למעלה</string>
+    <string name="depth_adjust_move_down">הזיזו את השעון למטה</string>
+    <string name="depth_adjust_move_left">הזיזו את השעון שמאלה</string>
+    <string name="depth_adjust_move_right">הזיזו את השעון ימינה</string>
+    <string name="depth_framing_stacked">מוערם</string>
+    <string name="depth_framing_framed">במסגרת</string>
+    <string name="depth_framing_in_front">מלפנים</string>
+    <string name="depth_depth">עומק</string>
+    <string name="depth_tilt">הטיית 3D</string>
+    <string name="depth_tilt_summary">החיישן מזיז את השעון מאחורי הנושא</string>
+    <string name="depth_tilt_value">שעון ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"כבוי"</string>
+    <string name="depth_tilt_subtle">עדין</string>
+    <string name="depth_tilt_strong">חזק</string>
+    <string name="depth_fade">דהיית תחתית</string>
+    <string name="depth_fade_summary">ממזג את הנושא לאזור הווידג׳טים · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">כבוי · הנושא ממשיך עד התחתית</string>
+    <string name="depth_opacity">אטימות הנושא</string>
+    <string name="depth_opacity_summary">הורידו כדי לאפשר לשעון להציג דרכו · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">תנועה</string>
+    <string name="depth_aod_reveal">חשיפת AOD</string>
+    <string name="depth_aod_reveal_summary">הנושא נשאר כדיו כהה עם קו הדגשה; ההתעוררות חושפת את התמונה סביבו</string>
+    <string name="depth_unlock_lift">הרמה בנעילה</string>
+    <string name="depth_unlock_lift_summary">החיתוך מתרומם ונעלם בזמן הביטול</string>
+    <string name="depth_subject">נושא</string>
+    <string name="depth_subject_ready">חיתוך לטפט הזה</string>
+    <string name="depth_subject_stale">חיתוך לטפט ישן יותר</string>
+    <string name="depth_subject_none">בחרו תמונת חיתוך</string>
+    <string name="depth_remove">הסרת הנושא</string>
+    <string name="depth_remove_summary">מסך הנעילה חוזר לתמונה הרגילה</string>
+    <string name="depth_remove_title">להסיר את הנושא?</string>
+    <string name="depth_remove_message">טפט העומק יכבה עד שתחתכו נושא מחדש.</string>
+    <string name="depth_footer">וידג׳טים, Now Bar והתראות תמיד נשארים מעל הנושא. הנושא נעלם כשמושכים את מגירת ההתראות למטה.</string>
+    <string name="depth_notice_none_title">בחרו קודם נושא</string>
+    <string name="depth_notice_none">חתכו את הנושא מתמונת מסך הנעילה כדי להציב אותו מול השעון.</string>
+    <string name="depth_notice_stale_title">הטפט השתנה.</string>
+    <string name="depth_notice_stale">חתכו את הנושא מחדש.</string>
+    <string name="depth_notice_unsupported_title">העומק אינו זמין</string>
+    <string name="depth_notice_service_title">לא ניתן לטעון את מסך הנעילה</string>
+    <string name="depth_retry">"ניסיון חוזר"</string>
+    <string name="depth_studio_title">עריכת נושא</string>
+    <string name="depth_share_label">הגדרה כנושא עומק</string>
+    <string name="depth_studio_canvas">עורך הנושא. גררו את הידית כדי להשוות לפני ואחרי</string>
+    <string name="depth_close">סגור</string>
+    <string name="depth_reset">"איפוס"</string>
+    <string name="depth_before">לפני</string>
+    <string name="depth_after">אחרי</string>
+    <string name="depth_tool_auto">חיתוך אוטומטי</string>
+    <string name="depth_tool_add">הוסף</string>
+    <string name="depth_tool_erase">"מחיקה"</string>
+    <string name="depth_tool_soft">רכות</string>
+    <string name="depth_tool_move">"העברה"</string>
+    <string name="depth_tool_undo">"ביטול"</string>
+    <string name="depth_move_hint">גררו כדי ליישר</string>
+    <string name="depth_lined_up">מיושר לתמונה</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · מתיישר להתאמה</string>
+    <string name="depth_move_empty">בחרו חיתוך למטה כדי למקם אותו</string>
+    <string name="depth_smaller">"קטן יותר"</string>
+    <string name="depth_bigger">גדול יותר</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">הוספת מברשת</string>
+    <string name="depth_erase_brush">מברשת מחיקה</string>
+    <string name="depth_softness">רכות קצוות</string>
+    <string name="depth_import">שימוש בתמונת חיתוך</string>
+    <string name="depth_import_none">קובץ PNG עם רקע שקוף</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · נמצא ערוץ שקיפות</string>
+    <string name="depth_import_current">הנושא הנוכחי</string>
+    <string name="depth_import_image">"תמונה"</string>
+    <string name="depth_pick">בחירה</string>
+    <string name="depth_replace">"החלפה"</string>
+    <string name="depth_apply">"אישור"</string>
+    <string name="depth_saving">שומר…</string>
+    <string name="depth_saved">הנושא נשמר</string>
+    <string name="depth_loading">טוען את הטפט…</string>
+    <string name="depth_canvas_empty">בחרו תמונת חיתוך למטה, או צבעו את הנושא עם הוספה</string>
+    <string name="depth_canvas_empty_auto">הקישו על חיתוך אוטומטי, או בחרו תמונת חיתוך למטה</string>
+    <string name="depth_auto_working">מאתר את הנושא…</string>
+    <string name="depth_auto_none">לא נמצא נושא. נסו תמונת חיתוך.</string>
+    <string name="depth_auto_failed">החיתוך האוטומטי לא הצליח. נסו תמונת חיתוך.</string>
+    <string name="depth_no_alpha">לתמונה הזו אין רקע שקוף. השתמשו בחיתוך: העתיקו את הנושא מ-Photos או מהגלריה, או הסירו את הרקע בכל עורך</string>
+    <string name="depth_bad_image">לא ניתן לפתוח את התמונה הזו</string>
+    <string name="depth_empty_image">התמונה שקופה לחלוטין</string>
+    <string name="depth_error_invalid">לא ניתן לשמור את הנושא. נסו שוב</string>
+    <string name="depth_error_empty">שום דבר לא נבחר. הוסיפו קודם חלק מהתמונה</string>
+    <string name="depth_error_stale">הטפט השתנה בזמן העריכה. פתחו שוב את עריכת הנושא</string>
+    <string name="depth_error_unsupported">עומק דורש תמונה כטפט מסך הנעילה</string>
+    <string name="depth_error_service">ל-System UI אין תגובה. נסו שוב</string>
+</resources>

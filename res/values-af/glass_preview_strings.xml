@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Muurpapier"</string>
+    <string name="glass_preview_background_light">"Lig"</string>
+    <string name="glass_preview_background_lines">Lyne</string>
+    <string name="glass_preview_buttons">"Knoppies"</string>
+    <string name="glass_preview_panels">"Panele"</string>
+    <string name="glass_preview_now_playing">"Speel tans"</string>
+    <string name="glass_preview_tile_internet">"Internet"</string>
+    <string name="glass_preview_channel">Liquid Glass-voorskou</string>
+    <string name="glass_preview_sample_text">Dit is \'n voorbeeldkennisgewing</string>
+    <string name="glass_melt_try_title">Probeer smelt</string>
+    <string name="glass_melt_try_hint">Sleep die druppels in mekaar. Terug wanneer jy klaar is</string>
+</resources>

@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">เส้น Flatline ข้างเวลา</string>
     <string name="sb_clock_flatline_summary">เส้นการเต้นของหัวใจของ RR ภายในชิป เต้นตามเพลงและพุ่งขึ้นเมื่อมีการแจ้งเตือนเข้ามา</string>
+    <string name="sb_privacy_indicators_category">ตัวบ่งชี้ความเป็นส่วนตัว</string>
+    <string name="sb_mic_camera_indicator_title">ตัวบ่งชี้ไมค์และกล้อง</string>
+    <string name="sb_mic_camera_indicator_summary">แสดงตัวบ่งชี้เมื่อแอปใช้ไมค์หรือกล้อง</string>
+    <string name="sb_location_indicator_title">ตัวบ่งชี้ตำแหน่ง</string>
+    <string name="sb_location_indicator_summary">แสดงตัวบ่งชี้เมื่อแอปใช้ตำแหน่ง</string>
+    <string name="sb_projection_indicator_title">ตัวบ่งชี้การแชร์หน้าจอ</string>
+    <string name="sb_projection_indicator_summary">แสดงตัวบ่งชี้เมื่อมีการแชร์หรือบันทึกหน้าจอ</string>
 </resources>

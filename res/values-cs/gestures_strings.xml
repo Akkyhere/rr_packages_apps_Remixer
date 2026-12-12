@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Řádek nástrojů</string>
     <string name="sidebar_tools_summary">Snímek obrazovky a svítilna pod aplikacemi</string>
     <string name="sidebar_footer">Úchyt je tenká čára v akcentní barvě; přetažením ho posuneš podél okraje. Při gestové navigaci pokrývá jen svou část okraje a zpět funguje všude jinde.</string>
+    <string name="pie_category_where">Kde se otevře</string>
+    <string name="pie_category_look">Vzhled</string>
+    <string name="three_finger_swipe_title">Přejetí třemi prsty dolů</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Žádná akce</item>
+        <item>"Snímek obrazovky"</item>
+        <item>Částečný snímek obrazovky</item>
+        <item>"Poslední aplikace"</item>
+        <item>Poslední aplikace</item>
+        <item>"Rozdělená obrazovka"</item>
+        <item>"Spustit kameru"</item>
+        <item>Přehrát nebo pozastavit hudbu</item>
+        <item>Změnit režim vyzvánění</item>
+        <item>"Vypnout obrazovku"</item>
+        <item>"Asistent"</item>
+    </string-array>
 </resources>

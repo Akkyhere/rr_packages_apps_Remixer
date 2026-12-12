@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Kuvakkeiden värit</string>
+    <string name="icon_colors_default">"Oletus"</string>
+    <string name="icon_colors_accent">Korostusväri</string>
+    <string name="icon_colors_custom">Mukautettu</string>
+    <string name="icon_colors_wallpaper">"Taustakuva"</string>
+    <string name="icon_colors_app">Valkoinen sovellus</string>
+    <string name="icon_colors_lock">"Lukitusnäyttö"</string>
+    <string name="icon_colors_lock_summary">Kuvakkeet, operaattorin nimi ja akku lukitusnäytössä</string>
+    <string name="icon_colors_shade">Ilmoitusvarjon ylätunniste</string>
+    <string name="icon_colors_shade_summary">Kello, kuvakkeet ja akku pikaasetusten yläpuolella</string>
+    <string name="icon_colors_warnings">Akkuvaroitukset</string>
+    <string name="icon_colors_warnings_summary">Vihreä latauksessa, punainen vähissä, oranssi säästötilassa</string>
+    <string name="icon_colors_hue">"Sävy"</string>
+    <string name="icon_colors_pick">Valitse mikä tahansa väri</string>
+    <string name="icon_colors_pick_summary">Mikä tahansa väri käy. Tumma ja vaalea palkki saavat siitä sävyn, joka pysyy helposti luettavana.</string>
+    <string name="icon_colors_parts">Väritä nämä</string>
+    <string name="icon_colors_clock">"Kello"</string>
+    <string name="icon_colors_notifications">"Ilmoitukset"</string>
+    <string name="icon_colors_signal">Mobiiliverkon signaali</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Akku"</string>
+    <string name="icon_colors_other">Muut kuvakkeet</string>
+    <string name="icon_colors_traffic">Verkkoliikenne</string>
+    <string name="icon_colors_note">Tulee käyttöön heti, ei järjestelmäkäyttöliittymän uudelleenkäynnistystä. Signaali ja Wi-Fi säilyttävät Signaali ja Wi-Fi -kuvakkeet -kohdassa valitun tyylin.</string>
+</resources>

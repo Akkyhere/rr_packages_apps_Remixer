@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Рабочы стол</string>
+    <string name="workbench_settings_summary">Да пяці нядаўніх праграм на адным экране</string>
+    <string name="workbench_feature">Рабочы стол</string>
+    <string name="workbench_feature_summary">Выкарыстоўваць нядаўнія праграмы разам на адным экране</string>
+    <string name="workbench_stage_off">Workbench выключаны</string>
+    <string name="workbench_stage_left">Паласа злева</string>
+    <string name="workbench_stage_top">Паласа зверху</string>
+    <string name="workbench_stage_flat">Плоскія маленькія вокны</string>
+    <string name="workbench_stage_clipped">Абрэзаныя маленькія вокны</string>
+    <string name="workbench_stage_tilted">Нахіленыя маленькія вокны</string>
+    <string name="workbench_layout">Стандартнае размяшчэнне</string>
+    <string name="workbench_layout_left">Злева</string>
+    <string name="workbench_layout_left_summary">Маленькія вокны ў слупок</string>
+    <string name="workbench_layout_top">Уверсе</string>
+    <string name="workbench_layout_top_summary">Маленькія вокны ў радок</string>
+    <string name="workbench_windows">Маленькія вокны</string>
+    <string name="workbench_windows_flat">Плоскі</string>
+    <string name="workbench_windows_clipped">Абрэзаныя</string>
+    <string name="workbench_windows_tilted">Нахіленая</string>
+    <string name="workbench_ways_in">Спосабы ўваходу</string>
+    <string name="workbench_recents_menu">Меню нядаўніх</string>
+    <string name="workbench_recents_menu_summary">Адправіць на працоўны стол у меню праграмы</string>
+    <string name="workbench_tile_title">Плітка хуткіх налад</string>
+    <string name="workbench_tile_summary">Плітка «Працоўны стол» у хуткіх наладах</string>
+    <string name="workbench_shortcut_title">Ярлык на галоўным экране</string>
+    <string name="workbench_shortcut_summary">Значок «Працоўны стол» на галоўным экране</string>
+    <string name="workbench_shortcut_unavailable">Гэты лаўнчар не можа замацоўваць ярлыкі</string>
+    <string name="workbench_add">Дадаць</string>
+    <string name="workbench_added">Дададзена</string>
+    <string name="workbench_tile_adding">Даданне Workbench у хуткія налады</string>
+    <string name="workbench_shortcut_off">Workbench выключаны</string>
+    <string name="workbench_shortcut_request">Выберыце, куды змясціць ярлык «Працоўны стол»</string>
+    <string name="workbench_add_failed">Не ўдалося дадаць гэты спосаб уваходу</string>
+    <string name="workbench_save_failed">Не ўдалося захаваць гэту наладу Workbench</string>
+</resources>

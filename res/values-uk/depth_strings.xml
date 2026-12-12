@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Шпалери з ефектом глибини</string>
+    <string name="depth_summary">Розмістіть суб\'єкт вашого фото перед годинником</string>
+    <string name="depth_use">Використовувати фон із глибиною</string>
+    <string name="depth_stage_description">Попередній перегляд заблокованого екрана. Торкніться, щоб повторити пробудження</string>
+    <string name="depth_remix">Ремікс</string>
+    <string name="depth_wake">Пробудження</string>
+    <string name="depth_tilt_stepper">Нахил <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Менший нахил</string>
+    <string name="depth_tilt_more">Більший нахил</string>
+    <string name="depth_live">Наживо</string>
+    <string name="depth_legend_clock">Годинник</string>
+    <string name="depth_legend_subject">Суб\'єкт</string>
+    <string name="depth_legend_wall">Стіна</string>
+    <string name="depth_legend_unit">dp за повного нахилу</string>
+    <string name="depth_clock">Годинник</string>
+    <string name="depth_clock_summary">Будь-який годинник заблокованого екрана, пристосований до суб\'єкта</string>
+    <string name="depth_clock_behind">За суб\'єктом</string>
+    <string name="depth_tag_depth">Глибина</string>
+    <string name="depth_tag_yours">Ваш</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · попереду</string>
+    <string name="depth_adjust">Налаштувати годинник</string>
+    <string name="depth_adjust_none">Там, де зазвичай розташований циферблат</string>
+    <string name="depth_adjust_down">униз на <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">вгору на <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">вправо на <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">вліво на <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Готово"</string>
+    <string name="depth_adjust_size">"Розмір"</string>
+    <string name="depth_adjust_fit">Підігнати під суб\'єкта</string>
+    <string name="depth_adjust_canvas">Годинник заблокованого екрана. Перетягніть, щоб перемістити, або потягніть кутовий маркер, щоб змінити розмір</string>
+    <string name="depth_adjust_move_up">Перемістити годинник вгору</string>
+    <string name="depth_adjust_move_down">Перемістити годинник вниз</string>
+    <string name="depth_adjust_move_left">Перемістити годинник вліво</string>
+    <string name="depth_adjust_move_right">Перемістити годинник вправо</string>
+    <string name="depth_framing_stacked">Складений</string>
+    <string name="depth_framing_framed">В рамці</string>
+    <string name="depth_framing_in_front">Попереду</string>
+    <string name="depth_depth">Глибина</string>
+    <string name="depth_tilt">3D-нахил</string>
+    <string name="depth_tilt_summary">Гіроскоп переміщує годинник за суб\'єкта</string>
+    <string name="depth_tilt_value">годинник ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Вимкнено"</string>
+    <string name="depth_tilt_subtle">Ледь помітна</string>
+    <string name="depth_tilt_strong">Сильна</string>
+    <string name="depth_fade">Нижнє затухання</string>
+    <string name="depth_fade_summary">Зливає суб\'єкта з областю віджетів · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Вимк. · суб\'єкт опускається донизу</string>
+    <string name="depth_opacity">Непрозорість суб\'єкта</string>
+    <string name="depth_opacity_summary">Зменште, щоб годинник проглядав крізь нього · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Рух</string>
+    <string name="depth_aod_reveal">Проявлення AOD</string>
+    <string name="depth_aod_reveal_summary">Суб\'єкт лишається тьмяним контуром з акцентною лінією; пробудження проявляє навколишнє фото</string>
+    <string name="depth_unlock_lift">Підйом під час розблокування</string>
+    <string name="depth_unlock_lift_summary">Вирізаний суб\'єкт піднімається й зникає під час розблокування</string>
+    <string name="depth_subject">Суб\'єкт</string>
+    <string name="depth_subject_ready">Вирізати для цього фону</string>
+    <string name="depth_subject_stale">Вирізати для старішого фону</string>
+    <string name="depth_subject_none">Вибрати зображення вирізаного суб\'єкта</string>
+    <string name="depth_remove">Вилучити суб\'єкта</string>
+    <string name="depth_remove_summary">Заблокований екран повертається до звичайного фото</string>
+    <string name="depth_remove_title">Вилучити суб\'єкта?</string>
+    <string name="depth_remove_message">Фон із глибиною вимкнеться, доки ви знову не вирізете суб\'єкта.</string>
+    <string name="depth_footer">Віджети, Now Bar і сповіщення завжди залишаються над зображенням суб\'єкта. Суб\'єкт згасає, коли ви опускаєте шторку сповіщень.</string>
+    <string name="depth_notice_none_title">Спочатку виберіть суб\'єкта</string>
+    <string name="depth_notice_none">Вирізайте суб\'єкта з фото заблокованого екрана, щоб розмістити його перед годинником.</string>
+    <string name="depth_notice_stale_title">Фоновий малюнок змінився.</string>
+    <string name="depth_notice_stale">Вирізте суб\'єкта знову.</string>
+    <string name="depth_notice_unsupported_title">Глибина недоступна</string>
+    <string name="depth_notice_service_title">Не вдалося завантажити заблокований екран</string>
+    <string name="depth_retry">"Повторити спробу"</string>
+    <string name="depth_studio_title">Редагувати суб\'єкта</string>
+    <string name="depth_share_label">Установити як суб\'єкта глибини</string>
+    <string name="depth_studio_canvas">Редактор суб\'єкта. Перетягніть маркер, щоб порівняти до й після</string>
+    <string name="depth_close">Закрити</string>
+    <string name="depth_reset">"Скинути"</string>
+    <string name="depth_before">До</string>
+    <string name="depth_after">Після</string>
+    <string name="depth_tool_auto">Автовирізання</string>
+    <string name="depth_tool_add">Додати</string>
+    <string name="depth_tool_erase">"Видалити"</string>
+    <string name="depth_tool_soft">М\'якість</string>
+    <string name="depth_tool_move">"Перемістити"</string>
+    <string name="depth_tool_undo">"Відмінити"</string>
+    <string name="depth_move_hint">Перетягніть, щоб вирівняти</string>
+    <string name="depth_lined_up">Вирівняно з фото</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · прилипає до місця</string>
+    <string name="depth_move_empty">Виберіть вирізаний суб\'єкт нижче, щоб розмістити його</string>
+    <string name="depth_smaller">"Менший"</string>
+    <string name="depth_bigger">Більше</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Пензель додавання</string>
+    <string name="depth_erase_brush">Пензель стирання</string>
+    <string name="depth_softness">М\'якість країв</string>
+    <string name="depth_import">Використати зображення вирізаного суб\'єкта</string>
+    <string name="depth_import_none">PNG із прозорим тлом</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · знайдено альфа-канал</string>
+    <string name="depth_import_current">Поточний суб\'єкт</string>
+    <string name="depth_import_image">"Зображення"</string>
+    <string name="depth_pick">Вибрати</string>
+    <string name="depth_replace">"Замінити"</string>
+    <string name="depth_apply">"Застосувати"</string>
+    <string name="depth_saving">Збереження…</string>
+    <string name="depth_saved">Суб\'єкта збережено</string>
+    <string name="depth_loading">Завантаження фонового малюнка…</string>
+    <string name="depth_canvas_empty">Виберіть вирізаного суб\'єкта нижче або намалюйте суб\'єкта пензлем «Додати»</string>
+    <string name="depth_canvas_empty_auto">Натисніть «Автовирізання» або виберіть вирізаний суб\'єкт нижче</string>
+    <string name="depth_auto_working">Пошук суб\'єкта…</string>
+    <string name="depth_auto_none">Суб\'єкта не знайдено. Спробуйте зображення з вирізаним суб\'єктом.</string>
+    <string name="depth_auto_failed">Автовирізання не спрацювало. Спробуйте зображення з вирізаним суб\'єктом.</string>
+    <string name="depth_no_alpha">Це зображення без прозорого тла. Використайте вирізаного суб\'єкта: скопіюйте його у «Фото» або «Галереї» чи видаліть тло в будь-якому редакторі</string>
+    <string name="depth_bad_image">Не вдалося відкрити це зображення</string>
+    <string name="depth_empty_image">Це зображення повністю прозоре</string>
+    <string name="depth_error_invalid">Не вдалося зберегти суб\'єкта. Спробуйте ще раз</string>
+    <string name="depth_error_empty">Нічого не вибрано. Спочатку додайте частину фото</string>
+    <string name="depth_error_stale">Фоновий малюнок змінився під час редагування. Відкрийте «Редагувати суб\'єкта» знову</string>
+    <string name="depth_error_unsupported">Для глибини потрібне фото як фоновий малюнок заблокованого екрана</string>
+    <string name="depth_error_service">System UI не відповіла. Спробуйте ще раз</string>
+</resources>

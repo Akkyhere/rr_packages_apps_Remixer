@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Hujachagua programu yoyote"</string>
     <string name="hide_developer_status_empty">Chagua programu zinazokataa kufanya kazi wakati chaguo za msanidi au utatuzi wa USB zimewashwa</string>
     <string name="hide_developer_status_clear">Futa</string>
+    <string name="ts_import_keybox_summary">Leta faili la keybox la XML, au toa moja kutoka kwenye rekodi</string>
+    <string name="ts_keybox_extract_failed">Haikuweza kusoma keybox kutoka faili hilo: %s</string>
+    <string name="ts_auto_target">Ongeza programu mpya kiotomatiki</string>
+    <string name="ts_auto_target_summary">Ongeza programu zilizosakinishwa hivi karibuni kwenye orodha lengwa kiotomatiki. Maduka, zana za root na mfumo na wateja wa proksi huruka kila wakati.</string>
 </resources>

@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline ajan vieressä</string>
     <string name="sb_clock_flatline_summary">RR:n sykeviiva sirussa: sykkii musiikin tahdissa ja piikittyy, kun ilmoitus saapuu</string>
+    <string name="sb_privacy_indicators_category">Yksityisyysilmaisimet</string>
+    <string name="sb_mic_camera_indicator_title">Mikrofonin ja kameran ilmaisin</string>
+    <string name="sb_mic_camera_indicator_summary">Näytä ilmaisin, kun sovellus käyttää mikrofonia tai kameraa</string>
+    <string name="sb_location_indicator_title">Sijaintoilmaisin</string>
+    <string name="sb_location_indicator_summary">Näytä ilmaisin, kun sovellus käyttää sijaintia</string>
+    <string name="sb_projection_indicator_title">Näytön jakamisen ilmaisin</string>
+    <string name="sb_projection_indicator_summary">Näytä ilmaisin, kun näyttöä jaetaan tai tallennetaan</string>
 </resources>

@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Dəyişin"</string>
     <string name="now_bar_glance_settings">Google tətbiq ayarları</string>
     <string name="now_bar_glance_settings_summary">At a Glance və onun Sports bölməsinin qurulduğu yer, Google tətbiqi bu cihazda təklif etdikdə</string>
+    <string name="now_bar_modes">Narahat etməyin və rejimlər</string>
+    <string name="now_bar_modes_summary">Aktiv rejim və onun bitmə vaxtı</string>
+    <string name="now_bar_above_fingerprint">Barmaq izi sensorunun üstündə</string>
+    <string name="now_bar_above_fingerprint_summary">Paneli barmaq izi işarəsindən uzaq tutur</string>
+    <string name="now_bar_show_activities">Fəaliyyətlər</string>
+    <string name="now_bar_show_live">Canlı</string>
+    <string name="now_bar_show_device">"Cihaz"</string>
 </resources>

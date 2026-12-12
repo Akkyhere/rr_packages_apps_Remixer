@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"மாற்று"</string>
     <string name="now_bar_glance_settings">Google பயன்பாட்டு அமைப்புகள்</string>
     <string name="now_bar_glance_settings_summary">At a Glance மற்றும் அதன் Sports எங்கு அமைக்கப்படுகின்றன, இந்தச் சாதனத்தில் Google பயன்பாடு வழங்கும்போது</string>
+    <string name="now_bar_modes">தொந்தரவு செய்ய வேண்டாம் மற்றும் முறைகள்</string>
+    <string name="now_bar_modes_summary">இயக்கத்தில் உள்ள முறையும் அது எப்போது முடிகிறது என்பதும்</string>
+    <string name="now_bar_above_fingerprint">கைரேகை சென்சாருக்கு மேலே</string>
+    <string name="now_bar_above_fingerprint_summary">கைரேகை ஐகானுடன் பட்டி மோதாமல் வைத்திரு</string>
+    <string name="now_bar_show_activities">செயல்பாடுகள்</string>
+    <string name="now_bar_show_live">நேரலை</string>
+    <string name="now_bar_show_device">"சாதனம்"</string>
 </resources>

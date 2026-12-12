@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Trucades entrants"</string>
+    <string name="flashlight_on_call_title">Fes parpellejar la llanterna en una trucada entrant</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ignora No molestis</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Parpelleja fins i tot quan No molestis està activat</string>
+    <string name="flashlight_on_call_rate_title">Velocitat de parpalleig</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Desactivat"</item>
+        <item>Quan truquin</item>
+        <item>Quan la to està en silenci</item>
+        <item>Quan estigui completament en silenci (sense so ni vibració)</item>
+        <item>"Sempre"</item>
+    </string-array>
+</resources>

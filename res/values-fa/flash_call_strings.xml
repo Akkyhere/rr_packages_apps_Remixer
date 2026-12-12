@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"تماس‌های ورودی"</string>
+    <string name="flashlight_on_call_title">چشمک زدن چراغ قوه هنگام تماس ورودی</string>
+    <string name="flashlight_on_call_ignore_dnd_title">نادیده گرفتن مزاحم نشوید</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">حتی وقتی مزاحم نشوید فعال است، چشمک بزن</string>
+    <string name="flashlight_on_call_rate_title">نزخ چشمک زدن</string>
+    <string name="flashlight_on_call_rate_value">%1$d هرتز</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>غیرفعال</item>
+        <item>هنگام زنگ خوردن</item>
+        <item>هنگامی که زنگ بی صدا است</item>
+        <item>وقتی کاملاً بی‌صداست (بدون زنگ یا لرزش)</item>
+        <item>"همیشه"</item>
+    </string-array>
+</resources>

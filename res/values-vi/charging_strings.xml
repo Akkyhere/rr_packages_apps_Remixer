@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Hiệu ứng sạc</string>
+    <string name="charging_animation_summary">Chạy một lần khi cắm sạc</string>
+    <string name="charging_animation_switch">Hoạt ảnh khi cắm sạc</string>
+    <string name="charging_previous">Kiểu trước</string>
+    <string name="charging_next">Kiểu tiếp theo</string>
+    <string name="charging_try">Thử trên màn hình khóa</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Hãng máy</string>
+    <string name="charging_tab_roms">ROM khác</string>
+    <string name="charging_apply">"Áp dụng"</string>
+    <string name="charging_applied">Đã áp dụng</string>
+    <string name="charging_off">"Đang tắt"</string>
+    <string name="charging_off_source">Không có gì chạy khi cắm sạc</string>
+    <string name="charging_style_rr_neon">Phục hưng neon</string>
+    <string name="charging_style_rr_defib">Máy khử rung</string>
+    <string name="charging_style_rr_pulse">Vòng xung</string>
+    <string name="charging_style_pixel">Gợn sóng Pixel</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">Viên nang One UI</string>
+    <string name="charging_style_hyperos">Bong bóng HyperOS</string>
+    <string name="charging_style_originos">Quả cầu OriginOS</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Gợn sóng Glyph</string>
+    <string name="charging_style_bliss_flash">Chớp</string>
+    <string name="charging_style_bliss_glow">Xung phát sáng</string>
+    <string name="charging_style_bliss_battery">Đổ đầy pin</string>
+    <string name="charging_source_rr">RR gốc</string>
+    <string name="charging_source_oneplus">OnePlus · khu vực hiển thị phác thảo</string>
+    <string name="charging_source_samsung">Kiểu Samsung</string>
+    <string name="charging_source_xiaomi">Kiểu Xiaomi</string>
+    <string name="charging_source_vivo">Kiểu vivo</string>
+    <string name="charging_source_huawei">Kiểu Huawei</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">Không có</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Thường</string>
+    <string name="charging_speed_fast">Nhanh</string>
+    <string name="charging_speed_super">Siêu nhanh</string>
+    <string name="charging_label_normal">"Đang sạc"</string>
+    <string name="charging_label_fast">"Đang sạc nhanh"</string>
+    <string name="charging_label_super">Sạc nhanh siêu tốc</string>
+    <string name="charging_effects_title">Hiệu ứng màn hình khóa</string>
+    <string name="charging_effects_switch">Hiệu ứng khi sạc</string>
+    <string name="charging_effects_off">"Đang tắt"</string>
+    <string name="charging_effects_on">Bật · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Hiệu ứng từ Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> trên <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Đang sạc · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Màn hình khóa"</string>
+    <string name="charging_effects_aod">Luôn bật</string>
+    <string name="charging_effects_color">Màu</string>
+    <string name="charging_effects_green">"Xanh lục"</string>
+    <string name="charging_effects_accent">Nhấn mạnh</string>
+    <string name="charging_effects_rainbow">Cầu vồng</string>
+    <string name="charging_effects_opacity">Độ mờ</string>
+    <string name="charging_effects_glow">Phát sáng</string>
+    <string name="charging_effects_image_opacity">Độ mờ ảnh</string>
+    <string name="charging_effects_image_strength">Luồng ảnh</string>
+    <string name="charging_effects_image_n">Ảnh <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Dòng bong bóng</string>
+    <string name="charging_effect_neon">Phun neon</string>
+    <string name="charging_effect_beams">Chùm sáng</string>
+    <string name="charging_effect_plasma">"Huyết tương"</string>
+    <string name="charging_effect_sparks">Tia lửa lượng tử</string>
+    <string name="charging_effect_nebula">Tinh vân</string>
+    <string name="charging_effect_matrix">Ma trận số</string>
+    <string name="charging_effect_geoflow">Dòng chảy địa lý</string>
+    <string name="charging_effect_image_flow">Luồng ảnh</string>
+    <string name="charging_effect_image_lines">Đường ảnh</string>
+</resources>

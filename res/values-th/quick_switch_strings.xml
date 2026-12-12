@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">ตัวเรียกแอป</string>
+    <string name="quick_switch_title">สลับด่วน</string>
+    <string name="quick_switch_intro">หน้าจอหลักและล่าสุดจะมาจากตัวเรียกแอปเพียงตัวเดียวในแต่ละครั้ง</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"กำลังใช้งาน"</string>
+    <string name="quick_switch_selected">"เลือกแล้ว"</string>
+    <string name="quick_switch_double_tap_title">แตะสองครั้งเพื่อปิดหน้าจอ</string>
+    <string name="quick_switch_double_tap_summary">บนพื้นที่ว่างของหน้าจอหลัก</string>
+    <string name="quick_switch_hide_pill_title">ซ่อนแถบท่าทาง</string>
+    <string name="quick_switch_foot">ตัวเรียกแอปแต่ละตัวจะเก็บหน้าจอหลักของตัวเอง ไอคอนนีออน และล่าสุดแบบ Slim และ Spin จะยังคงอยู่กับ RR Launcher</string>
+    <string name="quick_switch_restart_into">รีสตาร์ตและใช้ <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">สลับไปใช้ <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ไหม</string>
+    <string name="quick_switch_confirm_message">โทรศัพท์จะรีสตาร์ตระบบเพื่อสลับ แอปที่เปิดอยู่จะปิดลง หน้าจอหลัก <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> ของคุณจะถูกบันทึกไว้เมื่อคุณกลับมา</string>
+    <string name="quick_switch_confirm_restart">"รีสตาร์ท"</string>
+</resources>

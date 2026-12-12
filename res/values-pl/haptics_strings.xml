@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Dodaj powiadomienia aplikacji</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · dotknij, aby zmienić, przytrzymaj, aby zmienić kolor krawędzi</string>
     <string name="haptic_remix_no_contacts">Kontakty nie zwróciły numeru</string>
+    <string name="haptic_remix_app_edge_color">Podświetlenie krawędzi dla <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

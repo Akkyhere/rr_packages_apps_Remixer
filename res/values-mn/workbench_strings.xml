@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Workbench</string>
+    <string name="workbench_settings_summary">Саяхны аппуудыг нэг дэлгэцэд дээд тал нь таваар</string>
+    <string name="workbench_feature">Workbench</string>
+    <string name="workbench_feature_summary">Саяхны аппуудыг нэг дэлгэцэд хамт ашиглах</string>
+    <string name="workbench_stage_off">Workbench унтраалттай байна</string>
+    <string name="workbench_stage_left">Зүүн талд зурвас</string>
+    <string name="workbench_stage_top">Дээд талд зурвас</string>
+    <string name="workbench_stage_flat">Хавтгай жижиг цонхнууд</string>
+    <string name="workbench_stage_clipped">Тасалсан жижиг цонхнууд</string>
+    <string name="workbench_stage_tilted">Налсан жижиг цонхнууд</string>
+    <string name="workbench_layout">Анхдагч байрлал</string>
+    <string name="workbench_layout_left">Зүүн талд</string>
+    <string name="workbench_layout_left_summary">Баганаар жижиг цонхнууд</string>
+    <string name="workbench_layout_top">Дээд талд</string>
+    <string name="workbench_layout_top_summary">Мөрөөр жижиг цонхнууд</string>
+    <string name="workbench_windows">Жижиг цонхнууд</string>
+    <string name="workbench_windows_flat">Хавтгай</string>
+    <string name="workbench_windows_clipped">Тасалсан</string>
+    <string name="workbench_windows_tilted">Налсан</string>
+    <string name="workbench_ways_in">Нэвтрэх арга</string>
+    <string name="workbench_recents_menu">Саяхны цэс</string>
+    <string name="workbench_recents_menu_summary">Аппын цэснээс workbench рүү илгээх</string>
+    <string name="workbench_tile_title">Шуурхай тохиргооны хавтан</string>
+    <string name="workbench_tile_summary">Шуурхай тохиргоонд Workbench хавтан</string>
+    <string name="workbench_shortcut_title">Үндсэн дэлгэцийн товчлол</string>
+    <string name="workbench_shortcut_summary">Үндсэн дэлгэц дээр Workbench дүрс</string>
+    <string name="workbench_shortcut_unavailable">Энэ лаунчер товчлол бэхлэх боломжгүй</string>
+    <string name="workbench_add">Нэмэх</string>
+    <string name="workbench_added">Нэмэгдсэн</string>
+    <string name="workbench_tile_adding">Workbench-ийг шуурхай тохиргоонд нэмж байна</string>
+    <string name="workbench_shortcut_off">Workbench унтраалттай байна</string>
+    <string name="workbench_shortcut_request">Workbench-ийн товчлолыг хаана байрлуулахаа сонгоно уу</string>
+    <string name="workbench_add_failed">Тэр замыг нэмж чадсангүй</string>
+    <string name="workbench_save_failed">Workbench-ийн тохиргоог хадгалж чадсангүй</string>
+</resources>

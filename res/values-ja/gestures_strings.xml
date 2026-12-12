@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">ツールの行</string>
     <string name="sidebar_tools_summary">アプリの下にスクリーンショットとライトを表示</string>
     <string name="sidebar_footer">ハンドルはアクセントカラーの細い線です。ドラッグして縁に沿って移動できます。ジェスチャー ナビゲーションでは、ハンドルは自身の部分だけを覆い、それ以外の縁では戻る操作が使えます。</string>
+    <string name="pie_category_where">開く場所</string>
+    <string name="pie_category_look">ルック</string>
+    <string name="three_finger_swipe_title">3本指で下にスワイプ</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>なし</item>
+        <item>"スクリーンショット"</item>
+        <item>部分スクリーンショット</item>
+        <item>"最近使ったアプリ"</item>
+        <item>前回のアプリ</item>
+        <item>"分割画面"</item>
+        <item>"カメラを起動"</item>
+        <item>音楽の再生/一時停止</item>
+        <item>着信モードを変更</item>
+        <item>画面を消灯</item>
+        <item>"アシスタント"</item>
+    </string-array>
 </resources>

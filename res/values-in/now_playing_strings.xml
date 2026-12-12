@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Ikon"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klasik</string>
+    <string name="remixer_now_playing_classic_tag">Pixel lama</string>
+    <string name="remixer_now_playing_art">Sampul album</string>
+    <string name="remixer_now_playing_art_tag">Sampul lagu</string>
+    <string name="remixer_now_playing_island">Island juga menggunakannya</string>
+    <string name="remixer_now_playing_island_summary">Gambar depan pill dan gambar kartu</string>
+    <string name="remixer_now_playing_note">Gambar album muncul sesaat setelah setiap pencocokan. Sampai gambar tiba, atau jika lagu tidak punya sampul, ikon Pixel 2026 akan ditampilkan.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Zawsze aktywny wyświetlacz"</string>
+    <string name="aod_mode">Kiedy się pokazuje</string>
+    <string name="aod_mode_settings">Zgodnie z ustawieniami</string>
+    <string name="aod_mode_all_day">"Cały dzień"</string>
+    <string name="aod_mode_scheduled">"Zaplanowane"</string>
+    <string name="aod_mode_tap_lift">Stuknięcie lub uniesienie</string>
+    <string name="aod_mode_notifications">Tylko nowe powiadomienia</string>
+    <string name="aod_mode_scheduled_window">Zaplanowane · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Start</string>
+    <string name="aod_to">Koniec</string>
+    <string name="aod_face">"Twarz"</string>
+    <string name="aod_minmode_title">Minimalny tryb stale włączonego ekranu</string>
+    <string name="aod_minmode_summary">Zezwól obsługiwanym aplikacjom, np. Mapom Google, pokazywać ekran o niskim zużyciu zamiast wyświetlacza stale włączonego</string>
+    <string name="aod_footer">Opcje „Cały dzień”, „Stuknięcie lub uniesienie” i „Tylko nowe powiadomienia” zmieniają ustawienia wyświetlacza stale włączonego jednorazowo; możesz je później zmienić w Ustawieniach. „Zaplanowane” włącza wyświetlacz stale włączony o godzinie rozpoczęcia, od następnego wygaszenia ekranu, i wyłącza o godzinie zakończenia. Czeka, gdy działa Nightstand lub Oszczędzanie baterii wstrzymuje wyświetlacz.</string>
+</resources>

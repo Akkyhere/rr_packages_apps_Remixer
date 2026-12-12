@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"აპები არჩეული არ არის"</string>
     <string name="hide_developer_status_empty">აირჩიეთ აპები, რომლებიც არ მუშაობენ დეველოპერის პარამეტრების ან USB გამართვის ჩართულობისას</string>
     <string name="hide_developer_status_clear">გასუფთავება</string>
+    <string name="ts_import_keybox_summary">შემოიტანეთ keybox XML ფაილი ან ამოიღეთ ის გადაღებიდან</string>
+    <string name="ts_keybox_extract_failed">ამ ფაილიდან keybox-ის წაკითხვა ვერ მოხერხდა: %s</string>
+    <string name="ts_auto_target">ახალი აპების ავტომატური დამატება</string>
+    <string name="ts_auto_target_summary">ახლად დაინსტალირებული აპები ავტომატურად დაემატება სამიზნეების სიას. მაღაზიები, root და სისტემური ინსტრუმენტები და პროქსი კლიენტები ყოველთვის გამოტოვება.</string>
 </resources>

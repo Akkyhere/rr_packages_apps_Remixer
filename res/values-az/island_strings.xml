@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Ada</string>
+    <string name="island_summary">Kameranın ətrafında canlı fəaliyyətlər</string>
+    <string name="island_show">Adanı göstərin</string>
+    <string name="island_preview">Önizləmə: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Bütün"</string>
+    <string name="island_size">"Ölçü"</string>
+    <string name="island_pill">Həb</string>
+    <string name="island_pill_summary">Ada nə qədər enlidir. 100 standartdır</string>
+    <string name="island_thickness">Qalınlıq</string>
+    <string name="island_thickness_summary">Ada nə qədər hündürdür. Aşağı dəyər onu daha incə edir</string>
+    <string name="island_lens">Kamera çıxıntısı</string>
+    <string name="island_lens_summary">Kamera çıxıntısının ətrafındakı dairə. 100 çıxıntıya uyğun gəlir və həmişə örtülü qalır</string>
+    <string name="island_look">Görünüş</string>
+    <string name="island_rim">Kənar rəngi</string>
+    <string name="island_apply">"Tətbiq edin"</string>
+    <string name="island_applied">Tətbiq edildi</string>
+    <string name="island_sweep">Süpürmə</string>
+    <string name="island_surface">Səth</string>
+    <string name="island_rim_strength">Kənar parıltısının gücü</string>
+    <string name="island_rim_strength_summary">Pill və açıq kart ətrafındakı kontur intensivliyi</string>
+    <string name="island_card_density">Kartın sıxlığı</string>
+    <string name="island_motion">Hərəkət və jestlər</string>
+    <string name="island_motion_summary">Tətbiqindən əsas ekrana qayıdarkən</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">İkinci fəaliyyət baloncuk kimi ayrılır</string>
+    <string name="island_card_swipe">Kartın yan sürüşdürülməsi</string>
+    <string name="island_bubble_swipe">Baloncuğun yan sürüşdürülməsi</string>
+    <string name="island_tap_action">Toxunma əməliyyatı</string>
+    <string name="island_hold_action">Uzun basma əməliyyatı</string>
+    <string name="island_card_timeout">Kartın avtomatik yığılması</string>
+    <string name="island_sweep_category">Kənar süpürmə</string>
+    <string name="island_sweep_glow">Status parıltısı</string>
+    <string name="island_sweep_glow_summary">Seçilmiş ada hadisələrində qısa kənar işıq orbiti</string>
+    <string name="island_sweep_color">Süpürmə rəngi</string>
+    <string name="island_sweep_style">Süpürmə üslubu</string>
+    <string name="island_sweep_events">Sürüşdürmə tətikləyiciləri</string>
+    <string name="island_shows">Nə göstərilir</string>
+    <string name="island_shows_ringer">Zəng səsi</string>
+    <string name="island_calls_messages">Zənglər və mesajlar</string>
+    <string name="island_photo_first">Əvvəl şəkil</string>
+    <string name="island_photo_first_summary">Zəng edən və ya göndərənin şəkli 3 saniyə, sonra tətbiq ikonu</string>
+    <string name="island_messages_popup">Açılan pəncərələr əvəzinə mesajlar</string>
+    <string name="island_messages_popup_summary">Söhbətlər ada içində göstərilir, üst bildiriş kimi yox</string>
+    <string name="island_message_preview">Mesaj önizləməsi</string>
+    <string name="island_message_preview_summary">Yalnız kimin göndərdiyini deyil, mesajın nə dediyini göstərin</string>
+    <string name="island_all_popups">Bütün açılan bildirişlər</string>
+    <string name="island_all_popups_summary">Təhlükəsiz filtrdən istifadə edərək yuxarıdan çıxan bildirişləri island-a yönləndirin</string>
+    <string name="island_extras">Kart əlavələri</string>
+    <string name="island_music_art_blur">Bulanıq albom fonu</string>
+    <string name="island_music_art_blur_summary">Musiqi kartının arxasında yumşaq üz qabığı rəngi</string>
+    <string name="island_charging_persistent">Şarj olarkən saxla</string>
+    <string name="island_charging_persistent_summary">Fişi çıxarana qədər status panelində qalsın</string>
+    <string name="island_buds_persistent">Qulaqlıqları adada saxla</string>
+    <string name="island_buds_persistent_summary">Söndürülüb: qısa qoşulma bildirişi; yandırılıb: qoşulu olduqca qalır</string>
+    <string name="island_battery">"Batareya"</string>
+    <string name="island_calm_bars">Sakit zolaqlar</string>
+    <string name="island_calm_bars_summary">Musiqi zolaqları albom rəngində sabit qalır</string>
+    <string name="island_hide_fullscreen">Tam ekran tətbiqlərdə gizlət</string>
+    <string name="island_hide_fullscreen_summary">Oyunlar və videolar bütün ekranı saxlayır</string>
+    <string name="island_fullscreen_mode">Tam ekran davranışı</string>
+    <string name="island_hide_landscape">Üfüqi rejimdə gizlət</string>
+    <string name="island_footer">Heç nə dəyişmədikdə heç nə çəkilmir. Taymerlər saniyədə bir dəfə işləyir və yalnız görünəndə.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Şüşə</item>
+        <item>Neon</item>
+        <item>Xəyal</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Fəaliyyət"</item>
+        <item>Vurğu</item>
+        <item>"Boz"</item>
+        <item>"Deaktiv"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dinamik Monet çaları</item>
+        <item>Qara AMOLED</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Yığcam</item>
+        <item>Standart</item>
+        <item>Geniş</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Uçuşla gəlmə</item>
+        <item>Qaldırma</item>
+        <item>Udma</item>
+        <item>"Deaktiv"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Ağıllı (tək bağla, çoxunu səhifələ)</item>
+        <item>Həmişə bağla</item>
+        <item>Yalnız kartları dəyişdir</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Qapadın"</item>
+        <item>Əsas hap ilə dəyişdir</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Açıq kart</item>
+        <item>"Tətbiqi açın"</item>
+        <item>Əsas əməliyyat (oynat/durdur)</item>
+        <item>Halqaya kiçilt</item>
+        <item>"Qapadın"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Deaktiv"</item>
+        <item>"5 saniyə"</item>
+        <item>8 saniyə</item>
+        <item>"15 saniyə"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Fəaliyyət / albom rəngi</item>
+        <item>Vurğu rəngi</item>
+        <item>Prizma spektri</item>
+        <item>Təmiz ağ</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Kəskin (0,9 san)</item>
+        <item>Balanslı (1,2 san)</item>
+        <item>Yumşaq (1,8 san)</item>
+        <item>İkiqat orbit</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Yeni siqnallar"</item>
+        <item>Trek dəyişikliyi</item>
+        <item>"Qidalanır"</item>
+        <item>Kartın açılması</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Hamısını gizlət</item>
+        <item>Yalnız zənglər və kritik xəbərdarlıqlar</item>
+        <item>Yalnız xəyal kamera halqası</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Musiqi"</item>
+        <item>Mesaj</item>
+        <item>Vaxtölçən</item>
+        <item>Zəng</item>
+        <item>"Qidalanır"</item>
+        <item>Hesab</item>
+        <item>"Kilidi aç"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Musiqi"</item>
+        <item>"Mesajlar"</item>
+        <item>"Zənglər"</item>
+        <item>Vaxtölçən</item>
+        <item>Saniyəölçən</item>
+        <item>"Ekran yazması"</item>
+        <item>"Qidalanır"</item>
+        <item>Canlı hesablar</item>
+        <item>Hərəkət</item>
+        <item>Canlı yeniləmələr</item>
+        <item>Səs yazısı</item>
+        <item>"Kilidi aç"</item>
+        <item>Xəbərdarlıq diyircəyi</item>
+        <item>Fənər</item>
+        <item>"Endirmələr"</item>
+        <item>Qulaqlıqlar</item>
+        <item>"Hotspot"</item>
+        <item>VPN</item>
+        <item>"İndi Efirdə"</item>
+        <item>"Yayım"</item>
+        <item>"Enerji azdır"</item>
+        <item>"Narahat etməyin"</item>
+        <item>"Mübadilə buferi"</item>
+    </string-array>
+</resources>

@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">ప్రాక్సిమిటీ సెన్సార్ కప్పబడి ఉన్నప్పుడు, స్క్రీన్ ఆన్ కాదు, టచ్‌లు పట్టించుకోదు</string>
     <string name="screen_on_time_title">స్క్రీన్-ఆన్ సమయం</string>
     <string name="screen_on_time_summary">ఛార్జ్ అవుతున్నప్పుడు లాక్ స్క్రీన్‌పై, బ్యాటరీ సేవర్ టైల్‌పై చివరి పూర్తి ఛార్జ్ నుండి స్క్రీన్-ఆన్ సమయాన్ని చూపించు</string>
+    <string name="lockscreen_shortcut_swipe_title">షార్ట్‌కట్‌లపై పైకి స్వైప్ చేయి</string>
+    <string name="lockscreen_shortcut_swipe_summary">ఉపయోగించడానికి లాక్ స్క్రీన్ షార్ట్‌కట్‌ను పైకి లాగండి</string>
+    <string name="lockscreen_tap_ambient_title">ఆంబియంట్ చూపడానికి నొక్కండి</string>
+    <string name="lockscreen_tap_ambient_summary">స్క్రీన్ ఆఫ్‌లో ఉన్నప్పుడు నొక్కితే ఫోన్‌ను మేల్కొల్పకుండా ఆంబియంట్ డిస్‌ప్లే చూపుతుంది</string>
+    <string name="lock_category_unlock">అన్‌లాక్ అవుతోంది</string>
+    <string name="unlock_to_home_title">అన్‌లాక్ చేసిన తర్వాత</string>
+    <string-array name="unlock_to_home_entries">
+        <item>చివరి యాప్‌కు తిరిగి వెళ్లు</item>
+        <item>PIN, ప్యాటర్న్ లేదా పాస్‌వర్డ్ తర్వాత హోమ్‌కు వెళ్లు</item>
+        <item>ఎల్లప్పుడూ హోమ్‌కు వెళ్లు</item>
+    </string-array>
 </resources>

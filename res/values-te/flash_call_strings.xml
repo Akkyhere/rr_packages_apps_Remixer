@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"ఇన్‌కమింగ్ కాల్స్"</string>
+    <string name="flashlight_on_call_title">ఇన్‌కమింగ్ కాల్‌కు ఫ్లాష్‌లైట్ మెరిపించండి</string>
+    <string name="flashlight_on_call_ignore_dnd_title">డిస్టర్బ్ చేయవద్దును విస్మరించండి</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">డిస్టర్బ్ చేయవద్దు సక్రియంగా ఉన్నప్పుడు కూడా మెరిపించండి</string>
+    <string name="flashlight_on_call_rate_title">మెరుపు వేగం</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"డిజేబుల్ చేయబడింది"</item>
+        <item>రింగ్ అవుతున్నప్పుడు</item>
+        <item>రింగర్ నిశ్శబ్దంగా ఉన్నప్పుడు</item>
+        <item>పూర్తిగా నిశ్శబ్దంగా ఉన్నప్పుడు (రింగర్ లేదా వైబ్రేషన్ లేకుండా)</item>
+        <item>"ఎల్లప్పుడూ"</item>
+    </string-array>
+</resources>

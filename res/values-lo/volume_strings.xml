@@ -3,4 +3,23 @@
     <string name="volume_page_title">ແຜງປັບສຽງ</string>
     <string name="volume_page_summary">ນີອອນ, ແກ້ວ, ແຖບ ຫຼື RR ແບບຄລາສສິກ</string>
     <string name="volume_timeout_title">ເຊື່ອງຫຼັງຈາກ</string>
+    <string name="volume_previous">ຮູບແບບກ່ອນໜ້າ</string>
+    <string name="volume_next">ຮູບແບບຕໍ່ໄປ</string>
+    <string name="volume_try">ລອງໃຊ້</string>
+    <string name="volume_chip_left">"ຊ້າຍ"</string>
+    <string name="volume_chip_ringer">ສຽງລິງ</string>
+    <string name="volume_chip_ticks">ຂີດ</string>
+    <string name="volume_chip_percent">ເປີເຊັນ</string>
+    <string-array name="volume_style_descriptions">
+        <item>ແຜງມາດຕະຖານ</item>
+        <item>ມືດ ພ້ອມເສັ້ນຂອບສີເນັ້ນທີ່ເຮືອງແສງ</item>
+        <item>ເບິ່ງຜ່ານໄດ້ ແລະ ຝ້າ</item>
+        <item>ແຖບຍາວອັນດຽວທີ່ລາກໄດ້ ບໍ່ມີບ່ອນຈັບ</item>
+        <item>ຢູ່ດ້ານເທິງ ມີແຖບສີເນັ້ນ</item>
+        <item>ເໝືອນການຕັ້ງຄ່າດ່ວນແບບ Bento</item>
+        <item>ເໝືອນການຕັ້ງຄ່າດ່ວນແບບຮູບຮ່າງ</item>
+        <item>ຂອບບາງ ແລະ ໄອຄອນເສັ້ນ</item>
+        <item>ສຽງໂທ ແລະ ແຖບເລື່ອນ ໃນສອງໂທນ</item>
+        <item>ທຶບ ມີຂອບນຸ່ມ</item>
+    </string-array>
 </resources>

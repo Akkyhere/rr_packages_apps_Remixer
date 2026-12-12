@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">بیٹری سیور میں ٹھوس</string>
     <string name="liquid_glass_battery_saver_summary">بیٹری سیور آن ہونے پر شیشہ بند ہو جاتا ہے</string>
     <string name="liquid_glass_footer">فون بہت گرم ہو تو شیشہ بھی بند ہو جاتا ہے۔</string>
+    <string name="liquid_glass_island_title">RR آئی لینڈ</string>
+    <string name="liquid_glass_island_summary">پل اور اس کے کارڈز، جب آئی لینڈ کا انداز Glass ہو</string>
+    <string name="liquid_glass_folders_title">ہوم اسکرین فولڈرز</string>
+    <string name="liquid_glass_folders_summary">کھلے ہوئے فولڈرز</string>
+    <string name="liquid_glass_folder_cards_title">ہوم اسکرین فولڈر کارڈز</string>
+    <string name="liquid_glass_folder_cards_summary">ہوم اسکرین اور ڈاک پر بند فولڈرز</string>
+    <string name="liquid_glass_folder_cards_category">فولڈر کارڈز</string>
+    <string name="liquid_glass_folder_card_opacity_title">شفافیت</string>
+    <string name="liquid_glass_folder_card_opacity_summary">کارڈز وال پیپر کو کتنا ڈھانپیں، گلاس کے ساتھ یا بغیر</string>
 </resources>

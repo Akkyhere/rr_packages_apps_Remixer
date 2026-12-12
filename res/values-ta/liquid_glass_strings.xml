@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">பேட்டரி சேவர் இயங்கும்போது திடமாக</string>
     <string name="liquid_glass_battery_saver_summary">பேட்டரி சேவர் இயங்கும்போது கண்ணாடியை அணைக்கும்</string>
     <string name="liquid_glass_footer">ஃபோன் மிகவும் சூடாக இருக்கும்போதும் கண்ணாடி அணைந்துவிடும்.</string>
+    <string name="liquid_glass_island_title">RR தீவு</string>
+    <string name="liquid_glass_island_summary">தீவின் தோற்றம் Glass ஆக இருக்கும்போது பில்லும் அதன் அட்டைகளும்</string>
+    <string name="liquid_glass_folders_title">முகப்புத் திரை கோப்புறைகள்</string>
+    <string name="liquid_glass_folders_summary">திறந்திருக்கும்போது கோப்புறைகள்</string>
+    <string name="liquid_glass_folder_cards_title">முகப்புத் திரை கோப்புறை அட்டைகள்</string>
+    <string name="liquid_glass_folder_cards_summary">முகப்புத் திரையிலும் கப்பியிலும் மூடிய கோப்புறைகள்</string>
+    <string name="liquid_glass_folder_cards_category">கோப்புறை அட்டைகள்</string>
+    <string name="liquid_glass_folder_card_opacity_title">ஒளிபுகாநிலை</string>
+    <string name="liquid_glass_folder_card_opacity_summary">அட்டைகள் வால்பேப்பரை எவ்வளவு மறைக்கும், கண்ணாடியுடனோ இல்லாமலோ</string>
 </resources>

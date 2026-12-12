@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="screen_off_speed_slow">Amaẓay</string>
+    <string name="screen_off_equalizer">Égaliseur</string>
+    <string name="screen_off_scan">Smiḍen</string>
+    <string name="screen_off_scale">Sellum</string>
+</resources>

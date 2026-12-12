@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Құралдар жолы</string>
     <string name="sidebar_tools_summary">Қолданбалардың астында скриншот және қолшам</string>
     <string name="sidebar_footer">Тұтқа акцент түсіңіздегі жіңішке сызық; оны жиек бойымен жылжыту үшін сүйреңіз. Қимыл навигациясы болғанда ол жиектің тек өз бөлігін қамтиды, ал артқа қайту қалған жерде жұмыс істейді.</string>
+    <string name="pie_category_where">Қайда ашылады</string>
+    <string name="pie_category_look">Look</string>
+    <string name="three_finger_swipe_title">Үш саусақпен төмен сырғыту</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Әрекет жоқ</item>
+        <item>"Скриншот"</item>
+        <item>Ішінара скриншот</item>
+        <item>"Соңғы қолданбалар"</item>
+        <item>Соңғы қолданба</item>
+        <item>"Экранды бөлу"</item>
+        <item>"Камераны ашу"</item>
+        <item>Музыканы ойнату немесе кідірту</item>
+        <item>Қоңырау режимін өзгерту</item>
+        <item>"Экранды өшіру"</item>
+        <item>Көмекші</item>
+    </string-array>
 </resources>

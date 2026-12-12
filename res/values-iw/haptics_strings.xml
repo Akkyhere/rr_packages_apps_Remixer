@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">הוספת התראות של אפליקציה</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · הקישו לשינוי, החזיקו לצבע הקצוות</string>
     <string name="haptic_remix_no_contacts">לא התקבל מספר מאנשי הקשר</string>
+    <string name="haptic_remix_app_edge_color">תאורת קצה עבור <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">시간 옆 Flatline</string>
     <string name="sb_clock_flatline_summary">칩 안에 RR의 심박 선이 표시됩니다. 음악에 맞춰 뛰고, 알림이 도착하면 튑니다</string>
+    <string name="sb_privacy_indicators_category">개인정보 표시기</string>
+    <string name="sb_mic_camera_indicator_title">마이크 및 카메라 표시기</string>
+    <string name="sb_mic_camera_indicator_summary">앱이 마이크나 카메라를 사용할 때 표시기를 보여줍니다</string>
+    <string name="sb_location_indicator_title">위치 표시기</string>
+    <string name="sb_location_indicator_summary">앱이 위치를 사용할 때 표시기를 보여줍니다</string>
+    <string name="sb_projection_indicator_title">화면 공유 표시기</string>
+    <string name="sb_projection_indicator_summary">화면이 공유되거나 녹화될 때 표시기를 보여줍니다</string>
 </resources>

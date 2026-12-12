@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">Reló</string>
+    <string name="depth_clock">Reló</string>
+    <string name="depth_adjust_done">Fecho</string>
+    <string name="depth_adjust_size">Tamañu</string>
+    <string name="depth_tilt_off">Non</string>
+    <string name="depth_retry">Retentar</string>
+    <string name="depth_reset">Reafitar</string>
+    <string name="depth_tool_erase">Desaniciar</string>
+    <string name="depth_tool_move">Mover</string>
+    <string name="depth_tool_undo">Desfacer</string>
+    <string name="depth_smaller">Más pequeño</string>
+    <string name="depth_import_image">Imaxe</string>
+    <string name="depth_pick">Picu</string>
+    <string name="depth_replace">Trocar</string>
+    <string name="depth_apply">Aplicar</string>
+</resources>

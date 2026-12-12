@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">שולחן עבודה</string>
+    <string name="workbench_settings_summary">עד חמש אפליקציות אחרונות על מסך אחד</string>
+    <string name="workbench_feature">שולחן עבודה</string>
+    <string name="workbench_feature_summary">שימוש באפליקציות אחרונות יחד על מסך אחד</string>
+    <string name="workbench_stage_off">סביבת העבודה כבויה</string>
+    <string name="workbench_stage_left">פס בצד שמאל</string>
+    <string name="workbench_stage_top">פס למעלה</string>
+    <string name="workbench_stage_flat">חלונות קטנים שטוחים</string>
+    <string name="workbench_stage_clipped">חלונות קטנים חתוכים</string>
+    <string name="workbench_stage_tilted">חלונות קטנים מוטים</string>
+    <string name="workbench_layout">פריסת ברירת מחדל</string>
+    <string name="workbench_layout_left">משמאל</string>
+    <string name="workbench_layout_left_summary">חלונות קטנים בעמודה</string>
+    <string name="workbench_layout_top">למעלה</string>
+    <string name="workbench_layout_top_summary">חלונות קטנים בשורה</string>
+    <string name="workbench_windows">חלונות קטנים</string>
+    <string name="workbench_windows_flat">שטוח</string>
+    <string name="workbench_windows_clipped">חתוך</string>
+    <string name="workbench_windows_tilted">מוטה</string>
+    <string name="workbench_ways_in">דרכי כניסה</string>
+    <string name="workbench_recents_menu">תפריט אחרונות</string>
+    <string name="workbench_recents_menu_summary">שליחה לסביבת העבודה מתפריט של אפליקציה</string>
+    <string name="workbench_tile_title">כפתור הגדרות מהירות</string>
+    <string name="workbench_tile_summary">כפתור סביבת עבודה בהגדרות מהירות</string>
+    <string name="workbench_shortcut_title">קיצור דרך במסך הבית</string>
+    <string name="workbench_shortcut_summary">סמל סביבת עבודה במסך הבית</string>
+    <string name="workbench_shortcut_unavailable">משגר זה לא יכול לנעוץ קיצורי דרך</string>
+    <string name="workbench_add">הוסף</string>
+    <string name="workbench_added">נוספו</string>
+    <string name="workbench_tile_adding">מוסיף את סביבת העבודה להגדרות מהירות</string>
+    <string name="workbench_shortcut_off">סביבת העבודה כבויה</string>
+    <string name="workbench_shortcut_request">בחרו איפה להציב את קיצור הדרך של סביבת העבודה</string>
+    <string name="workbench_add_failed">לא ניתן להוסיף בדרך הזו</string>
+    <string name="workbench_save_failed">לא ניתן לשמור את הגדרת סביבת העבודה הזו</string>
+</resources>

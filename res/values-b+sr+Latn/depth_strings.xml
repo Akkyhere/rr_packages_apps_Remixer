@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Pozadina dubine</string>
+    <string name="depth_summary">Postavite objekat sa fotografije ispred sata</string>
+    <string name="depth_use">Koristi pozadinu dubine</string>
+    <string name="depth_stage_description">Pregled zaključenog ekrana. Dodirnite da ponovite buđenje</string>
+    <string name="depth_remix">Remіksujte</string>
+    <string name="depth_wake">Buđenje</string>
+    <string name="depth_tilt_stepper">Naginjanje <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Manje naginjanja</string>
+    <string name="depth_tilt_more">Više naginjanja</string>
+    <string name="depth_live">Uživo</string>
+    <string name="depth_legend_clock">"Sat"</string>
+    <string name="depth_legend_subject">Objekat</string>
+    <string name="depth_legend_wall">Zid</string>
+    <string name="depth_legend_unit">dp pri punom naginjanju</string>
+    <string name="depth_clock">"Sat"</string>
+    <string name="depth_clock_summary">Bilo koji sat zaključenog ekrana, prilagođen objektu</string>
+    <string name="depth_clock_behind">Iza objekta</string>
+    <string name="depth_tag_depth">Dubina</string>
+    <string name="depth_tag_yours">Vaš</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · ispred</string>
+    <string name="depth_adjust">Podesi sat</string>
+    <string name="depth_adjust_none">Gde se sat obično nalazi</string>
+    <string name="depth_adjust_down">dole <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">gore <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">desno <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">levo <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Gotovo"</string>
+    <string name="depth_adjust_size">"Veličina"</string>
+    <string name="depth_adjust_fit">Prilagodi objektu</string>
+    <string name="depth_adjust_canvas">Sat zaključenog ekrana. Prevucite ga da pomerite ili prevucite ćošak da promenite veličinu</string>
+    <string name="depth_adjust_move_up">Pomeri sat gore</string>
+    <string name="depth_adjust_move_down">Pomeri sat dole</string>
+    <string name="depth_adjust_move_left">Pomeri sat levo</string>
+    <string name="depth_adjust_move_right">Pomeri sat desno</string>
+    <string name="depth_framing_stacked">Slagano</string>
+    <string name="depth_framing_framed">Uokviren</string>
+    <string name="depth_framing_in_front">Ispred</string>
+    <string name="depth_depth">Dubina</string>
+    <string name="depth_tilt">3D naginjanje</string>
+    <string name="depth_tilt_summary">Žiroskop pomera sat iza objekta</string>
+    <string name="depth_tilt_value">sat ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Isključeno"</string>
+    <string name="depth_tilt_subtle">Suptilno</string>
+    <string name="depth_tilt_strong">Jako</string>
+    <string name="depth_fade">Donje nestajanje</string>
+    <string name="depth_fade_summary">Stapa objekat sa područjem vidžeta · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Isključeno · objekat ide do dna</string>
+    <string name="depth_opacity">Neprovidnost objekta</string>
+    <string name="depth_opacity_summary">Smanjite je da sat prozire · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Pokret</string>
+    <string name="depth_aod_reveal">Otkrivanje stalno uključenog ekrana</string>
+    <string name="depth_aod_reveal_summary">Objekat ostaje kao tamna linija sa tankom linijom akcenta; buđenje otkriva fotografiju oko njega</string>
+    <string name="depth_unlock_lift">Podizanje pri otključavanju</string>
+    <string name="depth_unlock_lift_summary">Isečak se podiže i nestaje pri otključavanju</string>
+    <string name="depth_subject">Objekat</string>
+    <string name="depth_subject_ready">Isecanje za ovu pozadinu</string>
+    <string name="depth_subject_stale">Isecanje za stariju pozadinu</string>
+    <string name="depth_subject_none">Izaberite sliku isečka</string>
+    <string name="depth_remove">Ukloni objekat</string>
+    <string name="depth_remove_summary">Zaključani ekran se vraća na običnu fotografiju</string>
+    <string name="depth_remove_title">Ukloniti objekat?</string>
+    <string name="depth_remove_message">Pozadina dubine se isključuje dok ponovo ne isečete objekat.</string>
+    <string name="depth_footer">Vidžeti, Now Bar i obaveštenja uvek ostaju iznad objekta. Objekat nestaje kad povučete panel.</string>
+    <string name="depth_notice_none_title">Prvo izaberite objekat</string>
+    <string name="depth_notice_none">Isecite objekat sa fotografije zaključenog ekrana da ga postavite ispred sata.</string>
+    <string name="depth_notice_stale_title">Pozadina je promenjena.</string>
+    <string name="depth_notice_stale">Ponovo isecite objekat.</string>
+    <string name="depth_notice_unsupported_title">Dubina nije dostupna</string>
+    <string name="depth_notice_service_title">Ne mogu da učitam zaključani ekran</string>
+    <string name="depth_retry">"Probaj ponovo"</string>
+    <string name="depth_studio_title">Uredi objekat</string>
+    <string name="depth_share_label">Postavi kao objekat dubine</string>
+    <string name="depth_studio_canvas">Uređivač objekta. Prevucite ručicu da uporedite pre i posle</string>
+    <string name="depth_close">Zatvori</string>
+    <string name="depth_reset">"Resetuj"</string>
+    <string name="depth_before">Pre</string>
+    <string name="depth_after">Posle</string>
+    <string name="depth_tool_auto">Automatsko isecanje</string>
+    <string name="depth_tool_add">Dodaj</string>
+    <string name="depth_tool_erase">"Obriši"</string>
+    <string name="depth_tool_soft">Mekoća</string>
+    <string name="depth_tool_move">"Premesti"</string>
+    <string name="depth_tool_undo">"Opozovi"</string>
+    <string name="depth_move_hint">Prevucite da poravnate</string>
+    <string name="depth_lined_up">Poravnato sa fotografijom</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · prilagođava se</string>
+    <string name="depth_move_empty">Izaberite isečak ispod da ga postavite</string>
+    <string name="depth_smaller">"Manje"</string>
+    <string name="depth_bigger">Veće</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Četka za dodavanje</string>
+    <string name="depth_erase_brush">Četka za brisanje</string>
+    <string name="depth_softness">Mekoća ivica</string>
+    <string name="depth_import">Koristi sliku isečka</string>
+    <string name="depth_import_none">PNG sa providnom pozadinom</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · pronađena providnost</string>
+    <string name="depth_import_current">Trenutni objekat</string>
+    <string name="depth_import_image">"Slika"</string>
+    <string name="depth_pick">Izaberi</string>
+    <string name="depth_replace">"Zameni"</string>
+    <string name="depth_apply">"Primeni"</string>
+    <string name="depth_saving">Čuvanje…</string>
+    <string name="depth_saved">Objekat sačuvan</string>
+    <string name="depth_loading">Učitavanje pozadine…</string>
+    <string name="depth_canvas_empty">Izaberite sliku isečka ispod ili oslikajte objekat alatkom Dodaj</string>
+    <string name="depth_canvas_empty_auto">Dodirnite Automatsko isecanje ili izaberite sliku isečka ispod</string>
+    <string name="depth_auto_working">Traženje objekta…</string>
+    <string name="depth_auto_none">Objekat nije pronađen. Probajte sliku isečka.</string>
+    <string name="depth_auto_failed">Automatsko isecanje nije uspelo. Probajte sliku isečka.</string>
+    <string name="depth_no_alpha">Ova slika nema providnu pozadinu. Koristite isečak: kopirajte objekat u Photos ili Gallery ili uklonite pozadinu u bilo kom uređivaču</string>
+    <string name="depth_bad_image">Ne mogu da otvorim tu sliku</string>
+    <string name="depth_empty_image">Ta slika je potpuno providna</string>
+    <string name="depth_error_invalid">Ne mogu da sačuvam objekat. Pokušajte ponovo</string>
+    <string name="depth_error_empty">Ništa nije izabrano. Prvo dodajte deo fotografije</string>
+    <string name="depth_error_stale">Pozadina je promenjena dok ste uređivali. Ponovo otvorite Uredi objekat</string>
+    <string name="depth_error_unsupported">Dubina zahteva fotografiju kao pozadinu zaključenog ekrana</string>
+    <string name="depth_error_service">SystemUI nije odgovorio. Pokušajte ponovo</string>
+</resources>

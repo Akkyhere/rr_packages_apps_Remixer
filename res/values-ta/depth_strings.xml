@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">ஆழ வால்பேப்பர்</string>
+    <string name="depth_summary">உங்கள் புகைப்படத்தின் பொருளை கடிகாரத்தின் முன் வைக்கவும்</string>
+    <string name="depth_use">ஆழ வால்பேப்பரைப் பயன்படுத்து</string>
+    <string name="depth_stage_description">பூட்டுத் திரை முன்னோட்டம். மீண்டும் காண தட்டவும்</string>
+    <string name="depth_remix">Remix செய்யுங்கள்</string>
+    <string name="depth_wake">விழிப்பு</string>
+    <string name="depth_tilt_stepper">சாய்வு <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">குறைவான சாய்வு</string>
+    <string name="depth_tilt_more">அதிக சாய்வு</string>
+    <string name="depth_live">நேரலை</string>
+    <string name="depth_legend_clock">"கடிகாரம்"</string>
+    <string name="depth_legend_subject">பொருள்</string>
+    <string name="depth_legend_wall">சுவர்</string>
+    <string name="depth_legend_unit">முழு சாய்வில் dp</string>
+    <string name="depth_clock">"கடிகாரம்"</string>
+    <string name="depth_clock_summary">எந்த பூட்டுத் திரை கடிகாரமும், உங்கள் பொருளுக்கு ஏற்ப பொருத்தப்படும்</string>
+    <string name="depth_clock_behind">பொருளுக்குப் பின்னால்</string>
+    <string name="depth_tag_depth">ஆழம்</string>
+    <string name="depth_tag_yours">உங்களுடையது</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · முன்புறத்தில்</string>
+    <string name="depth_adjust">கடிகாரத்தை சரிசெய்</string>
+    <string name="depth_adjust_none">கடிகாரம் பொதுவாக இருக்கும் இடம்</string>
+    <string name="depth_adjust_down">கீழே <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">மேலே <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">வலது <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">இடது <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"முடிந்தது"</string>
+    <string name="depth_adjust_size">"அளவு"</string>
+    <string name="depth_adjust_fit">பொருளுக்கு ஏற்ப பொருத்து</string>
+    <string name="depth_adjust_canvas">பூட்டுத் திரை கடிகாரம். நகர்த்த இழுக்கவும், அளவை மாற்ற மூலை கைப்பிடியை இழுக்கவும்</string>
+    <string name="depth_adjust_move_up">கடிகாரத்தை மேலே நகர்த்து</string>
+    <string name="depth_adjust_move_down">கடிகாரத்தை கீழே நகர்த்து</string>
+    <string name="depth_adjust_move_left">கடிகாரத்தை இடது பக்கம் நகர்த்து</string>
+    <string name="depth_adjust_move_right">கடிகாரத்தை வலது பக்கம் நகர்த்து</string>
+    <string name="depth_framing_stacked">அடுக்கு</string>
+    <string name="depth_framing_framed">சட்டத்துடன்</string>
+    <string name="depth_framing_in_front">முன்புறத்தில்</string>
+    <string name="depth_depth">ஆழம்</string>
+    <string name="depth_tilt">3D சாய்வு</string>
+    <string name="depth_tilt_summary">ஜைரோ கடிகாரத்தை பொருளுக்குப் பின்னால் நகர்த்தும்</string>
+    <string name="depth_tilt_value">கடிகாரம் ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"ஆஃப்"</string>
+    <string name="depth_tilt_subtle">மென்மை</string>
+    <string name="depth_tilt_strong">வலுவான</string>
+    <string name="depth_fade">கீழ் மங்கல்</string>
+    <string name="depth_fade_summary">பொருளை விட்ஜெட் பகுதியுடன் கலக்கும் · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">அணைக்க · பொருள் கீழ்வரை நீளும்</string>
+    <string name="depth_opacity">பொருளின் ஒளிபுகாநிலை</string>
+    <string name="depth_opacity_summary">கடிகாரம் தெரிய குறைக்கவும் · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">அசைவு</string>
+    <string name="depth_aod_reveal">AOD வெளிப்பாடு</string>
+    <string name="depth_aod_reveal_summary">பொருள் உச்சரிப்பு கோட்டுடன் மங்கலான மையாக இருக்கும்; விழிக்கும்போது அதைச் சுற்றி புகைப்படம் தெரியும்</string>
+    <string name="depth_unlock_lift">திறக்கும்போது மேலெழும்பல்</string>
+    <string name="depth_unlock_lift_summary">திறக்கும்போது வெட்டப்பட்ட பகுதி மேலெழுந்து மறையும்</string>
+    <string name="depth_subject">பொருள்</string>
+    <string name="depth_subject_ready">இந்த வால்பேப்பருக்கான வெட்டு</string>
+    <string name="depth_subject_stale">பழைய வால்பேப்பருக்கான வெட்டு</string>
+    <string name="depth_subject_none">வெட்டு படத்தைத் தேர்ந்தெடு</string>
+    <string name="depth_remove">பொருளை அகற்று</string>
+    <string name="depth_remove_summary">பூட்டுத் திரை சாதாரண புகைப்படத்துக்குத் திரும்பும்</string>
+    <string name="depth_remove_title">பொருளை அகற்றவா?</string>
+    <string name="depth_remove_message">மீண்டும் பொருளை வெட்டும் வரை ஆழ வால்பேப்பர் அணைக்கப்படும்.</string>
+    <string name="depth_footer">விட்ஜெட்டுகள், Now Bar மற்றும் அறிவிப்புகள் எப்போதும் பொருளுக்கு மேலே இருக்கும். நிலைப் பட்டியை கீழே இழுக்கும்போது பொருள் மறையும்.</string>
+    <string name="depth_notice_none_title">முதலில் ஒரு பொருளைத் தேர்ந்தெடு</string>
+    <string name="depth_notice_none">பூட்டுத் திரை புகைப்படத்திலிருந்து பொருளை வெட்டி கடிகாரத்தின் முன் வைக்கவும்.</string>
+    <string name="depth_notice_stale_title">வால்பேப்பர் மாறியது.</string>
+    <string name="depth_notice_stale">மீண்டும் பொருளை வெட்டு.</string>
+    <string name="depth_notice_unsupported_title">ஆழம் கிடைக்கவில்லை</string>
+    <string name="depth_notice_service_title">பூட்டுத் திரையை ஏற்ற முடியவில்லை</string>
+    <string name="depth_retry">"மீண்டும் முயல்க"</string>
+    <string name="depth_studio_title">பொருளைத் திருத்து</string>
+    <string name="depth_share_label">ஆழ பொருளாக அமை</string>
+    <string name="depth_studio_canvas">பொருள் திருத்தி. முன்னும் பின்னும் ஒப்பிட கைப்பிடியை இழுக்கவும்</string>
+    <string name="depth_close">மூடு</string>
+    <string name="depth_reset">"மீட்டமை"</string>
+    <string name="depth_before">முன்</string>
+    <string name="depth_after">பின்</string>
+    <string name="depth_tool_auto">தானியங்கி வெட்டு</string>
+    <string name="depth_tool_add">சேர்</string>
+    <string name="depth_tool_erase">"அழி"</string>
+    <string name="depth_tool_soft">மென்மை</string>
+    <string name="depth_tool_move">"நகர்த்து"</string>
+    <string name="depth_tool_undo">"செயல்தவிர்"</string>
+    <string name="depth_move_hint">சரியாக வைக்க இழுக்கவும்</string>
+    <string name="depth_lined_up">புகைப்படத்துடன் சரியாக வைக்கப்பட்டது</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · பொருத்த தானாக நகரும்</string>
+    <string name="depth_move_empty">இடுவதற்கு கீழே ஒரு வெட்டுப் படத்தைத் தேர்ந்தெடு</string>
+    <string name="depth_smaller">"சற்று சிறியது"</string>
+    <string name="depth_bigger">பெரிதாக்கு</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">சேர் தூரிகை</string>
+    <string name="depth_erase_brush">அழி தூரிகை</string>
+    <string name="depth_softness">விளிம்பு மென்மை</string>
+    <string name="depth_import">வெட்டுப் படத்தைப் பயன்படுத்து</string>
+    <string name="depth_import_none">வெளிப்படையான பின்னணியுடன் PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · ஆல்ஃபா கண்டறியப்பட்டது</string>
+    <string name="depth_import_current">தற்போதைய பொருள்</string>
+    <string name="depth_import_image">"படம்"</string>
+    <string name="depth_pick">தேர்ந்தெடு</string>
+    <string name="depth_replace">"மாற்று"</string>
+    <string name="depth_apply">"பயன்படுத்து"</string>
+    <string name="depth_saving">சேமிக்கிறது…</string>
+    <string name="depth_saved">பொருள் சேமிக்கப்பட்டது</string>
+    <string name="depth_loading">வால்பேப்பர் ஏற்றப்படுகிறது…</string>
+    <string name="depth_canvas_empty">கீழே ஒரு வெட்டுப் படத்தைத் தேர்ந்தெடு, அல்லது சேர் மூலம் பொருளை வரை</string>
+    <string name="depth_canvas_empty_auto">தானியங்கி வெட்டைத் தட்டு, அல்லது கீழே ஒரு வெட்டுப் படத்தைத் தேர்ந்தெடு</string>
+    <string name="depth_auto_working">பொருள் தேடப்படுகிறது…</string>
+    <string name="depth_auto_none">பொருள் கண்டறியப்படவில்லை. வெட்டுப் படத்தை முயற்சி செய்.</string>
+    <string name="depth_auto_failed">தானியங்கி வெட்டு வேலை செய்யவில்லை. வெட்டுப் படத்தை முயற்சி செய்.</string>
+    <string name="depth_no_alpha">இந்தப் படத்தில் வெளிப்படையான பின்னணி இல்லை. வெட்டுப் படத்தைப் பயன்படுத்து: புகைப்படங்கள் அல்லது கேலரியில் பொருளை நகலெடு, அல்லது எந்த எடிட்டரிலும் பின்னணியை அகற்று</string>
+    <string name="depth_bad_image">அந்தப் படத்தைத் திறக்க முடியவில்லை</string>
+    <string name="depth_empty_image">அந்தப் படம் முழுவதும் வெளிப்படையானது</string>
+    <string name="depth_error_invalid">பொருளைச் சேமிக்க முடியவில்லை. மீண்டும் முயற்சி செய்</string>
+    <string name="depth_error_empty">எதுவும் தேர்ந்தெடுக்கப்படவில்லை. முதலில் புகைப்படத்திலிருந்து சிலவற்றைச் சேர்</string>
+    <string name="depth_error_stale">திருத்தும்போது வால்பேப்பர் மாறியது. பொருளைத் திருத்து என்பதை மீண்டும் திற</string>
+    <string name="depth_error_unsupported">ஆழம் பூட்டுத் திரை வால்பேப்பராக ஒரு புகைப்படம் தேவை</string>
+    <string name="depth_error_service">சிஸ்டம் UI பதிலளிக்கவில்லை. மீண்டும் முயற்சி செய்</string>
+</resources>

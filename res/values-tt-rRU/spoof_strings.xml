@@ -2,4 +2,6 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_spoofing_clear_all">Барысын чистарту</string>
     <string name="common_clear_search">Эзләүне чистарту</string>
+    <string name="action_reset">Ташлау</string>
+    <string name="spoofing_reset_defaults_confirm">Ташлау</string>
 </resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"නිරූපකය"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel සම්භාව්‍ය</string>
+    <string name="remixer_now_playing_classic_tag">පැරණි Pixel</string>
+    <string name="remixer_now_playing_art">ඇල්බම කලාව</string>
+    <string name="remixer_now_playing_art_tag">ගීතයේ කවරය</string>
+    <string name="remixer_now_playing_island">දූපතද එය භාවිත කරයි</string>
+    <string name="remixer_now_playing_island_summary">පිල්හි ආරම්භය සහ කාඩ්පතේ රූපය</string>
+    <string name="remixer_now_playing_note">ගීතය ගැලපුණු පසු මොහොතකට ඇල්බම කලාව පෙන්වයි. එය ලැබෙන තුරු, හෝ ගීතයට කවරයක් නැති විට, Pixel 2026 නිරූපකය ඒ වෙනුවට පෙන්වයි.</string>
+</resources>

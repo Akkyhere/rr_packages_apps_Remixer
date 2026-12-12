@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Ræsir</string>
+    <string name="quick_switch_title">Fljótleg skipting</string>
+    <string name="quick_switch_intro">Heimaskjárinn og nýlegt koma frá einum ræsi í einu.</string>
+    <string name="quick_switch_rr_launcher">RR ræsir</string>
+    <string name="quick_switch_pixel_launcher">Pixel ræsir</string>
+    <string name="quick_switch_in_use">"Í notkun"</string>
+    <string name="quick_switch_selected">"Valið"</string>
+    <string name="quick_switch_double_tap_title">Tvítaka til að sofa</string>
+    <string name="quick_switch_double_tap_summary">Á auðu svæði heimaskjásins</string>
+    <string name="quick_switch_hide_pill_title">Fela bendingastikuna</string>
+    <string name="quick_switch_foot">Hver ræsir heldur sínum eigin heimaskjá. Neon-tákn, Slim og Spin nýlegt haldast hjá RR ræsi.</string>
+    <string name="quick_switch_restart_into">Endurræsa og nota <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Skipta yfir í <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Síminn endurræsir kerfið til að skipta. Opin forrit lokast. Heimaskjárinn þinn í <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> er vistaður þar til þú snýrð aftur.</string>
+    <string name="quick_switch_confirm_restart">"Endurræsa"</string>
+</resources>

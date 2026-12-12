@@ -5,4 +5,14 @@
     <string name="clock_faces_color_default">بنەڕەتی</string>
     <string name="clock_faces_size">قەبارە</string>
     <string name="clock_faces_restart">پێکردنەوە</string>
+    <string name="clock_faces_color_hue">ڕه‌نگ</string>
+    <string name="clock_faces_brightness">ڕووناکی</string>
+    <string name="clock_faces_text">دەق</string>
+    <string name="clock_faces_grid_position">شوێن</string>
+    <string name="clock_faces_grid_left">چەپ</string>
+    <string name="clock_faces_grid_right">ڕاست</string>
+    <string name="clock_faces_info_off">ناچالاک</string>
+    <string name="clock_faces_info_text">دەق</string>
+    <string name="clock_faces_info_label_empty">هیچ</string>
+    <string name="clock_faces_info_date">بەروار</string>
 </resources>

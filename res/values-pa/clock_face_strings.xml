@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">ਲਾਕ ਸਕ੍ਰੀਨ ਮੁੜ ਚਾਲੂ ਕਰਨੀ ਹੈ?</string>
     <string name="clock_faces_restart_message">ਸਿਸਟਮ ਘੜੀ ਅਤੇ ਕਸਟਮ ਡਿਜ਼ਾਈਨਾਂ ਵਿਚਕਾਰ ਬਦਲਣ ਨਾਲ SystemUI ਮੁੜ ਚਾਲੂ ਹੁੰਦਾ ਹੈ। ਸਕ੍ਰੀਨ ਇੱਕ ਸਕਿੰਟ ਲਈ ਕਾਲੀ ਹੋ ਜਾਂਦੀ ਹੈ।</string>
     <string name="clock_faces_note">ਪ੍ਰੀਵਿਊ ਤੁਹਾਡੇ ਲਾਕ ਸਕ੍ਰੀਨ ਵਾਲਪੇਪਰ \'ਤੇ SystemUI ਵੱਲੋਂ ਬਣਾਏ ਜਾਂਦੇ ਹਨ। ਰੰਗ, ਆਕਾਰ ਅਤੇ ਸਥਿਤੀ ਤੁਰੰਤ ਲਾਕ ਸਕ੍ਰੀਨ ਬਦਲਦੇ ਹਨ।</string>
+    <string name="clock_faces_grid">ਗਰਿੱਡ ਘੜੀਆਂ</string>
+    <string name="clock_faces_grid_tower">ਤਾਰੀਖ਼ ਇੱਕ ਲੰਬੀ ਲਾਈਨ ਉੱਤੇ।</string>
+    <string name="clock_faces_grid_pillar">ਘੰਟਾ ਮਿੰਟ ਤੋਂ ਉੱਪਰ। ਮਿੰਟ ਦੂਜਾ ਰੰਗ ਲੈਂਦਾ ਹੈ।</string>
+    <string name="clock_faces_grid_stagger">ਚਾਰ ਅੰਕ, ਸੱਜੀ ਜੋੜੀ 46 dp ਉੱਚੀ ਸੈੱਟ।</string>
+    <string name="clock_faces_grid_block">ਟਾਵਰ ਵਰਗੀ, ਬਿਨਾਂ ਕੌਲਨ ਅਤੇ ਵਰਗ ਕੋਨਿਆਂ ਨਾਲ।</string>
+    <string name="clock_faces_grid_gala">ਚੌੜੇ ਸੇਰੀਫ਼ ਅੰਕਾਂ ਵਿੱਚ ਘੰਟੇ ਮਿੰਟਾਂ ਉੱਤੇ।</string>
+    <string name="clock_faces_grid_column">ਤਾਰੀਖ਼ ਵਿਚਕਾਰ ਨਾਲ ਚਾਰ ਤਹਿ ਕੀਤੇ ਅੰਕ।</string>
+    <string name="clock_faces_grid_marquee">ਵੱਡੇ ਕੇਂਦਰਿਤ ਸਮੇਂ ਉੱਤੇ ਤਾਰੀਖ਼।</string>
+    <string name="clock_faces_grid_ledger">ਤਾਰੀਖ਼, ਜਾਣਕਾਰੀ ਲਾਈਨ ਅਤੇ ਸਮਾਂ, ਸਭ ਇੱਕ ਕਿਨਾਰੇ ਉੱਤੇ।</string>
+    <string name="clock_faces_grid_stack">ਇੱਕ ਕਿਨਾਰੇ ਉੱਤੇ ਘੰਟਾ ਮਿੰਟ ਤੋਂ ਉੱਪਰ।</string>
+    <string name="clock_faces_grid_ticker">ਇੱਕ ਕਤਾਰ: ਸਮਾਂ, ਦਿਨ ਅਤੇ ਜਾਣਕਾਰੀ, ਵੱਡੀ ਹਲਕੀ ਤਾਰੀਖ਼।</string>
+    <string name="clock_faces_grid_card">ਦਿਨ ਅਤੇ ਜਾਣਕਾਰੀ, ਫਿਰ ਸਮਾਂ, ਫਿਰ ਵੱਡੀ ਤਾਰੀਖ਼।</string>
+    <string name="clock_faces_color_hue">"ਰੰਗ"</string>
+    <string name="clock_faces_brightness">"ਚਮਕ"</string>
+    <string name="clock_faces_brightness_value">ਚਮਕ · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"ਸੁਨੇਹਾ ਭੇਜੋ"</string>
+    <string name="clock_faces_weight">ਭਾਰ</string>
+    <string name="clock_faces_weight_value">ਭਾਰ · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">ਭਾਰ · ਘੜੀ ਦਾ ਆਪਣਾ</string>
+    <string name="clock_faces_weight_drawn">ਭਾਰ ਬਣਾਏ ਗਏ ਅੰਕਾਂ ਦੀ ਲਕੀਰ ਦੀ ਚੌੜਾਈ ਤੈਅ ਕਰਦਾ ਹੈ।</string>
+    <string name="clock_faces_typeface">ਟਾਈਪਫੇਸ</string>
+    <string name="clock_faces_grid_size_hint">ਲਾਕ ਸਕ੍ਰੀਨ ਗਰਿੱਡ ਉੱਤੇ ਕਾਲਮ × ਕਤਾਰਾਂ</string>
+    <string name="clock_faces_grid_position">ਸਥਿਤੀ</string>
+    <string name="clock_faces_grid_left">"ਖੱਬਾ"</string>
+    <string name="clock_faces_grid_center">ਵਿਚਕਾਰ</string>
+    <string name="clock_faces_grid_right">"ਸੱਜਾ"</string>
+    <string name="clock_faces_info">ਜਾਣਕਾਰੀ ਲਾਈਨ</string>
+    <string name="clock_faces_info_off">"ਬੰਦ"</string>
+    <string name="clock_faces_info_own">ਤੁਹਾਡਾ ਲਿਖਤ</string>
+    <string name="clock_faces_info_countdown">ਉਲਟੀ ਗਿਣਤੀ</string>
+    <string name="clock_faces_info_text">"ਸੁਨੇਹਾ ਭੇਜੋ"</string>
+    <string name="clock_faces_info_text_empty">ਘੜੀ ਹੇਠਾਂ ਇੱਕ ਲਾਈਨ ਲਿਖਣ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="clock_faces_info_label">ਲੇਬਲ</string>
+    <string name="clock_faces_info_label_empty">"ਕੋਈ ਨਹੀਂ"</string>
+    <string name="clock_faces_info_date">"ਤਾਰੀਖ"</string>
+    <string name="clock_faces_info_date_empty">ਉਹ ਦਿਨ ਚੁਣੋ ਜਿਸ ਤੱਕ ਗਿਣਨਾ ਹੈ</string>
+    <string name="clock_faces_give_way">ਸੂਚਨਾਵਾਂ ਲਈ ਥਾਂ ਬਣਾਓ</string>
+    <string name="clock_faces_give_way_summary">ਸੂਚਨਾਵਾਂ ਜਾਂ ਮੀਡੀਆ ਪਲੇਅਰ ਦਿਖਣ ਵੇਲੇ ਘਟਦਾ ਹੈ, ਅਤੇ ਹਮੇਸ਼ਾ ਚਾਲੂ ਡਿਸਪਲੇ ਵਿੱਚ ਸਰਕ ਜਾਂਦਾ ਹੈ</string>
+    <string name="clock_faces_give_way_size">ਸੂਚਨਾਵਾਂ ਨਾਲ ਆਕਾਰ</string>
+    <string name="clock_faces_give_way_size_value">ਸੂਚਨਾਵਾਂ ਨਾਲ ਆਕਾਰ · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ਗਰਿੱਡ ਘੜੀਆਂ ਆਪਣੇ ਅਗਲੇ ਛੋਟੇ ਆਕਾਰ ਵਿੱਚ ਜਾਂਦੀਆਂ ਹਨ, ਜੇ ਉਹ ਹੋਵੇ।</string>
+    <string name="clock_faces_aod_title">ਹਮੇਸ਼ਾ ਚਾਲੂ ਚਿਹਰਾ</string>
+    <string name="clock_faces_aod_same">ਲਾਕ ਸਕ੍ਰੀਨ ਵਾਂਗ ਹੀ</string>
+    <string name="clock_faces_aod_same_desc">ਤੁਹਾਡਾ ਲਾਕ ਸਕ੍ਰੀਨ ਚਿਹਰਾ, ਜਿਵੇਂ ਹਮੇਸ਼ਾ ਚਾਲੂ ਡਿਸਪਲੇ ਇਸਨੂੰ ਦਿਖਾਉਂਦਾ ਹੈ</string>
+    <string name="clock_faces_aod_system">ਸਿਸਟਮ ਘੜੀ ਆਪਣਾ ਹਮੇਸ਼ਾ ਚਾਲੂ ਰੂਪ ਰੱਖਦੀ ਹੈ। ਇੱਥੇ ਵਰਤਣ ਲਈ ਘੜੀ ਚਿਹਰੇ ਵਿੱਚ ਕਸਟਮ ਚਿਹਰਾ ਚੁਣੋ।</string>
+    <string name="clock_faces_aod_note">ਹਰ ਚਿਹਰਾ ਉਸੇ ਤਰ੍ਹਾਂ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ ਜਿਵੇਂ ਹਮੇਸ਼ਾ ਚਾਲੂ ਡਿਸਪਲੇ ਦਿਖਾਉਂਦਾ ਹੈ: ਚਿੱਟਾ ਅਤੇ ਥੋੜ੍ਹਾ ਮੱਧਮ। ਆਕਾਰ, ਥਾਂ, ਭਾਰ ਅਤੇ ਜਾਣਕਾਰੀ ਲਾਈਨ ਘੜੀ ਚਿਹਰਿਆਂ ਤੋਂ ਆਉਂਦੇ ਹਨ। ਸਕ੍ਰੀਨ ਹਮੇਸ਼ਾ ਚਾਲੂ ਵਿੱਚ ਜਾਣ ਵੇਲੇ ਚਿਹਰਾ ਬਦਲਦਾ ਹੈ, ਅਤੇ ਜਾਗਣ ਉੱਤੇ ਵਾਪਸ ਆ ਜਾਂਦਾ ਹੈ।</string>
 </resources>

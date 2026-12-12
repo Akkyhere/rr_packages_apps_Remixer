@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">আইকনের রঙ</string>
+    <string name="icon_colors_default">"ডিফল্ট"</string>
+    <string name="icon_colors_accent">অ্যাকসেন্ট</string>
+    <string name="icon_colors_custom">কাস্টম</string>
+    <string name="icon_colors_wallpaper">"ওয়ালপেপার"</string>
+    <string name="icon_colors_app">সাদা অ্যাপ</string>
+    <string name="icon_colors_lock">"লক স্ক্রিন"</string>
+    <string name="icon_colors_lock_summary">লক স্ক্রিনে আইকন, ক্যারিয়ারের নাম ও ব্যাটারি</string>
+    <string name="icon_colors_shade">শেড হেডার</string>
+    <string name="icon_colors_shade_summary">ঘড়ি, আইকন ও ব্যাটারি দ্রুত সেটিংসের উপরে</string>
+    <string name="icon_colors_warnings">ব্যাটারির সতর্কতা</string>
+    <string name="icon_colors_warnings_summary">সবুজ চার্জিং, লাল কম, অ্যাম্বার সেভার</string>
+    <string name="icon_colors_hue">"রঙ বিন্যাস"</string>
+    <string name="icon_colors_pick">যেকোনো রঙ বেছে নিন</string>
+    <string name="icon_colors_pick_summary">যেকোনো রঙ চলবে। গাঢ় ও হালকা বারের জন্য এর একটি করে শেড তৈরি হবে, যা সহজে পড়া যাবে।</string>
+    <string name="icon_colors_parts">এগুলোর রঙ দিন</string>
+    <string name="icon_colors_clock">"ঘড়ি"</string>
+    <string name="icon_colors_notifications">"বিজ্ঞপ্তি"</string>
+    <string name="icon_colors_signal">মোবাইল সিগন্যাল</string>
+    <string name="icon_colors_wifi">"ওয়াই-ফাই"</string>
+    <string name="icon_colors_battery">"ব্যাটারি"</string>
+    <string name="icon_colors_other">অন্যান্য আইকন</string>
+    <string name="icon_colors_traffic">নেটওয়ার্ক ট্রাফিক</string>
+    <string name="icon_colors_note">সিস্টেমইউআই পুনরায় চালু না করেই সঙ্গে সঙ্গে প্রয়োগ হবে। সিগন্যাল ও Wi-Fi সিগন্যাল ও Wi-Fi আইকন-এর অধীনে বেছে নেওয়া শৈলী বজায় থাকবে।</string>
+</resources>

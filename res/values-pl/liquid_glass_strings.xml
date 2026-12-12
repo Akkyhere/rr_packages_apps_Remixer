@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Nieprzezroczyste w oszczędzaniu baterii</string>
     <string name="liquid_glass_battery_saver_summary">Wyłącza efekt szkła, gdy włączone jest oszczędzanie baterii</string>
     <string name="liquid_glass_footer">Szkło wyłącza się też, gdy telefon jest bardzo gorący.</string>
+    <string name="liquid_glass_island_title">RR Wyspa</string>
+    <string name="liquid_glass_island_summary">Pigułka i jej karty, gdy wygląd wyspy to Szkło</string>
+    <string name="liquid_glass_folders_title">Foldery na ekranie głównym</string>
+    <string name="liquid_glass_folders_summary">Foldery podczas ich otwarcia</string>
+    <string name="liquid_glass_folder_cards_title">Karty folderów na ekranie głównym</string>
+    <string name="liquid_glass_folder_cards_summary">Zwinięte foldery na ekranie głównym i w docku</string>
+    <string name="liquid_glass_folder_cards_category">Karty folderów</string>
+    <string name="liquid_glass_folder_card_opacity_title">Krycie</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Jak bardzo karty przykrywają tapetę, z szkłem lub bez</string>
 </resources>

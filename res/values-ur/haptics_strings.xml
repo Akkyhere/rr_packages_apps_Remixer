@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">کسی ایپ کی اطلاعات شامل کریں</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · تبدیل کرنے کے لیے ٹیپ کریں، کنارے کا رنگ بدلنے کے لیے دیر تک دبائیں</string>
     <string name="haptic_remix_no_contacts">Contacts سے کوئی نمبر نہیں ملا</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g> کے لیے کنارے کی روشنی</string>
 </resources>

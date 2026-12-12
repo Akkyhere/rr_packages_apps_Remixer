@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Opacă în modul Economisire baterie</string>
     <string name="liquid_glass_battery_saver_summary">Dezactivează sticla cât timp este activat modul Economisire baterie</string>
     <string name="liquid_glass_footer">Sticla se dezactivează și când telefonul este foarte fierbinte.</string>
+    <string name="liquid_glass_island_title">Insula RR</string>
+    <string name="liquid_glass_island_summary">Pastila și cardurile ei, când aspectul insulei este Sticlă</string>
+    <string name="liquid_glass_folders_title">Dosarele de pe ecranul de pornire</string>
+    <string name="liquid_glass_folders_summary">Dosarele cât sunt deschise</string>
+    <string name="liquid_glass_folder_cards_title">Carduri de dosar pe ecranul de pornire</string>
+    <string name="liquid_glass_folder_cards_summary">Dosarele închise de pe ecranul de pornire și din dock</string>
+    <string name="liquid_glass_folder_cards_category">Carduri de dosar</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opacitate</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Cât acoperă cardurile imaginea de fundal, cu sau fără sticlă</string>
 </resources>

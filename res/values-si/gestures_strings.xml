@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">මෙවලම් පේළිය</string>
     <string name="sidebar_tools_summary">ඔබේ යෙදුම් යට තිර රුව සහ සැණෙළි ආලෝකය</string>
     <string name="sidebar_footer">හැන්ඩලය ඔබේ උච්චාරණ වර්ණයේ තුනී රේඛාවකි; එය දාරය දිගේ ගෙනයාමට ඇද ගන්න. ඉංගිත සංචලනය සමඟ එය තමාගේ කොටසේ පමණක් පවතින අතර, අනෙකුත් දාර මත ආපසු යාම ක්‍රියා කරයි.</string>
+    <string name="pie_category_where">විවෘත වන ස්ථානය</string>
+    <string name="pie_category_look">පෙනුම</string>
+    <string name="three_finger_swipe_title">ඇඟිලි තුනකින් පහළට ස්වයිප් කිරීම</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>ක්‍රියාවක් නැත</item>
+        <item>"තිර රුව"</item>
+        <item>අර්ධ තිර රුව</item>
+        <item>"මෑත යෙදුම්"</item>
+        <item>අවසාන යෙදුම</item>
+        <item>"බෙදුම් තිරය"</item>
+        <item>"කැමරාව විවෘත කරන්න"</item>
+        <item>සංගීතය වාදනය හෝ නතර කරන්න</item>
+        <item>නාද මාදිලිය වෙනස් කරන්න</item>
+        <item>"තිරය ක්‍රියාවිරහිත කරන්න"</item>
+        <item>"සහායක"</item>
+    </string-array>
 </resources>

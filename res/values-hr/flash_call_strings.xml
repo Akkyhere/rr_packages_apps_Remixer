@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Dolazni pozivi"</string>
+    <string name="flashlight_on_call_title">Treperi svjetiljka pri dolaznom pozivu</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Zanemari Ne uznemiravaj</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Treperi čak i kad je Ne uznemiravaj aktivno</string>
+    <string name="flashlight_on_call_rate_title">Frenkvencija treptanja</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Onemogućeno"</item>
+        <item>Prilikom zvonjenja</item>
+        <item>Kad je bešumno</item>
+        <item>Kad je potpuno tiho (bez zvona ili vibracije)</item>
+        <item>"Uvijek"</item>
+    </string-array>
+</resources>

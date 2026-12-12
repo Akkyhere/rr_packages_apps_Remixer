@@ -65,4 +65,8 @@
         <item>Bij elke ontgrendeling een andere look</item>
         <item>Elke dag een andere look</item>
     </string-array>
+    <string name="looks_rename">"Naam wijzigen"</string>
+    <string name="looks_part_shortcuts">Snelkoppelingen op vergrendelscherm</string>
+    <string name="looks_shortcuts_swipe">Omhoog vegen of ingedrukt houden om te gebruiken</string>
+    <string name="looks_shortcuts_hold">Ingedrukt houden om te gebruiken</string>
 </resources>

@@ -3,4 +3,23 @@
     <string name="volume_page_title">Дууны самбар</string>
     <string name="volume_page_summary">Неон, Шил, Пилл эсвэл Уламжлалт RR</string>
     <string name="volume_timeout_title">Дараа нь нуух</string>
+    <string name="volume_previous">Өмнөх горим</string>
+    <string name="volume_next">Дараагийн горим</string>
+    <string name="volume_try">Туршаад үзэх</string>
+    <string name="volume_chip_left">"Зүүн"</string>
+    <string name="volume_chip_ringer">Дуудлага</string>
+    <string name="volume_chip_ticks">Тэмдэглэгээ</string>
+    <string name="volume_chip_percent">Хувь</string>
+    <string-array name="volume_style_descriptions">
+        <item>Стандарт самбар</item>
+        <item>Хар, гэрэлтсэн акцент хүрээтэй</item>
+        <item>Бүдэг, нэвтрэх боломжтой</item>
+        <item>Нэг өргөн, чирж болох хавтас, бариулгүй</item>
+        <item>Дээд талд, акцент зурвастай</item>
+        <item>Bento шуурхай тохиргоотой адил</item>
+        <item>Shapes шуурхай тохиргоотой адил</item>
+        <item>Нарийн хүрээ ба шугаман дүрс</item>
+        <item>Хонх болон гулсуурууд хоёр сүүдэрт</item>
+        <item>Бүтэн, зөөлөн хүрээтэй</item>
+    </string-array>
 </resources>

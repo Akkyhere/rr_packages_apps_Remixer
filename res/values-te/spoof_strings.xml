@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"యాప్‌లు ఏవీ ఎంచుకోబడలేదు"</string>
     <string name="hide_developer_status_empty">డెవలపర్ ఆప్షన్‌లు లేదా USB డీబగ్గింగ్ ఆన్‌లో ఉన్నప్పుడు పని చేయని యాప్‌లను ఎంచుకోండి</string>
     <string name="hide_developer_status_clear">క్లియర్</string>
+    <string name="ts_import_keybox_summary">keybox XML ఫైల్‌ను దిగుమతి చేయండి, లేదా క్యాప్చర్ నుండి ఒకదాన్ని సేకరించండి</string>
+    <string name="ts_keybox_extract_failed">ఆ ఫైల్ నుండి keybox ను చదవలేకపోయాం: %s</string>
+    <string name="ts_auto_target">కొత్త యాప్‌లను స్వయంచాలకంగా జోడించు</string>
+    <string name="ts_auto_target_summary">కొత్తగా ఇన్‌స్టాల్ చేసిన యాప్‌లను లక్ష్య జాబితాకు స్వయంచాలకంగా జోడించు. స్టోర్‌లు, రూట్ మరియు సిస్టమ్ సాధనాలు, ప్రాక్సీ క్లయింట్లు ఎల్లప్పుడూ దాటవేయబడతాయి.</string>
 </resources>

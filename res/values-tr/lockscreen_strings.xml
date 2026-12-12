@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Yakınlık sensörü kapalıyken ekran uyanmaz ve dokunuşları yok sayar</string>
     <string name="screen_on_time_title">Ekran açık kalma süresi</string>
     <string name="screen_on_time_summary">Son tam şarjdan beri ekran süresini şarj olurken kilit ekranında ve Pil Tasarrufu kutusunda gösterir</string>
+    <string name="lockscreen_shortcut_swipe_title">Kısayollarda yukarı kaydırın</string>
+    <string name="lockscreen_shortcut_swipe_summary">Kullanmak için bir kilit ekranı kısayolunu yukarı sürükleyin</string>
+    <string name="lockscreen_tap_ambient_title">Dokunarak ortamı göster</string>
+    <string name="lockscreen_tap_ambient_summary">Ekran kapalıyken dokunmak telefonu uyandırmak yerine ortam ekranını gösterir</string>
+    <string name="lock_category_unlock">Kilit açma</string>
+    <string name="unlock_to_home_title">Kilit açıldıktan sonra</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Son uygulamaya dön</item>
+        <item>PIN, desen veya şifreden sonra ana ekrana git</item>
+        <item>Her zaman ana ekrana git</item>
+    </string-array>
 </resources>

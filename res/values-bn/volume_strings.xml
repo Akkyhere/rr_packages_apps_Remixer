@@ -3,4 +3,23 @@
     <string name="volume_page_title">ভলিউম প্যানেল</string>
     <string name="volume_page_summary">নিয়ন, কাচ, পিল বা ক্লাসিক RR</string>
     <string name="volume_timeout_title">এর পর লুকান</string>
+    <string name="volume_previous">আগের লুক</string>
+    <string name="volume_next">পরের লুক</string>
+    <string name="volume_try">চেষ্টা করুন</string>
+    <string name="volume_chip_left">"বাঁদিক"</string>
+    <string name="volume_chip_ringer">রিংগার</string>
+    <string name="volume_chip_ticks">টিক</string>
+    <string name="volume_chip_percent">শতাংশ</string>
+    <string-array name="volume_style_descriptions">
+        <item>স্টক প্যানেল</item>
+        <item>গাঢ়, উজ্জ্বল অ্যাকসেন্ট রূপরেখা সহ</item>
+        <item>ঝাপসা ও স্বচ্ছ</item>
+        <item>একটিমাত্র চওড়া পিল, টেনে সরান, হ্যান্ডেল নেই</item>
+        <item>উপরে, অ্যাকসেন্ট বার সহ</item>
+        <item>Bento দ্রুত সেটিংসের মতো</item>
+        <item>Shapes দ্রুত সেটিংসের মতো</item>
+        <item>পাতলা রূপরেখা ও লাইন আইকন</item>
+        <item>রিংগার ও স্লাইডার দুই শেডে</item>
+        <item>কঠিন, নরম রূপরেখা সহ</item>
+    </string-array>
 </resources>

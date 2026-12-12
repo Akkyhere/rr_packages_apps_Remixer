@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="back_arrow_left">Ymyl chwith</string>
+    <string name="back_arrow_right">Ymyl dde</string>
+    <string name="back_arrow_slow">Araf</string>
+    <string name="back_arrow_style">Arddull</string>
+    <string name="back_arrow_size">Maint</string>
+    <string name="back_arrow_none">Dim</string>
+    <string name="back_arrow_tint_auto">Awto</string>
+    <string name="back_arrow_tint_theme">Papur wal</string>
+</resources>

@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Skift"</string>
     <string name="now_bar_glance_settings">Google-appens indstillinger</string>
     <string name="now_bar_glance_settings_summary">Hvor At a Glance og dets Sport konfigureres, når Google-appen tilbyder dem på denne enhed</string>
+    <string name="now_bar_modes">Forstyr ikke og tilstande</string>
+    <string name="now_bar_modes_summary">Den tilstand der er aktiv, og hvornår den slutter</string>
+    <string name="now_bar_above_fingerprint">Over fingeraftrykssensoren</string>
+    <string name="now_bar_above_fingerprint_summary">Holder statuslinjen fri for fingeraftrykssymbolet</string>
+    <string name="now_bar_show_activities">Aktiviteter</string>
+    <string name="now_bar_show_live">Live</string>
+    <string name="now_bar_show_device">"Enhed"</string>
 </resources>

@@ -73,4 +73,8 @@
         <item>Her kilit açışta farklı bir Görünüm</item>
         <item>Her gün farklı bir Görünüm</item>
     </string-array>
+    <string name="looks_rename">"Yeniden adlandır"</string>
+    <string name="looks_part_shortcuts">Kilit ekranı kısayolları</string>
+    <string name="looks_shortcuts_swipe">Kullanmak için yukarı kaydırın veya basılı tutun</string>
+    <string name="looks_shortcuts_hold">Kullanmak için basılı tutun</string>
 </resources>

@@ -65,4 +65,8 @@
         <item>Kitokia išklotinė kiekvieną kartą atrakinus</item>
         <item>Kitokia išklotinė kiekvieną dieną</item>
     </string-array>
+    <string name="looks_rename">"Pervardyti"</string>
+    <string name="looks_part_shortcuts">Užrakinimo ekrano spartieji klavišai</string>
+    <string name="looks_shortcuts_swipe">Perbraukite aukštyn arba palaikykite, kad naudotumėte</string>
+    <string name="looks_shortcuts_hold">Palaikykite, kad naudotumėte</string>
 </resources>

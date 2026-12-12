@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">ਆਈਕਨ ਰੰਗ</string>
+    <string name="icon_colors_default">"ਪੂਰਵ-ਨਿਰਧਾਰਿਤ"</string>
+    <string name="icon_colors_accent">ਐਕਸੈਂਟ</string>
+    <string name="icon_colors_custom">ਕਸਟਮ</string>
+    <string name="icon_colors_wallpaper">"ਵਾਲਪੇਪਰ"</string>
+    <string name="icon_colors_app">ਚਿੱਟੀ ਐਪ</string>
+    <string name="icon_colors_lock">"ਲਾਕ ਸਕ੍ਰੀਨ"</string>
+    <string name="icon_colors_lock_summary">ਲਾਕ ਸਕ੍ਰੀਨ ’ਤੇ ਆਈਕਨ, ਕੈਰੀਅਰ ਨਾਮ ਅਤੇ ਬੈਟਰੀ</string>
+    <string name="icon_colors_shade">ਸ਼ੇਡ ਹੈਡਰ</string>
+    <string name="icon_colors_shade_summary">ਤਤਕਾਲ ਸੈਟਿੰਗਾਂ ਤੋਂ ਉੱਪਰ ਘੜੀ, ਆਈਕਨ ਅਤੇ ਬੈਟਰੀ</string>
+    <string name="icon_colors_warnings">ਬੈਟਰੀ ਚੇਤਾਵਨੀਆਂ</string>
+    <string name="icon_colors_warnings_summary">ਚਾਰਜਿੰਗ ਹਰਾ, ਘੱਟ ਲਾਲ, ਸੇਵਰ ਅੰਬਰ</string>
+    <string name="icon_colors_hue">"ਰੰਗ"</string>
+    <string name="icon_colors_pick">ਕੋਈ ਵੀ ਰੰਗ ਚੁਣੋ</string>
+    <string name="icon_colors_pick_summary">ਕੋਈ ਵੀ ਰੰਗ ਕੰਮ ਕਰਦਾ ਹੈ। ਗੂੜ੍ਹੀਆਂ ਅਤੇ ਹਲਕੀਆਂ ਪੱਟੀਆਂ ਨੂੰ ਇਸਦਾ ਇੱਕ ਸ਼ੇਡ ਮਿਲਦਾ ਹੈ ਜੋ ਪੜ੍ਹਨ ਵਿੱਚ ਆਸਾਨ ਰਹਿੰਦਾ ਹੈ।</string>
+    <string name="icon_colors_parts">ਇਹਨਾਂ ਨੂੰ ਰੰਗ ਦਿਓ</string>
+    <string name="icon_colors_clock">"ਘੜੀ"</string>
+    <string name="icon_colors_notifications">"ਸੂਚਨਾਵਾਂ"</string>
+    <string name="icon_colors_signal">ਮੋਬਾਈਲ ਸਿਗਨਲ</string>
+    <string name="icon_colors_wifi">"ਵਾਈ-ਫਾਈ"</string>
+    <string name="icon_colors_battery">"ਬੈਟਰੀ"</string>
+    <string name="icon_colors_other">ਹੋਰ ਆਈਕਨ</string>
+    <string name="icon_colors_traffic">ਨੈੱਟਵਰਕ ਟ੍ਰੈਫਿਕ</string>
+    <string name="icon_colors_note">ਤੁਰੰਤ ਲਾਗੂ ਹੁੰਦਾ ਹੈ, System UI ਮੁੜ ਚਾਲੂ ਨਹੀਂ ਹੁੰਦਾ। ਸਿਗਨਲ ਅਤੇ Wi-Fi ਉਹੀ ਸਟਾਈਲ ਰੱਖਦੇ ਹਨ ਜੋ ਸਿਗਨਲ ਅਤੇ Wi-Fi ਆਈਕਨਾਂ ਹੇਠ ਚੁਣਿਆ ਗਿਆ ਸੀ।</string>
+</resources>

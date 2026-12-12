@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">Alltid på-skjerm</string>
+    <string name="aod_mode_all_day">Heile dagen</string>
+    <string name="aod_mode_scheduled">Tidsplanlagd</string>
+    <string name="aod_face">Andlet</string>
+</resources>

@@ -3,4 +3,23 @@
     <string name="volume_page_title">لوحة الصوت</string>
     <string name="volume_page_summary">نيون، زجاج، كبسولة أو RR الكلاسيكي</string>
     <string name="volume_timeout_title">إخفاء بعد</string>
+    <string name="volume_previous">المظهر السابق</string>
+    <string name="volume_next">المظهر التالي</string>
+    <string name="volume_try">جرّبه</string>
+    <string name="volume_chip_left">اليسار</string>
+    <string name="volume_chip_ringer">الرنين</string>
+    <string name="volume_chip_ticks">العلامات</string>
+    <string name="volume_chip_percent">النسبة</string>
+    <string-array name="volume_style_descriptions">
+        <item>اللوحة الأصلية</item>
+        <item>داكنة مع إطار لامع بلون التمييز</item>
+        <item>زجاجية شفافة</item>
+        <item>شريط واحد عريض يُسحب بدون مقبض</item>
+        <item>عبر الأعلى مع شريط لون التمييز</item>
+        <item>يطابق الإعدادات السريعة من Bento</item>
+        <item>يطابق الإعدادات السريعة من Shapes</item>
+        <item>إطارات رفيعة وأيقونات خطية</item>
+        <item>الرنين والمنزلقات بلونين</item>
+        <item>صلبة مع حواف ناعمة</item>
+    </string-array>
 </resources>

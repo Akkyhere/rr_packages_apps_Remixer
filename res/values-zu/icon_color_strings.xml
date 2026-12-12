@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Imibala yezithonjana</string>
+    <string name="icon_colors_default">"Okuzenzakalelayo"</string>
+    <string name="icon_colors_accent">Umbala oyinhloko</string>
+    <string name="icon_colors_custom">Ngokwezifiso</string>
+    <string name="icon_colors_wallpaper">"Isithombe sangemuva"</string>
+    <string name="icon_colors_app">I-app emhlophe</string>
+    <string name="icon_colors_lock">"Khiya isikrini"</string>
+    <string name="icon_colors_lock_summary">Izithonjana, igama lenkampani yocingo kanye nebhethri esikrinini sokukhiya</string>
+    <string name="icon_colors_shade">Ikhanda leshedi</string>
+    <string name="icon_colors_shade_summary">Iwashi, izithonjana kanye nebhethri phezu kwezilungiselelo ezisheshayo</string>
+    <string name="icon_colors_warnings">Izexwayiso zebhethri</string>
+    <string name="icon_colors_warnings_summary">Okuluhlaza uma kushaja, okubomvu uma kuphansi, i-amber uma kulondoloza</string>
+    <string name="icon_colors_hue">"I-Hue"</string>
+    <string name="icon_colors_pick">Khetha noma yiliphi umbala</string>
+    <string name="icon_colors_pick_summary">Noma yimuphi umbala uyasebenza. Amabha amnyama nokhanyayo ngalinye kuthola umthunzi walo ofundeka kalula.</string>
+    <string name="icon_colors_parts">Dweba lezi</string>
+    <string name="icon_colors_clock">"Iwashi"</string>
+    <string name="icon_colors_notifications">"Izaziso"</string>
+    <string name="icon_colors_signal">Isignali yeselula</string>
+    <string name="icon_colors_wifi">"I-Wi-Fi"</string>
+    <string name="icon_colors_battery">"Ibhethri"</string>
+    <string name="icon_colors_other">Izithonjana ezinye</string>
+    <string name="icon_colors_traffic">Ukuhamba kwenethiwekhi</string>
+    <string name="icon_colors_note">Kusebenza ngokushesha, akukho ukuqalisa kabusha kwe-System UI. Isignali ne-Wi-Fi zigcina isitayela esikhethwe ngaphansi kwezithonjana ze-Isignali ne-Wi-Fi.</string>
+</resources>

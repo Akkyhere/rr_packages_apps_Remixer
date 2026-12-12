@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Đặc (không trong suốt) khi Trình tiết kiệm pin bật</string>
     <string name="liquid_glass_battery_saver_summary">Tắt kính khi Trình tiết kiệm pin đang bật</string>
     <string name="liquid_glass_footer">Kính cũng tắt khi điện thoại quá nóng.</string>
+    <string name="liquid_glass_island_title">RR Island</string>
+    <string name="liquid_glass_island_summary">Viên thuốc và các thẻ của nó, khi kiểu của island là Kính</string>
+    <string name="liquid_glass_folders_title">Thư mục màn hình chính</string>
+    <string name="liquid_glass_folders_summary">Thư mục khi đang mở</string>
+    <string name="liquid_glass_folder_cards_title">Thẻ thư mục trên màn hình chính</string>
+    <string name="liquid_glass_folder_cards_summary">Màn hình chính và thanh dock: thư mục đóng</string>
+    <string name="liquid_glass_folder_cards_category">Thẻ thư mục</string>
+    <string name="liquid_glass_folder_card_opacity_title">Độ mờ</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Mức độ thẻ che hình nền, có hoặc không có kính</string>
 </resources>

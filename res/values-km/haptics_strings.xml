@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">បន្ថែមការជូនដំណឹងកម្មវិធី</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · ចុចដើម្បីផ្លាស់ប្តូរ សង្កត់សម្រាប់ពណ៌គែម</string>
     <string name="haptic_remix_no_contacts">មិនមានលេខត្រឡប់មកពីទំនាក់ទំនងទេ</string>
+    <string name="haptic_remix_app_edge_color">ពន្លឺគែមសម្រាប់ <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

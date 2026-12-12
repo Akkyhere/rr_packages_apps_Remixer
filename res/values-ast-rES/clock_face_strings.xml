@@ -4,4 +4,13 @@
     <string name="clock_faces_color_default">Por defeutu</string>
     <string name="clock_faces_size">Tamañu</string>
     <string name="clock_faces_restart">Reaniciar</string>
+    <string name="clock_faces_brightness">Brillu</string>
+    <string name="clock_faces_text">Testu</string>
+    <string name="clock_faces_grid_position">Posición</string>
+    <string name="clock_faces_grid_left">Esquierda</string>
+    <string name="clock_faces_grid_right">Derecha</string>
+    <string name="clock_faces_info_off">Non</string>
+    <string name="clock_faces_info_text">Testu</string>
+    <string name="clock_faces_info_label_empty">Nada</string>
+    <string name="clock_faces_info_date">Data</string>
 </resources>

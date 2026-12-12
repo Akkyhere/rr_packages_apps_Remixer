@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"គ្មានកម្មវិធី​ដែលបាន​ជ្រើសរើសទេ"</string>
     <string name="hide_developer_status_empty">ជ្រើសកម្មវិធីដែលមិនដំណើរការនៅពេលជម្រើសអ្នកអភិវឌ្ឍន៍ ឬ USB debugging ត្រូវបានបើក</string>
     <string name="hide_developer_status_clear">សម្អាត</string>
+    <string name="ts_import_keybox_summary">នាំចូលឯកសារ keybox XML ឬស្រង់ចេញពីការចាប់យក</string>
+    <string name="ts_keybox_extract_failed">មិនអាចអានកេប៊ុចពីឯកសារនោះបានទេ៖ %s</string>
+    <string name="ts_auto_target">បន្ថែមកម្មវិធីថ្មីដោយស្វ័យប្រវត្តិ</string>
+    <string name="ts_auto_target_summary">បញ្ចូលកម្មវិធីដែលទើបតែដំឡើងទៅក្នុងបញ្ជីគោលដៅដោយស្វ័យប្រវត្តិ។ ហាងកម្មវិធី ឧបករណ៍ root និងឧបករណ៍ប្រព័ន្ធ និងកម្មវិធី proxy នឹងត្រូវរំលងជានិច្ច។</string>
 </resources>

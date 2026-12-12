@@ -3,4 +3,23 @@
     <string name="volume_page_title">แผงระดับเสียง</string>
     <string name="volume_page_summary">นีออน กระจก แคปซูล หรือ Classic RR</string>
     <string name="volume_timeout_title">ซ่อนหลังจาก</string>
+    <string name="volume_previous">ลุคก่อนหน้า</string>
+    <string name="volume_next">ลุคถัดไป</string>
+    <string name="volume_try">ลองใช้</string>
+    <string name="volume_chip_left">"ซ้าย"</string>
+    <string name="volume_chip_ringer">เสียงเรียก</string>
+    <string name="volume_chip_ticks">เครื่องหมายขีด</string>
+    <string name="volume_chip_percent">เปอร์เซ็นต์</string>
+    <string-array name="volume_style_descriptions">
+        <item>แผงมาตรฐาน</item>
+        <item>มืด พร้อมขอบเน้นสีเรืองแสง</item>
+        <item>ฝ้าและมองทะลุได้</item>
+        <item>แถบเดียวกว้าง ลากได้ ไม่มีที่จับ</item>
+        <item>อยู่ด้านบน พร้อมแถบสีเน้น</item>
+        <item>ตรงกับการตั้งค่าด่วนแบบ Bento</item>
+        <item>ตรงกับการตั้งค่าด่วนแบบ Shapes</item>
+        <item>เส้นขอบบางและไอคอนเส้น</item>
+        <item>เสียงเรียกเข้าและสไลเดอร์ในสองระดับสี</item>
+        <item>ทึบ พร้อมขอบนุ่ม</item>
+    </string-array>
 </resources>

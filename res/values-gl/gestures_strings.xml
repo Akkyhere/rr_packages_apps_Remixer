@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Fila de ferramentas</string>
     <string name="sidebar_tools_summary">Captura de pantalla e lanterna debaixo das túas apps</string>
     <string name="sidebar_footer">A asa é unha liña fina coa túa cor de acento; arrástrala para movela ao longo do bordo. Con xestos de navegación só ocupa a súa parte do bordo, e o atrás funciona no resto.</string>
+    <string name="pie_category_where">Onde se abre</string>
+    <string name="pie_category_look">Aspecto</string>
+    <string name="three_finger_swipe_title">Pasar tres dedos cara abaixo</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Ningunha acción</item>
+        <item>"Captura de pantalla"</item>
+        <item>Captura parcial de pantalla</item>
+        <item>"Aplicacións recentes"</item>
+        <item>Última aplicación</item>
+        <item>"Pantalla dividida"</item>
+        <item>"Abrir a cámara"</item>
+        <item>Reproducir ou pausar música</item>
+        <item>Cambiar o modo de timbre</item>
+        <item>"Apagar pantalla"</item>
+        <item>"Asistente"</item>
+    </string-array>
 </resources>

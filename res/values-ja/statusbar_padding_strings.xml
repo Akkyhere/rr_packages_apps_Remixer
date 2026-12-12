@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="statusbar_extra_padding_category">余白を増やす</string>
+    <string name="statusbar_extra_padding_start_title">パディングを開始</string>
+    <string name="statusbar_extra_padding_top_title">上部の余白</string>
+    <string name="statusbar_extra_padding_end_title">下部の余白</string>
+    <string name="statusbar_extra_padding_value">%1$d dp</string>
+</resources>

@@ -2,4 +2,5 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="clock_faces_color">Koloro</string>
     <string name="clock_faces_color_default">Defaŭlte</string>
+    <string name="clock_faces_info_label_empty">Nenio</string>
 </resources>

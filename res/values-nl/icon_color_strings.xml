@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Pictogramkleuren</string>
+    <string name="icon_colors_default">"Standaard"</string>
+    <string name="icon_colors_accent">Accent</string>
+    <string name="icon_colors_custom">Aangepast</string>
+    <string name="icon_colors_wallpaper">"Achtergrond"</string>
+    <string name="icon_colors_app">Witte app</string>
+    <string name="icon_colors_lock">"Vergrendelscherm"</string>
+    <string name="icon_colors_lock_summary">Pictogrammen, providernaam en batterij op het vergrendelscherm</string>
+    <string name="icon_colors_shade">Kopbalk van het paneel</string>
+    <string name="icon_colors_shade_summary">Klok, pictogrammen en batterij boven Snelle instellingen</string>
+    <string name="icon_colors_warnings">Batterijwaarschuwingen</string>
+    <string name="icon_colors_warnings_summary">Groen bij opladen, rood bij laag, amber bij besparing</string>
+    <string name="icon_colors_hue">"Kleurschakering"</string>
+    <string name="icon_colors_pick">Kies een willekeurige kleur</string>
+    <string name="icon_colors_pick_summary">Elke kleur werkt. Donkere en lichte balken krijgen elk een tint ervan die goed leesbaar blijft.</string>
+    <string name="icon_colors_parts">Kleur deze</string>
+    <string name="icon_colors_clock">Klok</string>
+    <string name="icon_colors_notifications">"Meldingen"</string>
+    <string name="icon_colors_signal">Mobiel signaal</string>
+    <string name="icon_colors_wifi">"Wifi"</string>
+    <string name="icon_colors_battery">"Batterij"</string>
+    <string name="icon_colors_other">Overige pictogrammen</string>
+    <string name="icon_colors_traffic">Netwerkverkeer</string>
+    <string name="icon_colors_note">Wordt direct toegepast, zonder herstart van Systeem-UI. Signaal en wifi behouden de stijl die is gekozen onder Signaal- en wifi-pictogrammen.</string>
+</resources>

@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">સમય પાસે Flatline</string>
     <string name="sb_clock_flatline_summary">RRની હાર્ટબીટ રેખા ચિપની અંદર: સંગીત સાથે ધબકે છે, નોટિફિકેશન આવે ત્યારે ઉછાળો મારે છે</string>
+    <string name="sb_privacy_indicators_category">ગોપનીયતા સૂચકો</string>
+    <string name="sb_mic_camera_indicator_title">માઇક અને કૅમેરા સૂચક</string>
+    <string name="sb_mic_camera_indicator_summary">જ્યારે કોઈ ઍપ માઇક કે કૅમેરા વાપરે ત્યારે સૂચક બતાવો</string>
+    <string name="sb_location_indicator_title">લોકેશન સૂચક</string>
+    <string name="sb_location_indicator_summary">જ્યારે કોઈ ઍપ લોકેશન વાપરે ત્યારે સૂચક બતાવો</string>
+    <string name="sb_projection_indicator_title">સ્ક્રીન શેરિંગ સૂચક</string>
+    <string name="sb_projection_indicator_summary">જ્યારે સ્ક્રીન શેર કે રેકૉર્ડ થાય ત્યારે સૂચક બતાવો</string>
 </resources>

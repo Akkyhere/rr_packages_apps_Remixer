@@ -68,4 +68,8 @@
         <item>လော့ခ်ဖွင့်တိုင်း မတူညီသော Look</item>
         <item>နေ့စဉ် မတူညီသော Look</item>
     </string-array>
+    <string name="looks_rename">"အမည်ပြောင်းရန်"</string>
+    <string name="looks_part_shortcuts">Lock screen ဖြတ်လမ်းများ</string>
+    <string name="looks_shortcuts_swipe">အသုံးပြုရန် အပေါ်သို့ ပွတ်ဆွဲပါ သို့မဟုတ် ထိ၍ ဖိထားပါ</string>
+    <string name="looks_shortcuts_hold">အသုံးပြုရန် ထိ၍ ဖိထားပါ</string>
 </resources>

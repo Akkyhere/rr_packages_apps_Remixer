@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Baris alat</string>
     <string name="sidebar_tools_summary">Screenshot dan senter di bawah aplikasi Anda</string>
     <string name="sidebar_footer">Pegangan adalah garis tipis warna aksen; tarik untuk memindahkannya di sepanjang tepi. Dengan navigasi gestur, pegangan hanya mencakup bagiannya sendiri, dan kembali berfungsi di tempat lain.</string>
+    <string name="pie_category_where">Tempat terbuka</string>
+    <string name="pie_category_look">Tampilan</string>
+    <string name="three_finger_swipe_title">Geser ke bawah dengan tiga jari</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Tidak ada tindakan</item>
+        <item>"Screenshot"</item>
+        <item>Screenshot sebagian</item>
+        <item>"Aplikasi terbaru"</item>
+        <item>Aplikasi terakhir</item>
+        <item>"Layar terpisah"</item>
+        <item>"Buka kamera"</item>
+        <item>Putar atau jeda musik</item>
+        <item>Ubah mode dering</item>
+        <item>Matikan layar</item>
+        <item>"Asisten"</item>
+    </string-array>
 </resources>

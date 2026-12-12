@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">ସିଗନାଲ ଏବଂ Wi-Fi ଆଇକନ</string>
+    <string name="remixer_signal_icon">ମୋବାଇଲ ସିଗନାଲ</string>
+    <string name="remixer_wifi_icon">"ୱାଇ-ଫାଇ"</string>
+    <string name="remixer_icon_deck_signal">ସିଗନାଲ</string>
+    <string name="remixer_icon_style_stock">ଷ୍ଟକ</string>
+    <string name="remixer_icon_style_signal_deck">ସିଗନାଲ ଡେକ</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi ଡେକ</string>
+    <string name="remixer_icon_style_deck_description">%1$s ଡେକ: %2$s</string>
+    <string name="remixer_icon_style_previous">ପୂର୍ବ ଶୈଳୀ</string>
+    <string name="remixer_icon_style_next">ପରବର୍ତ୍ତୀ ଶୈଳୀ</string>
+    <string name="remixer_icon_style_matched">ମେଳ ଖାଉଥିବା ଯୋଡ଼ି</string>
+    <string name="remixer_icon_style_mixed">ମିଶାନ୍ତୁ ଏବଂ ମେଳ କରନ୍ତୁ</string>
+    <string name="remixer_icon_style_link">ସିଗନାଲ ଏବଂ Wi-Fi ମେଳ ରଖନ୍ତୁ</string>
+    <string name="remixer_icon_style_unlink">ସିଗନାଲ ଏବଂ Wi-Fi ଶୈଳୀ ମିଶାନ୍ତୁ</string>
+    <string name="remixer_icon_style_level">ଶକ୍ତି %1$d</string>
+    <string name="remixer_icon_style_weaker">ଦୁର୍ବଳ ସିଗନାଲ</string>
+    <string name="remixer_icon_style_stronger">ଶକ୍ତିଶାଳୀ ସିଗନାଲ</string>
+    <string name="remixer_icon_style_no_internet">ଇଣ୍ଟରନେଟ ନଥିବା ଦେଖାନ୍ତୁ</string>
+    <string name="remixer_icon_style_apply">"ଲାଗୁ କରନ୍ତୁ"</string>
+    <string name="remixer_icon_style_applied">ପ୍ରୟୋଗ ହୋଇଛି</string>
+    <string name="remixer_icon_style_restart_title">System UI ପୁନରାରମ୍ଭ କରିବେ?</string>
+    <string name="remixer_icon_style_restart_message">ନୂଆ ଆଇକନ ଲୋଡ କରିବା ପାଇଁ ଷ୍ଟାଟସ୍‍ ବାର ପୁନରାରମ୍ଭ ହେବ।</string>
+    <string name="remixer_icon_style_sims_title">ଅଲଗା SIM ଆଇକନ</string>
+    <string name="remixer_icon_style_sims_summary">ପ୍ରତ୍ୟେକ SIM ର ନିଜସ୍ୱ ଆଇକନ ଆପଣଙ୍କ ଶୈଳୀରେ ମିଳିବ, ଆଣ୍ଡ୍ରଏଡର ଏକତ୍ର ଥିବା ଆଇକନ ବଦଳରେ</string>
+    <string name="remixer_icon_style_restart">"ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ"</string>
+    <string name="remixer_icon_style_failed">ଆଇକନ ବଦଳାଇ ହେଲା ନାହିଁ</string>
+</resources>

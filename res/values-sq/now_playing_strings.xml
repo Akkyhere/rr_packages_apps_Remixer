@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Ikona"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klasik</string>
+    <string name="remixer_now_playing_classic_tag">Pixel-et më të vjetra</string>
+    <string name="remixer_now_playing_art">Artwork i albumit</string>
+    <string name="remixer_now_playing_art_tag">Kopertina e këngës</string>
+    <string name="remixer_now_playing_island">Ishulli e përdor gjithashtu</string>
+    <string name="remixer_now_playing_island_summary">Ana e pillës dhe fotografia e kartës</string>
+    <string name="remixer_now_playing_note">Imazhi i albumit shfaqet pak pas çdo përputhjeje. Deri atëherë, ose kur një këngë nuk ka kopertinë, ikona Pixel 2026 zëvendëson.</string>
+</resources>

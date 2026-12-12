@@ -3,4 +3,23 @@
     <string name="volume_page_title">ਵਾਲੀਅਮ ਪੈਨਲ</string>
     <string name="volume_page_summary">ਨੀਓਨ, ਸ਼ੀਸ਼ਾ, ਪਿੱਲ ਜਾਂ ਕਲਾਸਿਕ RR</string>
     <string name="volume_timeout_title">ਇਸ ਤੋਂ ਬਾਅਦ ਲੁਕਾਓ</string>
+    <string name="volume_previous">ਪਿਛਲਾ ਲੁੱਕ</string>
+    <string name="volume_next">ਅਗਲਾ ਲੁੱਕ</string>
+    <string name="volume_try">ਅਜ਼ਮਾਓ</string>
+    <string name="volume_chip_left">"ਖੱਬਾ"</string>
+    <string name="volume_chip_ringer">ਰਿੰਗਰ</string>
+    <string name="volume_chip_ticks">ਟਿੱਕ</string>
+    <string name="volume_chip_percent">ਪ੍ਰਤੀਸ਼ਤ</string>
+    <string-array name="volume_style_descriptions">
+        <item>ਸਟਾਕ ਪੈਨਲ</item>
+        <item>ਗੂੜ੍ਹਾ, ਚਮਕਦੀ ਐਕਸੈਂਟ ਬਾਰਡਰ ਨਾਲ</item>
+        <item>ਧੁੰਦਲਾ ਅਤੇ ਆਰ-ਪਾਰ ਦਿਖਦਾ</item>
+        <item>ਇੱਕ ਚੌੜੀ ਪਿੱਲ ਜੋ ਤੁਸੀਂ ਖਿੱਚ ਸਕਦੇ ਹੋ, ਕੋਈ ਹੈਂਡਲ ਨਹੀਂ</item>
+        <item>ਉੱਪਰ ਵੱਲ, ਐਕਸੈਂਟ ਪੱਟੀ ਨਾਲ</item>
+        <item>Bento ਤਤਕਾਲ ਸੈਟਿੰਗਾਂ ਵਰਗਾ</item>
+        <item>Shapes ਤਤਕਾਲ ਸੈਟਿੰਗਾਂ ਵਰਗਾ</item>
+        <item>ਪਤਲੀਆਂ ਰੂਪਰੇਖਾਵਾਂ ਅਤੇ ਲਾਈਨ ਆਈਕਨ</item>
+        <item>ਰਿੰਗਰ ਅਤੇ ਸਲਾਈਡਰ ਦੋ ਸ਼ੇਡਾਂ ਵਿੱਚ</item>
+        <item>ਠੋਸ, ਨਰਮ ਰੂਪਰੇਖਾਵਾਂ ਨਾਲ</item>
+    </string-array>
 </resources>

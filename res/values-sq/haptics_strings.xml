@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Shto njoftimet e një aplikacioni</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · prek për ndryshim, mbaj për ngjyrën e skajit</string>
     <string name="haptic_remix_no_contacts">Nuk u kthye asnjë numër nga Kontaktet</string>
+    <string name="haptic_remix_app_edge_color">Dritë në buzë për <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

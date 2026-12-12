@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">सिग्नल और Wi-Fi आइकन</string>
+    <string name="remixer_signal_icon">मोबाइल सिग्नल</string>
+    <string name="remixer_wifi_icon">"वाई-फ़ाई"</string>
+    <string name="remixer_icon_deck_signal">सिग्नल</string>
+    <string name="remixer_icon_style_stock">स्टॉक</string>
+    <string name="remixer_icon_style_signal_deck">सिग्नल डेक</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi डेक</string>
+    <string name="remixer_icon_style_deck_description">%1$s डेक: %2$s</string>
+    <string name="remixer_icon_style_previous">पिछली शैली</string>
+    <string name="remixer_icon_style_next">अगली शैली</string>
+    <string name="remixer_icon_style_matched">मिलता-जुलता जोड़ा</string>
+    <string name="remixer_icon_style_mixed">मिलाएं और मेल खाएं</string>
+    <string name="remixer_icon_style_link">सिग्नल और Wi-Fi को मेल में रखें</string>
+    <string name="remixer_icon_style_unlink">सिग्नल और Wi-Fi की शैलियां मिलाएं</string>
+    <string name="remixer_icon_style_level">शक्ति %1$d</string>
+    <string name="remixer_icon_style_weaker">कमज़ोर सिग्नल</string>
+    <string name="remixer_icon_style_stronger">मज़बूत सिग्नल</string>
+    <string name="remixer_icon_style_no_internet">इंटरनेट न होने का संकेत दिखाएं</string>
+    <string name="remixer_icon_style_apply">"लागू करें"</string>
+    <string name="remixer_icon_style_applied">लागू किया गया</string>
+    <string name="remixer_icon_style_restart_title">SystemUI पुनः आरंभ करें?</string>
+    <string name="remixer_icon_style_restart_message">नए आइकन लोड करने के लिए स्टेटस बार पुनः आरंभ होगा।</string>
+    <string name="remixer_icon_style_sims_title">अलग SIM आइकन</string>
+    <string name="remixer_icon_style_sims_summary">Android के एक-के-ऊपर-एक आइकन की जगह, हर SIM को आपकी शैली में अपना आइकन मिलेगा</string>
+    <string name="remixer_icon_style_restart">"रीस्टार्ट करें"</string>
+    <string name="remixer_icon_style_failed">आइकन नहीं बदले जा सके</string>
+</resources>

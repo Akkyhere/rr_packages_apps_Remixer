@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"ໜ້າຈໍແບບເປີດຕະຫຼອດ"</string>
+    <string name="aod_mode">ເມື່ອປາກົດ</string>
+    <string name="aod_mode_settings">ຕາມທີ່ຕັ້ງໄວ້ໃນການຕັ້ງຄ່າ</string>
+    <string name="aod_mode_all_day">ໝົດມື້</string>
+    <string name="aod_mode_scheduled">"ຕາມກຳນົດ"</string>
+    <string name="aod_mode_tap_lift">ແຕະ ຫຼື ຍົກຂຶ້ນ</string>
+    <string name="aod_mode_notifications">ສະເພາະການແຈ້ງເຕືອນໃໝ່</string>
+    <string name="aod_mode_scheduled_window">ກຳນົດເວລາ · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">ເລີ່ມ</string>
+    <string name="aod_to">ສິ້ນສຸດ</string>
+    <string name="aod_face">"ໃບໜ້າ"</string>
+    <string name="aod_minmode_title">ໂໝດຂັ້ນຕ່ຳເປີດຕະຫຼອດ</string>
+    <string name="aod_minmode_summary">ອະນຸຍາດໃຫ້ແອັບທີ່ຮອງຮັບ ເຊັ່ນ Google Maps ສະແດງໜ້າຈໍພະລັງງານຕ່ຳແທນໜ້າຈໍເປີດຕະຫຼອດ</string>
+    <string name="aod_footer">ທັງວັນ, ແຕະ ຫຼື ຍົກຂຶ້ນ ແລະ ສະເພາະການແຈ້ງເຕືອນໃໝ່ ຈະປ່ຽນການຕັ້ງຄ່າໜ້າຈໍເປີດຕະຫຼອດພຽງຄັ້ງດຽວເທົ່ານັ້ນ; ທ່ານສາມາດປ່ຽນໄດ້ພາຍຫຼັງໃນການຕັ້ງຄ່າ. ກຳນົດເວລາຈະເປີດໜ້າຈໍເປີດຕະຫຼອດເມື່ອເລີ່ມ ໂດຍເລີ່ມຈາກຄັ້ງຕໍ່ໄປທີ່ໜ້າຈໍປິດ, ແລະປິດເມື່ອສິ້ນສຸດ. ມັນຈະລໍຖ້າໃນຂະນະທີ່ Nightstand ເຮັດວຽກ ຫຼື ໂໝດປະຢັດແບັດເຕີຣີຢຸດໜ້າຈໍເປີດຕະຫຼອດຊົ່ວຄາວ.</string>
+</resources>

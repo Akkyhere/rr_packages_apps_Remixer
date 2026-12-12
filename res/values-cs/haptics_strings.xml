@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Přidat oznámení aplikace</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · klepnutím změníte, podržením nastavíte barvu okraje</string>
     <string name="haptic_remix_no_contacts">Kontakty nevrátily žádné číslo</string>
+    <string name="haptic_remix_app_edge_color">Okrajové světlo pro <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

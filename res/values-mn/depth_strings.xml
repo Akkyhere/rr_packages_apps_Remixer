@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Гүнийн дэлгэцийн зураг</string>
+    <string name="depth_summary">Зургийнхаа гол дүрсийг цагны өмнө байрлуул</string>
+    <string name="depth_use">Гүнийн дэлгэцийн зургийг ашиглах</string>
+    <string name="depth_stage_description">Түгжээтэй дэлгэцийн урьдчилан харалт. Дахин харахын тулд товш</string>
+    <string name="depth_remix">Өөрчлөх</string>
+    <string name="depth_wake">Сэрээх</string>
+    <string name="depth_tilt_stepper">Налуу <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Бага налалт</string>
+    <string name="depth_tilt_more">Их налалт</string>
+    <string name="depth_live">Шууд</string>
+    <string name="depth_legend_clock">"Цаг"</string>
+    <string name="depth_legend_subject">Дүрс</string>
+    <string name="depth_legend_wall">Ар дэвсгэр</string>
+    <string name="depth_legend_unit">dp хамгийн их налалтад</string>
+    <string name="depth_clock">"Цаг"</string>
+    <string name="depth_clock_summary">Түгжээтэй дэлгэцийн дурын цагийг дүрстэй нь тааруулна</string>
+    <string name="depth_clock_behind">Дүрсний ард</string>
+    <string name="depth_tag_depth">Гүн</string>
+    <string name="depth_tag_yours">Өөрийн</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · өмнө</string>
+    <string name="depth_adjust">Цагыг тохируулах</string>
+    <string name="depth_adjust_none">Цаг ихэвчлэн байрладаг газар</string>
+    <string name="depth_adjust_down">доош <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">дээш <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">баруун <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">зүүн <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Болсон"</string>
+    <string name="depth_adjust_size">"Хэмжээ"</string>
+    <string name="depth_adjust_fit">Субьектэд тохируулах</string>
+    <string name="depth_adjust_canvas">Түгжээтэй дэлгэцийн цаг. Зөөхийн тулд чирэх, хэмжээг өөрчлөхийн тулд булангийн товчлуурыг чирнэ үү</string>
+    <string name="depth_adjust_move_up">Цагыг дээш зөө</string>
+    <string name="depth_adjust_move_down">Цагыг доош зөө</string>
+    <string name="depth_adjust_move_left">Цагыг зүүн тийш зөө</string>
+    <string name="depth_adjust_move_right">Цагыг баруун тийш зөө</string>
+    <string name="depth_framing_stacked">Овойлгосон</string>
+    <string name="depth_framing_framed">Хүрээтэй</string>
+    <string name="depth_framing_in_front">Өмнө</string>
+    <string name="depth_depth">Гүн</string>
+    <string name="depth_tilt">3D налалт</string>
+    <string name="depth_tilt_summary">Гироскоп цагыг дүрсний ард гулсуулна</string>
+    <string name="depth_tilt_value">цаг ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Унтраалттай"</string>
+    <string name="depth_tilt_subtle">Бүдэг</string>
+    <string name="depth_tilt_strong">Хүчтэй</string>
+    <string name="depth_fade">Доод хэсгийн бүдгэрэлт</string>
+    <string name="depth_fade_summary">Дүрсийг виджетийн хэсэгтэй нийлүүлнэ · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Унтраалттай · дүрс доош үргэлжилнэ</string>
+    <string name="depth_opacity">Дүрсний ил тод байдал</string>
+    <string name="depth_opacity_summary">Цаг харагдахын тулд доошлуулна · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Хөдөлгөөн</string>
+    <string name="depth_aod_reveal">AOD илрэлт</string>
+    <string name="depth_aod_reveal_summary">Дүрс нь акцент шугамтай бүдэг хар өнгөөр үлдэж, сэрэх үед зургийг тойрч гарна</string>
+    <string name="depth_unlock_lift">Түгжээ тайлахад өргөгдөх</string>
+    <string name="depth_unlock_lift_summary">Түгжээ тайлах үед дүрс өргөгдөж, бүдгэрнэ</string>
+    <string name="depth_subject">Дүрс</string>
+    <string name="depth_subject_ready">Энэ дэлгэцийн зурагт зориулсан тасдалт</string>
+    <string name="depth_subject_stale">Хуучин дэлгэцийн зурагт зориулсан тасдалт</string>
+    <string name="depth_subject_none">Тасдалтын зураг сонгох</string>
+    <string name="depth_remove">Дүрсийг устгах</string>
+    <string name="depth_remove_summary">Түгжээтэй дэлгэц энгийн зурагт буцна</string>
+    <string name="depth_remove_title">Дүрсийг устгах уу?</string>
+    <string name="depth_remove_message">Дахин дүрс тасдах хүртэл гүнийн дэлгэцийн зураг унтарна.</string>
+    <string name="depth_footer">Виджет, Now Bar ба мэдэгдэл үргэлж дүрсний дээр байна. Статус самбарыг татахад дүрс бүдгэрнэ.</string>
+    <string name="depth_notice_none_title">Эхлээд дүрс сонгоно уу</string>
+    <string name="depth_notice_none">Цагны өмнө гаргахын тулд түгжээтэй дэлгэцийн зургаас дүрсийг тасдана уу.</string>
+    <string name="depth_notice_stale_title">Дэлгэцийн зураг солигдсон.</string>
+    <string name="depth_notice_stale">Дүрсийг дахин тасдана уу.</string>
+    <string name="depth_notice_unsupported_title">Гүн боломжгүй байна</string>
+    <string name="depth_notice_service_title">Түгжээтэй дэлгэцийг ачаалж чадсангүй</string>
+    <string name="depth_retry">"Дахин оролдох"</string>
+    <string name="depth_studio_title">Дүрс засах</string>
+    <string name="depth_share_label">Гүнийн дүрс болгох</string>
+    <string name="depth_studio_canvas">Дүрс засварлагч. Өмнө ба дараахыг харьцуулахын тулд бариулыг чирнэ үү</string>
+    <string name="depth_close">Хаах</string>
+    <string name="depth_reset">"Шинэчлэх"</string>
+    <string name="depth_before">Өмнө</string>
+    <string name="depth_after">Дараа</string>
+    <string name="depth_tool_auto">Автоматаар тасдах</string>
+    <string name="depth_tool_add">Нэмэх</string>
+    <string name="depth_tool_erase">"Устгах"</string>
+    <string name="depth_tool_soft">Зөөлөн байдал</string>
+    <string name="depth_tool_move">"Зөөх"</string>
+    <string name="depth_tool_undo">"Болих"</string>
+    <string name="depth_move_hint">Тохируулахын тулд чирнэ үү</string>
+    <string name="depth_lined_up">Зурагтай тохирсон</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · тохируулахад шууд татна</string>
+    <string name="depth_move_empty">Байрлуулах тасдалтыг доороос сонгоно уу</string>
+    <string name="depth_smaller">"Илүү жижиг"</string>
+    <string name="depth_bigger">Том</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Нэмэх үс</string>
+    <string name="depth_erase_brush">Устгах үс</string>
+    <string name="depth_softness">Ирмэгийн зөөлөн байдал</string>
+    <string name="depth_import">Тасдалтын зураг ашиглах</string>
+    <string name="depth_import_none">Тунгалаг арын дэвсгэртэй PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · ил тод суваг олдлоо</string>
+    <string name="depth_import_current">Одоогийн дүрс</string>
+    <string name="depth_import_image">"Зураг"</string>
+    <string name="depth_pick">Сонгох</string>
+    <string name="depth_replace">"Орлуулах"</string>
+    <string name="depth_apply">"Ашиглах"</string>
+    <string name="depth_saving">Хадгалж байна…</string>
+    <string name="depth_saved">Дүрс хадгалагдлаа</string>
+    <string name="depth_loading">Дэлгэцийн зургийг ачаалж байна…</string>
+    <string name="depth_canvas_empty">Доороос тасдалтын зураг сонгох эсвэл Нэмэх-ээр зургийн дүрсийг будна уу</string>
+    <string name="depth_canvas_empty_auto">Автоматаар тасдахыг товшино уу эсвэл доороос тасдалтын зураг сонгоно уу</string>
+    <string name="depth_auto_working">Дүрсийг хайж байна…</string>
+    <string name="depth_auto_none">Дүрс олдсонгүй. Тасдалтын зураг туршина уу.</string>
+    <string name="depth_auto_failed">Автоматаар тасдах ажиллахгүй байна. Тасдалтын зураг туршина уу.</string>
+    <string name="depth_no_alpha">Энэ зурагт тунгалаг арын дэвсгэр байхгүй байна. Тасдалтын зураг ашиглана уу: Photos эсвэл Gallery-д дүрсийг хуулах, эсвэл дурын засварлагчаар арын дэвсгэрийг устгана уу</string>
+    <string name="depth_bad_image">Тэр зургийг нээж чадсангүй</string>
+    <string name="depth_empty_image">Тэр зураг бүхэлдээ тунгалаг байна</string>
+    <string name="depth_error_invalid">Дүрсийг хадгалж чадсангүй. Дахин оролдоно уу</string>
+    <string name="depth_error_empty">Юу ч тасдагдаагүй байна. Эхлээд зургийн зарим хэсгийг нэмнэ үү</string>
+    <string name="depth_error_stale">Засварлаж байх үед дэлгэцийн зураг солигдсон. Дүрс засах-ыг дахин нээнэ үү</string>
+    <string name="depth_error_unsupported">Гүн нь түгжээтэй дэлгэцийн дэвсгэр болгон зураг шаарддаг</string>
+    <string name="depth_error_service">System UI хариулсангүй. Дахин оролдоно уу</string>
+</resources>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Įkrovimo animacija</string>
+    <string name="charging_animation_summary">Paleidžiama vieną kartą, kai prijungiate įkroviklį</string>
+    <string name="charging_animation_switch">Animuoti prijungus</string>
+    <string name="charging_previous">Ankstesnis stilius</string>
+    <string name="charging_next">Kitas stilius</string>
+    <string name="charging_try">Išbandyti užrakinimo ekrane</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Gamintojai</string>
+    <string name="charging_tab_roms">Kitos ROM</string>
+    <string name="charging_apply">"Taikyti"</string>
+    <string name="charging_applied">Pritaikyta</string>
+    <string name="charging_off">"Išjungta"</string>
+    <string name="charging_off_source">Prijungus įkroviklį nieko nerodoma</string>
+    <string name="charging_style_rr_neon">Neoninis atgimimas</string>
+    <string name="charging_style_rr_defib">Defibriliatorius</string>
+    <string name="charging_style_rr_pulse">Impulso žiedas</string>
+    <string name="charging_style_pixel">Pixel banga</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">One UI kapsulė</string>
+    <string name="charging_style_hyperos">HyperOS burbulai</string>
+    <string name="charging_style_originos">OriginOS rutulys</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Glifo banga</string>
+    <string name="charging_style_bliss_flash">"Blykstė"</string>
+    <string name="charging_style_bliss_glow">Švytėjimo impulsas</string>
+    <string name="charging_style_bliss_battery">Akumuliatoriaus pildymas</string>
+    <string name="charging_source_rr">RR originalas</string>
+    <string name="charging_source_oneplus">OnePlus · scenoje rodomas eskizas</string>
+    <string name="charging_source_samsung">Samsung stilius</string>
+    <string name="charging_source_xiaomi">Xiaomi stilius</string>
+    <string name="charging_source_vivo">vivo stilius</string>
+    <string name="charging_source_huawei">Huawei stilius</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"Nieko"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Įprastas</string>
+    <string name="charging_speed_fast">"Greitas"</string>
+    <string name="charging_speed_super">Itin greitas</string>
+    <string name="charging_label_normal">"Įkraunama"</string>
+    <string name="charging_label_fast">"Spartusis įkrovimas"</string>
+    <string name="charging_label_super">Itin greitas įkrovimas</string>
+    <string name="charging_effects_title">Užrakinimo ekrano efektai</string>
+    <string name="charging_effects_switch">Efektai įkraunant</string>
+    <string name="charging_effects_off">"Išjungta"</string>
+    <string name="charging_effects_on">Įjungta · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Efektai pagal Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> iš <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Įkraunama · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Užrakinimo ekranas"</string>
+    <string name="charging_effects_aod">Visada įjungtas</string>
+    <string name="charging_effects_color">Spalva</string>
+    <string name="charging_effects_green">"Žalia"</string>
+    <string name="charging_effects_accent">Akcentas</string>
+    <string name="charging_effects_rainbow">Vaivorykštė</string>
+    <string name="charging_effects_opacity">Nepermatomumas</string>
+    <string name="charging_effects_glow">Švytėjimas</string>
+    <string name="charging_effects_image_opacity">Vaizdo nepermatomumas</string>
+    <string name="charging_effects_image_strength">Vaizdo srautas</string>
+    <string name="charging_effects_image_n">Vaizdas <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Burbulų srautas</string>
+    <string name="charging_effect_neon">Neoninis purškimas</string>
+    <string name="charging_effect_beams">Spinduliai</string>
+    <string name="charging_effect_plasma">"Plazma"</string>
+    <string name="charging_effect_sparks">Kvantinės kibirkštys</string>
+    <string name="charging_effect_nebula">Ūkas</string>
+    <string name="charging_effect_matrix">Skaitmeninė matrica</string>
+    <string name="charging_effect_geoflow">Geosrautas</string>
+    <string name="charging_effect_image_flow">Vaizdo srautas</string>
+    <string name="charging_effect_image_lines">Vaizdo linijos</string>
+</resources>

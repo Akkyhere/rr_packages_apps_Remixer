@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Gyvatė"</string>
+    <string name="snake_new_game">Naujas žaidimas</string>
+    <string name="snake_level">Lygis</string>
+    <string name="snake_maze">Labirintas</string>
+    <string name="snake_screen">"Ekranas"</string>
+    <string name="snake_top_score">Geriausias rezultatas</string>
+    <string name="snake_maze_none">Be labirinto</string>
+    <string name="snake_maze_box">Dėžutė</string>
+    <string name="snake_maze_tunnel">Tunelis</string>
+    <string name="snake_screen_classic">Klasikinis</string>
+    <string name="snake_screen_blue">"Mėlyna"</string>
+    <string name="snake_screen_night">"Naktis"</string>
+    <string name="snake_paused">"Pristabdyta"</string>
+    <string name="snake_continue">"Tęsti"</string>
+    <string name="snake_game_over">Žaidimas baigtas!</string>
+    <string name="snake_your_score">Tavo rezultatas</string>
+    <string name="snake_new_top">Naujas geriausias rezultatas</string>
+    <string name="snake_top">Geriausias: <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Žaisti dar kartą</string>
+    <string name="snake_menu">"Meniu"</string>
+    <string name="snake_info">Lygis <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Braukite ekrane, kad valdytumėte, arba naudokite 2 4 6 8</string>
+    <string name="snake_back">Atgal į Ring sync</string>
+    <string name="snake_key_up">Aukštyn</string>
+    <string name="snake_key_down">Žemyn</string>
+    <string name="snake_key_left">"Kairė"</string>
+    <string name="snake_key_right">"Dešinė"</string>
+    <string name="snake_key_ok">"Gerai"</string>
+</resources>

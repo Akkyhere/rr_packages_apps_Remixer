@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Warna ikon</string>
+    <string name="icon_colors_default">Default</string>
+    <string name="icon_colors_accent">Aksen</string>
+    <string name="icon_colors_custom">Kustom</string>
+    <string name="icon_colors_wallpaper">Wallpaper</string>
+    <string name="icon_colors_app">Aplikasi putih</string>
+    <string name="icon_colors_lock">"Layar kunci"</string>
+    <string name="icon_colors_lock_summary">Ikon, nama operator, dan baterai di layar kunci</string>
+    <string name="icon_colors_shade">Header bilah</string>
+    <string name="icon_colors_shade_summary">Jam, ikon, dan baterai di atas Setelan cepat</string>
+    <string name="icon_colors_warnings">Peringatan baterai</string>
+    <string name="icon_colors_warnings_summary">Hijau saat mengisi daya, merah saat rendah, kuning saat penghemat</string>
+    <string name="icon_colors_hue">"Rona"</string>
+    <string name="icon_colors_pick">Pilih warna apa pun</string>
+    <string name="icon_colors_pick_summary">Warna apa pun dapat digunakan. Bilah gelap dan terang masing-masing mendapat nuansa dari warna tersebut yang tetap mudah dibaca.</string>
+    <string name="icon_colors_parts">Warnai ini</string>
+    <string name="icon_colors_clock">Jam</string>
+    <string name="icon_colors_notifications">"Notifikasi"</string>
+    <string name="icon_colors_signal">Sinyal seluler</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Baterai"</string>
+    <string name="icon_colors_other">Ikon lainnya</string>
+    <string name="icon_colors_traffic">Lalu lintas jaringan</string>
+    <string name="icon_colors_note">Langsung diterapkan, tanpa perlu memulai ulang System UI. Sinyal dan Wi-Fi tetap memakai gaya yang dipilih di Ikon Sinyal &amp; Wi-Fi.</string>
+</resources>

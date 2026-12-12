@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Ekrano fonas"</string>
+    <string name="glass_preview_background_light">Šviesi</string>
+    <string name="glass_preview_background_lines">Linijos</string>
+    <string name="glass_preview_buttons">"Mygtukai"</string>
+    <string name="glass_preview_panels">"Skydeliai"</string>
+    <string name="glass_preview_now_playing">"Dabar grojama"</string>
+    <string name="glass_preview_tile_internet">"Internetas"</string>
+    <string name="glass_preview_channel">Liquid Glass peržiūra</string>
+    <string name="glass_preview_sample_text">Tai pavyzdinis pranešimas</string>
+    <string name="glass_melt_try_title">Išbandykite tirpimą</string>
+    <string name="glass_melt_try_hint">Vilkite lašus vieną į kitą. Baigę grįžkite</string>
+</resources>

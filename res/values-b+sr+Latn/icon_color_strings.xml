@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Boje ikona</string>
+    <string name="icon_colors_default">"Podrazumevano"</string>
+    <string name="icon_colors_accent">Akcenat</string>
+    <string name="icon_colors_custom">Prilagođeno</string>
+    <string name="icon_colors_wallpaper">"Pozadina"</string>
+    <string name="icon_colors_app">Bela aplikacija</string>
+    <string name="icon_colors_lock">"Zaključani ekran"</string>
+    <string name="icon_colors_lock_summary">Ikone, naziv mreže i baterija na zaključenom ekranu</string>
+    <string name="icon_colors_shade">Zaglavlje panela</string>
+    <string name="icon_colors_shade_summary">Sat, ikone i baterija iznad brzih podešavanja</string>
+    <string name="icon_colors_warnings">Upozorenja o bateriji</string>
+    <string name="icon_colors_warnings_summary">Zeleno punjenje, crveno nisko, žuto za štednju</string>
+    <string name="icon_colors_pick">Izaberite bilo koju boju</string>
+    <string name="icon_colors_pick_summary">Svaka boja radi. Tamne i svetle trake dobijaju nijansu te boje koja ostaje laka za čitanje.</string>
+    <string name="icon_colors_parts">Oboji ove</string>
+    <string name="icon_colors_clock">"Sat"</string>
+    <string name="icon_colors_notifications">"Obaveštenja"</string>
+    <string name="icon_colors_signal">Mobilni signal</string>
+    <string name="icon_colors_wifi">"WiFi"</string>
+    <string name="icon_colors_battery">"Baterija"</string>
+    <string name="icon_colors_other">Ostale ikone</string>
+    <string name="icon_colors_traffic">Mrežni saobraćaj</string>
+    <string name="icon_colors_note">Primenjuje se uživo, bez ponovnog pokretanja SystemUI. Signal i Wi-Fi zadržavaju stil izabran u Signal &amp; Wi-Fi ikonama.</string>
+</resources>

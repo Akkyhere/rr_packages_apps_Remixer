@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"आगमन कलहरू"</string>
+    <string name="flashlight_on_call_title">आगमन कल आउँदा टर्च बल्काउनुहोस्</string>
+    <string name="flashlight_on_call_ignore_dnd_title">बाधा नपुऱ्याउनुहोस् बेवास्ता गर्नुहोस्</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">बाधा नपुऱ्याउनुहोस् सक्रिय हुँदा पनि बल्काउनुहोस्</string>
+    <string name="flashlight_on_call_rate_title">बल्ने दर</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"अफ गरिएको छ"</item>
+        <item>घन्टी बज्दा</item>
+        <item>घन्टी मौन हुँदा</item>
+        <item>पूर्ण रूपमा मौन हुँदा (घन्टी वा कम्पन छैन)</item>
+        <item>"सधैँ"</item>
+    </string-array>
+</resources>

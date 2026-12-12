@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Плътно при режим на пестене</string>
     <string name="liquid_glass_battery_saver_summary">Изключва стъклото, докато режимът на пестене на батерията е включен</string>
     <string name="liquid_glass_footer">Стъклото се изключва и когато телефонът е много топъл.</string>
+    <string name="liquid_glass_island_title">RR острov</string>
+    <string name="liquid_glass_island_summary">Лентата и картите ѝ, когато стилът на острова е Glass</string>
+    <string name="liquid_glass_folders_title">Папки на началния екран</string>
+    <string name="liquid_glass_folders_summary">Папки, докато са отворени</string>
+    <string name="liquid_glass_folder_cards_title">Карти на папки на началния екран</string>
+    <string name="liquid_glass_folder_cards_summary">Затворени папки на началния екран и в дока</string>
+    <string name="liquid_glass_folder_cards_category">Карти на папки</string>
+    <string name="liquid_glass_folder_card_opacity_title">Непрозрачност</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Колко картите покриват тапета, със или без стъкло</string>
 </resources>

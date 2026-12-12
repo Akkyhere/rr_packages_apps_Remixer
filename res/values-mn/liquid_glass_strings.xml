@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Батерей хэмнэгч дээр бат бөх</string>
     <string name="liquid_glass_battery_saver_summary">Батерей хэмнэгч асах үед шилийг унтраана</string>
     <string name="liquid_glass_footer">Утас маш халах үед шил мөн унтарна.</string>
+    <string name="liquid_glass_island_title">RR арал</string>
+    <string name="liquid_glass_island_summary">Арлын загвар Glass байх үед дээд самбар ба түүний карт</string>
+    <string name="liquid_glass_folders_title">Үндсэн нүүрний фолдерууд</string>
+    <string name="liquid_glass_folders_summary">Нээлттэй үед фолдерууд</string>
+    <string name="liquid_glass_folder_cards_title">Үндсэн дэлгэцийн хавтасны карт</string>
+    <string name="liquid_glass_folder_cards_summary">Үндсэн дэлгэц болон доок дахь хаалттай хавтаснууд</string>
+    <string name="liquid_glass_folder_cards_category">Хавтасны карт</string>
+    <string name="liquid_glass_folder_card_opacity_title">Тунгалаг байдал</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Карт дэлгэцийн зургийг хэр хэмжээгээр далдлах, шилтэй эсэх</string>
 </resources>

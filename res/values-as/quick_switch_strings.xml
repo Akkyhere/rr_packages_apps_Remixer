@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">লঞ্চাৰ</string>
+    <string name="quick_switch_title">ক্ষিপ্ৰ সলনি</string>
+    <string name="quick_switch_intro">আপোনাৰ গৃহ স্ক্ৰীন আৰু শেহতীয়া এটা সময়ত এটা লঞ্চাৰৰ পৰা আহে।</string>
+    <string name="quick_switch_rr_launcher">RR লঞ্চাৰ</string>
+    <string name="quick_switch_pixel_launcher">Pixel লঞ্চাৰ</string>
+    <string name="quick_switch_in_use">"ব্যৱহাৰ হৈ আছে"</string>
+    <string name="quick_switch_selected">"বাছনি কৰা হৈছে"</string>
+    <string name="quick_switch_double_tap_title">ডাবল টেপ কৰি শুৱাওক</string>
+    <string name="quick_switch_double_tap_summary">গৃহ স্ক্ৰীনৰ খালি ঠাইত</string>
+    <string name="quick_switch_hide_pill_title">ভঙ্গিমা পিল লুকুৱাওক</string>
+    <string name="quick_switch_foot">প্ৰতিটো লঞ্চাৰে নিজৰ গৃহ স্ক্ৰীন ৰাখে। Neon আইকন, Slim আৰু Spin শেহতীয়া RR লঞ্চাৰৰ সৈতে থাকে।</string>
+    <string name="quick_switch_restart_into">আৰম্ভ কৰক আৰু <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ব্যৱহাৰ কৰক</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>লৈ সলনি কৰিবনে?</string>
+    <string name="quick_switch_confirm_message">সলনি কৰিবলৈ ফোনটোৱে নিজৰ ছিষ্টেম পুনৰ আৰম্ভ কৰিব। খোলা এপ্‌বোৰ বন্ধ হ\'ব। আপুনি উভতি আহিলে আপোনাৰ <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> গৃহ স্ক্ৰীন সঞ্চিত হৈ থাকিব।</string>
+    <string name="quick_switch_confirm_restart">"ৰিষ্টাৰ্ট কৰক"</string>
+</resources>

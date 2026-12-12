@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Käynnistetäänkö lukitusnäyttö uudelleen?</string>
     <string name="clock_faces_restart_message">Järjestelmän kellon ja omien taulujen vaihtaminen käynnistää SystemUI-käyttöliittymän uudelleen. Näyttö pimenee hetkeksi.</string>
     <string name="clock_faces_note">SystemUI piirtää esikatselut lukitusnäytön taustakuvaan. Väri, koko ja sijainti muuttavat lukitusnäyttöä heti.</string>
+    <string name="clock_faces_grid">Ruudukkokellot</string>
+    <string name="clock_faces_grid_tower">Päivämäärä yhden pitkän rivin päällä.</string>
+    <string name="clock_faces_grid_pillar">Tunnit ja minuutit. Minuutit saavat toisen värin.</string>
+    <string name="clock_faces_grid_stagger">Neljä numeroa, oikea pari 46 dp korkeammalla.</string>
+    <string name="clock_faces_grid_block">Kuten Tower, ilman kaksoispistettä ja neliömäisin kulmin.</string>
+    <string name="clock_faces_grid_gala">Tunnit ja minuutit leveillä serif-numeroilla.</string>
+    <string name="clock_faces_grid_column">Neljä pinottua numeroa, päivämäärä keskellä.</string>
+    <string name="clock_faces_grid_marquee">Päivämäärä ison, keskitetyn kellonajan päällä.</string>
+    <string name="clock_faces_grid_ledger">Päivämäärä, inforivi ja kellonaika samalla reunalla.</string>
+    <string name="clock_faces_grid_stack">Tunnit ja minuutit samalla reunalla.</string>
+    <string name="clock_faces_grid_ticker">Yksi rivi: kellonaika, päivä ja info sekä iso kevyt päivämäärä.</string>
+    <string name="clock_faces_grid_card">Päivä ja info, kellonaika, sitten iso päivämäärä.</string>
+    <string name="clock_faces_color_hue">"Sävy"</string>
+    <string name="clock_faces_brightness">"Kirkkaus"</string>
+    <string name="clock_faces_brightness_value">Kirkkaus · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Tekstiviesti"</string>
+    <string name="clock_faces_weight">Paksuus</string>
+    <string name="clock_faces_weight_value">Paksuus · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Paksuus · Kellotaulun oma</string>
+    <string name="clock_faces_weight_drawn">Paksuus määrittää piirrettyjen numeroiden viivan leveyden.</string>
+    <string name="clock_faces_typeface">Kirjasintyyppi</string>
+    <string name="clock_faces_grid_size_hint">Sarakkeet × rivit lukitusnäytön ruudukossa</string>
+    <string name="clock_faces_grid_position">Sijainti</string>
+    <string name="clock_faces_grid_left">"Vasen"</string>
+    <string name="clock_faces_grid_center">Keskitä</string>
+    <string name="clock_faces_grid_right">"Oikea"</string>
+    <string name="clock_faces_info">Inforivi</string>
+    <string name="clock_faces_info_off">"Pois päältä"</string>
+    <string name="clock_faces_info_own">Oma teksti</string>
+    <string name="clock_faces_info_countdown">Lähtölaskenta</string>
+    <string name="clock_faces_info_text">"Tekstiviesti"</string>
+    <string name="clock_faces_info_text_empty">Napauta kirjoittaaksesi rivin kellon alle</string>
+    <string name="clock_faces_info_label">Nimi</string>
+    <string name="clock_faces_info_label_empty">"Ei mitään"</string>
+    <string name="clock_faces_info_date">"Päivämäärä"</string>
+    <string name="clock_faces_info_date_empty">Valitse päivä, johon lasketaan</string>
+    <string name="clock_faces_give_way">Tee tilaa ilmoituksille</string>
+    <string name="clock_faces_give_way_summary">Pienenee, kun ilmoitukset tai mediasoitin näkyvät, ja liukuu ympäristönäyttöön</string>
+    <string name="clock_faces_give_way_size">Koko ilmoitusten kanssa</string>
+    <string name="clock_faces_give_way_size_value">Koko ilmoitusten kanssa · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Ruudukkokellot siirtyvät seuraavaan lyhyempään kokoon, jos sellainen on.</string>
+    <string name="clock_faces_aod_title">Aina päällä -näyttö</string>
+    <string name="clock_faces_aod_same">Sama kuin lukitusnäytössä</string>
+    <string name="clock_faces_aod_same_desc">Lukitusnäytön kellotaulu sellaisena kuin ympäristönäyttö sen piirtää</string>
+    <string name="clock_faces_aod_system">Järjestelmän kello säilyttää oman aina päällä -ulkoasunsa. Valitse oma kellotaulu Kellotaulut-valikosta käyttääksesi sitä täällä.</string>
+    <string name="clock_faces_aod_note">Jokainen kellotaulu piirretään niin kuin ympäristönäyttö sen näyttää: valkoisena ja hieman himmennettynä. Koko, sijainti, paksuus ja inforivi tulevat Kellotauluista. Kellotaulu vaihtuu, kun näyttö siirtyy ympäristönäyttöön, ja palaa takaisin herätessä.</string>
 </resources>

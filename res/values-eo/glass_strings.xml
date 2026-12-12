@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_color_theme">Etoso</string>
+    <string name="glass_smoke_none">Nenio</string>
+    <string name="glass_smoke_color_black">Nigra</string>
+    <string name="glass_rim_light_none">Nenio</string>
+    <string name="glass_rainbow_none">Nenio</string>
+    <string name="glass_shadow_none">Nenio</string>
+    <string name="glass_tap_buzz_light">Hela</string>
+    <string name="glass_tap_buzz_medium">Meza</string>
+    <string name="glass_morph_style_title">Stilo</string>
+    <string name="glass_morph_notifications_title">Sciigoj</string>
+    <string name="glass_section_notifications">Sciigoj</string>
+    <string name="glass_clock_weight_heavy">Peza</string>
+    <string name="glass_clock_weight_black">Nigra</string>
+    <string name="glass_clock_roundness_crisp">Akra</string>
+    <string name="glass_style_title">Stilo</string>
+    <string name="glass_section_color">Koloro</string>
+</resources>

@@ -36,4 +36,9 @@
     <string name="font_filter_serif">Mat Serifen</string>
     <string name="wallpaper_apply_title">Hannergrondbild setzen</string>
     <string name="wallpaper_apply_home">Startschierm</string>
+    <string name="sb_category_general">Allgemeng</string>
+    <string name="theme_category_style">Stil</string>
+    <string name="lock_category_clock">Auer</string>
+    <string name="lock_category_media">Medien</string>
+    <string name="nav_category_gestures">Gesten</string>
 </resources>

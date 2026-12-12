@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Hiện thời tiết trong các mặt đồng hồ còn chỗ trống</string>
     <string name="remixer_weather_service">Dịch vụ thời tiết</string>
     <string name="remixer_weather_page_summary">Thời tiết màn hình khóa và nội dung hiển thị</string>
+    <string name="weather_category_source">Nguồn</string>
 </resources>

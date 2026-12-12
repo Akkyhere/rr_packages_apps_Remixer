@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">දියත් කිරීම්කාරකය</string>
+    <string name="quick_switch_title">ඉක්මන් මාරුව</string>
+    <string name="quick_switch_intro">ඔබේ මුල් පිටු තිරය සහ මෑත යෙදුම් එකවර එක් දියත් කිරීම්කාරකයකින් පමණක් එයි.</string>
+    <string name="quick_switch_rr_launcher">RR දියත් කිරීම්කාරකය</string>
+    <string name="quick_switch_pixel_launcher">Pixel දියත් කිරීම්කාරකය</string>
+    <string name="quick_switch_in_use">"භාවිතයේ ඇත"</string>
+    <string name="quick_switch_selected">"තේරිණි"</string>
+    <string name="quick_switch_double_tap_title">දෙවරක් තට්ටු කර නිදාගන්වන්න</string>
+    <string name="quick_switch_double_tap_summary">මුල් පිටු තිරයේ හිස් ඉඩෙහි</string>
+    <string name="quick_switch_hide_pill_title">ඉංගිත රේඛාව සඟවන්න</string>
+    <string name="quick_switch_foot">සෑම දියත් කිරීම්කාරකයකටම තමන්ගේම මුල් පිටු තිරයක් ඇත. Neon නිරූපක, Slim සහ Spin මෑත යෙදුම් RR දියත් කිරීම්කාරකය සමඟ පවතී.</string>
+    <string name="quick_switch_restart_into">යළි ආරම්භ කර <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> භාවිතා කරන්න</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> වෙත මාරු වෙනවාද?</string>
+    <string name="quick_switch_confirm_message">මාරු වීමට දුරකථනය එහි පද්ධතිය යළි ආරම්භ කරයි. විවෘත යෙදුම් වැසේ. ඔබ ආපසු පැමිණෙන විට ඔබේ <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> මුල් පිටු තිරය සුරැකී පවතී.</string>
+    <string name="quick_switch_confirm_restart">"යළි අරඹන්න"</string>
+</resources>

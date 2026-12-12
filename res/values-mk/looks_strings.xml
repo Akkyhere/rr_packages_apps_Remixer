@@ -65,4 +65,8 @@
         <item>Различен Look при секое отклучување</item>
         <item>Различен Look секој ден</item>
     </string-array>
+    <string name="looks_rename">"Преименувај"</string>
+    <string name="looks_part_shortcuts">Кратенки на заклучен екран</string>
+    <string name="looks_shortcuts_swipe">Повлечете нагоре или допрете и задржете за да користите</string>
+    <string name="looks_shortcuts_hold">Допрете и задржете за да користите</string>
 </resources>

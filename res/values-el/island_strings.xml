@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Island</string>
+    <string name="island_summary">Ζωντανές δραστηριότητες γύρω από την κάμερα</string>
+    <string name="island_show">Εμφάνιση του Island</string>
+    <string name="island_preview">Προεπισκόπηση: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Όλα"</string>
+    <string name="island_size">"Μέγεθος"</string>
+    <string name="island_pill">Ράβδος</string>
+    <string name="island_pill_summary">Πόσο μακρύ είναι το Island. Το 100 είναι το τυπικό.</string>
+    <string name="island_thickness">Πάχος</string>
+    <string name="island_thickness_summary">Πόσο ψηλό είναι το Island. Χαμηλότερη τιμή το κάνει λεπτότερο.</string>
+    <string name="island_lens">Εγκοπή κάμερας</string>
+    <string name="island_lens_summary">Ο κύκλος γύρω από την εγκοπή κάμερας. Το 100 ταιριάζει με την εγκοπή και παραμένει καλυμμένος.</string>
+    <string name="island_look">Εμφάνιση</string>
+    <string name="island_rim">Χρώμα περιγράμματος</string>
+    <string name="island_apply">"Εφαρμογή"</string>
+    <string name="island_applied">Εφαρμόστηκε</string>
+    <string name="island_sweep">Σάρωση</string>
+    <string name="island_surface">Επιφάνεια</string>
+    <string name="island_rim_strength">Ένταση φωτεινότητας περιγράμματος</string>
+    <string name="island_rim_strength_summary">Ένταση περιγράμματος γύρω από τη γραμμή και την ανοιχτή κάρτα</string>
+    <string name="island_card_density">Πυκνότητα κάρτας</string>
+    <string name="island_motion">Κινήσεις και χειρονομίες</string>
+    <string name="island_motion_summary">Όταν επιστρέφετε στην αρχική από την εφαρμογή της</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Μια δεύτερη δραστηριότητα αποσπάται ως φούσκα</string>
+    <string name="island_card_swipe">Οριζόντιο σάρωμα κάρτας</string>
+    <string name="island_bubble_swipe">Οριζόντιο σάρωμα φούσκας</string>
+    <string name="island_tap_action">Ενέργεια πατήματος</string>
+    <string name="island_hold_action">Ενέργεια παρατεταμένου πατήματος</string>
+    <string name="island_card_timeout">Αυτόματη σύμπτυξη κάρτας</string>
+    <string name="island_sweep_category">Σάρωση άκρης</string>
+    <string name="island_sweep_glow">Λάμψη σάρωσης κατάστασης</string>
+    <string name="island_sweep_glow_summary">Σύντομη περιφορά φωτός άκρης σε επιλεγμένα γεγονότα του Island</string>
+    <string name="island_sweep_color">Χρώμα σάρωσης</string>
+    <string name="island_sweep_style">Στυλ σάρωσης</string>
+    <string name="island_sweep_events">Ενεργοποιητές σάρωσης</string>
+    <string name="island_shows">Τι εμφανίζεται</string>
+    <string name="island_shows_ringer">Κουδούνισμα</string>
+    <string name="island_calls_messages">Κλήσεις και μηνύματα</string>
+    <string name="island_photo_first">Πρώτα φωτογραφία</string>
+    <string name="island_photo_first_summary">Η φωτογραφία του καλούντος ή του αποστολέα για 3 s, μετά το εικονίδιο της εφαρμογής</string>
+    <string name="island_messages_popup">Μηνύματα αντί για αναδυόμενα</string>
+    <string name="island_messages_popup_summary">Οι συνομιλίες εμφανίζονται στο Island, όχι ως ειδοποίηση heads-up</string>
+    <string name="island_message_preview">Προεπισκόπηση μηνύματος</string>
+    <string name="island_message_preview_summary">Εμφάνιση του περιεχομένου του μηνύματος, όχι μόνο του αποστολέα</string>
+    <string name="island_all_popups">Όλες οι αναδυόμενες ειδοποιήσεις</string>
+    <string name="island_all_popups_summary">Δρομολόγηση ειδοποιήσεων heads-up στο Island με το ασφαλές φίλτρο</string>
+    <string name="island_extras">Επιπλέον στοιχεία κάρτας</string>
+    <string name="island_music_art_blur">Θολό φόντο άλμπουμ</string>
+    <string name="island_music_art_blur_summary">Απαλή χρωματική απόχρωση εξωφύλλου πίσω από την κάρτα Μουσικής</string>
+    <string name="island_charging_persistent">Διατήρηση κατά τη φόρτιση</string>
+    <string name="island_charging_persistent_summary">Παραμονή στη γραμμή κατάστασης μέχρι να αποσυνδεθεί</string>
+    <string name="island_buds_persistent">Διατήρηση ακουστικών στο Island</string>
+    <string name="island_buds_persistent_summary">Ανενεργό εμφανίζει σύντομο μήνυμα σύνδεσης· ενεργό παραμένει όσο είναι συνδεδεμένα</string>
+    <string name="island_battery">"Μπαταρία"</string>
+    <string name="island_calm_bars">Ήρεμες μπάρες</string>
+    <string name="island_calm_bars_summary">Οι μπάρες της μουσικής μένουν ακίνητες στο χρώμα του άλμπουμ</string>
+    <string name="island_hide_fullscreen">Απόκρυψη σε εφαρμογές πλήρους οθόνης</string>
+    <string name="island_hide_fullscreen_summary">Τα παιχνίδια και τα βίντεο διατηρούν ολόκληρη την οθόνη</string>
+    <string name="island_fullscreen_mode">Συμπεριφορά πλήρους οθόνης</string>
+    <string name="island_hide_landscape">Απόκρυψη σε οριζόντιο προσανατολισμό</string>
+    <string name="island_footer">Τίποτα δεν σχεδιάζεται όσο τίποτα δεν αλλάζει. Τα χρονόμετρα ενημερώνονται κάθε δευτερόλεπτο, και μόνο όταν είναι ορατά.</string>
+    <string-array name="island_looks">
+        <item>Άλως</item>
+        <item>Γυαλί</item>
+        <item>Neon</item>
+        <item>Φάντασμα</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Δραστηριότητα"</item>
+        <item>Έμφαση</item>
+        <item>"Γκρι"</item>
+        <item>"Ανενεργό"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Δυναμική απόχρωση Monet</item>
+        <item>Απόλυτο μαύρο AMOLED</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Συμπαγές</item>
+        <item>Τυπικό</item>
+        <item>Ευρύχωρο</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Είσοδος από πάνω</item>
+        <item>Ανύψωση</item>
+        <item>Απορρόφηση</item>
+        <item>"Ανενεργό"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Έξυπνο (κλείσιμο μεμονωμένης, σελίδα πολλαπλών)</item>
+        <item>Πάντα κλείσιμο</item>
+        <item>Μόνο εναλλαγή καρτών</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Παράβλεψη"</item>
+        <item>Εναλλαγή με την κύρια γραμμή</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Ανοιχτή κάρτα</item>
+        <item>"Άνοιγμα εφαρμογής"</item>
+        <item>Κύρια ενέργεια (αναπαραγωγή/παύση)</item>
+        <item>Ελαχιστοποίηση σε κύκλο</item>
+        <item>"Παράβλεψη"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Ανενεργό"</item>
+        <item>"5 δευτερόλεπτα"</item>
+        <item>8 δευτερόλεπτα</item>
+        <item>"15 δευτερόλεπτα"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Χρώμα δραστηριότητας / άλμπουμ</item>
+        <item>Χρώμα τονικού</item>
+        <item>Φάσμα πρίσματος</item>
+        <item>Καθαρό λευκό</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Καθαρό (0,9 s)</item>
+        <item>Ισορροπημένο (1,2 s)</item>
+        <item>Απαλό (1,8 s)</item>
+        <item>Διπλή περιφορά</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Νέες ειδοποιήσεις"</item>
+        <item>Αλλαγή κομματιού</item>
+        <item>"Φόρτιση"</item>
+        <item>Άνοιγμα κάρτας</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Απόκρυψη όλων</item>
+        <item>Μόνο κλήσεις &amp; κρίσιμες ειδοποιήσεις</item>
+        <item>Μόνο δακτύλιος κάμερας φαντάσματος</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Μουσική"</item>
+        <item>Μήνυμα</item>
+        <item>Χρονοδιακόπτης</item>
+        <item>Κλήση</item>
+        <item>"Φόρτιση"</item>
+        <item>Σκορ</item>
+        <item>"Ξεκλείδωμα"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Μουσική"</item>
+        <item>Μηνύματα</item>
+        <item>"Κλήσεις"</item>
+        <item>Χρονόμετρα</item>
+        <item>Χρονόμετρο</item>
+        <item>"Εγγραφή οθόνης"</item>
+        <item>"Φόρτιση"</item>
+        <item>Ζωντανά σκορ</item>
+        <item>Πλοήγηση</item>
+        <item>Ζωντανές ενημερώσεις</item>
+        <item>Εγγραφή φωνής</item>
+        <item>"Ξεκλείδωμα"</item>
+        <item>Διακόπτης ειδοποιήσεων</item>
+        <item>Φακός</item>
+        <item>"Λήψεις"</item>
+        <item>Ακουστικά</item>
+        <item>"Σημείο πρόσβασης Wi-Fi"</item>
+        <item>VPN</item>
+        <item>"Ακούγεται τώρα"</item>
+        <item>"Μετάδοση"</item>
+        <item>"Χαμηλή ισχύς μπαταρίας"</item>
+        <item>"Μην ενοχλείτε"</item>
+        <item>"Πρόχειρο"</item>
+    </string-array>
+</resources>

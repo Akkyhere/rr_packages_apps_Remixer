@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Linia Flatline lângă oră</string>
     <string name="sb_clock_flatline_summary">Linia de puls RR din cip: bate pe ritmul muzicii, face un vârf când sosește o notificare</string>
+    <string name="sb_privacy_indicators_category">Indicatori de confidențialitate</string>
+    <string name="sb_mic_camera_indicator_title">Indicator microfon și cameră</string>
+    <string name="sb_mic_camera_indicator_summary">Afișează un indicator când o aplicație folosește microfonul sau camera</string>
+    <string name="sb_location_indicator_title">Indicator locație</string>
+    <string name="sb_location_indicator_summary">Afișează un indicator când o aplicație folosește locația</string>
+    <string name="sb_projection_indicator_title">Indicator partajare ecran</string>
+    <string name="sb_projection_indicator_summary">Afișează un indicator când ecranul este partajat sau înregistrat</string>
 </resources>

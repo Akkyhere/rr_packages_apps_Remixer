@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"सधैँ अन भइरहने डिस्प्ले"</string>
+    <string name="aod_mode">कहिले देखिन्छ</string>
+    <string name="aod_mode_settings">सेटिङमा तोकिएअनुसार</string>
+    <string name="aod_mode_all_day">पुरा दिन</string>
+    <string name="aod_mode_scheduled">"समयतालिका निर्धारण गरिएको"</string>
+    <string name="aod_mode_tap_lift">ट्याप वा उठाउँदा</string>
+    <string name="aod_mode_notifications">नयाँ सूचनाहरू मात्र</string>
+    <string name="aod_mode_scheduled_window">तालिकाबद्ध · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">सुरु</string>
+    <string name="aod_to">अन्त्य</string>
+    <string name="aod_face">"फेस अनलक"</string>
+    <string name="aod_minmode_title">न्यूनतम सधैं-खुला मोड</string>
+    <string name="aod_minmode_summary">गुगल म्याप्स जस्ता समर्थित एपहरूलाई सधैं-खुला डिस्प्लेको सट्टा कम-पावर स्क्रिन देखाउन अनुमति दिनुहोस्</string>
+    <string name="aod_footer">सारा दिन, ट्याप वा उठाउँदा र नयाँ सूचनाहरू मात्र सधैं-खुला डिस्प्लेका सेटिङ एक पटक मात्र बदल्छन्; तपाईं पछि सेटिङमा बदल्न सक्नुहुन्छ। तालिकाबद्धले सुरुमा सधैं-खुला डिस्प्ले अन गर्छ, स्क्रिन बन्द भएपछि अर्को पटकदेखि, र अन्त्यमा बन्द गर्छ। नाइटस्ट्यान्ड चलिरहँदा वा ब्याट्री सेभरले सधैं-खुला डिस्प्ले रोक्दा यो पर्खिन्छ।</string>
+</resources>

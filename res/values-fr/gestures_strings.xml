@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Rangée d\'outils</string>
     <string name="sidebar_tools_summary">Capture d\'écran et lampe sous vos applis</string>
     <string name="sidebar_footer">La poignée est une ligne fine de votre couleur d\'accent ; faites-la glisser pour la déplacer le long du bord. Avec la navigation par gestes, elle ne couvre que sa partie du bord et le retour fonctionne partout ailleurs.</string>
+    <string name="pie_category_where">Lieu d\'ouverture</string>
+    <string name="pie_category_look">Aspect</string>
+    <string name="three_finger_swipe_title">Balayage à trois doigts vers le bas</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Aucune action</item>
+        <item>"Capture d\'écran"</item>
+        <item>Capture partielle d\'écran</item>
+        <item>"Applis récentes"</item>
+        <item>Application précédente</item>
+        <item>"Écran partagé"</item>
+        <item>"Ouvrir l\'appareil photo"</item>
+        <item>Lire ou mettre en pause la musique</item>
+        <item>Basculer en mode silencieux / sonnerie</item>
+        <item>Éteindre l\'écran</item>
+        <item>Assistant</item>
+    </string-array>
 </resources>

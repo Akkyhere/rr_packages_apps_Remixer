@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">ٹولز قطار</string>
     <string name="sidebar_tools_summary">ایپس کے نیچے اسکرین شاٹ اور فلیش لائٹ</string>
     <string name="sidebar_footer">ہینڈل آپ کے لہجے کے رنگ کی ایک باریک لکیر ہے؛ اسے کنارے کے ساتھ منتقل کرنے کے لیے گھسیٹیں۔ اشاروں والے نیویگیشن کے ساتھ یہ صرف اپنے حصے کے کنارے کو گھیرتا ہے، اور باقی جگہوں پر واپس کا اشارہ کام کرتا ہے۔</string>
+    <string name="pie_category_where">کہاں کھلے</string>
+    <string name="pie_category_look">Look</string>
+    <string name="three_finger_swipe_title">تین انگلیوں سے نیچے سوائپ</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>کوئی کارروائی نہیں</item>
+        <item>"اسکرین شاٹ"</item>
+        <item>جزوی اسکرین شاٹ</item>
+        <item>"حالیہ ایپس"</item>
+        <item>آخری ایپ</item>
+        <item>"اسپلٹ اسکرین"</item>
+        <item>"کیمرا کھولیں"</item>
+        <item>موسیقی چلائیں یا روکیں</item>
+        <item>رنگر موڈ تبدیل کریں۔</item>
+        <item>"اسکرین آف کر دیں"</item>
+        <item>"اسسٹنٹ"</item>
+    </string-array>
 </resources>

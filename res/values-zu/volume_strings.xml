@@ -3,4 +3,23 @@
     <string name="volume_page_title">Iphaneli yevolumu</string>
     <string name="volume_page_summary">I-Neon, Ingilasi, Ipilisi noma i-RR Yakudala</string>
     <string name="volume_timeout_title">Fihla emva kwe</string>
+    <string name="volume_previous">Isimo sangaphambili</string>
+    <string name="volume_next">Isimo esilandelayo</string>
+    <string name="volume_try">Yizama</string>
+    <string name="volume_chip_left">"Kwesokunxele"</string>
+    <string name="volume_chip_ringer">Isikhali</string>
+    <string name="volume_chip_ticks">Amamaki</string>
+    <string name="volume_chip_percent">Iphesenti</string>
+    <string-array name="volume_style_descriptions">
+        <item>Iphaneli elijwayelekile</item>
+        <item>Kumnyama, nomugqa oqaqambayo wombala oyinhloko</item>
+        <item>Oqhwithiziwe futhi ubonakala ngaphansi</item>
+        <item>Ibha eyodwa ebanzi oyidonsayo, akukho sibambo</item>
+        <item>Phezulu, nebha yombala oyinhloko</item>
+        <item>Ihambisana nezilungiselelo ezisheshayo ze-Bento</item>
+        <item>Ihambisana nezilungiselelo ezisheshayo ze-Shapes</item>
+        <item>Imiphetho eminingi nezithonjana zomugqa</item>
+        <item>Ukukhala nezilawuli ngemibala emibili</item>
+        <item>Iqinile, nemiphetho ethambile</item>
+    </string-array>
 </resources>

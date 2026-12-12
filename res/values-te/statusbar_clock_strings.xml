@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">సమయం పక్కన Flatline</string>
     <string name="sb_clock_flatline_summary">చిప్‌లో RR హార్ట్‌బీట్ లైన్: మ్యూజిక్‌తో కొట్టుకుంటుంది, నోటిఫికేషన్ వచ్చినప్పుడు పైకి లేస్తుంది</string>
+    <string name="sb_privacy_indicators_category">గోప్యతా సూచికలు</string>
+    <string name="sb_mic_camera_indicator_title">మైక్ మరియు కెమెరా సూచిక</string>
+    <string name="sb_mic_camera_indicator_summary">ఏదైనా యాప్ మైక్ లేదా కెమెరాను ఉపయోగించినప్పుడు సూచికను చూపండి</string>
+    <string name="sb_location_indicator_title">లొకేషన్ సూచిక</string>
+    <string name="sb_location_indicator_summary">ఏదైనా యాప్ లొకేషన్‌ను ఉపయోగించినప్పుడు సూచికను చూపండి</string>
+    <string name="sb_projection_indicator_title">స్క్రీన్ షేరింగ్ సూచిక</string>
+    <string name="sb_projection_indicator_summary">స్క్రీన్ షేర్ లేదా రికార్డ్ చేసినప్పుడు సూచికను చూపండి</string>
 </resources>

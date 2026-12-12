@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Benchi la kazi</string>
+    <string name="workbench_settings_summary">Hadi programu tano za hivi karibuni kwenye skrini moja</string>
+    <string name="workbench_feature">Benchi la kazi</string>
+    <string name="workbench_feature_summary">Tumia programu za hivi karibuni pamoja kwenye skrini moja</string>
+    <string name="workbench_stage_off">Workbench imezimwa</string>
+    <string name="workbench_stage_left">Ukanda upande wa kushoto</string>
+    <string name="workbench_stage_top">Ukanda juu</string>
+    <string name="workbench_stage_flat">Madirisha madogo tambarare</string>
+    <string name="workbench_stage_clipped">Madirisha madogo yaliyokatwa</string>
+    <string name="workbench_stage_tilted">Madirisha madogo yaliyoinama</string>
+    <string name="workbench_layout">Mpangilio chaguomsingi</string>
+    <string name="workbench_layout_left">Upande wa kushoto</string>
+    <string name="workbench_layout_left_summary">Madirisha madogo kwa safu wima</string>
+    <string name="workbench_layout_top">Juu</string>
+    <string name="workbench_layout_top_summary">Madirisha madogo kwa safu mlalo</string>
+    <string name="workbench_windows">Madirisha madogo</string>
+    <string name="workbench_windows_flat">Bapa</string>
+    <string name="workbench_windows_clipped">Yaliyokatwa</string>
+    <string name="workbench_windows_tilted">Imeinamishwa</string>
+    <string name="workbench_ways_in">Njia za kuingia</string>
+    <string name="workbench_recents_menu">Menyu ya zilizotumika majuzi</string>
+    <string name="workbench_recents_menu_summary">Tuma kwenye benchi kazi kutoka menyu ya programu</string>
+    <string name="workbench_tile_title">Kigae cha mipangilio ya haraka</string>
+    <string name="workbench_tile_summary">Kigae cha Workbench kwenye mipangilio ya haraka</string>
+    <string name="workbench_shortcut_title">Njia ya mkato ya skrini ya kwanza</string>
+    <string name="workbench_shortcut_summary">Ikoni ya Benchi kazi kwenye skrini ya kwanza</string>
+    <string name="workbench_shortcut_unavailable">Kizindua hiki hakiwezi kubandika njia za mkato</string>
+    <string name="workbench_add">Ongeza</string>
+    <string name="workbench_added">Imeongezwa</string>
+    <string name="workbench_tile_adding">Kuongeza Benchi kazi kwenye mipangilio ya haraka</string>
+    <string name="workbench_shortcut_off">Benchi kazi limezimwa</string>
+    <string name="workbench_shortcut_request">Chagua mahali pa kuweka njia ya mkato ya Workbench</string>
+    <string name="workbench_add_failed">Imeshindwa kuongeza kwa njia hiyo</string>
+    <string name="workbench_save_failed">Imeshindwa kuhifadhi mpangilio huo wa Workbench</string>
+</resources>

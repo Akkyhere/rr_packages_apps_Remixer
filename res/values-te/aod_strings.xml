@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"ఎప్పుడూ ఆన్‌లో ఉండే డిస్‌ప్లే"</string>
+    <string name="aod_mode">ఎప్పుడు చూపుతుంది</string>
+    <string name="aod_mode_settings">సెట్టింగ్స్‌లో ఉన్నట్లు</string>
+    <string name="aod_mode_all_day">రోజు మొత్తం</string>
+    <string name="aod_mode_scheduled">"షెడ్యూల్ చేయబడినప్పుడు"</string>
+    <string name="aod_mode_tap_lift">ట్యాప్ లేదా ఎత్తు</string>
+    <string name="aod_mode_notifications">కొత్త నోటిఫికేషన్‌లు మాత్రమే</string>
+    <string name="aod_mode_scheduled_window">షెడ్యూల్ · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">ప్రారంభం</string>
+    <string name="aod_to">ముగింపు</string>
+    <string name="aod_face">"ముఖం"</string>
+    <string name="aod_minmode_title">కనీస ఎల్లప్పుడూ-ఆన్ మోడ్</string>
+    <string name="aod_minmode_summary">Google Maps వంటి మద్దతు ఉన్న యాప్‌లు ఎల్లప్పుడూ-ఆన్ డిస్‌ప్లేకు బదులు తక్కువ-పవర్ స్క్రీన్ చూపడానికి అనుమతించు</string>
+    <string name="aod_footer">రోజంతా, ట్యాప్ లేదా ఎత్తు, మరియు కొత్త నోటిఫికేషన్‌లు మాత్రమే ఎల్లప్పుడూ-ఆన్ డిస్‌ప్లే సెట్టింగ్‌లను ఒకసారి మాత్రమే మారుస్తాయి; తర్వాత సెట్టింగ్స్‌లో మార్చుకోవచ్చు. షెడ్యూల్ ప్రారంభంలో ఎల్లప్పుడూ-ఆన్ డిస్‌ప్లేను ఆన్ చేస్తుంది, స్క్రీన్ ఆరిన తర్వాత మొదటిసారి నుంచి అమలవుతుంది, ముగింపులో ఆఫ్ చేస్తుంది. నైట్‌స్టాండ్ నడుస్తున్నప్పుడు లేదా బ్యాటరీ సేవర్ ఎల్లప్పుడూ-ఆన్ డిస్‌ప్లేను పాజ్ చేసినప్పుడు ఇది వేచి ఉంటుంది.</string>
+</resources>

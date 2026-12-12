@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline neben der Uhrzeit</string>
     <string name="sb_clock_flatline_summary">RRs Herzschlaglinie im Chip: schlägt zur Musik, schlägt aus, wenn eine Benachrichtigung eingeht</string>
+    <string name="sb_privacy_indicators_category">Datenschutzanzeigen</string>
+    <string name="sb_mic_camera_indicator_title">Mikrofon- und Kameraanzeige</string>
+    <string name="sb_mic_camera_indicator_summary">Anzeige, wenn eine App Mikrofon oder Kamera verwendet</string>
+    <string name="sb_location_indicator_title">Standortanzeige</string>
+    <string name="sb_location_indicator_summary">Anzeige, wenn eine App den Standort verwendet</string>
+    <string name="sb_projection_indicator_title">Anzeige für Bildschirmfreigabe</string>
+    <string name="sb_projection_indicator_summary">Anzeige, wenn der Bildschirm geteilt oder aufgezeichnet wird</string>
 </resources>

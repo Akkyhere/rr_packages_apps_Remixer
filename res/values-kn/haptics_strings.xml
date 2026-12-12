@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">ಆ್ಯಪ್‌ನ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಸೇರಿಸಿ</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · ಬದಲಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ, ಅಂಚಿನ ಬಣ್ಣಕ್ಕೆ ಒತ್ತಿ ಹಿಡಿಯಿರಿ</string>
     <string name="haptic_remix_no_contacts">ಸಂಪರ್ಕಗಳಿಂದ ಯಾವುದೇ ಸಂಖ್ಯೆ ಬರಲಿಲ್ಲ</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g> ಗಾಗಿ ಅಂಚಿನ ಬೆಳಕು</string>
 </resources>

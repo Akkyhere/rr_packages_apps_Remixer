@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Plein avec l\'Économiseur de batterie</string>
     <string name="liquid_glass_battery_saver_summary">Désactive le verre quand l\'Économiseur de batterie est activé</string>
     <string name="liquid_glass_footer">Le verre se désactive aussi quand le téléphone est très chaud.</string>
+    <string name="liquid_glass_island_title">Île RR</string>
+    <string name="liquid_glass_island_summary">La pilule et ses cartes, lorsque le style de l\'île est Verre</string>
+    <string name="liquid_glass_folders_title">Dossiers de l\'écran d\'accueil</string>
+    <string name="liquid_glass_folders_summary">Dossiers pendant leur ouverture</string>
+    <string name="liquid_glass_folder_cards_title">Cartes de dossiers de l\'écran d\'accueil</string>
+    <string name="liquid_glass_folder_cards_summary">Dossiers fermés sur l\'écran d\'accueil et le dock</string>
+    <string name="liquid_glass_folder_cards_category">Cartes de dossiers</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opacité</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Degré de recouvrement du fond d\'écran par les cartes, avec ou sans verre</string>
 </resources>

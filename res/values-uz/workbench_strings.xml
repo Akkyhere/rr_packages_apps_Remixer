@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Ish stoli</string>
+    <string name="workbench_settings_summary">Bir ekranda beshtagacha so‘nggi ilova</string>
+    <string name="workbench_feature">Ish stoli</string>
+    <string name="workbench_feature_summary">So‘nggi ilovalarni bir ekranda birga ishlating</string>
+    <string name="workbench_stage_off">Ish stoli o‘chiq</string>
+    <string name="workbench_stage_left">Chapdagi chiziq</string>
+    <string name="workbench_stage_top">Yuqoridagi chiziq</string>
+    <string name="workbench_stage_flat">Tekis kichik oynalar</string>
+    <string name="workbench_stage_clipped">Kesilgan kichik oynalar</string>
+    <string name="workbench_stage_tilted">Qiyshaygan kichik oynalar</string>
+    <string name="workbench_layout">Standart joylashuv</string>
+    <string name="workbench_layout_left">Chapda</string>
+    <string name="workbench_layout_left_summary">Ustunda kichik oynalar</string>
+    <string name="workbench_layout_top">Yuqorida</string>
+    <string name="workbench_layout_top_summary">Qatorda kichik oynalar</string>
+    <string name="workbench_windows">Kichik oynalar</string>
+    <string name="workbench_windows_flat">Tekis</string>
+    <string name="workbench_windows_clipped">Kesilgan</string>
+    <string name="workbench_windows_tilted">Egilgan</string>
+    <string name="workbench_ways_in">Kirish usullari</string>
+    <string name="workbench_recents_menu">Oxirgilar menyusi</string>
+    <string name="workbench_recents_menu_summary">Ilova menyusidagi \"Ish stoliga yuborish\"</string>
+    <string name="workbench_tile_title">Tezkor sozlamalar katakchasi</string>
+    <string name="workbench_tile_summary">Tezkor sozlamalardagi ish stoli katakchasi</string>
+    <string name="workbench_shortcut_title">Bosh ekran yorlig‘i</string>
+    <string name="workbench_shortcut_summary">Bosh ekranda Workbench belgisi</string>
+    <string name="workbench_shortcut_unavailable">Bu ishga tushirgich yorliqlarni mahkamlay olmaydi</string>
+    <string name="workbench_add">Qo‘shish</string>
+    <string name="workbench_added">Qo\'shildi</string>
+    <string name="workbench_tile_adding">Ish stoli tezkor sozlamalarga qo‘shilmoqda</string>
+    <string name="workbench_shortcut_off">Ish stoli o‘chiq</string>
+    <string name="workbench_shortcut_request">Ish stoli yorlig‘ini qayerga qo‘yishni tanlang</string>
+    <string name="workbench_add_failed">Bu usulni qo‘shib bo‘lmadi</string>
+    <string name="workbench_save_failed">Ish stoli sozlamasini saqlab bo‘lmadi</string>
+</resources>

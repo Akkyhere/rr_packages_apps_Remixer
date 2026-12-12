@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Lägg till en apps aviseringar</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · tryck för att ändra, håll in för kantfärg</string>
     <string name="haptic_remix_no_contacts">Inget nummer kom tillbaka från Kontakter</string>
+    <string name="haptic_remix_app_edge_color">Kantljus för <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

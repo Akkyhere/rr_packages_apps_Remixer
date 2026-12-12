@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">ඉඩ ඇති ඔරලෝසු මුහුණුවරවල කාලගුණය පෙන්වන්න</string>
     <string name="remixer_weather_service">කාලගුණ සේවාව</string>
     <string name="remixer_weather_page_summary">අගුලු තිරයේ කාලගුණය සහ එය පෙන්වන දේ</string>
+    <string name="weather_category_source">මූලය</string>
 </resources>

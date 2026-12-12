@@ -3,4 +3,23 @@
     <string name="volume_page_title">Panel głośności</string>
     <string name="volume_page_summary">Neon, Szkło, Pigułka lub Klasyczny RR</string>
     <string name="volume_timeout_title">Ukryj po</string>
+    <string name="volume_previous">Poprzedni wygląd</string>
+    <string name="volume_next">Następny wygląd</string>
+    <string name="volume_try">Wypróbuj</string>
+    <string name="volume_chip_left">Po lewej</string>
+    <string name="volume_chip_ringer">Dzwonek</string>
+    <string name="volume_chip_ticks">Podziałka</string>
+    <string name="volume_chip_percent">Procent</string>
+    <string-array name="volume_style_descriptions">
+        <item>Standardowy panel</item>
+        <item>Ciemny, ze świecącym akcentowym obramowaniem</item>
+        <item>Matowy i półprzezroczysty</item>
+        <item>Jedna szeroka pigułka do przeciągania, bez uchwytu</item>
+        <item>U góry, z akcentowym paskiem</item>
+        <item>Pasuje do szybkich ustawień Bento</item>
+        <item>Pasuje do szybkich ustawień Shapes</item>
+        <item>Cienkie obramowania i ikony liniowe</item>
+        <item>Dzwonek i suwaki w dwóch odcieniach</item>
+        <item>Pełny, z miękkim obramowaniem</item>
+    </string-array>
 </resources>

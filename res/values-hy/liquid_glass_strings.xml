@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Ամուր՝ մարտկոցի խնայողության ժամանակ</string>
     <string name="liquid_glass_battery_saver_summary">Անջատում է ապակին, երբ մարտկոցի խնայողությունը միացված է</string>
     <string name="liquid_glass_footer">Ապակին նաև անջատվում է, երբ հեռախոսը շատ է տաքանում։</string>
+    <string name="liquid_glass_island_title">RR Island</string>
+    <string name="liquid_glass_island_summary">Գոտին և դրա քարտերը, երբ կղզու տեսքը Glass է</string>
+    <string name="liquid_glass_folders_title">Հիմնական էկրանի թղթապանակներ</string>
+    <string name="liquid_glass_folders_summary">Բացված թղթապանակներ</string>
+    <string name="liquid_glass_folder_cards_title">Հիմնական էկրանի թղթապանակների քարտեր</string>
+    <string name="liquid_glass_folder_cards_summary">Փակ թղթապանակները հիմնական էկրանին և դոկում</string>
+    <string name="liquid_glass_folder_cards_category">Թղթապանակի քարտեր</string>
+    <string name="liquid_glass_folder_card_opacity_title">Անթափանցություն</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Որքանով են քարտերը ծածկում պաստառը, ապակե էֆեկտով կամ առանց</string>
 </resources>

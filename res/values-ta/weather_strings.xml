@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">இடம் உள்ள கடிகார முகங்களுக்குள் வானிலையைக் காட்டு</string>
     <string name="remixer_weather_service">வானிலை சேவை</string>
     <string name="remixer_weather_page_summary">பூட்டுத் திரை வானிலையும் அது காட்டுவதும்</string>
+    <string name="weather_category_source">மூலம்</string>
 </resources>

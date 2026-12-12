@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Εισερχόμενες κλήσεις"</string>
+    <string name="flashlight_on_call_title">Αναβοσβήσιμο φακού σε εισερχόμενη κλήση</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Παράβλεψη του Μην ενοχλείτε</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Αναβοσβήνει ακόμα και όταν είναι ενεργό το Μην ενοχλείτε</string>
+    <string name="flashlight_on_call_rate_title">Ρυθμός αναβοσβήσματος</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Απενεργοποιημένο"</item>
+        <item>Κατά το κουδούνισμα</item>
+        <item>Όταν ο ήχος είναι στο αθόρυβο</item>
+        <item>Όταν είναι εντελώς σιωπηλό (χωρίς κουδούνισμα ή δόνηση)</item>
+        <item>"Πάντα"</item>
+    </string-array>
+</resources>

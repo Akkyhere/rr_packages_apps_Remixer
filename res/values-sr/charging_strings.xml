@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Animacija punjenja</string>
+    <string name="charging_animation_summary">Пушта се једном када прикључите</string>
+    <string name="charging_animation_switch">Анимирај када је прикључено</string>
+    <string name="charging_previous">Претходни стил</string>
+    <string name="charging_next">Следећи стил</string>
+    <string name="charging_try">Испробај на закључаном екрану</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Произвођачи</string>
+    <string name="charging_tab_roms">Остали ROM-ови</string>
+    <string name="charging_apply">"Примени"</string>
+    <string name="charging_applied">Примењено</string>
+    <string name="charging_off">"Искључено"</string>
+    <string name="charging_off_source">Ништа се не пушта када прикључите</string>
+    <string name="charging_style_rr_neon">Неонско оживљавање</string>
+    <string name="charging_style_rr_defib">Дефибрилатор</string>
+    <string name="charging_style_rr_pulse">Pulse ring</string>
+    <string name="charging_style_pixel">Pixel ripple</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">One UI капсула</string>
+    <string name="charging_style_hyperos">HyperOS мехурићи</string>
+    <string name="charging_style_originos">OriginOS кугла</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Glyph ripple</string>
+    <string name="charging_style_bliss_flash">"Блиц"</string>
+    <string name="charging_style_bliss_glow">Сјајни пулс</string>
+    <string name="charging_style_bliss_battery">Пуњење батерије</string>
+    <string name="charging_source_rr">RR оригинал</string>
+    <string name="charging_source_oneplus">OnePlus · фаза приказује скицу</string>
+    <string name="charging_source_samsung">Samsung стил</string>
+    <string name="charging_source_xiaomi">Xiaomi стил</string>
+    <string name="charging_source_vivo">vivo стил</string>
+    <string name="charging_source_huawei">Huawei стил</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"Ниједна"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Нормално</string>
+    <string name="charging_speed_fast">"Брзо"</string>
+    <string name="charging_speed_super">Веома брзо</string>
+    <string name="charging_label_normal">"Пуни се"</string>
+    <string name="charging_label_fast">"Брзо пуњење"</string>
+    <string name="charging_label_super">Супербрзо пуњење</string>
+    <string name="charging_effects_title">Ефекти закључаног екрана</string>
+    <string name="charging_effects_switch">Ефекти током пуњења</string>
+    <string name="charging_effects_off">"Искључено"</string>
+    <string name="charging_effects_on">Укључено · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Ефекти: Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> од <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Пуњење · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Закључани екран"</string>
+    <string name="charging_effects_aod">Увек укључено</string>
+    <string name="charging_effects_color">Боја</string>
+    <string name="charging_effects_green">"Зелена"</string>
+    <string name="charging_effects_accent">Акценат</string>
+    <string name="charging_effects_rainbow">Дуга</string>
+    <string name="charging_effects_opacity">Непрозирност</string>
+    <string name="charging_effects_glow">Сјај</string>
+    <string name="charging_effects_image_opacity">Непрозирност слике</string>
+    <string name="charging_effects_image_strength">Ток слике</string>
+    <string name="charging_effects_image_n">Слика <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Проток мехурића</string>
+    <string name="charging_effect_neon">Неонски спреј</string>
+    <string name="charging_effect_beams">Зраци</string>
+    <string name="charging_effect_plasma">"Плазма"</string>
+    <string name="charging_effect_sparks">Квантне искре</string>
+    <string name="charging_effect_nebula">Маглина</string>
+    <string name="charging_effect_matrix">Дигитална матрица</string>
+    <string name="charging_effect_geoflow">Geoflow</string>
+    <string name="charging_effect_image_flow">Ток слике</string>
+    <string name="charging_effect_image_lines">Линије слике</string>
+</resources>

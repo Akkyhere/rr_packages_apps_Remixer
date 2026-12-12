@@ -185,4 +185,8 @@
     <string name="hide_developer_status_none">"未选择任何应用"</string>
     <string name="hide_developer_status_empty">选择在开发者选项或 USB 调试开启时无法正常运行的应用</string>
     <string name="hide_developer_status_clear">清除</string>
+    <string name="ts_import_keybox_summary">导入 keybox XML 文件，或从抓取内容中提取</string>
+    <string name="ts_keybox_extract_failed">无法从该文件读取 keybox：%s</string>
+    <string name="ts_auto_target">自动添加新应用</string>
+    <string name="ts_auto_target_summary">自动将新安装的应用加入目标列表。应用商店、Root 和系统工具及代理客户端始终跳过。</string>
 </resources>

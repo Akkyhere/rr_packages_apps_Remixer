@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_color_frosted">Blancu</string>
+    <string name="glass_color_theme">Estilu</string>
+    <string name="glass_smoke_none">Nada</string>
+    <string name="glass_smoke_color_black">Prietu</string>
+    <string name="glass_switch_point_later">Dempués</string>
+    <string name="glass_rim_light_none">Nada</string>
+    <string name="glass_rainbow_none">Nada</string>
+    <string name="glass_shadow_none">Nada</string>
+    <string name="glass_tilt_amount_more">Más</string>
+    <string name="glass_touch_glow_color_white">Blancu</string>
+    <string name="glass_touch_glow_size_small">Pequeñu</string>
+    <string name="glass_touch_glow_size_large">Grande</string>
+    <string name="glass_squish_off">Non</string>
+    <string name="glass_tap_buzz_off">Non</string>
+    <string name="glass_tap_buzz_light">Claridá</string>
+    <string name="glass_tap_buzz_medium">Media</string>
+    <string name="glass_selector_magnify_off">Non</string>
+    <string name="glass_morph_style_title">Estilu</string>
+    <string name="glass_morph_speed_slow">Lenta</string>
+    <string name="glass_morph_speed_fast">Rápida</string>
+    <string name="glass_morph_power_menu_title">Menú d\'apagáu</string>
+    <string name="glass_morph_notifications_title">Avisos</string>
+    <string name="glass_morph_heads_up_title">Avisos emerxentes</string>
+    <string name="glass_section_notifications">Avisos</string>
+    <string name="glass_clock_weight_heavy">Fuerte</string>
+    <string name="glass_clock_weight_black">Prietu</string>
+    <string name="glass_clock_roundness_crisp">Nidiu</string>
+    <string name="glass_clock_layout_title">Distribución</string>
+    <string name="glass_tab_places">Llugares</string>
+    <string name="glass_stage_ok">D\'acuerdu</string>
+    <string name="glass_style_title">Estilu</string>
+    <string name="glass_clock_section_numbers">Númberos</string>
+</resources>

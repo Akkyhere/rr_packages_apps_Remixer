@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Reiniciar o ecrã de bloqueio?</string>
     <string name="clock_faces_restart_message">Alternar entre o relógio do sistema e mostradores personalizados reinicia a SystemUI. O ecrã escurece por um segundo.</string>
     <string name="clock_faces_note">As prévias são desenhadas pela SystemUI sobre a imagem de fundo do ecrã de bloqueio. Cor, tamanho e posição mudam o ecrã de bloqueio na hora.</string>
+    <string name="clock_faces_grid">Relógios em grade</string>
+    <string name="clock_faces_grid_tower">A data sobre uma linha alta.</string>
+    <string name="clock_faces_grid_pillar">Hora sobre minuto. O minuto usa a segunda cor.</string>
+    <string name="clock_faces_grid_stagger">Quatro dígitos, o par da direita 46 dp mais alto.</string>
+    <string name="clock_faces_grid_block">Como Tower, sem dois-pontos e com cantos quadrados.</string>
+    <string name="clock_faces_grid_gala">Horas sobre minutos em dígitos serifados largos.</string>
+    <string name="clock_faces_grid_column">Quatro dígitos empilhados com a data no meio.</string>
+    <string name="clock_faces_grid_marquee">A data sobre um horário grande e centralizado.</string>
+    <string name="clock_faces_grid_ledger">Data, linha de informação e hora, tudo em uma borda.</string>
+    <string name="clock_faces_grid_stack">Hora sobre minuto em uma borda.</string>
+    <string name="clock_faces_grid_ticker">Uma linha: hora, dia e informação, com uma data grande e leve.</string>
+    <string name="clock_faces_grid_card">Dia e informação, a hora e depois uma data grande.</string>
+    <string name="clock_faces_color_hue">"Tonalidade"</string>
+    <string name="clock_faces_brightness">"Brilho"</string>
+    <string name="clock_faces_brightness_value">Brilho · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Texto</string>
+    <string name="clock_faces_weight">Peso</string>
+    <string name="clock_faces_weight_value">Peso · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Peso · O próprio da fonte</string>
+    <string name="clock_faces_weight_drawn">O peso define a espessura do traço dos dígitos desenhados.</string>
+    <string name="clock_faces_typeface">Tipografia</string>
+    <string name="clock_faces_grid_size_hint">Colunas × linhas na grade do ecrã de bloqueio</string>
+    <string name="clock_faces_grid_position">Posição</string>
+    <string name="clock_faces_grid_left">"Esquerda"</string>
+    <string name="clock_faces_grid_center">Centralizar</string>
+    <string name="clock_faces_grid_right">"Direita"</string>
+    <string name="clock_faces_info">Linha de informação</string>
+    <string name="clock_faces_info_off">"Desativado"</string>
+    <string name="clock_faces_info_own">Seu texto</string>
+    <string name="clock_faces_info_countdown">Contagem regressiva</string>
+    <string name="clock_faces_info_text">Texto</string>
+    <string name="clock_faces_info_text_empty">Toque para escrever uma linha abaixo do relógio</string>
+    <string name="clock_faces_info_label">Rótulo</string>
+    <string name="clock_faces_info_label_empty">"Nenhum"</string>
+    <string name="clock_faces_info_date">"Data"</string>
+    <string name="clock_faces_info_date_empty">Escolha o dia até o qual contar</string>
+    <string name="clock_faces_give_way">Abrir espaço para notificações</string>
+    <string name="clock_faces_give_way_summary">Diminui enquanto notificações ou o leitor de multimédia são exibidos e desliza para o modo ambiente</string>
+    <string name="clock_faces_give_way_size">Tamanho com notificações</string>
+    <string name="clock_faces_give_way_size_value">Tamanho com notificações · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Relógios em grade reduzem para o próximo tamanho menor, quando houver.</string>
+    <string name="clock_faces_aod_title">Rosto do modo ambiente</string>
+    <string name="clock_faces_aod_same">Igual ao ecrã de bloqueio</string>
+    <string name="clock_faces_aod_same_desc">O rosto da sua ecrã de bloqueio, como o modo ambiente o desenha</string>
+    <string name="clock_faces_aod_system">O relógio do sistema mantém a aparência própria do modo ambiente. Escolha um rosto personalizado em Rostos de relógio para usar um aqui.</string>
+    <string name="clock_faces_aod_note">Cada rosto é desenhado como o modo ambiente o mostra: branco e um pouco escurecido. Tamanho, posição, peso e linha de informação vêm de Rostos de relógio. O rosto é trocado ao entrar no modo ambiente e volta ao acordar.</string>
 </resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Icona"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel classico</string>
+    <string name="remixer_now_playing_classic_tag">Pixel precedenti</string>
+    <string name="remixer_now_playing_art">Copertina dell\'album</string>
+    <string name="remixer_now_playing_art_tag">La copertina del brano</string>
+    <string name="remixer_now_playing_island">Anche l\'isola la usa</string>
+    <string name="remixer_now_playing_island_summary">L\'inizio della pillola e l\'immagine della scheda</string>
+    <string name="remixer_now_playing_note">L\'immagine dell\'album appare un attimo dopo ogni corrispondenza. Finché non arriva, o quando un brano non ha copertina, al suo posto appare l\'icona Pixel 2026.</string>
+</resources>

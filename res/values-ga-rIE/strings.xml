@@ -63,4 +63,14 @@
     <string name="wallpaper_apply_lock">Scáileán glasála</string>
     <string name="remixer_settings_style_original">Bunleagan</string>
     <string name="remixer_navbar_category">Barra nascleanúna</string>
+    <string name="sb_category_general">Ginearálta</string>
+    <string name="theme_category_style">Stíl</string>
+    <string name="lock_category_clock">Clog</string>
+    <string name="lock_category_fingerprint">Méarlorg</string>
+    <string name="lock_category_media">Meáin</string>
+    <string name="lock_category_shortcuts">Aicearraí</string>
+    <string name="lock_category_charging">Muirearú</string>
+    <string name="nav_category_gestures">Gothaí</string>
+    <string name="nav_category_multitasking">Iltascáil</string>
+    <string name="navbar_category_buttons">Cnaipí</string>
 </resources>

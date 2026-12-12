@@ -13,4 +13,5 @@
     <string name="now_bar_text">Teacsa</string>
     <string name="now_bar_text_size">Meud an teacsa</string>
     <string name="now_bar_pin_change">Atharraich</string>
+    <string name="now_bar_show_device">Uidheam</string>
 </resources>

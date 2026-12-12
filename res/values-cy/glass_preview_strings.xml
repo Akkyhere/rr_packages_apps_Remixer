@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">Papur wal</string>
+    <string name="glass_preview_background_light">Golau</string>
+    <string name="glass_preview_buttons">Botymau</string>
+    <string name="glass_preview_tile_internet">Rhyngrwyd</string>
+</resources>

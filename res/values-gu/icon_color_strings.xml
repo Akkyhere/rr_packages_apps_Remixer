@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">આઇકન રંગો</string>
+    <string name="icon_colors_default">"ડિફૉલ્ટ"</string>
+    <string name="icon_colors_accent">ઍક્સેન્ટ</string>
+    <string name="icon_colors_custom">કસ્ટમ</string>
+    <string name="icon_colors_wallpaper">"વૉલપેપર"</string>
+    <string name="icon_colors_app">સફેદ ઍપ</string>
+    <string name="icon_colors_lock">"લૉક સ્ક્રીન"</string>
+    <string name="icon_colors_lock_summary">લૉક સ્ક્રીન પર આઇકન, કૅરિયર નામ અને બૅટરી</string>
+    <string name="icon_colors_shade">શેડ હેડર</string>
+    <string name="icon_colors_shade_summary">ઝડપી સેટિંગ ઉપર ઘડિયાળ, આઇકન અને બૅટરી</string>
+    <string name="icon_colors_warnings">બૅટરી ચેતવણીઓ</string>
+    <string name="icon_colors_warnings_summary">લીલો ચાર્જિંગ, લાલ ઓછી, એમ્બર સેવર</string>
+    <string name="icon_colors_hue">"હ્યુ"</string>
+    <string name="icon_colors_pick">કોઈપણ રંગ પસંદ કરો</string>
+    <string name="icon_colors_pick_summary">કોઈપણ રંગ ચાલે. ડાર્ક અને લાઇટ બાર્સને તેની એક છાયા મળે છે જે વાંચવામાં સરળ રહે.</string>
+    <string name="icon_colors_parts">આ રંગ કરો</string>
+    <string name="icon_colors_clock">ઘડિયાળ</string>
+    <string name="icon_colors_notifications">"નોટિફિકેશન"</string>
+    <string name="icon_colors_signal">મોબાઇલ સિગ્નલ</string>
+    <string name="icon_colors_wifi">"વાઇ-ફાઇ"</string>
+    <string name="icon_colors_battery">"બૅટરી"</string>
+    <string name="icon_colors_other">અન્ય આઇકન</string>
+    <string name="icon_colors_traffic">નેટવર્ક ટ્રાફિક</string>
+    <string name="icon_colors_note">તરત લાગુ થાય, System UI રીસ્ટાર્ટ વગર. સિગ્નલ અને Wi-Fi સિગ્નલ અને Wi-Fi આઇકન હેઠળ પસંદ કરેલી શૈલી જાળવે છે.</string>
+</resources>

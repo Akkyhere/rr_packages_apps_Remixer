@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"ડિસ્પ્લે હંમેશાં-ચાલુ"</string>
+    <string name="aod_mode">ક્યારે દેખાય</string>
+    <string name="aod_mode_settings">સેટિંગ્સમાં સેટ પ્રમાણે</string>
+    <string name="aod_mode_all_day">આખો દિવસ</string>
+    <string name="aod_mode_scheduled">"શેડ્યૂલ કરી છે"</string>
+    <string name="aod_mode_tap_lift">ટૅપ અથવા ઉઠાવો</string>
+    <string name="aod_mode_notifications">માત્ર નવી સૂચનાઓ</string>
+    <string name="aod_mode_scheduled_window">શેડ્યૂલ્ડ · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">શરૂ</string>
+    <string name="aod_to">સમાપ્ત</string>
+    <string name="aod_face">"ચહેરો"</string>
+    <string name="aod_minmode_title">ન્યૂનતમ હંમેશાં-ચાલુ મોડ</string>
+    <string name="aod_minmode_summary">Google Maps જેવી સપોર્ટેડ ઍપને હંમેશાં-ચાલુ ડિસ્પ્લેને બદલે ઓછી પાવરવાળી સ્ક્રીન બતાવવા દો</string>
+    <string name="aod_footer">આખો દિવસ, ટૅપ અથવા ઉઠાવો અને માત્ર નવી સૂચનાઓ હંમેશાં-ચાલુ ડિસ્પ્લે સેટિંગ્સને એકવાર બદલે છે; પછીથી સેટિંગ્સમાં બદલી શકો છો. શેડ્યૂલ્ડ શરૂઆતે હંમેશાં-ચાલુ ડિસ્પ્લે ચાલુ કરે છે, સ્ક્રીન બંધ થયા પછીની આગલી વખતથી, અને સમાપ્તિએ બંધ કરે છે. Nightstand ચાલતું હોય અથવા બૅટરી સેવર હંમેશાં-ચાલુ ડિસ્પ્લેને થોભાવે ત્યારે તે રાહ જુએ છે.</string>
+</resources>

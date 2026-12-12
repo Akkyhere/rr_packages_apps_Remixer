@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Kuanzisha upya skrini iliyofungwa?</string>
     <string name="clock_faces_restart_message">Kubadilisha kati ya saa ya mfumo na mionekano maalum kunaanzisha upya SystemUI. Skrini itazimika kwa sekunde moja.</string>
     <string name="clock_faces_note">Onyesho la kukagua linachorwa na SystemUI kwenye mandhari ya skrini iliyofungwa. Rangi, ukubwa na mahali hubadilisha skrini iliyofungwa mara moja.</string>
+    <string name="clock_faces_grid">Saa za gridi</string>
+    <string name="clock_faces_grid_tower">Tarehe juu ya mstari mmoja mrefu.</string>
+    <string name="clock_faces_grid_pillar">Saa juu ya dakika. Dakika inachukua rangi ya pili.</string>
+    <string name="clock_faces_grid_stagger">Tarakimu nne, jozi ya kulia ikiwekwa juu zaidi kwa dp 46.</string>
+    <string name="clock_faces_grid_block">Kama Tower bila koloni na kwa kona za mraba.</string>
+    <string name="clock_faces_grid_gala">Saa juu ya dakika kwa tarakimu pana za serif.</string>
+    <string name="clock_faces_grid_column">Tarakimu nne zilizopangwa juu ya nyingine, tarehe katikati.</string>
+    <string name="clock_faces_grid_marquee">Tarehe juu ya muda mkubwa wa katikati.</string>
+    <string name="clock_faces_grid_ledger">Tarehe, mstari wa taarifa na muda, vyote upande mmoja.</string>
+    <string name="clock_faces_grid_stack">Saa juu ya dakika upande mmoja.</string>
+    <string name="clock_faces_grid_ticker">Safu moja: muda, siku na taarifa, pamoja na tarehe kubwa nyepesi.</string>
+    <string name="clock_faces_grid_card">Siku na taarifa, kisha muda, kisha tarehe kubwa.</string>
+    <string name="clock_faces_color_hue">"Rangi"</string>
+    <string name="clock_faces_brightness">"Ung\'avu"</string>
+    <string name="clock_faces_brightness_value">Mwangaza · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"SMS"</string>
+    <string name="clock_faces_weight">Uzito</string>
+    <string name="clock_faces_weight_value">Uzito · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Uzito · wa uso wenyewe</string>
+    <string name="clock_faces_weight_drawn">Uzito huweka upana wa mstari wa tarakimu zilizochorwa.</string>
+    <string name="clock_faces_typeface">Mtindo wa herufi</string>
+    <string name="clock_faces_grid_size_hint">Safu × mistari kwenye gridi ya skrini iliyofungwa</string>
+    <string name="clock_faces_grid_position">Nafasi</string>
+    <string name="clock_faces_grid_left">"Kushoto"</string>
+    <string name="clock_faces_grid_center">Katikati</string>
+    <string name="clock_faces_grid_right">"Kulia"</string>
+    <string name="clock_faces_info">Mstari wa taarifa</string>
+    <string name="clock_faces_info_off">"Imezimwa"</string>
+    <string name="clock_faces_info_own">Maandishi yako</string>
+    <string name="clock_faces_info_countdown">Kuhesabu chini</string>
+    <string name="clock_faces_info_text">"SMS"</string>
+    <string name="clock_faces_info_text_empty">Gusa ili uandike mstari chini ya saa</string>
+    <string name="clock_faces_info_label">Lebo</string>
+    <string name="clock_faces_info_label_empty">"Hamna"</string>
+    <string name="clock_faces_info_date">"Tarehe"</string>
+    <string name="clock_faces_info_date_empty">Chagua siku ya kuhesabia</string>
+    <string name="clock_faces_give_way">Acha nafasi ya arifa</string>
+    <string name="clock_faces_give_way_summary">Hupungua arifa au kicheza media kinapoonyeshwa, na hutelezeshwa kuingia kwenye onyesho tulivu</string>
+    <string name="clock_faces_give_way_size">Ukubwa pamoja na arifa</string>
+    <string name="clock_faces_give_way_size_value">Ukubwa pamoja na arifa · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Saa za gridi hushuka hadi ukubwa wao mfupi unaofuata, zikiwa nao.</string>
+    <string name="clock_faces_aod_title">Uso wa onyesho tulivu</string>
+    <string name="clock_faces_aod_same">Sawa na skrini iliyofungwa</string>
+    <string name="clock_faces_aod_same_desc">Uso wa skrini yako iliyofungwa, kama onyesho tulivu linavyouchora</string>
+    <string name="clock_faces_aod_system">Saa ya mfumo ina mwonekano wake wa onyesho tulivu. Chagua uso maalum katika Nyuso za saa ili kuutumia hapa.</string>
+    <string name="clock_faces_aod_note">Kila uso huchorwa kama onyesho tulivu linavyouonyesha: nyeupe na yenye mwangaza hafifu kidogo. Ukubwa, nafasi, uzito na mstari wa taarifa hutoka kwenye Nyuso za saa. Uso hubadilika unapoingia kwenye onyesho tulivu na kurudi unapoamka.</string>
 </resources>

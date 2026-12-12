@@ -29,4 +29,13 @@
     <string name="liquid_glass_battery_saver_title">Bez providnosti u uštedi baterije</string>
     <string name="liquid_glass_battery_saver_summary">Isključuje staklo dok je ušteda baterije uključena</string>
     <string name="liquid_glass_footer">Staklo se takođe isključuje kada je telefon veoma vruć.</string>
+    <string name="liquid_glass_island_title">RR ostrvo</string>
+    <string name="liquid_glass_island_summary">Pilula i njene kartice kada je izgled ostrva Glass</string>
+    <string name="liquid_glass_folders_title">Fascikle na početnom ekranu</string>
+    <string name="liquid_glass_folders_summary">Fascikle dok su otvorene</string>
+    <string name="liquid_glass_folder_cards_title">Kartice fascikli na početnom ekranu</string>
+    <string name="liquid_glass_folder_cards_summary">Zatvorene fascikle na početnom ekranu i doku</string>
+    <string name="liquid_glass_folder_cards_category">Kartice fascikli</string>
+    <string name="liquid_glass_folder_card_opacity_title">Neprozirnost</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Koliko kartice prekrivaju pozadinu, sa ili bez stakla</string>
 </resources>

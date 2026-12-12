@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Belgi ranglari</string>
+    <string name="icon_colors_default">"Standart"</string>
+    <string name="icon_colors_accent">Aksent</string>
+    <string name="icon_colors_custom">Maxsus</string>
+    <string name="icon_colors_wallpaper">"Fon rasmi"</string>
+    <string name="icon_colors_app">Oq ilova</string>
+    <string name="icon_colors_lock">"Ekran qulfi"</string>
+    <string name="icon_colors_lock_summary">Ekran qulfidagi belgilar, operator nomi va batareya</string>
+    <string name="icon_colors_shade">Holat sarlavhasi</string>
+    <string name="icon_colors_shade_summary">Tezkor sozlamalar ustidagi soat, belgilar va batareya</string>
+    <string name="icon_colors_warnings">Batareya ogohlantirishlari</string>
+    <string name="icon_colors_warnings_summary">Zaryadlash yashil, kam qizil, tejamkorlik sariq</string>
+    <string name="icon_colors_hue">"Tus"</string>
+    <string name="icon_colors_pick">Istalgan rangni tanlang</string>
+    <string name="icon_colors_pick_summary">Istalgan rang ishlaydi. To‘q va och chiziqlarga unga mos, o‘qilishi oson bo‘lgan soya beriladi.</string>
+    <string name="icon_colors_parts">Ularni bo‘yash</string>
+    <string name="icon_colors_clock">"Soat"</string>
+    <string name="icon_colors_notifications">"Bildirishnomalar"</string>
+    <string name="icon_colors_signal">Mobil signal</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Batareya"</string>
+    <string name="icon_colors_other">Boshqa belgilar</string>
+    <string name="icon_colors_traffic">Tarmoq trafigi</string>
+    <string name="icon_colors_note">Darhol qo‘llanadi, tizim UI qayta ishga tushmaydi. Signal va Wi-Fi “Signal va Wi-Fi belgilari” bo‘limida tanlangan uslubni saqlaydi.</string>
+</resources>

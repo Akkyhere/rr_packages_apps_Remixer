@@ -3,4 +3,23 @@
     <string name="volume_page_title">Volumepaneel</string>
     <string name="volume_page_summary">Neon, Glas, Pil of Klassiek RR</string>
     <string name="volume_timeout_title">Verbergen na</string>
+    <string name="volume_previous">Vorige look</string>
+    <string name="volume_next">Volgende look</string>
+    <string name="volume_try">Uitproberen</string>
+    <string name="volume_chip_left">"Links"</string>
+    <string name="volume_chip_ringer">Belsignaal</string>
+    <string name="volume_chip_ticks">Streepjes</string>
+    <string name="volume_chip_percent">Percentage</string>
+    <string-array name="volume_style_descriptions">
+        <item>Het standaardpaneel</item>
+        <item>Donker, met een gloeiende accentomlijning</item>
+        <item>Matglas en doorzichtig</item>
+        <item>Eén brede pil die je sleept, zonder handvat</item>
+        <item>Bovenaan, met een accentbalk</item>
+        <item>Komt overeen met de Bento-snelle instellingen</item>
+        <item>Komt overeen met de Shapes-snelle instellingen</item>
+        <item>Dunne omlijningen en lijnpictogrammen</item>
+        <item>Beltoon en schuifregelaars in twee tinten</item>
+        <item>Massief, met zachte omlijningen</item>
+    </string-array>
 </resources>

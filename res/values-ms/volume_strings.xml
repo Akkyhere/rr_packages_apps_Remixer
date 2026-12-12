@@ -3,4 +3,23 @@
     <string name="volume_page_title">Panel kelantangan</string>
     <string name="volume_page_summary">Neon, Kaca, Pil atau RR Klasik</string>
     <string name="volume_timeout_title">Sembunyi selepas</string>
+    <string name="volume_previous">Pilihan sebelumnya</string>
+    <string name="volume_next">Pilihan seterusnya</string>
+    <string name="volume_try">Cuba</string>
+    <string name="volume_chip_left">"Kiri"</string>
+    <string name="volume_chip_ringer">Deringan</string>
+    <string name="volume_chip_ticks">Tanda</string>
+    <string name="volume_chip_percent">Peratus</string>
+    <string-array name="volume_style_descriptions">
+        <item>Panel stok</item>
+        <item>Gelap, dengan garis tepi aksen bercahaya</item>
+        <item>Berkaca dan lutsinar</item>
+        <item>Satu pil lebar yang diseret, tiada pemegang</item>
+        <item>Di sepanjang bahagian atas, dengan bar aksen</item>
+        <item>Sepadan dengan tetapan pantas Bento</item>
+        <item>Sepadan dengan tetapan pantas Shapes</item>
+        <item>Garis tepi nipis dan ikon garisan</item>
+        <item>Dering dan peluncur dalam dua warna</item>
+        <item>Pejal, dengan garis luar lembut</item>
+    </string-array>
 </resources>

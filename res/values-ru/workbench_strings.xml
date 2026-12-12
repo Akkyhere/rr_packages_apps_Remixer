@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Рабочая область</string>
+    <string name="workbench_settings_summary">До пяти недавних приложений на одном экране</string>
+    <string name="workbench_feature">Рабочая область</string>
+    <string name="workbench_feature_summary">Недавние приложения вместе на одном экране</string>
+    <string name="workbench_stage_off">Рабочая область выключена</string>
+    <string name="workbench_stage_left">Полоса слева</string>
+    <string name="workbench_stage_top">Полоса сверху</string>
+    <string name="workbench_stage_flat">Плоские малые окна</string>
+    <string name="workbench_stage_clipped">Обрезанные малые окна</string>
+    <string name="workbench_stage_tilted">Наклонённые малые окна</string>
+    <string name="workbench_layout">Обычная раскладка</string>
+    <string name="workbench_layout_left">Слева</string>
+    <string name="workbench_layout_left_summary">Малые окна в столбец</string>
+    <string name="workbench_layout_top">Сверху</string>
+    <string name="workbench_layout_top_summary">Малые окна в ряд</string>
+    <string name="workbench_windows">Малые окна</string>
+    <string name="workbench_windows_flat">Плоский</string>
+    <string name="workbench_windows_clipped">Обрезанные</string>
+    <string name="workbench_windows_tilted">Наклонённые</string>
+    <string name="workbench_ways_in">Способы входа</string>
+    <string name="workbench_recents_menu">Меню «Недавние»</string>
+    <string name="workbench_recents_menu_summary">Отправлять в рабочую область из меню приложения</string>
+    <string name="workbench_tile_title">Плитка быстрых настроек</string>
+    <string name="workbench_tile_summary">Плитка рабочей области в быстрых настройках</string>
+    <string name="workbench_shortcut_title">Ярлык на главном экране</string>
+    <string name="workbench_shortcut_summary">Значок рабочей области на главном экране</string>
+    <string name="workbench_shortcut_unavailable">Этот лаунчер не может закреплять ярлыки</string>
+    <string name="workbench_add">Добавить</string>
+    <string name="workbench_added">Добавлено</string>
+    <string name="workbench_tile_adding">Добавление рабочей области в быстрые настройки</string>
+    <string name="workbench_shortcut_off">Рабочая область выключена</string>
+    <string name="workbench_shortcut_request">Выберите, куда поместить ярлык рабочей области</string>
+    <string name="workbench_add_failed">Не удалось добавить этот способ входа</string>
+    <string name="workbench_save_failed">Не удалось сохранить этот параметр рабочей области</string>
+</resources>

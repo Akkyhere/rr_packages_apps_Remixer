@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Paleidimo programa</string>
+    <string name="quick_switch_title">Greitas perjungimas</string>
+    <string name="quick_switch_intro">Pagrindinis ekranas ir naujausi programos vienu metu naudoja tik vieną paleidimo programą.</string>
+    <string name="quick_switch_rr_launcher">RR paleidimo programa</string>
+    <string name="quick_switch_pixel_launcher">Pixel paleidimo programa</string>
+    <string name="quick_switch_in_use">"Naudojama"</string>
+    <string name="quick_switch_selected">"Pasirinkta"</string>
+    <string name="quick_switch_double_tap_title">Dvigubas bakstelėjimas miegui</string>
+    <string name="quick_switch_double_tap_summary">Tuščioje pagrindinio ekrano vietoje</string>
+    <string name="quick_switch_hide_pill_title">Slėpti gestų juostelę</string>
+    <string name="quick_switch_foot">Kiekviena paleidimo programa turi savo pagrindinį ekraną. Neon piktogramos, Slim ir Spin naujausios programos lieka su RR paleidimo programa.</string>
+    <string name="quick_switch_restart_into">Paleisti iš naujo ir naudoti <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Perjungti į <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Telefonas paleidžia savo sistemą iš naujo, kad perjungtų. Atidarytos programos bus uždarytos. Jūsų <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> pagrindinis ekranas bus išsaugotas, kad jį rastumėte grįžę.</string>
+    <string name="quick_switch_confirm_restart">"Paleisti iš naujo"</string>
+</resources>

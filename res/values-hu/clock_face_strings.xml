@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Újraindítja a zárolási képernyőt?</string>
     <string name="clock_faces_restart_message">A rendszeróra és az egyéni stílusok közötti váltás újraindítja a SystemUI-t. A képernyő egy másodpercre elsötétül.</string>
     <string name="clock_faces_note">Az előnézeteket a SystemUI rajzolja a zárolási képernyő háttérképén. A szín, a méret és a helyzet azonnal megváltoztatja a zárolási képernyőt.</string>
+    <string name="clock_faces_grid">Rácsos órák</string>
+    <string name="clock_faces_grid_tower">A dátum egy magas sor fölött.</string>
+    <string name="clock_faces_grid_pillar">Óra fölött perc. A perc a második színt kapja.</string>
+    <string name="clock_faces_grid_stagger">Négy számjegy, a jobb pár 46 dp-vel magasabbra állítva.</string>
+    <string name="clock_faces_grid_block">Mint a Tower, kettőspont nélkül, négyzet alakú sarkokkal.</string>
+    <string name="clock_faces_grid_gala">Órák fölött percek, széles talpas számjegyekkel.</string>
+    <string name="clock_faces_grid_column">Négy egymás alatti számjegy, középen a dátummal.</string>
+    <string name="clock_faces_grid_marquee">A dátum egy nagy, középre igazított idő fölött.</string>
+    <string name="clock_faces_grid_ledger">Dátum, információs sor és idő, mind egy szélen.</string>
+    <string name="clock_faces_grid_stack">Óra fölött perc, egy szélen.</string>
+    <string name="clock_faces_grid_ticker">Egy sor: idő, nap és információ, nagy, vékony dátummal.</string>
+    <string name="clock_faces_grid_card">Nap és információ, az idő, majd egy nagy dátum.</string>
+    <string name="clock_faces_color_hue">"Színárnyalat"</string>
+    <string name="clock_faces_brightness">"Fényerő"</string>
+    <string name="clock_faces_brightness_value">Fényerő · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Szöveg</string>
+    <string name="clock_faces_weight">Vastagság</string>
+    <string name="clock_faces_weight_value">Vastagság · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Vastagság · Az óra saját</string>
+    <string name="clock_faces_weight_drawn">A vastagság a rajzolt számjegyek vonalvastagságát állítja.</string>
+    <string name="clock_faces_typeface">Betűtípus</string>
+    <string name="clock_faces_grid_size_hint">Oszlopok × sorok a lezárási képernyő rácsán</string>
+    <string name="clock_faces_grid_position">Pozíció</string>
+    <string name="clock_faces_grid_left">"Bal"</string>
+    <string name="clock_faces_grid_center">Közép</string>
+    <string name="clock_faces_grid_right">"Jobb"</string>
+    <string name="clock_faces_info">Információs sor</string>
+    <string name="clock_faces_info_off">"Ki"</string>
+    <string name="clock_faces_info_own">Saját szöveg</string>
+    <string name="clock_faces_info_countdown">Visszaszámlálás</string>
+    <string name="clock_faces_info_text">Szöveg</string>
+    <string name="clock_faces_info_text_empty">Koppintás egy sor írásához az óra alá</string>
+    <string name="clock_faces_info_label">Címke</string>
+    <string name="clock_faces_info_label_empty">"Nincs"</string>
+    <string name="clock_faces_info_date">"Dátum"</string>
+    <string name="clock_faces_info_date_empty">Válaszd ki a napot, amire visszaszámolsz</string>
+    <string name="clock_faces_give_way">Hely az értesítéseknek</string>
+    <string name="clock_faces_give_way_summary">Összezsugorodik, amíg értesítések vagy a médialejátszó látszik, majd csúszva átmegy az állandó kijelzőbe</string>
+    <string name="clock_faces_give_way_size">Méret értesítésekkel</string>
+    <string name="clock_faces_give_way_size_value">Méret értesítésekkel · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">A rácsos órák a következő rövidebb méretre lépnek vissza, ha van ilyen.</string>
+    <string name="clock_faces_aod_title">Állandó kijelzős felület</string>
+    <string name="clock_faces_aod_same">Ugyanaz, mint a lezárási képernyőn</string>
+    <string name="clock_faces_aod_same_desc">A lezárási képernyő felülete, ahogy az állandó kijelző megjeleníti</string>
+    <string name="clock_faces_aod_system">A rendszeróra saját állandó kijelzős megjelenést használ. Ha itt is egyéni felületet szeretnél, válassz egyet az Órafelületek között.</string>
+    <string name="clock_faces_aod_note">Minden felület úgy jelenik meg, ahogy az állandó kijelző mutatja: fehéren és kissé elhalványítva. A méretet, a helyzetet, a vastagságot és az információs sort az Órafelületek adják. A felület az állandó kijelzőre váltáskor jelenik meg, ébredéskor pedig visszacserélődik.</string>
 </resources>

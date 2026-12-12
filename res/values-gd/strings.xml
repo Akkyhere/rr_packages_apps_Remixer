@@ -51,4 +51,16 @@
     <string name="wallpaper_apply_lock">An sgrìn-ghlasaidh</string>
     <string name="remixer_settings_style_original">Tùsail</string>
     <string name="remixer_navbar_category">Bàr na seòladaireachd</string>
+    <string name="sb_category_general">Coitcheann</string>
+    <string name="notification_category_alerts">Rabhaidhean</string>
+    <string name="notification_category_sounds">Fuaimean</string>
+    <string name="theme_category_style">Stoidhle</string>
+    <string name="lock_category_clock">Cleoc</string>
+    <string name="lock_category_fingerprint">Lorg-mheòir</string>
+    <string name="lock_category_media">Meadhanan</string>
+    <string name="lock_category_shortcuts">Ath-ghoiridean</string>
+    <string name="lock_category_charging">’Ga theàirrdseadh</string>
+    <string name="nav_category_gestures">Gluasadan</string>
+    <string name="misc_category_screenshots">Glacaidhean-sgrìn</string>
+    <string name="navbar_category_buttons">Putanan</string>
 </resources>

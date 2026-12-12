@@ -65,4 +65,8 @@
         <item>প্রতিবার আনলক করলে ভিন্ন লুক</item>
         <item>প্রতিদিন ভিন্ন লুক</item>
     </string-array>
+    <string name="looks_rename">"নাম পরিবর্তন করুন"</string>
+    <string name="looks_part_shortcuts">লক স্ক্রিন শর্টকাট</string>
+    <string name="looks_shortcuts_swipe">ব্যবহার করতে উপরে সোয়াইপ করুন বা চেপে ধরুন</string>
+    <string name="looks_shortcuts_hold">ব্যবহার করতে চেপে ধরুন</string>
 </resources>

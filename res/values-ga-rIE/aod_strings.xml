@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">Taispeántas i gcónaí</string>
+    <string name="aod_mode_all_day">An lá ar fad</string>
+    <string name="aod_mode_scheduled">Sceidealaithe</string>
+    <string name="aod_face">Aghaidh</string>
+</resources>

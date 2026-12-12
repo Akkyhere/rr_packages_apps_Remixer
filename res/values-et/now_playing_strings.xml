@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Ikoon"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel classic</string>
+    <string name="remixer_now_playing_classic_tag">Vanemad Pixelid</string>
+    <string name="remixer_now_playing_art">Albumi kaas</string>
+    <string name="remixer_now_playing_art_tag">Laulu kaas</string>
+    <string name="remixer_now_playing_island">Saar kasutab seda samuti</string>
+    <string name="remixer_now_playing_island_summary">Piluli algus ja kaardi pilt</string>
+    <string name="remixer_now_playing_note">Albumi kaas ilmub iga vaste järel hetke pärast. Kuni see saabub või kui laulul kaant pole, kuvatakse Pixel 2026 ikoon.</string>
+</resources>

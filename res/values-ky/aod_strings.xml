@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Ар дайым күйүк дисплей"</string>
+    <string name="aod_mode">Качан көрсөтүлөт</string>
+    <string name="aod_mode_settings">Жөндөөлөрдө коюлгандай</string>
+    <string name="aod_mode_all_day">Күн бою</string>
+    <string name="aod_mode_scheduled">"Графикке коюлган"</string>
+    <string name="aod_mode_tap_lift">Басуу же көтөрүү</string>
+    <string name="aod_mode_notifications">Жаңы билдирмелер гана</string>
+    <string name="aod_mode_scheduled_window">Пландалган · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Башталат</string>
+    <string name="aod_to">Аяктайт</string>
+    <string name="aod_face">"Жүз"</string>
+    <string name="aod_minmode_title">Минималдуу дайыма күйүк режим</string>
+    <string name="aod_minmode_summary">Google Maps сыяктуу колдонмолорго дайыма күйүк экрандын ордуна аз кубаттуулуктагы экран көрсөтүүгө уруксат берүү</string>
+    <string name="aod_footer">Күн бою, Басуу же көтөрүү жана Жаңы билдирмелер гана дайыма күйүк экрандын жөндөөлөрүн бир жолу гана өзгөртөт; кийин Жөндөөлөрдөн өзгөртсөңүз болот. Пландалган режим башталышында дайыма күйүк экранды, экран кийинки жолу өчкөндөн баштап, ал эми аяктаганда өчүрөт. Түнкү режим иштеп жатканда же Батареяны үнөмдөгүч дайыма күйүк экранды токтоткондо, ал күтөт.</string>
+</resources>

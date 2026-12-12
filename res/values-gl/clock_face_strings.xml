@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Reiniciar a pantalla de bloqueo?</string>
     <string name="clock_faces_restart_message">Ao cambiar entre o reloxo do sistema e as caras personalizadas, o SystemUI reiníciase. A pantalla apágase durante un segundo.</string>
     <string name="clock_faces_note">As vistas previas son debuxadas polo SystemUI sobre o fondo da pantalla de bloqueo. A cor, o tamaño e a posición cambian a pantalla de bloqueo de inmediato.</string>
+    <string name="clock_faces_grid">Reloxos en cuadrícula</string>
+    <string name="clock_faces_grid_tower">A data sobre unha liña alta.</string>
+    <string name="clock_faces_grid_pillar">Hora sobre minuto. O minuto toma a segunda cor.</string>
+    <string name="clock_faces_grid_stagger">Catro díxitos, o par correcto 46 dp máis alto.</string>
+    <string name="clock_faces_grid_block">Como Tower sen dous puntos e con esquinas cuadradas.</string>
+    <string name="clock_faces_grid_gala">Horas sobre minutos en díxitos serif amplos.</string>
+    <string name="clock_faces_grid_column">Catro díxitos apilados coa data no medio.</string>
+    <string name="clock_faces_grid_marquee">A data sobre unha hora grande centrada.</string>
+    <string name="clock_faces_grid_ledger">Data, liña de información e hora, todo nun mesmo bordo.</string>
+    <string name="clock_faces_grid_stack">Hora sobre minuto nun mesmo bordo.</string>
+    <string name="clock_faces_grid_ticker">Unha soa fila: hora, día e información, cunha data grande e lixeira.</string>
+    <string name="clock_faces_grid_card">Día e información, a hora, e despois unha data grande.</string>
+    <string name="clock_faces_color_hue">"Tonalidade"</string>
+    <string name="clock_faces_brightness">"Brillo"</string>
+    <string name="clock_faces_brightness_value">Brillo · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Enviar unha mensaxe"</string>
+    <string name="clock_faces_weight">Grosor</string>
+    <string name="clock_faces_weight_value">Grosor · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Grosor · O propio do reloxo</string>
+    <string name="clock_faces_weight_drawn">O grosor define o ancho do trazo dos díxitos debuxados.</string>
+    <string name="clock_faces_typeface">Tipografía</string>
+    <string name="clock_faces_grid_size_hint">Columnas × filas na cuadrícula da pantalla de bloqueo</string>
+    <string name="clock_faces_grid_position">Posición</string>
+    <string name="clock_faces_grid_left">"Esquerdo"</string>
+    <string name="clock_faces_grid_center">Centro</string>
+    <string name="clock_faces_grid_right">"Dereito"</string>
+    <string name="clock_faces_info">Liña de información</string>
+    <string name="clock_faces_info_off">"Desactivado"</string>
+    <string name="clock_faces_info_own">O teu texto</string>
+    <string name="clock_faces_info_countdown">Conta atrás</string>
+    <string name="clock_faces_info_text">"Enviar unha mensaxe"</string>
+    <string name="clock_faces_info_text_empty">Toca para escribir unha liña baixo o reloxo</string>
+    <string name="clock_faces_info_label">Etiqueta</string>
+    <string name="clock_faces_info_label_empty">"Ningún"</string>
+    <string name="clock_faces_info_date">"Data"</string>
+    <string name="clock_faces_info_date_empty">Escolle o día ata o que contar</string>
+    <string name="clock_faces_give_way">Deixar espazo para as notificacións</string>
+    <string name="clock_faces_give_way_summary">Encóllese mentres se mostran notificacións ou o reprodutor multimedia, e desprázase ata a pantalla sempre activa</string>
+    <string name="clock_faces_give_way_size">Tamaño coas notificacións</string>
+    <string name="clock_faces_give_way_size_value">Tamaño coas notificacións · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Os reloxos en cuadrícula pasan ao seguinte tamaño máis pequeno, cando o hai.</string>
+    <string name="clock_faces_aod_title">Reloxo da pantalla sempre activa</string>
+    <string name="clock_faces_aod_same">Igual que a pantalla de bloqueo</string>
+    <string name="clock_faces_aod_same_desc">O reloxo da pantalla de bloqueo, tal como o debuxa a pantalla sempre activa</string>
+    <string name="clock_faces_aod_system">O reloxo do sistema conserva o seu aspecto propio para a pantalla sempre activa. Escolle un reloxo personalizado en Reloxos para usar un aquí.</string>
+    <string name="clock_faces_aod_note">Cada reloxo debuxase como o mostra a pantalla sempre activa: en branco e cun pouco atenuado. O tamaño, a posición, o grosor e a liña de información veñen de Reloxos. O reloxo cámbiase ao pasar á pantalla sempre activa e volve ao espertar.</string>
 </resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"इनकमिंग कॉल"</string>
+    <string name="flashlight_on_call_title">येणाऱ्या कॉलवर फ्लॅशलाइट ब्लिंक करा</string>
+    <string name="flashlight_on_call_ignore_dnd_title">डू नॉट डिस्टर्ब दुर्लक्ष करा</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">डू नॉट डिस्टर्ब सक्रिय असतानाही ब्लिंक करा</string>
+    <string name="flashlight_on_call_rate_title">ब्लिंक दर</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"बंद आहे"</item>
+        <item>रिंग होत असताना</item>
+        <item>रिंगर सायलेंट असताना</item>
+        <item>पूर्णपणे सायलेंट असताना (रिंगर किंवा व्हायब्रेशन नाही)</item>
+        <item>"नेहमी"</item>
+    </string-array>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"จอแสดงผลเปิดตลอดเวลา"</string>
+    <string name="aod_mode">เวลาที่แสดง</string>
+    <string name="aod_mode_settings">ตามที่ตั้งไว้ในการตั้งค่า</string>
+    <string name="aod_mode_all_day">"ตลอดทั้งวัน"</string>
+    <string name="aod_mode_scheduled">"ตามกำหนดเวลา"</string>
+    <string name="aod_mode_tap_lift">แตะหรือยก</string>
+    <string name="aod_mode_notifications">เฉพาะการแจ้งเตือนใหม่</string>
+    <string name="aod_mode_scheduled_window">ตั้งเวลา · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">เริ่ม</string>
+    <string name="aod_to">สิ้นสุด</string>
+    <string name="aod_face">"ใบหน้า"</string>
+    <string name="aod_minmode_title">โหมดขั้นต่ำที่แสดงตลอดเวลา</string>
+    <string name="aod_minmode_summary">ให้แอปที่รองรับ เช่น Google Maps แสดงหน้าจอกินไฟต่ำแทนการแสดงตลอดเวลา</string>
+    <string name="aod_footer">ทั้งวัน, แตะหรือยกขึ้น และ เฉพาะการแจ้งเตือนใหม่ จะเปลี่ยนการตั้งค่าการแสดงตลอดเวลาเพียงครั้งเดียว คุณเปลี่ยนได้ในการตั้งค่าภายหลัง ตั้งเวลา จะเปิดการแสดงตลอดเวลาเมื่อถึงเวลาเริ่ม โดยมีผลตั้งแต่ครั้งถัดไปที่หน้าจอดับ และปิดเมื่อถึงเวลาสิ้นสุด จะรอจนกว่า Nightstand หรือโหมดประหยัดแบตเตอรี่หยุดการแสดงตลอดเวลาชั่วคราวจะทำงานอยู่</string>
+</resources>

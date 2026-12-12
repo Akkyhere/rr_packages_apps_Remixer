@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">వర్క్‌బెంచ్</string>
+    <string name="workbench_settings_summary">ఒకే స్క్రీన్‌పై గరిష్ఠంగా ఐదు ఇటీవలి యాప్‌లు</string>
+    <string name="workbench_feature">వర్క్‌బెంచ్</string>
+    <string name="workbench_feature_summary">ఒకే స్క్రీన్‌పై ఇటీవలి యాప్‌లను కలిపి ఉపయోగించండి</string>
+    <string name="workbench_stage_off">వర్క్‌బెంచ్ ఆఫ్‌లో ఉంది</string>
+    <string name="workbench_stage_left">ఎడమవైపు స్ట్రిప్</string>
+    <string name="workbench_stage_top">పైన స్ట్రిప్</string>
+    <string name="workbench_stage_flat">ఫ్లాట్ చిన్న విండోలు</string>
+    <string name="workbench_stage_clipped">క్లిప్ చేసిన చిన్న విండోలు</string>
+    <string name="workbench_stage_tilted">వంగిన చిన్న విండోలు</string>
+    <string name="workbench_layout">డిఫాల్ట్ లేఅవుట్</string>
+    <string name="workbench_layout_left">ఎడమవైపు</string>
+    <string name="workbench_layout_left_summary">కాలమ్‌లో చిన్న విండోలు</string>
+    <string name="workbench_layout_top">పైన</string>
+    <string name="workbench_layout_top_summary">వరుసలో చిన్న విండోలు</string>
+    <string name="workbench_windows">చిన్న విండోలు</string>
+    <string name="workbench_windows_flat">ఫ్లాట్</string>
+    <string name="workbench_windows_clipped">క్లిప్ చేయబడింది</string>
+    <string name="workbench_windows_tilted">వంచబడింది</string>
+    <string name="workbench_ways_in">ప్రవేశ మార్గాలు</string>
+    <string name="workbench_recents_menu">ఇటీవలివి మెనూ</string>
+    <string name="workbench_recents_menu_summary">యాప్ మెనూలో వర్క్‌బెంచ్‌కు పంపండి</string>
+    <string name="workbench_tile_title">క్విక్ సెట్టింగ్స్ టైల్</string>
+    <string name="workbench_tile_summary">క్విక్ సెట్టింగ్స్‌లో వర్క్‌బెంచ్ టైల్</string>
+    <string name="workbench_shortcut_title">మొదటి స్క్రీన్ షార్ట్‌కట్</string>
+    <string name="workbench_shortcut_summary">మొదటి స్క్రీన్‌పై వర్క్‌బెంచ్ ఐకాన్</string>
+    <string name="workbench_shortcut_unavailable">ఈ లాంచర్ షార్ట్‌కట్‌లను పిన్ చేయలేదు</string>
+    <string name="workbench_add">జోడించు</string>
+    <string name="workbench_added">జోడించబడింది</string>
+    <string name="workbench_tile_adding">క్విక్ సెట్టింగ్స్‌కు వర్క్‌బెంచ్ జోడిస్తోంది</string>
+    <string name="workbench_shortcut_off">వర్క్‌బెంచ్ ఆఫ్‌లో ఉంది</string>
+    <string name="workbench_shortcut_request">వర్క్‌బెంచ్ షార్ట్‌కట్‌ను ఎక్కడ ఉంచాలో ఎంచుకోండి</string>
+    <string name="workbench_add_failed">ఆ మార్గాన్ని జోడించలేకపోయాం</string>
+    <string name="workbench_save_failed">ఆ వర్క్‌బెంచ్ సెట్టింగ్‌ను సేవ్ చేయలేకపోయాం</string>
+</resources>

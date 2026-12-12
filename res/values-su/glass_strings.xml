@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_smoke_none">Euweuh</string>
+    <string name="glass_rim_light_none">Euweuh</string>
+    <string name="glass_rainbow_none">Euweuh</string>
+    <string name="glass_shadow_none">Euweuh</string>
+    <string name="glass_squish_off">Pareum</string>
+    <string name="glass_tap_buzz_off">Pareum</string>
+    <string name="glass_selector_magnify_off">Pareum</string>
+    <string name="glass_clock_weight_heavy">Beurat</string>
+    <string name="glass_clock_roundness_crisp">Seukeut</string>
+    <string name="glass_stage_ok">Okéh</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"ওয়ালপেপার"</string>
+    <string name="glass_preview_background_light">"হাল্কা"</string>
+    <string name="glass_preview_background_lines">লাইন</string>
+    <string name="glass_preview_buttons">"বোতাম"</string>
+    <string name="glass_preview_panels">"প্যানেল"</string>
+    <string name="glass_preview_now_playing">এখন চলছে</string>
+    <string name="glass_preview_tile_internet">"ইন্টারনেট"</string>
+    <string name="glass_preview_channel">Liquid Glass প্রিভিউ</string>
+    <string name="glass_preview_sample_text">এটি একটি নমুনা বিজ্ঞপ্তি</string>
+    <string name="glass_melt_try_title">গলানো চেষ্টা করুন</string>
+    <string name="glass_melt_try_hint">ফোঁটাগুলো একে অন্যের দিকে টানুন। শেষ হলে ফিরে যান</string>
+</resources>

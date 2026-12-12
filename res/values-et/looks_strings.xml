@@ -65,4 +65,8 @@
         <item>Iga lukustuse korral teine vaade</item>
         <item>Iga päev teine vaade</item>
     </string-array>
+    <string name="looks_rename">"Nimeta ümber"</string>
+    <string name="looks_part_shortcuts">Lukustuskuva otseteed</string>
+    <string name="looks_shortcuts_swipe">Pühi üles või puuduta ja hoia, et kasutada</string>
+    <string name="looks_shortcuts_hold">Puuduta ja hoia, et kasutada</string>
 </resources>

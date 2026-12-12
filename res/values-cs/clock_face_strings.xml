@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Restartovat obrazovku uzamčení?</string>
     <string name="clock_faces_restart_message">Přepínání mezi systémovými hodinami a vlastními ciferníky restartuje SystemUI. Obrazovka na chvíli zhasne.</string>
     <string name="clock_faces_note">Náhledy vykresluje SystemUI na tapetě obrazovky uzamčení. Barva, velikost a poloha se na obrazovce uzamčení změní okamžitě.</string>
+    <string name="clock_faces_grid">Mřížkové hodiny</string>
+    <string name="clock_faces_grid_tower">Datum nad jedním vysokým řádkem.</string>
+    <string name="clock_faces_grid_pillar">Hodina nad minutou. Minuty dostanou druhou barvu.</string>
+    <string name="clock_faces_grid_stagger">Čtyři číslice, správná dvojice o 46 dp výš.</string>
+    <string name="clock_faces_grid_block">Jako Tower bez dvojtečky a s hranatými rohy.</string>
+    <string name="clock_faces_grid_gala">Hodiny nad minutami širokými serifovými číslicemi.</string>
+    <string name="clock_faces_grid_column">Čtyři pod sebou seřazené číslice s datem uprostřed.</string>
+    <string name="clock_faces_grid_marquee">Datum nad velkým vystředěným časem.</string>
+    <string name="clock_faces_grid_ledger">Datum, informační řádek a čas, vše u jednoho okraje.</string>
+    <string name="clock_faces_grid_stack">Hodina nad minutou u jednoho okraje.</string>
+    <string name="clock_faces_grid_ticker">Jeden řádek: čas, den a info, velké světlé datum.</string>
+    <string name="clock_faces_grid_card">Den a info, čas, pak velké datum.</string>
+    <string name="clock_faces_color_hue">"Odstín"</string>
+    <string name="clock_faces_brightness">"Jas"</string>
+    <string name="clock_faces_brightness_value">Jas · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Text</string>
+    <string name="clock_faces_weight">Tloušťka</string>
+    <string name="clock_faces_weight_value">Tloušťka · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Tloušťka · Vlastní písma</string>
+    <string name="clock_faces_weight_drawn">Tloušťka určuje šířku tahu nakreslených číslic.</string>
+    <string name="clock_faces_typeface">Písmo</string>
+    <string name="clock_faces_grid_size_hint">Sloupce × řádky na mřížce obrazovky uzamčení</string>
+    <string name="clock_faces_grid_position">Pozice</string>
+    <string name="clock_faces_grid_left">"Vlevo"</string>
+    <string name="clock_faces_grid_center">Střed</string>
+    <string name="clock_faces_grid_right">"Vpravo"</string>
+    <string name="clock_faces_info">Informační řádek</string>
+    <string name="clock_faces_info_off">"Vypnuto"</string>
+    <string name="clock_faces_info_own">Váš text</string>
+    <string name="clock_faces_info_countdown">Odpočet</string>
+    <string name="clock_faces_info_text">Text</string>
+    <string name="clock_faces_info_text_empty">Klepnutím napište řádek pod hodiny</string>
+    <string name="clock_faces_info_label">Popisek</string>
+    <string name="clock_faces_info_label_empty">"Žádné"</string>
+    <string name="clock_faces_info_date">"Datum"</string>
+    <string name="clock_faces_info_date_empty">Vyberte den, do kterého se bude odpočítávat</string>
+    <string name="clock_faces_give_way">Uvolnit místo pro oznámení</string>
+    <string name="clock_faces_give_way_summary">Zmenší se, když se zobrazí oznámení nebo přehrávač médií, a plynule přejde do režimu vždy zapnuto</string>
+    <string name="clock_faces_give_way_size">Velikost s oznámeními</string>
+    <string name="clock_faces_give_way_size_value">Velikost s oznámeními · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Mřížkové hodiny se zmenší na další menší velikost, pokud ji mají.</string>
+    <string name="clock_faces_aod_title">Hodiny pro režim vždy zapnuto</string>
+    <string name="clock_faces_aod_same">Stejné jako na obrazovce uzamčení</string>
+    <string name="clock_faces_aod_same_desc">Vaše hodiny z obrazovky uzamčení tak, jak je režim vždy zapnuto zobrazuje</string>
+    <string name="clock_faces_aod_system">Systémové hodiny si zachovávají vlastní vzhled pro režim vždy zapnuto. Chcete-li zde použít vlastní podobu, vyberte ji v Podobách hodin.</string>
+    <string name="clock_faces_aod_note">Každá podoba se vykresluje tak, jak ji zobrazuje režim vždy zapnuto: bíle a mírně ztlumeně. Velikost, poloha, tloušťka a informační řádek se berou z Podob hodin. Podoba se při přechodu do režimu vždy zapnuto přepne a při probuzení se vrátí zpět.</string>
 </resources>

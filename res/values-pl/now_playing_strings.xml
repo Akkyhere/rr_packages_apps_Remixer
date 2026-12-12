@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Ikona"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klasyczny</string>
+    <string name="remixer_now_playing_classic_tag">Starsze Pixele</string>
+    <string name="remixer_now_playing_art">Okładka albumu</string>
+    <string name="remixer_now_playing_art_tag">Okładka utworu</string>
+    <string name="remixer_now_playing_island">Wyspa też z niej korzysta</string>
+    <string name="remixer_now_playing_island_summary">Ikona pigułki i obraz karty</string>
+    <string name="remixer_now_playing_note">Okładka albumu pojawia się chwilę po każdym dopasowaniu. Do tego czasu, lub gdy utwór nie ma okładki, zastępuje ją ikona Pixel 2026.</string>
+</resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Genstart låseskærmen?</string>
     <string name="clock_faces_restart_message">Når du skifter mellem systemuret og egne urmotiver, genstartes SystemUI. Skærmen bliver sort i et sekund.</string>
     <string name="clock_faces_note">Forhåndsvisningerne tegnes af SystemUI på din baggrund til låseskærmen. Farve, størrelse og placering ændrer låseskærmen med det samme.</string>
+    <string name="clock_faces_grid">Gitter-ure</string>
+    <string name="clock_faces_grid_tower">Datoen over en høj linje.</string>
+    <string name="clock_faces_grid_pillar">Time over minut. Minuttet får den anden farve.</string>
+    <string name="clock_faces_grid_stagger">Fire cifre, det højre par 46 dp højere.</string>
+    <string name="clock_faces_grid_block">Som Tower uden kolon og med firkantede hjørner.</string>
+    <string name="clock_faces_grid_gala">Timer over minutter i brede serif-cifre.</string>
+    <string name="clock_faces_grid_column">Fire cifre over hinanden med datoen i midten.</string>
+    <string name="clock_faces_grid_marquee">Datoen over et stort centreret klokkeslæt.</string>
+    <string name="clock_faces_grid_ledger">Dato, infolinje og klokkeslæt, alt på samme kant.</string>
+    <string name="clock_faces_grid_stack">Time over minut på samme kant.</string>
+    <string name="clock_faces_grid_ticker">Én række: klokkeslæt, dag og info, en stor lys dato.</string>
+    <string name="clock_faces_grid_card">Dag og info, klokkeslættet, derefter en stor dato.</string>
+    <string name="clock_faces_color_hue">"Nuance"</string>
+    <string name="clock_faces_brightness">"Lysstyrke"</string>
+    <string name="clock_faces_brightness_value">Lysstyrke · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Tekst</string>
+    <string name="clock_faces_weight">Vægt</string>
+    <string name="clock_faces_weight_value">Vægt · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Vægt · Skrifttypens egen</string>
+    <string name="clock_faces_weight_drawn">Vægt bestemmer linjebredden på de tegnede cifre.</string>
+    <string name="clock_faces_typeface">Skrifttype</string>
+    <string name="clock_faces_grid_size_hint">Kolonner × rækker på låseskærmens gitter</string>
+    <string name="clock_faces_grid_position">Placering</string>
+    <string name="clock_faces_grid_left">"Venstre"</string>
+    <string name="clock_faces_grid_center">Midten</string>
+    <string name="clock_faces_grid_right">"Højre"</string>
+    <string name="clock_faces_info">Infolinje</string>
+    <string name="clock_faces_info_off">"Fra"</string>
+    <string name="clock_faces_info_own">Din tekst</string>
+    <string name="clock_faces_info_countdown">Nedtælling</string>
+    <string name="clock_faces_info_text">Tekst</string>
+    <string name="clock_faces_info_text_empty">Tryk for at skrive en linje under uret</string>
+    <string name="clock_faces_info_label">Etiket</string>
+    <string name="clock_faces_info_label_empty">"Ingen"</string>
+    <string name="clock_faces_info_date">"Dato"</string>
+    <string name="clock_faces_info_date_empty">Vælg dagen at tælle ned til</string>
+    <string name="clock_faces_give_way">Gør plads til notifikationer</string>
+    <string name="clock_faces_give_way_summary">Skrumper, mens notifikationer eller medieafspilleren vises, og glider over til det altid-tændte display</string>
+    <string name="clock_faces_give_way_size">Størrelse med notifikationer</string>
+    <string name="clock_faces_give_way_size_value">Størrelse med notifikationer · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Gitter-ure skifter til deres næste mindre størrelse, hvis der er en.</string>
+    <string name="clock_faces_aod_title">Altid-tændt-motiv</string>
+    <string name="clock_faces_aod_same">Samme som låseskærm</string>
+    <string name="clock_faces_aod_same_desc">Dit låseskærmsmotiv, sådan som det altid-tændte display tegner det</string>
+    <string name="clock_faces_aod_system">Systemuret beholder sit eget altid-tændte udseende. Vælg et tilpasset motiv under Urmotiver for at bruge et her.</string>
+    <string name="clock_faces_aod_note">Hvert motiv tegnes, som det altid-tændte display viser det: hvidt og lidt nedtonet. Størrelse, placering, vægt og infolinje kommer fra Urmotiver. Motivet skifter til det altid-tændte display, når skærmen går i dvale, og tilbage, når den vågner.</string>
 </resources>

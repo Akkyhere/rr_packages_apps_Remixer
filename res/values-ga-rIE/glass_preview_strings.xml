@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">Páipéar balla</string>
+    <string name="glass_preview_background_light">Solas</string>
+    <string name="glass_preview_buttons">Cnaipí</string>
+    <string name="glass_preview_panels">Painéil</string>
+    <string name="glass_preview_now_playing">Anois ag imirt</string>
+    <string name="glass_preview_tile_internet">Idirlíon</string>
+</resources>

@@ -73,4 +73,8 @@
         <item>Bei jedem Entsperren ein anderer Look</item>
         <item>Jeden Tag ein anderer Look</item>
     </string-array>
+    <string name="looks_rename">"Umbenennen"</string>
+    <string name="looks_part_shortcuts">Verknüpfungen des Sperrbildschirms</string>
+    <string name="looks_shortcuts_swipe">Nach oben wischen oder gedrückt halten zum Verwenden</string>
+    <string name="looks_shortcuts_hold">Zum Verwenden gedrückt halten</string>
 </resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">பணிமேசை</string>
+    <string name="workbench_settings_summary">ஒரே திரையில் அதிகபட்சம் ஐந்து சமீபத்திய ஆப்கள்</string>
+    <string name="workbench_feature">பணிமேசை</string>
+    <string name="workbench_feature_summary">சமீபத்திய ஆப்களை ஒரே திரையில் ஒன்றாகப் பயன்படுத்து</string>
+    <string name="workbench_stage_off">பணிமேடை அணைக்கப்பட்டுள்ளது</string>
+    <string name="workbench_stage_left">இடது பக்கப் பட்டை</string>
+    <string name="workbench_stage_top">மேல் பட்டை</string>
+    <string name="workbench_stage_flat">தட்டையான சிறிய சாளரங்கள்</string>
+    <string name="workbench_stage_clipped">வெட்டப்பட்ட சிறிய சாளரங்கள்</string>
+    <string name="workbench_stage_tilted">சாய்ந்த சிறிய சாளரங்கள்</string>
+    <string name="workbench_layout">இயல்புநிலை அமைப்பு</string>
+    <string name="workbench_layout_left">இடதுபுறத்தில்</string>
+    <string name="workbench_layout_left_summary">நெடுவரிசையில் சிறிய சாளரங்கள்</string>
+    <string name="workbench_layout_top">மேலே</string>
+    <string name="workbench_layout_top_summary">வரிசையில் சிறிய சாளரங்கள்</string>
+    <string name="workbench_windows">சிறிய சாளரங்கள்</string>
+    <string name="workbench_windows_flat">தட்டையான</string>
+    <string name="workbench_windows_clipped">வெட்டப்பட்ட</string>
+    <string name="workbench_windows_tilted">சாய்ந்த</string>
+    <string name="workbench_ways_in">உள்ளிடும் வழிகள்</string>
+    <string name="workbench_recents_menu">சமீபத்தியவை மெனு</string>
+    <string name="workbench_recents_menu_summary">ஆப் மெனுவில் பணிமேடைக்கு அனுப்பு</string>
+    <string name="workbench_tile_title">விரைவு அமைப்புகள் கட்டம்</string>
+    <string name="workbench_tile_summary">விரைவு அமைப்புகளில் பணிமேடை கட்டம்</string>
+    <string name="workbench_shortcut_title">முகப்புத் திரை குறுக்குவழி</string>
+    <string name="workbench_shortcut_summary">முகப்புத் திரையில் பணிமேடை ஐகான்</string>
+    <string name="workbench_shortcut_unavailable">இந்த துவக்கி குறுக்குவழிகளைப் பின் செய்ய முடியாது</string>
+    <string name="workbench_add">சேர்</string>
+    <string name="workbench_added">சேர்ந்தது</string>
+    <string name="workbench_tile_adding">விரைவு அமைப்புகளில் பணிமேடை சேர்க்கப்படுகிறது</string>
+    <string name="workbench_shortcut_off">பணிமேடை அணைக்கப்பட்டுள்ளது</string>
+    <string name="workbench_shortcut_request">பணிமேடை குறுக்குவழியை எங்கு வைப்பது என்று தேர்ந்தெடு</string>
+    <string name="workbench_add_failed">அந்த வழியில் சேர்க்க முடியவில்லை</string>
+    <string name="workbench_save_failed">அந்த பணிமேடை அமைப்பைச் சேமிக்க முடியவில்லை</string>
+</resources>

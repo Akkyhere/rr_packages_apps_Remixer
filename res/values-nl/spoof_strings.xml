@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Geen apps geselecteerd"</string>
     <string name="hide_developer_status_empty">Kies de apps die niet werken wanneer ontwikkelaarsopties of USB-foutopsporing aan staan</string>
     <string name="hide_developer_status_clear">Wissen</string>
+    <string name="ts_import_keybox_summary">Importeer een keybox XML-bestand, of haal er een uit een opname</string>
+    <string name="ts_keybox_extract_failed">Kon geen keybox lezen uit dat bestand: %s</string>
+    <string name="ts_auto_target">Nieuwe apps automatisch toevoegen</string>
+    <string name="ts_auto_target_summary">Nieuw geïnstalleerde apps automatisch aan de doellijst toevoegen. Winkels, root- en systeemtools en proxyclients worden altijd overgeslagen.</string>
 </resources>

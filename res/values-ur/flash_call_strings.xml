@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"آنے والی کالیں"</string>
+    <string name="flashlight_on_call_title">آنے والی کال پر فلیش لائٹ جھپکائیں</string>
+    <string name="flashlight_on_call_ignore_dnd_title">ڈسٹرب نہ کریں نظر انداز کریں</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">ڈسٹرب نہ کریں فعال ہو تب بھی جھپکائیں</string>
+    <string name="flashlight_on_call_rate_title">جھپکنے کی شرح</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"غیر فعال"</item>
+        <item>جب بجتی ہے۔</item>
+        <item>جب رنگر خاموش ہو</item>
+        <item>مکمل خاموشی میں (رنگر اور وائبریشن بند)</item>
+        <item>"ہمیشہ"</item>
+    </string-array>
+</resources>

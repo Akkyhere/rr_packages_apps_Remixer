@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_apply">Bruk</string>
+    <string name="charging_off">Av</string>
+    <string name="charging_source_nothing">Ingenting</string>
+    <string name="charging_speed_fast">Snøgg</string>
+    <string name="charging_speed_super">Sers snøgg</string>
+    <string name="charging_label_normal">Lading</string>
+    <string name="charging_label_fast">Snøgglading</string>
+    <string name="charging_effects_off">Av</string>
+    <string name="charging_effects_lockscreen">Låseskjerm</string>
+    <string name="charging_effects_green">Grøn</string>
+</resources>

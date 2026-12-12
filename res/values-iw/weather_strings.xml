@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">הצג מזג אוויר בתוך עיצובי שעון שיש בהם מקום לכך</string>
     <string name="remixer_weather_service">שירות מזג אוויר</string>
     <string name="remixer_weather_page_summary">מזג אוויר במסך הנעילה ומה הוא מציג</string>
+    <string name="weather_category_source">מקור</string>
 </resources>

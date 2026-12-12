@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Araç satırı</string>
     <string name="sidebar_tools_summary">Uygulamalarınızın altında ekran görüntüsü ve el feneri</string>
     <string name="sidebar_footer">Tutamaç, vurgu renginizde ince bir çizgidir; kenar boyunca taşımak için sürükleyin. Hareketle gezinmede yalnızca kendi kenar bölümünü kaplar, geri her yerde çalışır.</string>
+    <string name="pie_category_where">Nerede açılır</string>
+    <string name="pie_category_look">Görünüm</string>
+    <string name="three_finger_swipe_title">Üç parmakla aşağı kaydırma</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Eylem yok</item>
+        <item>"Ekran görüntüsü"</item>
+        <item>Kısmi ekran görüntüsü</item>
+        <item>"Son uygulamalar"</item>
+        <item>Son uygulama</item>
+        <item>"Bölünmüş ekran"</item>
+        <item>"Kamerayı aç"</item>
+        <item>Müziği oynat veya duraklat</item>
+        <item>Zil sesi modunu değiştir</item>
+        <item>Ekranı kapat</item>
+        <item>"Asistan"</item>
+    </string-array>
 </resources>

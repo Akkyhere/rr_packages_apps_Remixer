@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Të rinisët ekrani i kyçjes?</string>
     <string name="clock_faces_restart_message">Kalimi midis orës së sistemit dhe pamjeve të personalizuara e rinis SystemUI. Ekrani errësohet për një sekondë.</string>
     <string name="clock_faces_note">Pamjet vizatohen nga SystemUI mbi imazhin e sfondit të ekranit të kyçjes. Ngjyra, madhësia dhe pozicioni ndryshojnë menjëherë ekranin e kyçjes.</string>
+    <string name="clock_faces_grid">Orët e rrjetit</string>
+    <string name="clock_faces_grid_tower">Data mbi një rresht të lartë.</string>
+    <string name="clock_faces_grid_pillar">Ora mbi minutën. Minuta merr ngjyrën e sekondave.</string>
+    <string name="clock_faces_grid_stagger">Katër shifra, çifti i djathtë i vendosur 46 dp më lart.</string>
+    <string name="clock_faces_grid_block">Si Tower pa dy pikat dhe me cepa katrorë.</string>
+    <string name="clock_faces_grid_gala">Orët mbi minutat me shifra serif të gjera.</string>
+    <string name="clock_faces_grid_column">Katër shifra të grumbulluara me datën në mes.</string>
+    <string name="clock_faces_grid_marquee">Data mbi një orë të madhe të qendërzuar.</string>
+    <string name="clock_faces_grid_ledger">Data, rreshti i informacionit dhe ora, të gjitha në një skaj.</string>
+    <string name="clock_faces_grid_stack">Ora mbi minutën në një skaj.</string>
+    <string name="clock_faces_grid_ticker">Një rresht: ora, dita dhe informacioni, një datë e madhe e lehtë.</string>
+    <string name="clock_faces_grid_card">Dita dhe informacioni, ora, pastaj një datë e madhe.</string>
+    <string name="clock_faces_color_hue">"Nuanca"</string>
+    <string name="clock_faces_brightness">"Ndriçimi"</string>
+    <string name="clock_faces_brightness_value">Ndriçimi · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Tekst</string>
+    <string name="clock_faces_weight">Pesha</string>
+    <string name="clock_faces_weight_value">Pesha · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Pesha · E vetë shfaqjes</string>
+    <string name="clock_faces_weight_drawn">Pesha përcakton trashësinë e vijës së shifrave të vizatuar.</string>
+    <string name="clock_faces_typeface">Stili i shkronjave</string>
+    <string name="clock_faces_grid_size_hint">Kolona × rreshta në rrjetin e ekranit të kyçjes</string>
+    <string name="clock_faces_grid_position">Pozicioni</string>
+    <string name="clock_faces_grid_left">"Majtas"</string>
+    <string name="clock_faces_grid_center">Qendër</string>
+    <string name="clock_faces_grid_right">"Djathtas"</string>
+    <string name="clock_faces_info">Rreshti i informacionit</string>
+    <string name="clock_faces_info_off">"Joaktiv"</string>
+    <string name="clock_faces_info_own">Teksti yt</string>
+    <string name="clock_faces_info_countdown">Numërim mbrapsht</string>
+    <string name="clock_faces_info_text">Tekst</string>
+    <string name="clock_faces_info_text_empty">Prek për të shkruar një rresht nën orë</string>
+    <string name="clock_faces_info_label">Etiketa</string>
+    <string name="clock_faces_info_label_empty">"Asnjë"</string>
+    <string name="clock_faces_info_date">"Data"</string>
+    <string name="clock_faces_info_date_empty">Zgjidh ditën për të numëruar deri tek</string>
+    <string name="clock_faces_give_way">Lër vend për njoftimet</string>
+    <string name="clock_faces_give_way_summary">Zvogëlohet kur shfaqen njoftimet ose lojtësi i medias, dhe rrëshqet në ekranin ambient</string>
+    <string name="clock_faces_give_way_size">Madhësia me njoftimet</string>
+    <string name="clock_faces_give_way_size_value">Madhësia me njoftimet · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Orët e rrjetit zvogëlohen në madhësinë e tyre më të vogël të radhës, kur kanë një.</string>
+    <string name="clock_faces_aod_title">Pamja gjithmonë aktive</string>
+    <string name="clock_faces_aod_same">Njëjtë si ekrani i kyçjes</string>
+    <string name="clock_faces_aod_same_desc">Pamja jote e ekranit të kyçjes, siç e shfaq ekrani gjithmonë aktiv</string>
+    <string name="clock_faces_aod_system">Ora e sistemit mban pamjen e vet gjithmonë aktive. Zgjidh një pamje të personalizuar te Pamjet e orës për ta përdorur këtu.</string>
+    <string name="clock_faces_aod_note">Çdo pamje shfaqet siç e tregon ekrani gjithmonë aktiv: e bardhë dhe pak e errët. Madhësia, pozicioni, pesha dhe rreshti i informacionit vijnë nga Pamjet e orës. Pamja ndërrohet kur ekrani kalon në gjithmonë aktiv dhe kthehet kur zgjohet.</string>
 </resources>

@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">ສະແດງສະພາບອາກາດໃນໜ້າປັດໂມງທີ່ມີບ່ອນພໍ</string>
     <string name="remixer_weather_service">ບໍລິການສະພາບອາກາດ</string>
     <string name="remixer_weather_page_summary">ສະພາບອາກາດໜ້າຈໍລັອກ ແລະ ສິ່ງທີ່ສະແດງ</string>
+    <string name="weather_category_source">ແຫຼ່ງ</string>
 </resources>

@@ -65,4 +65,8 @@
         <item>Har qulflashda boshqa ko‘rinish</item>
         <item>Har kuni boshqa ko‘rinish</item>
     </string-array>
+    <string name="looks_rename">"Qayta nomlash"</string>
+    <string name="looks_part_shortcuts">Ekran qulfi yorliqlari</string>
+    <string name="looks_shortcuts_swipe">Yuqoriga suring yoki ishlatish uchun bosib turing</string>
+    <string name="looks_shortcuts_hold">Ishlatish uchun bosib turing</string>
 </resources>

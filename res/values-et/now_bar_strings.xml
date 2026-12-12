@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Muuda"</string>
     <string name="now_bar_glance_settings">Google\'i rakenduse seaded</string>
     <string name="now_bar_glance_settings_summary">Kus seadistatakse Pilguga ja selle Spordi, kui Google\'i rakendus seda selles seadmes pakub</string>
+    <string name="now_bar_modes">Mitte segada ja režiimid</string>
+    <string name="now_bar_modes_summary">Sisselülitatud režiim ja selle lõppemise aeg</string>
+    <string name="now_bar_above_fingerprint">Sõrmejälje anduri kohal</string>
+    <string name="now_bar_above_fingerprint_summary">Hoiab riba sõrmejälje ikoonist eemal</string>
+    <string name="now_bar_show_activities">Tegevused</string>
+    <string name="now_bar_show_live">Otse</string>
+    <string name="now_bar_show_device">"Seade"</string>
 </resources>

@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Non hai ningunha aplicación seleccionada"</string>
     <string name="hide_developer_status_empty">Escolle as aplicacións que non funcionan mentres as opcións de programador ou a depuración USB están activadas</string>
     <string name="hide_developer_status_clear">Limpar</string>
+    <string name="ts_import_keybox_summary">Importa un ficheiro XML de keybox, ou extrae un dun rexistro de captura</string>
+    <string name="ts_keybox_extract_failed">Non se puido ler unha keybox dese ficheiro: %s</string>
+    <string name="ts_auto_target">Engadir automaticamente as aplicacións novas</string>
+    <string name="ts_auto_target_summary">Engade automaticamente ao listado de destino as aplicacións recén instaladas. As tendas, as ferramentas de root e do sistema e os clientes proxy omítense sempre.</string>
 </resources>

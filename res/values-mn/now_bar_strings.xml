@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Өөрчлөх"</string>
     <string name="now_bar_glance_settings">Google аппын тохиргоо</string>
     <string name="now_bar_glance_settings_summary">At a Glance болон түүний Sports-ийг хаана тохируулах, Google апп энэ төхөөрөмж дээр санал болгох үед</string>
+    <string name="now_bar_modes">Бүү саад бол ба горимууд</string>
+    <string name="now_bar_modes_summary">Идэвхтэй горим болон түүний дуусах цаг</string>
+    <string name="now_bar_above_fingerprint">Хурууны хээний мэдрэгчийн дээр</string>
+    <string name="now_bar_above_fingerprint_summary">Самбарыг хурууны хээний дүрсээс цэвэр байлгана</string>
+    <string name="now_bar_show_activities">Үйл ажиллагаа</string>
+    <string name="now_bar_show_live">Шууд</string>
+    <string name="now_bar_show_device">"Төхөөрөмж"</string>
 </resources>

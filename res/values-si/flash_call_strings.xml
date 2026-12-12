@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"එන ඇමතුම්"</string>
+    <string name="flashlight_on_call_title">ඇතුළු ඇමතුමකදී සැණෙළි ආලෝකය දල්වන්න</string>
+    <string name="flashlight_on_call_ignore_dnd_title">බාධා නොකරන්න නොසලකා හරින්න</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">බාධා නොකරන්න සක්‍රිය විට පවා දල්වන්න</string>
+    <string name="flashlight_on_call_rate_title">දල්වීමේ වේගය</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"අබලයි"</item>
+        <item>නාද වන විට</item>
+        <item>නාදය නිශ්ශබ්ද විට</item>
+        <item>සම්පූර්ණයෙන් නිශ්ශබ්ද විට (නාදයක් හෝ කම්පනයක් නැත)</item>
+        <item>"සැමවිටම"</item>
+    </string-array>
+</resources>

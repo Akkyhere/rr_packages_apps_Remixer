@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Хэрэгслийн мөр</string>
     <string name="sidebar_tools_summary">Аппуудынхаа доор дэлгэцийн зураг дарах ба гар чийдэн</string>
     <string name="sidebar_footer">Бариул нь таны өнгөт зохицолтой нимгэн шугам; ирмэгийн дагуу чирэн зөөнө. Зангаагаар навигаци хийхэд зөвхөн өөрийн хэсэгт байрлаж, бусад газарт буцах зангаа ажиллана.</string>
+    <string name="pie_category_where">Хаана нээгдэх</string>
+    <string name="pie_category_look">Харагдац</string>
+    <string name="three_finger_swipe_title">Гурван хуруугаар доош шударна уу</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Үйлдэлгүй</item>
+        <item>"Дэлгэцийн зураг дарах"</item>
+        <item>Хэсэгчилсэн дэлгэцийн зураг дарах</item>
+        <item>"Саяхны апп"</item>
+        <item>Сүүлийн апп</item>
+        <item>"Дэлгэцийг хуваах"</item>
+        <item>"Камерыг нээх"</item>
+        <item>Хөгжим тоглуулах эсвэл түр зогсоох</item>
+        <item>Хонхны горимыг солих</item>
+        <item>"Дэлгэц унтраах"</item>
+        <item>"Туслах"</item>
+    </string-array>
 </resources>

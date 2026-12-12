@@ -48,4 +48,12 @@
     <string name="wallpaper_apply_lock">قۇلۇپ ئېكران</string>
     <string name="remixer_settings_style_original">ئەسلى</string>
     <string name="remixer_navbar_category">يولباشچى بالداق</string>
+    <string name="sb_category_general">ئادەتتىكى</string>
+    <string name="theme_category_style">ئۇسلۇب</string>
+    <string name="lock_category_clock">سائەت</string>
+    <string name="lock_category_fingerprint">بارماق ئىزى</string>
+    <string name="lock_category_media">ۋاسىتە</string>
+    <string name="lock_category_charging">توكلاۋاتىدۇ</string>
+    <string name="nav_category_gestures">قول ئىشارەت</string>
+    <string name="navbar_category_buttons">توپچە</string>
 </resources>

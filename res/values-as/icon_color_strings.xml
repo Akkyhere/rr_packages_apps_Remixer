@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">ৰঙৰ আইকন</string>
+    <string name="icon_colors_default">"ডিফ’ল্ট"</string>
+    <string name="icon_colors_accent">এক্সেণ্ট</string>
+    <string name="icon_colors_custom">কাষ্টম</string>
+    <string name="icon_colors_wallpaper">"ৱালপেপাৰ"</string>
+    <string name="icon_colors_app">ধৱল এপ</string>
+    <string name="icon_colors_lock">"লক স্ক্ৰীন"</string>
+    <string name="icon_colors_lock_summary">লক স্ক্ৰীনৰ আইকন, বাহকৰ নাম আৰু বেটাৰী</string>
+    <string name="icon_colors_shade">শেড হেডাৰ</string>
+    <string name="icon_colors_shade_summary">ক্ষিপ্ৰ ছেটিঙৰ ওপৰত ঘড়ী, আইকন আৰু বেটাৰী</string>
+    <string name="icon_colors_warnings">বেটাৰী সতৰ্কবাণী</string>
+    <string name="icon_colors_warnings_summary">সেউজ চাৰ্জিং, ৰঙা কম, কমলা সঞ্চয়</string>
+    <string name="icon_colors_hue">Hue</string>
+    <string name="icon_colors_pick">যিকোনো ৰং বাছক</string>
+    <string name="icon_colors_pick_summary">যিকোনো ৰং চলিব। গাঢ় আৰু পোহৰীয়া দণ্ডৰ বাবে ইয়াৰ এটা শেড পোৱা যায় যিটো পঢ়িবলৈ সহজ হৈ থাকে।</string>
+    <string name="icon_colors_parts">এইবোৰ ৰঙা কৰক</string>
+    <string name="icon_colors_clock">"ঘড়ী"</string>
+    <string name="icon_colors_notifications">"জাননী"</string>
+    <string name="icon_colors_signal">মোবাইল সংকেত</string>
+    <string name="icon_colors_wifi">"ৱাই-ফাই"</string>
+    <string name="icon_colors_battery">"বেটাৰী"</string>
+    <string name="icon_colors_other">আন আইকন</string>
+    <string name="icon_colors_traffic">নেটৱৰ্ক ট্ৰেফিক</string>
+    <string name="icon_colors_note">তৎক্ষণাত প্ৰয়োগ হয়, System UI পুনৰাৰম্ভ নহয়। সিগনেল আৰু Wi-Fiয়ে সিগনেল আৰু Wi-Fi আইকনৰ অধীনত বাছনি কৰা শৈলী ৰাখে।</string>
+</resources>

@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Arată vremea în cadranele de ceas care au loc pentru ea</string>
     <string name="remixer_weather_service">Serviciul meteo</string>
     <string name="remixer_weather_page_summary">Vremea de pe ecranul de blocare și ce afișează</string>
+    <string name="weather_category_source">Sursă</string>
 </resources>

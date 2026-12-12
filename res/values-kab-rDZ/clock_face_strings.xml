@@ -5,4 +5,13 @@
     <string name="clock_faces_color_default">Akk-a kan</string>
     <string name="clock_faces_size">Tiddi</string>
     <string name="clock_faces_restart">Ales tanekra</string>
+    <string name="clock_faces_color_hue">Tiɣmi</string>
+    <string name="clock_faces_brightness">Abruṛeq</string>
+    <string name="clock_faces_text">Aḍris</string>
+    <string name="clock_faces_grid_left">Azelmad</string>
+    <string name="clock_faces_grid_right">Ayeffus</string>
+    <string name="clock_faces_info_off">Insa</string>
+    <string name="clock_faces_info_text">Aḍris</string>
+    <string name="clock_faces_info_label_empty">Ulac</string>
+    <string name="clock_faces_info_date">Azemz</string>
 </resources>

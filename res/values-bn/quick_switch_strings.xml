@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">লঞ্চার</string>
+    <string name="quick_switch_title">দ্রুত পরিবর্তন</string>
+    <string name="quick_switch_intro">আপনার হোম স্ক্রিন ও সাম্প্রতিক অ্যাপ একসময়ে একটিমাত্র লঞ্চার থেকে আসে।</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"ব্যবহারে আছে"</string>
+    <string name="quick_switch_selected">"বেছে নেওয়া হয়েছে"</string>
+    <string name="quick_switch_double_tap_title">ডাবল ট্যাপে ঘুম</string>
+    <string name="quick_switch_double_tap_summary">হোম স্ক্রিনের খালি জায়গায়</string>
+    <string name="quick_switch_hide_pill_title">জেসচার পিল লুকান</string>
+    <string name="quick_switch_foot">প্রতিটি লঞ্চারের নিজস্ব হোম স্ক্রিন থাকে। Neon আইকন, Slim ও Spin সাম্প্রতিক অ্যাপ RR Launcher-এই থাকবে।</string>
+    <string name="quick_switch_restart_into">পুনরায় চালু করে <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ব্যবহার করুন</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>-এ পরিবর্তন করবেন?</string>
+    <string name="quick_switch_confirm_message">পরিবর্তনের জন্য ফোনটি সিস্টেম পুনরায় চালু করবে। খোলা অ্যাপ বন্ধ হবে। ফিরে আসার জন্য আপনার <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> হোম স্ক্রিন সংরক্ষিত থাকবে।</string>
+    <string name="quick_switch_confirm_restart">"রিস্টার্ট করুন"</string>
+</resources>

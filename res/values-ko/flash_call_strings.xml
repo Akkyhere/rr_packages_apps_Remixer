@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"수신 전화"</string>
+    <string name="flashlight_on_call_title">전화 수신 시 손전등을 깜빡입니다.</string>
+    <string name="flashlight_on_call_ignore_dnd_title">방해 금지를 무시하세요</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">방해금지 모드가 활성화된 경우에도 깜빡임 현상이 발생합니다.</string>
+    <string name="flashlight_on_call_rate_title">깜박임 속도</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"사용 중지됨"</item>
+        <item>벨이 울릴 때</item>
+        <item>벨소리가 무음일 때</item>
+        <item>완전히 무음일 때 (벨소리나 진동이 전혀 없음)</item>
+        <item>"항상"</item>
+    </string-array>
+</resources>

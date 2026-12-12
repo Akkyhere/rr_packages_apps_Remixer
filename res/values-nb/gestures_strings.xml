@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Verktøyrad</string>
     <string name="sidebar_tools_summary">Skjermbilde og lommelykt under appene dine</string>
     <string name="sidebar_footer">Håndtaket er en tynn strek i aksentfargen din; dra det for å flytte det langs kanten. Med navigasjon via bevegelser dekker det bare sin egen del av kanten, og tilbake fungerer alle andre steder.</string>
+    <string name="pie_category_where">Hvor den åpnes</string>
+    <string name="pie_category_look">Utseende</string>
+    <string name="three_finger_swipe_title">Tre fingre ned</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Ingen handling</item>
+        <item>"Skjermbilde"</item>
+        <item>Delvis skjermbilde</item>
+        <item>"Nylige apper"</item>
+        <item>Siste app</item>
+        <item>"Delt skjerm"</item>
+        <item>"Åpne kameraet"</item>
+        <item>Spill av eller pause musikk</item>
+        <item>Endre ringemodus</item>
+        <item>"Slå av skjermen"</item>
+        <item>"Assistent"</item>
+    </string-array>
 </resources>

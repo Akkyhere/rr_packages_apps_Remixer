@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">I-Island</string>
+    <string name="island_summary">Izinkomba zesikhathi sangempela ezungeze ikhamera</string>
+    <string name="island_show">Bonisa i-island</string>
+    <string name="island_preview">Ukubuka kuqala: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Konke"</string>
+    <string name="island_size">"Usayizi"</string>
+    <string name="island_pill">Upilisi</string>
+    <string name="island_pill_summary">Ukuthi i-island inde kangakanani. Ukungu-100 kuyinjwayelo</string>
+    <string name="island_thickness">Ubukhulu</string>
+    <string name="island_thickness_summary">Ukuthi i-island iphakeme kangakanani. Ukwehlisa kuyenza ibe mncane</string>
+    <string name="island_lens">Umgodi wekhamera</string>
+    <string name="island_lens_summary">Isiyingi esizungeze umgodi wekhamera. Ukungu-100 kuhambisana nomgodi, futhi kusale kumbozwe</string>
+    <string name="island_look">Ukubukeka</string>
+    <string name="island_rim">Umbala womphetho</string>
+    <string name="island_apply">"Faka"</string>
+    <string name="island_applied">Kusetshenzisiwe</string>
+    <string name="island_sweep">Ukushaya</string>
+    <string name="island_surface">Indawo</string>
+    <string name="island_rim_strength">Amandla okukhanya komphetho</string>
+    <string name="island_rim_strength_summary">Ukuqina komugqa ozungeze i-pill nekhadi elivulekile</string>
+    <string name="island_card_density">Ukuminyana kwekhadi</string>
+    <string name="island_motion">Ukunyakaza nokuthinta</string>
+    <string name="island_motion_summary">Uma uphuma ohlelweni lwayo ubuyela ekhaya</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Umsebenzi wesibili wahlukana njengebhamuza</string>
+    <string name="island_card_swipe">Ukuswayiphela kwekhadi ngakwesobunxele/kwesokudla</string>
+    <string name="island_bubble_swipe">Ukuswayiphela kwebhamuza ngakwesobunxele/kwesokudla</string>
+    <string name="island_tap_action">Isenzo sokuthinta</string>
+    <string name="island_hold_action">Isenzo sokuthinta isikhathi eside</string>
+    <string name="island_card_timeout">Ukuwohloka kwekhadi ngokuzenzakalelayo</string>
+    <string name="island_sweep_category">Ukukhanya komphetho</string>
+    <string name="island_sweep_glow">Ukukhanya kwesimo sebha</string>
+    <string name="island_sweep_glow_summary">Ukuzungeza okufushane komphetho ezenzakalweni ezikhethiwe ze-island</string>
+    <string name="island_sweep_color">Umbala wokukhanya</string>
+    <string name="island_sweep_style">Isitayela sokukhanya</string>
+    <string name="island_sweep_events">Izibambi zokukhanya</string>
+    <string name="island_shows">Okuboniswayo</string>
+    <string name="island_shows_ringer">Isikhali</string>
+    <string name="island_calls_messages">Amakholi nemilayezo</string>
+    <string name="island_photo_first">Isithombe kuqala</string>
+    <string name="island_photo_first_summary">Isithombe somshayi-kholi noma somthumeli isikhathi se-3 s, bese kuba isithonjana sohlelo</string>
+    <string name="island_messages_popup">Imilayezo esikhundleni sezivelezi</string>
+    <string name="island_messages_popup_summary">Izingxoxo zivela ku-island, hhayi njengesaziso esiphezulu</string>
+    <string name="island_message_preview">Ukubuka kuqala komlayezo</string>
+    <string name="island_message_preview_summary">Bonisa okushiwo umlayezo, hhayi nje ukuthi ubathumele bani</string>
+    <string name="island_all_popups">Zonke izaziso zePop-up</string>
+    <string name="island_all_popups_summary">Qondisa izexwayiso eziphezulu ku-island usebenzisa isihlungo esiphephile</string>
+    <string name="island_extras">Izengezo zekhadi</string>
+    <string name="island_music_art_blur">Ingemuva elifiphele lealbhamu</string>
+    <string name="island_music_art_blur_summary">Ukuthinta okuthambile kwekhava yomculo ngemuva kwekhadi lomculo</string>
+    <string name="island_charging_persistent">Gcina ngenkathi ushaja</string>
+    <string name="island_charging_persistent_summary">Hlala ebhalweni lesimo kuze kususwe ukuxhunywa</string>
+    <string name="island_buds_persistent">Gcina ama-earbuds ku-island</string>
+    <string name="island_buds_persistent_summary">Kuvaliwe kubonisa isaziso esifushane sokuxhuma; kuvulekile kuhlala kuze kube sekugcineni kokuxhuma</string>
+    <string name="island_battery">"Ibhethri"</string>
+    <string name="island_calm_bars">Amabha acwebile</string>
+    <string name="island_calm_bars_summary">Amabha omculo amile ngombala wealbhamu</string>
+    <string name="island_hide_fullscreen">Fihla ezinhlelweni ezigcwele isikrini</string>
+    <string name="island_hide_fullscreen_summary">Imidlalo nevidiyo zigcina isikrini sonke</string>
+    <string name="island_fullscreen_mode">Ukuziphatha kokugcwele isikrini</string>
+    <string name="island_hide_landscape">Fihla ngokuma ngobude</string>
+    <string name="island_footer">Akukho okudwetshwayo lapho kungekho okushintshayo. Amasikhathi ashaya kanye ngomzuzwana, futhi kuphela lapho ukwazi ukuwabona.</string>
+    <string-array name="island_looks">
+        <item>I-Halo</item>
+        <item>Iglasi</item>
+        <item>I-Neon</item>
+        <item>I-Ghost</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Umsebenzi"</item>
+        <item>Umbala oyinhloko</item>
+        <item>"Okumpunga"</item>
+        <item>"Valiwe"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>I-Dynamic Monet Tint</item>
+        <item>I-Pitch AMOLED Black</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Okuncane</item>
+        <item>Okujwayelekile</item>
+        <item>Kukhulu</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Ukundiza-ngaphakathi</item>
+        <item>Ukuphakama</item>
+        <item>Ukumunca</item>
+        <item>"Valiwe"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Ohlakaniphile (cashisa okukodwa, shintsha amakhasi amaningi)</item>
+        <item>Cashisa njalo</item>
+        <item>Shintsha amakhadi kuphela</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Chitha"</item>
+        <item>Shintshanisa nebha eyinhloko</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Vula ikhadi</item>
+        <item>"Vula uhlelo lokusebenza"</item>
+        <item>Isenzo esiyinhloko (dlala/misa)</item>
+        <item>Nciphisa ibe yisiyingi</item>
+        <item>"Chitha"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Valiwe"</item>
+        <item>"Imizuzwana emi-5"</item>
+        <item>Amasekhondi angu-8</item>
+        <item>"15 amasekhondi"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Umbala wesenzo / wealbhamu</item>
+        <item>Umbala oyinhloko</item>
+        <item>Umbala wesipektramu weprizimu</item>
+        <item>Okumhlophe kuphela</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Okuqinile (0.9 s)</item>
+        <item>Okulinganiselwe (1.2 s)</item>
+        <item>Okuthambile (1.8 s)</item>
+        <item>Ukuzungeza okuphindwe kabili</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Izaziso ezintsha"</item>
+        <item>Ukushintsha kombhalo</item>
+        <item>"Iyashaja"</item>
+        <item>Ukuvulwa kwekhadi</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Fihla konke</item>
+        <item>Amakholi nezexwayiso ezibalulekile kuphela</item>
+        <item>Iringi yekhamera yeghost kuphela</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Umculo"</item>
+        <item>Umlayezo</item>
+        <item>Isikali sesikhathi</item>
+        <item>Ikholi</item>
+        <item>"Iyashaja"</item>
+        <item>Umphumela</item>
+        <item>"Vula"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Umculo"</item>
+        <item>"Imilayezo"</item>
+        <item>"Amakholi"</item>
+        <item>Izibali sikhathi</item>
+        <item>Iwashi lokumisa</item>
+        <item>"Irekhodi lesikrini"</item>
+        <item>"Iyashaja"</item>
+        <item>Amaphuzu aphilayo</item>
+        <item>Ukuzula</item>
+        <item>Izibuyekezo Eziphilayo</item>
+        <item>Ukurekhoda izwi</item>
+        <item>"Vula"</item>
+        <item>Isilayidi sesexwayiso</item>
+        <item>"I-Flashlight"</item>
+        <item>"Okulandiwe"</item>
+        <item>Izinsimbi zezindlebe</item>
+        <item>"I-Hotspot"</item>
+        <item>"I-VPN"</item>
+        <item>"Okudlala Manje"</item>
+        <item>"Abalingisi"</item>
+        <item>"Ibhethri liphansi"</item>
+        <item>"Ungaphazamisi"</item>
+        <item>"Ibhodi lokumanathisela"</item>
+    </string-array>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Значки сигналу та Wi-Fi</string>
+    <string name="remixer_signal_icon">Сигнал мобільної мережі</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Сигнал</string>
+    <string name="remixer_icon_style_stock">Стандартна</string>
+    <string name="remixer_icon_style_signal_deck">Набір сигналу</string>
+    <string name="remixer_icon_style_wifi_deck">Набір Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Набір %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">Попередній стиль</string>
+    <string name="remixer_icon_style_next">Наступний стиль</string>
+    <string name="remixer_icon_style_matched">Пара зіставлена</string>
+    <string name="remixer_icon_style_mixed">Змішувати та поєднувати</string>
+    <string name="remixer_icon_style_link">Узгоджувати сигнал і Wi-Fi</string>
+    <string name="remixer_icon_style_unlink">Змішувати стилі сигналу та Wi-Fi</string>
+    <string name="remixer_icon_style_level">Рівень %1$d</string>
+    <string name="remixer_icon_style_weaker">Слабший сигнал</string>
+    <string name="remixer_icon_style_stronger">Сильніший сигнал</string>
+    <string name="remixer_icon_style_no_internet">Показувати відсутність інтернету</string>
+    <string name="remixer_icon_style_apply">"Застосувати"</string>
+    <string name="remixer_icon_style_applied">Застосовано</string>
+    <string name="remixer_icon_style_restart_title">Перезапустити SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Рядок стану перезапуститься, щоб завантажити нові значки.</string>
+    <string name="remixer_icon_style_sims_title">Окремі значки SIM</string>
+    <string name="remixer_icon_style_sims_summary">Кожна SIM-картка отримає власний значок у вашому стилі замість згорнутого значка Android</string>
+    <string name="remixer_icon_style_restart">"Перезапустити"</string>
+    <string name="remixer_icon_style_failed">Не вдалося змінити значки</string>
+</resources>

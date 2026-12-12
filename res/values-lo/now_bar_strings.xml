@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"ປ່ຽນ"</string>
     <string name="now_bar_glance_settings">ການຕັ້ງຄ່າແອັບ Google</string>
     <string name="now_bar_glance_settings_summary">ບ່ອນຕັ້ງຄ່າ At a Glance ແລະ Sports ເມື່ອແອັບ Google ເປີດໃຫ້ໃຊ້ໃນອຸປະກອນນີ້</string>
+    <string name="now_bar_modes">ຫ້າມລົບກວນ ແລະ ໂໝດ</string>
+    <string name="now_bar_modes_summary">ໂໝດທີ່ເປີດຢູ່ ແລະ ເວລາສິ້ນສຸດ</string>
+    <string name="now_bar_above_fingerprint">ເໜືອເຊັນເຊີລາຍນິ້ວມື</string>
+    <string name="now_bar_above_fingerprint_summary">ຮັກສາແຖບໃຫ້ຫ່າງຈາກໄອຄອນລາຍນິ້ວມື</string>
+    <string name="now_bar_show_activities">ກິດຈະກຳ</string>
+    <string name="now_bar_show_live">ສົດ</string>
+    <string name="now_bar_show_device">"ອຸປະກອນ"</string>
 </resources>

@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">ਸਮੇਂ ਦੇ ਨਾਲ Flatline</string>
     <string name="sb_clock_flatline_summary">ਚਿੱਪ ਦੇ ਅੰਦਰ RR ਦੀ ਧੜਕਣ ਵਾਲੀ ਲਾਈਨ: ਸੰਗੀਤ ਨਾਲ ਧੜਕਦੀ ਹੈ, ਸੂਚਨਾ ਆਉਣ \'ਤੇ ਉੱਪਰ ਉੱਠਦੀ ਹੈ</string>
+    <string name="sb_privacy_indicators_category">ਗੋਪਨੀਯਤਾ ਸੂਚਕ</string>
+    <string name="sb_mic_camera_indicator_title">ਮਾਈਕ ਅਤੇ ਕੈਮਰਾ ਸੂਚਕ</string>
+    <string name="sb_mic_camera_indicator_summary">ਜਦੋਂ ਕੋਈ ਐਪ ਮਾਈਕ ਜਾਂ ਕੈਮਰਾ ਵਰਤੇ ਤਾਂ ਸੂਚਕ ਦਿਖਾਓ</string>
+    <string name="sb_location_indicator_title">ਸਥਾਨ ਸੂਚਕ</string>
+    <string name="sb_location_indicator_summary">ਜਦੋਂ ਕੋਈ ਐਪ ਸਥਾਨ ਵਰਤੇ ਤਾਂ ਸੂਚਕ ਦਿਖਾਓ</string>
+    <string name="sb_projection_indicator_title">ਸਕ੍ਰੀਨ ਸਾਂਝਾਕਰਨ ਸੂਚਕ</string>
+    <string name="sb_projection_indicator_summary">ਜਦੋਂ ਸਕ੍ਰੀਨ ਸਾਂਝੀ ਜਾਂ ਰਿਕਾਰਡ ਹੋਵੇ ਤਾਂ ਸੂਚਕ ਦਿਖਾਓ</string>
 </resources>

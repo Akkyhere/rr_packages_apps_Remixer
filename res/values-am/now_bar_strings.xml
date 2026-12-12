@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"ለውጥ"</string>
     <string name="now_bar_glance_settings">የGoogle መተግበሪያ ቅንብሮች</string>
     <string name="now_bar_glance_settings_summary">በዚህ መሣሪያ ላይ Google መተግበሪያ ሲያቀርባቸው፣ At a Glance እና Sports የሚዋቀሩበት ቦታ</string>
+    <string name="now_bar_modes">አትረብሽ እና ሁነታዎች</string>
+    <string name="now_bar_modes_summary">በርቶ ያለው ሁነታ እና መቼ እንደሚያበቃ</string>
+    <string name="now_bar_above_fingerprint">ከጣት አሻራ ዳሳሽ በላይ</string>
+    <string name="now_bar_above_fingerprint_summary">አሞሌውን ከጣት አሻራ አዶ ነጻ ያደርጋል</string>
+    <string name="now_bar_show_activities">እንቅስቃሴዎች</string>
+    <string name="now_bar_show_live">ቀጥታ</string>
+    <string name="now_bar_show_device">"መሣሪያ"</string>
 </resources>

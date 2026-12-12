@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"എപ്പോഴും ഓണായ ഡിസ്പ്ലേ"</string>
+    <string name="aod_mode">എപ്പോൾ കാണിക്കും</string>
+    <string name="aod_mode_settings">ക്രമീകരണങ്ങളിൽ സജ്ജീകരിച്ചതുപോലെ</string>
+    <string name="aod_mode_all_day">എല്ലാ ദിവസവും</string>
+    <string name="aod_mode_scheduled">"ഷെഡ്യൂൾ ചെയ്‌തു"</string>
+    <string name="aod_mode_tap_lift">ടാപ്പ് ചെയ്യുക അല്ലെങ്കിൽ ഉയർത്തുക</string>
+    <string name="aod_mode_notifications">പുതിയ അറിയിപ്പുകൾ മാത്രം</string>
+    <string name="aod_mode_scheduled_window">ഷെഡ്യൂൾ ചെയ്‌തത് · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">ആരംഭം</string>
+    <string name="aod_to">അവസാനം</string>
+    <string name="aod_face">"മുഖം"</string>
+    <string name="aod_minmode_title">മിനിമൽ എപ്പോഴും-ഓൺ മോഡ്</string>
+    <string name="aod_minmode_summary">Google Maps പോലുള്ള പിന്തുണയ്ക്കുന്ന ആപ്പുകൾക്ക് എപ്പോഴും-ഓൺ ഡിസ്പ്ലേക്ക് പകരം കുറഞ്ഞ പവർ സ്‌ക്രീൻ കാണിക്കാൻ അനുവദിക്കുക</string>
+    <string name="aod_footer">എല്ലാ ദിവസവും, ടാപ്പ് ചെയ്യുക അല്ലെങ്കിൽ ഉയർത്തുക, പുതിയ അറിയിപ്പുകൾ മാത്രം എന്നിവ എപ്പോഴും-ഓൺ ഡിസ്പ്ലേ ക്രമീകരണം ഒരിക്കൽ മാത്രം മാറ്റും; പിന്നീട് ക്രമീകരണങ്ങളിൽ മാറ്റാം. ഷെഡ്യൂൾ ചെയ്‌തത് തുടക്കത്തിൽ എപ്പോഴും-ഓൺ ഡിസ്പ്ലേ ഓണാക്കും, സ്‌ക്രീൻ അടുത്ത തവണ ഓഫാകുമ്പോൾ മുതൽ; അവസാനം ഓഫാക്കും. Nightstand പ്രവർത്തിക്കുമ്പോഴോ Battery Saver എപ്പോഴും-ഓൺ ഡിസ്പ്ലേ താൽക്കാലികമായി നിർത്തുമ്പോഴോ അത് കാത്തിരിക്കും.</string>
+</resources>

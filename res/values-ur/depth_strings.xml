@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">گہرائی والا وال پیپر</string>
+    <string name="depth_summary">اپنی تصویر کا مرکزی حصہ گھڑی کے آگے رکھیں</string>
+    <string name="depth_use">گہرائی والا وال پیپر استعمال کریں</string>
+    <string name="depth_stage_description">مقفل اسکرین کا پیش نظارہ۔ دوبارہ چلانے کے لیے ٹیپ کریں</string>
+    <string name="depth_remix">دوبارہ ترتیب دیں</string>
+    <string name="depth_wake">جاگنا</string>
+    <string name="depth_tilt_stepper">جھکاؤ <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">کم جھکاؤ</string>
+    <string name="depth_tilt_more">زیادہ جھکاؤ</string>
+    <string name="depth_live">لائیو</string>
+    <string name="depth_legend_clock">"گھڑی"</string>
+    <string name="depth_legend_subject">مرکزی حصہ</string>
+    <string name="depth_legend_wall">دیوار</string>
+    <string name="depth_legend_unit">dp پورے جھکاؤ پر</string>
+    <string name="depth_clock">"گھڑی"</string>
+    <string name="depth_clock_summary">کسی بھی مقفل اسکرین گھڑی کو آپ کے مرکزی حصے کے مطابق بنائیں</string>
+    <string name="depth_clock_behind">مرکزی حصے کے پیچھے</string>
+    <string name="depth_tag_depth">گہرائی</string>
+    <string name="depth_tag_yours">آپ کا</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · آگے</string>
+    <string name="depth_adjust">گھڑی ایڈجسٹ کریں</string>
+    <string name="depth_adjust_none">جہاں عام طور پر ڈائل ہوتا ہے</string>
+    <string name="depth_adjust_down">نیچے <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">اوپر <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">دائیں <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">بائیں <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"ہو گیا"</string>
+    <string name="depth_adjust_size">"سائز"</string>
+    <string name="depth_adjust_fit">مرکزی حصے کے مطابق کریں</string>
+    <string name="depth_adjust_canvas">مقفل اسکرین گھڑی۔ اسے منتقل کرنے کے لیے گھسیٹیں، یا سائز بدلنے کے لیے کونے کا دستہ گھسیٹیں</string>
+    <string name="depth_adjust_move_up">گھڑی کو اوپر منتقل کریں</string>
+    <string name="depth_adjust_move_down">گھڑی کو نیچے منتقل کریں</string>
+    <string name="depth_adjust_move_left">گھڑی کو بائیں منتقل کریں</string>
+    <string name="depth_adjust_move_right">گھڑی کو دائیں منتقل کریں</string>
+    <string name="depth_framing_stacked">تہہ شدہ</string>
+    <string name="depth_framing_framed">فریم شدہ</string>
+    <string name="depth_framing_in_front">آگے</string>
+    <string name="depth_depth">گہرائی</string>
+    <string name="depth_tilt">3D جھکاؤ</string>
+    <string name="depth_tilt_summary">جائرو گھڑی کو مرکزی حصے کے پیچھے سرکاتا ہے</string>
+    <string name="depth_tilt_value">گھڑی ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"آف"</string>
+    <string name="depth_tilt_subtle">ہلکا</string>
+    <string name="depth_tilt_strong">مضبوط</string>
+    <string name="depth_fade">نیچے کا دھندلا پن</string>
+    <string name="depth_fade_summary">مرکزی حصے کو ویجیٹس کے علاقے میں ملاتا ہے · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">بند · مرکزی حصہ نیچے تک جاتا ہے</string>
+    <string name="depth_opacity">مرکزی حصے کی دھندلاہٹ</string>
+    <string name="depth_opacity_summary">کم کریں تاکہ گھڑی نظر آئے · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">حرکت</string>
+    <string name="depth_aod_reveal">AOD انکشاف</string>
+    <string name="depth_aod_reveal_summary">مرکزی حصہ لہجے کی باریک لکیر کے ساتھ مدھم روشنائی کی طرح رہتا ہے؛ جاگنے پر اس کے گرد تصویر ظاہر ہوتی ہے</string>
+    <string name="depth_unlock_lift">انلاک پر اٹھان</string>
+    <string name="depth_unlock_lift_summary">انلاک کرتے وقت کٹ آؤٹ اٹھ کر دھندلا ہو جاتا ہے</string>
+    <string name="depth_subject">مرکزی حصہ</string>
+    <string name="depth_subject_ready">اس وال پیپر کے لیے کٹ آؤٹ</string>
+    <string name="depth_subject_stale">پرانے وال پیپر کے لیے کٹ آؤٹ</string>
+    <string name="depth_subject_none">کٹ آؤٹ تصویر چنیں</string>
+    <string name="depth_remove">مرکزی حصہ ہٹائیں</string>
+    <string name="depth_remove_summary">مقفل اسکرین سادہ تصویر پر واپس چلی جاتی ہے</string>
+    <string name="depth_remove_title">مرکزی حصہ ہٹائیں؟</string>
+    <string name="depth_remove_message">گہرائی والا وال پیپر دوبارہ کٹ آؤٹ کرنے تک بند رہتا ہے۔</string>
+    <string name="depth_footer">ویجٹس، Now Bar اور اطلاعات ہمیشہ موضوع سے اوپر رہیں گے۔ شیڈ نیچے کھینچنے پر موضوع دھندلا ہو جاتا ہے۔</string>
+    <string name="depth_notice_none_title">پہلے مرکزی حصہ چنیں</string>
+    <string name="depth_notice_none">گھڑی کے آگے رکھنے کے لیے اپنی مقفل اسکرین تصویر سے مرکزی حصہ کاٹیں۔</string>
+    <string name="depth_notice_stale_title">وال پیپر تبدیل ہو گیا ہے۔</string>
+    <string name="depth_notice_stale">مرکزی حصہ دوبارہ کاٹیں۔</string>
+    <string name="depth_notice_unsupported_title">گہرائی دستیاب نہیں ہے</string>
+    <string name="depth_notice_service_title">مقفل اسکرین لوڈ نہیں ہو سکی</string>
+    <string name="depth_retry">"دوبارہ کوشش کریں"</string>
+    <string name="depth_studio_title">مرکزی حصہ ترمیم کریں</string>
+    <string name="depth_share_label">گہرائی کا مرکزی حصہ مقرر کریں</string>
+    <string name="depth_studio_canvas">مرکزی حصے کا ایڈیٹر۔ پہلے اور بعد کا موازنہ کرنے کے لیے ہینڈل گھسیٹیں</string>
+    <string name="depth_close">بند کریں</string>
+    <string name="depth_reset">"ری سیٹ کریں"</string>
+    <string name="depth_before">پہلے</string>
+    <string name="depth_after">بعد میں</string>
+    <string name="depth_tool_auto">خودکار کٹ</string>
+    <string name="depth_tool_add">شامل کریں</string>
+    <string name="depth_tool_erase">"مٹائیں"</string>
+    <string name="depth_tool_soft">نرمی</string>
+    <string name="depth_tool_move">"منتقل کریں"</string>
+    <string name="depth_tool_undo">"کالعدم کریں"</string>
+    <string name="depth_move_hint">قطار میں لانے کے لیے گھسیٹیں</string>
+    <string name="depth_lined_up">تصویر کے ساتھ قطار میں</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · فٹ ہونے کے لیے جُڑتا ہے</string>
+    <string name="depth_move_empty">رکھنے کے لیے نیچے کوئی کٹ آؤٹ چنیں</string>
+    <string name="depth_smaller">"قدرے چھوٹا"</string>
+    <string name="depth_bigger">بڑا</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">برش شامل کریں</string>
+    <string name="depth_erase_brush">برش مٹائیں</string>
+    <string name="depth_softness">کناروں کی نرمی</string>
+    <string name="depth_import">کٹ آؤٹ تصویر استعمال کریں</string>
+    <string name="depth_import_none">شفاف پس منظر والی PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · الفا ملا</string>
+    <string name="depth_import_current">موجودہ مرکزی حصہ</string>
+    <string name="depth_import_image">"تصویر"</string>
+    <string name="depth_pick">چنیں</string>
+    <string name="depth_replace">"بدلیں"</string>
+    <string name="depth_apply">"لاگو کریں"</string>
+    <string name="depth_saving">محفوظ ہو رہا ہے…</string>
+    <string name="depth_saved">مرکزی حصہ محفوظ ہو گیا</string>
+    <string name="depth_loading">وال پیپر لوڈ ہو رہا ہے…</string>
+    <string name="depth_canvas_empty">نیچے سے کٹ آؤٹ تصویر چنیں، یا شامل کے ساتھ تصویر کا مرکزی حصہ رنگیں</string>
+    <string name="depth_canvas_empty_auto">خودکار کٹ ٹیپ کریں، یا نیچے سے کٹ آؤٹ تصویر چنیں</string>
+    <string name="depth_auto_working">مرکزی حصہ تلاش ہو رہا ہے…</string>
+    <string name="depth_auto_none">کوئی مرکزی حصہ نہیں ملا۔ کٹ آؤٹ تصویر آزمائیں۔</string>
+    <string name="depth_auto_failed">خودکار کٹ کام نہیں کیا۔ کٹ آؤٹ تصویر آزمائیں۔</string>
+    <string name="depth_no_alpha">اس تصویر کا شفاف پس منظر نہیں ہے۔ کٹ آؤٹ استعمال کریں: فوٹوز یا گیلری میں مرکزی حصہ کاپی کریں، یا کسی بھی ایڈیٹر میں پس منظر ہٹائیں</string>
+    <string name="depth_bad_image">وہ تصویر نہیں کھل سکی</string>
+    <string name="depth_empty_image">وہ تصویر مکمل طور پر شفاف ہے</string>
+    <string name="depth_error_invalid">مرکزی حصہ محفوظ نہیں ہو سکا۔ دوبارہ کوشش کریں</string>
+    <string name="depth_error_empty">کچھ بھی منتخب نہیں ہوا۔ پہلے تصویر کا کچھ حصہ شامل کریں</string>
+    <string name="depth_error_stale">ترمیم کے دوران وال پیپر تبدیل ہو گیا۔ دوبارہ مرکزی حصہ ترمیم کھولیں</string>
+    <string name="depth_error_unsupported">گہرائی کے لیے مقفل اسکرین وال پیپر کے طور پر تصویر درکار ہے</string>
+    <string name="depth_error_service">سسٹم UI نے جواب نہیں دیا۔ دوبارہ کوشش کریں</string>
+</resources>

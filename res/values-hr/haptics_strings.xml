@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Dodaj obavijesti aplikacije</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · dodirnite za promjenu, držite za boju ruba</string>
     <string name="haptic_remix_no_contacts">Kontakti nisu vratili nijedan broj</string>
+    <string name="haptic_remix_app_edge_color">Rubno svjetlo za <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

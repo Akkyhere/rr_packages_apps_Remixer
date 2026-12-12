@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Кулпуланган экранды кайра ишке киргизесизби?</string>
     <string name="clock_faces_restart_message">Системалык саат менен ыкчам стилдердин ортосунда которулганда SystemUI кайра ишке түшөт. Экран бир секундага өчөт.</string>
     <string name="clock_faces_note">Алдын ала көрүүлөр SystemUI тарабынан кулпуланган экрандын тушкагазына тартылат. Түс, өлчөм жана жайгашуу кулпуланган экранды дароо өзгөртөт.</string>
+    <string name="clock_faces_grid">Торлуу сааттар</string>
+    <string name="clock_faces_grid_tower">Дата бир узун сызыктын үстүндө.</string>
+    <string name="clock_faces_grid_pillar">Саат, мүнөт. Мүнөт экинчи түстү алат.</string>
+    <string name="clock_faces_grid_stagger">Төрт цифра, туура жупту 46 dp жогору коюу.</string>
+    <string name="clock_faces_grid_block">Tower сыяктуу, колдор бурчтуу жана тик бурчтуу.</string>
+    <string name="clock_faces_grid_gala">Серифтүү кең цифралар менен, саат мүнөттөн жогорку.</string>
+    <string name="clock_faces_grid_column">Дата ортодо турган төрт катар цифра.</string>
+    <string name="clock_faces_grid_marquee">Дата чоң, ортодогу убакыттын үстүндө.</string>
+    <string name="clock_faces_grid_ledger">Дата, маалымат сабы жана убакыт бир четте.</string>
+    <string name="clock_faces_grid_stack">Саат мүнөттүн үстүндө, бир четте.</string>
+    <string name="clock_faces_grid_ticker">Бир катарда: убакыт, күн жана маалымат, чоң жеңил дата.</string>
+    <string name="clock_faces_grid_card">Күн жана маалымат, андан соң убакыт, андан кийин чоң дата.</string>
+    <string name="clock_faces_color_hue">"Кошумча түс"</string>
+    <string name="clock_faces_brightness">"Жарыктыгы"</string>
+    <string name="clock_faces_brightness_value">Жарык · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"SMS жөнөтүү"</string>
+    <string name="clock_faces_weight">Салмак</string>
+    <string name="clock_faces_weight_value">Салмак · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Салмак · Арипке таандык</string>
+    <string name="clock_faces_weight_drawn">Салмак чийилген цифралардын жоондугун аныктайт.</string>
+    <string name="clock_faces_typeface">Арип түрү</string>
+    <string name="clock_faces_grid_size_hint">Кулпуланган экрандагы тордун мамычалары × катарлары</string>
+    <string name="clock_faces_grid_position">Жайгашуу</string>
+    <string name="clock_faces_grid_left">"Сол"</string>
+    <string name="clock_faces_grid_center">Борбор</string>
+    <string name="clock_faces_grid_right">"Оң"</string>
+    <string name="clock_faces_info">Маалымат сабы</string>
+    <string name="clock_faces_info_off">"Өчүк"</string>
+    <string name="clock_faces_info_own">Сиздин текст</string>
+    <string name="clock_faces_info_countdown">Санактоо</string>
+    <string name="clock_faces_info_text">"SMS жөнөтүү"</string>
+    <string name="clock_faces_info_text_empty">Сааттын астына сап жазуу үчүн басыңыз</string>
+    <string name="clock_faces_info_label">Жазуу</string>
+    <string name="clock_faces_info_label_empty">"Жок"</string>
+    <string name="clock_faces_info_date">"Дата"</string>
+    <string name="clock_faces_info_date_empty">Санала турган күндү тандаңыз</string>
+    <string name="clock_faces_give_way">Билдирмелер үчүн орун бошотуу</string>
+    <string name="clock_faces_give_way_summary">Билдирмелер же медиа ойнотуччу көрүнгөндө кичирейет, түнкү экранга жылып өтөт</string>
+    <string name="clock_faces_give_way_size">Билдирмелер менен өлчөм</string>
+    <string name="clock_faces_give_way_size_value">Билдирмелер менен өлчөм · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Тор саат кыска өлчөмгө өтөт, эгер мындай өлчөм болсо.</string>
+    <string name="clock_faces_aod_title">Күйүк турган экран</string>
+    <string name="clock_faces_aod_same">Кулпуланган экран менен бирдей</string>
+    <string name="clock_faces_aod_same_desc">Кулпуланган экрандагы циферблат, күйүк турган экранда көрүнгөндөй</string>
+    <string name="clock_faces_aod_system">Системалык саат өзүнүн күйүк турган экрандагы көрүнүшүн сактайт. Бул жерде колдонуу үчүн Саат циферблаттарында өзгөчө циферблат тандаңыз.</string>
+    <string name="clock_faces_aod_note">Ар бир циферблат күйүк турган экранда көрүнгөндөй, ак түстө жана бир аз өчүрүлгөн түрдө тартылат. Өлчөмү, абалы, салмагы жана маалымат сабы Саат циферблаттарынан алынат. Экран күйүк турган режимге өткөндө циферблат алмашып, ойгонгондо кайра кайтат.</string>
 </resources>

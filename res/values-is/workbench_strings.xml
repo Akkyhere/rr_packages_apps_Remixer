@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Vinnubekkur</string>
+    <string name="workbench_settings_summary">Allt að fimm nýleg forrit á einum skjá</string>
+    <string name="workbench_feature">Vinnubekkur</string>
+    <string name="workbench_feature_summary">Nota nýleg forrit saman á einum skjá</string>
+    <string name="workbench_stage_off">Vinnuborð er slökkt</string>
+    <string name="workbench_stage_left">Rönd vinstra megin</string>
+    <string name="workbench_stage_top">Rönd efst</string>
+    <string name="workbench_stage_flat">Flatir litlir gluggar</string>
+    <string name="workbench_stage_clipped">Klipptir litlir gluggar</string>
+    <string name="workbench_stage_tilted">Hallaðir litlir gluggar</string>
+    <string name="workbench_layout">Sjálfgefið skipulag</string>
+    <string name="workbench_layout_left">Vinstra megin</string>
+    <string name="workbench_layout_left_summary">Litlir gluggar í dálki</string>
+    <string name="workbench_layout_top">Efst</string>
+    <string name="workbench_layout_top_summary">Litlir gluggar í röð</string>
+    <string name="workbench_windows">Litlir gluggar</string>
+    <string name="workbench_windows_flat">Flatt</string>
+    <string name="workbench_windows_clipped">Klippt</string>
+    <string name="workbench_windows_tilted">Hallað</string>
+    <string name="workbench_ways_in">Leiðir inn</string>
+    <string name="workbench_recents_menu">Valmynd nýlegra</string>
+    <string name="workbench_recents_menu_summary">Senda á vinnuborð úr valmynd forrits</string>
+    <string name="workbench_tile_title">Flýtistillingareitur</string>
+    <string name="workbench_tile_summary">Vinnuborðsreitur í flýtistillingum</string>
+    <string name="workbench_shortcut_title">Flýtileið á heimaskjá</string>
+    <string name="workbench_shortcut_summary">Vinnuborðstákn á heimaskjánum</string>
+    <string name="workbench_shortcut_unavailable">Þessi ræsir getur ekki fest flýtileiðir</string>
+    <string name="workbench_add">Bæta við</string>
+    <string name="workbench_added">Bætt við</string>
+    <string name="workbench_tile_adding">Bæti Vinnuborði við flýtistillingar</string>
+    <string name="workbench_shortcut_off">Vinnuborðið er slökkt</string>
+    <string name="workbench_shortcut_request">Veldu hvar Workbench-flýtileiðin á að vera</string>
+    <string name="workbench_add_failed">Ekki tókst að bæta því við á þennan hátt</string>
+    <string name="workbench_save_failed">Ekki tókst að vista þessa Workbench-stillingu</string>
+</resources>

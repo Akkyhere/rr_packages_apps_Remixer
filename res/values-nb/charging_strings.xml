@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Ladeanimasjon</string>
+    <string name="charging_animation_summary">Spilles én gang når du kobler til</string>
+    <string name="charging_animation_switch">Animer når tilkoblet</string>
+    <string name="charging_previous">Forrige stil</string>
+    <string name="charging_next">Neste stil</string>
+    <string name="charging_try">Prøv på låseskjermen</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Produsenter</string>
+    <string name="charging_tab_roms">Andre ROM-er</string>
+    <string name="charging_apply">"Bruk"</string>
+    <string name="charging_applied">Brukt</string>
+    <string name="charging_off">"Av"</string>
+    <string name="charging_off_source">Ingenting spilles av når du kobler til</string>
+    <string name="charging_style_rr_neon">Neonvekkelse</string>
+    <string name="charging_style_rr_defib">Defibrillator</string>
+    <string name="charging_style_rr_pulse">Puls-ring</string>
+    <string name="charging_style_pixel">Piksel-bølge</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">One UI-kapsel</string>
+    <string name="charging_style_hyperos">HyperOS-bobler</string>
+    <string name="charging_style_originos">OriginOS-kule</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Glyph-bølge</string>
+    <string name="charging_style_bliss_flash">"Blits"</string>
+    <string name="charging_style_bliss_glow">Glødende puls</string>
+    <string name="charging_style_bliss_battery">Batterifylling</string>
+    <string name="charging_source_rr">RR-original</string>
+    <string name="charging_source_oneplus">OnePlus · scenen viser en skisse</string>
+    <string name="charging_source_samsung">Samsung-stil</string>
+    <string name="charging_source_xiaomi">Xiaomi-stil</string>
+    <string name="charging_source_vivo">vivo-stil</string>
+    <string name="charging_source_huawei">Huawei-stil</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"Ingen"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Normal</string>
+    <string name="charging_speed_fast">"Rask"</string>
+    <string name="charging_speed_super">Superrask</string>
+    <string name="charging_label_normal">"Lader"</string>
+    <string name="charging_label_fast">"Hurtiglading"</string>
+    <string name="charging_label_super">Superrask lading</string>
+    <string name="charging_effects_title">Effekter på låseskjermen</string>
+    <string name="charging_effects_switch">Effekter under lading</string>
+    <string name="charging_effects_off">"Av"</string>
+    <string name="charging_effects_on">På · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Effekter fra Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> av <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Lader · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Låseskjerm"</string>
+    <string name="charging_effects_aod">Alltid på</string>
+    <string name="charging_effects_color">Farge</string>
+    <string name="charging_effects_green">"Grønn"</string>
+    <string name="charging_effects_accent">Aksent</string>
+    <string name="charging_effects_rainbow">Regnbue</string>
+    <string name="charging_effects_opacity">Ugjennomsiktighet</string>
+    <string name="charging_effects_glow">Glød</string>
+    <string name="charging_effects_image_opacity">Bildeopasitet</string>
+    <string name="charging_effects_image_strength">Bildeflyt</string>
+    <string name="charging_effects_image_n">Bilde <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Bobleström</string>
+    <string name="charging_effect_neon">Neonspray</string>
+    <string name="charging_effect_beams">Stråler</string>
+    <string name="charging_effect_plasma">Plasma</string>
+    <string name="charging_effect_sparks">Kvantegnister</string>
+    <string name="charging_effect_nebula">Tåke</string>
+    <string name="charging_effect_matrix">Digital matrise</string>
+    <string name="charging_effect_geoflow">Geoflyt</string>
+    <string name="charging_effect_image_flow">Bildeflyt</string>
+    <string name="charging_effect_image_lines">Bildelinjer</string>
+</resources>

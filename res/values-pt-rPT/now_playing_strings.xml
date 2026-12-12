@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Ícone"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel clássico</string>
+    <string name="remixer_now_playing_classic_tag">Pixels antigos</string>
+    <string name="remixer_now_playing_art">Capa do álbum</string>
+    <string name="remixer_now_playing_art_tag">A capa da música</string>
+    <string name="remixer_now_playing_island">A ilha também usa</string>
+    <string name="remixer_now_playing_island_summary">O início da pílula e a imagem do cartão</string>
+    <string name="remixer_now_playing_note">A capa do álbum aparece um momento após cada correspondência. Até ela chegar, ou quando a música não tem capa, o ícone do Pixel 2026 é exibido.</string>
+</resources>

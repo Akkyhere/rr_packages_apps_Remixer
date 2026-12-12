@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">လန်ချာ</string>
+    <string name="quick_switch_title">အမြန်ပြောင်းခြင်း</string>
+    <string name="quick_switch_intro">သင့်ပင်မစာမျက်နှာနှင့် လတ်တလော အက်ပ်များသည် တစ်ချိန်လျှင် လန်ချာတစ်ခုမှ ဖြစ်သည်။</string>
+    <string name="quick_switch_rr_launcher">RR လန်ချာ</string>
+    <string name="quick_switch_pixel_launcher">Pixel လန်ချာ</string>
+    <string name="quick_switch_in_use">"အသုံးပြုနေစဉ်"</string>
+    <string name="quick_switch_selected">"ရွေးထားသည်"</string>
+    <string name="quick_switch_double_tap_title">နှစ်ချက်တို့ဖြင့် အိပ်ရန်</string>
+    <string name="quick_switch_double_tap_summary">ပင်မစာမျက်နှာ၏ အလွတ်နေရာပေါ်တွင်</string>
+    <string name="quick_switch_hide_pill_title">လက်ဟန်ပင်ဘား ဝှက်ရန်</string>
+    <string name="quick_switch_foot">လန်ချာတစ်ခုစီသည် ကိုယ်ပိုင်ပင်မစာမျက်နှာကို ထိန်းထားသည်။ နီယွန်အိုင်ကွန်များ၊ Slim နှင့် Spin လတ်တလောများသည် RR လန်ချာတွင်သာ ရှိနေမည်။</string>
+    <string name="quick_switch_restart_into">ပြန်စတင်ပြီး <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ကို သုံးရန်</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> သို့ ပြောင်းမလား?</string>
+    <string name="quick_switch_confirm_message">ပြောင်းရန် ဖုန်းသည် စနစ်ကို ပြန်စတင်မည်။ ဖွင့်ထားသော အက်ပ်များ ပိတ်သွားမည်။ သင် ပြန်လာသောအခါအတွက် <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> ပင်မစာမျက်နှာကို သိမ်းထားမည်။</string>
+    <string name="quick_switch_confirm_restart">"ပြန်စရန်"</string>
+</resources>

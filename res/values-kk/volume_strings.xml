@@ -3,4 +3,23 @@
     <string name="volume_page_title">Дыбыс панелі</string>
     <string name="volume_page_summary">Неон, шыны, таблетка немесе классикалық RR</string>
     <string name="volume_timeout_title">Кейін жасыру</string>
+    <string name="volume_previous">Алдыңғы look</string>
+    <string name="volume_next">Келесі look</string>
+    <string name="volume_try">Байқап көру</string>
+    <string name="volume_chip_left">"Сол жақ"</string>
+    <string name="volume_chip_ringer">Қоңырау</string>
+    <string name="volume_chip_ticks">Белгілер</string>
+    <string name="volume_chip_percent">Пайыз</string>
+    <string-array name="volume_style_descriptions">
+        <item>Стандартты панель</item>
+        <item>Қараңғы, жарқыраған акцент контурымен</item>
+        <item>Қылау және мөлдір</item>
+        <item>Сүйреуге болатын бір кең жүйе, тұтқасыз</item>
+        <item>Жоғарыда, акцент жолағымен</item>
+        <item>Bento жылдам параметрлеріне сай</item>
+        <item>Shapes жылдам параметрлеріне сай</item>
+        <item>Жіңішке контурлар және сызық белгішелері</item>
+        <item>Қоңырау мен жүгірткілер екі реңкте</item>
+        <item>Қатты, жұмсақ контурлармен</item>
+    </string-array>
 </resources>

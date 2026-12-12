@@ -105,4 +105,11 @@
     <string name="now_bar_pin_change">"تغییر"</string>
     <string name="now_bar_glance_settings">تنظیمات برنامهٔ Google</string>
     <string name="now_bar_glance_settings_summary">محل تنظیم «نگاه اجمالی» و ورزش‌های آن، وقتی برنامهٔ Google این امکان‌ها را روی این دستگاه ارائه کند</string>
+    <string name="now_bar_modes">مزاحم نشوید و حالت‌ها</string>
+    <string name="now_bar_modes_summary">حالتی که روشن است و زمان پایان آن</string>
+    <string name="now_bar_above_fingerprint">بالای حسگر اثر انگشت</string>
+    <string name="now_bar_above_fingerprint_summary">نوار را از نماد اثر انگشت دور نگه می‌دارد</string>
+    <string name="now_bar_show_activities">فعالیت‌ها</string>
+    <string name="now_bar_show_live">زنده</string>
+    <string name="now_bar_show_device">"دستگاه"</string>
 </resources>

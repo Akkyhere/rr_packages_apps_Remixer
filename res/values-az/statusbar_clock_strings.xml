@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Vaxtın yanında Flatline</string>
     <string name="sb_clock_flatline_summary">RR-in ürək döyüntüsü xətti çipin içində: musiqi ilə döyünür, bildiriş gələndə qalxır</string>
+    <string name="sb_privacy_indicators_category">Məxfilik göstəriciləri</string>
+    <string name="sb_mic_camera_indicator_title">Mikrofon və kamera göstəricisi</string>
+    <string name="sb_mic_camera_indicator_summary">Tətbiq mikrofon və ya kameradan istifadə edəndə göstərici çıxsın</string>
+    <string name="sb_location_indicator_title">Məkan göstəricisi</string>
+    <string name="sb_location_indicator_summary">Tətbiq məkandan istifadə edəndə göstərici çıxsın</string>
+    <string name="sb_projection_indicator_title">Ekran paylaşımı göstəricisi</string>
+    <string name="sb_projection_indicator_summary">Ekran paylaşılanda və ya yazılanda göstərici çıxsın</string>
 </resources>

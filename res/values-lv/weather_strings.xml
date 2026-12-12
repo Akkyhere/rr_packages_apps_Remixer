@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Rādīt laikapstākļus ciparnīcās, kurās tam ir vieta</string>
     <string name="remixer_weather_service">Laikapstākļu pakalpojums</string>
     <string name="remixer_weather_page_summary">Bloķēšanas ekrāna laikapstākļi un to, ko tie rāda</string>
+    <string name="weather_category_source">Avots</string>
 </resources>

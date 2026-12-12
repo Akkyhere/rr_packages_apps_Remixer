@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Ikonat e sinjalit &amp; Wi-Fi</string>
+    <string name="remixer_signal_icon">Sinjali celular</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Sinjali</string>
+    <string name="remixer_icon_style_stock">Standarde</string>
+    <string name="remixer_icon_style_signal_deck">Pako e sinjalit</string>
+    <string name="remixer_icon_style_wifi_deck">Pako e Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Pako %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">Stili i mëparshëm</string>
+    <string name="remixer_icon_style_next">Stili tjetër</string>
+    <string name="remixer_icon_style_matched">Çift i përputhur</string>
+    <string name="remixer_icon_style_mixed">Përzieji &amp; përputhi</string>
+    <string name="remixer_icon_style_link">Mbaj sinjalin dhe Wi-Fi të përputhur</string>
+    <string name="remixer_icon_style_unlink">Përzieni stilet e sinjalit dhe Wi-Fi</string>
+    <string name="remixer_icon_style_level">Forca %1$d</string>
+    <string name="remixer_icon_style_weaker">Sinjal më i dobët</string>
+    <string name="remixer_icon_style_stronger">Sinjal më i fortë</string>
+    <string name="remixer_icon_style_no_internet">Shfaq pa internet</string>
+    <string name="remixer_icon_style_apply">"Zbato"</string>
+    <string name="remixer_icon_style_applied">Aplikuar</string>
+    <string name="remixer_icon_style_restart_title">Të rinisët System UI?</string>
+    <string name="remixer_icon_style_restart_message">Shiriti i statusit rinisët për të ngarkuar ikonat e reja.</string>
+    <string name="remixer_icon_style_sims_title">Ikona të veçanta për kartat SIM</string>
+    <string name="remixer_icon_style_sims_summary">Çdo kartë SIM merr ikonën e vet në stilin tënd, në vend të atyre të grumbulluara të Android</string>
+    <string name="remixer_icon_style_restart">"Rinis"</string>
+    <string name="remixer_icon_style_failed">Nuk u ndryshuan ikonat</string>
+</resources>

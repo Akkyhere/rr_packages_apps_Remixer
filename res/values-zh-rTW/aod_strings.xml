@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"螢幕長亮模式"</string>
+    <string name="aod_mode">顯示時機</string>
+    <string name="aod_mode_settings">按設定中的設定</string>
+    <string name="aod_mode_all_day">"全天"</string>
+    <string name="aod_mode_scheduled">"在指定時間內"</string>
+    <string name="aod_mode_tap_lift">點按或抬起時</string>
+    <string name="aod_mode_notifications">僅新通知</string>
+    <string name="aod_mode_scheduled_window">已定時 · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">開始</string>
+    <string name="aod_to">結束</string>
+    <string name="aod_face">"人臉"</string>
+    <string name="aod_minmode_title">極簡常亮模式</string>
+    <string name="aod_minmode_summary">允許 Google 地圖等受支援的應用程式使用低功耗螢幕，代替常亮顯示</string>
+    <string name="aod_footer">全天、點按或抬起時以及僅新通知，僅會一次性更改常亮顯示設定；稍後可在設定中修改。定時功能會在開始時間，從下次螢幕熄滅起開啟常亮顯示，並在結束時關閉。若“床頭櫃模式”正在執行，或省電模式暫停了常亮顯示，則會等待。</string>
+</resources>

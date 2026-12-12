@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Animasyon sa pag-charge</string>
+    <string name="charging_animation_summary">Tumatakbo nang isang beses kapag isinaksak</string>
+    <string name="charging_animation_switch">Mag-animate kapag nakasaksak</string>
+    <string name="charging_previous">Nakaraang istilo</string>
+    <string name="charging_next">Susunod na istilo</string>
+    <string name="charging_try">Subukan sa lock screen</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Mga Brand ng phone</string>
+    <string name="charging_tab_roms">Ibang ROM</string>
+    <string name="charging_apply">"Ilapat"</string>
+    <string name="charging_applied">Nailapat</string>
+    <string name="charging_off">"Naka-off"</string>
+    <string name="charging_off_source">Walang tumutunog kapag isinaksak</string>
+    <string name="charging_style_rr_neon">Neon revival</string>
+    <string name="charging_style_rr_defib">Defibrillator</string>
+    <string name="charging_style_rr_pulse">Pulse ring</string>
+    <string name="charging_style_pixel">Pixel ripple</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">One UI capsule</string>
+    <string name="charging_style_hyperos">HyperOS bubbles</string>
+    <string name="charging_style_originos">OriginOS orb</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Glyph ripple</string>
+    <string name="charging_style_bliss_flash">Flash</string>
+    <string name="charging_style_bliss_glow">Glow pulse</string>
+    <string name="charging_style_bliss_battery">Battery fill</string>
+    <string name="charging_source_rr">RR original</string>
+    <string name="charging_source_oneplus">OnePlus · may sketch ang stage</string>
+    <string name="charging_source_samsung">Samsung style</string>
+    <string name="charging_source_xiaomi">Xiaomi style</string>
+    <string name="charging_source_vivo">vivo style</string>
+    <string name="charging_source_huawei">Huawei style</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"Wala"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Normal</string>
+    <string name="charging_speed_fast">"Mabilis"</string>
+    <string name="charging_speed_super">Sobrang bilis</string>
+    <string name="charging_label_normal">"Nagcha-charge"</string>
+    <string name="charging_label_fast">Mabilis na pag-charge</string>
+    <string name="charging_label_super">Mabilis na pag-charge</string>
+    <string name="charging_effects_title">Mga epekto sa lock screen</string>
+    <string name="charging_effects_switch">Mga epekto habang nagcha-charge</string>
+    <string name="charging_effects_off">"Naka-off"</string>
+    <string name="charging_effects_on">Naka-on · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Mga effect ng Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> sa <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Nagcha-charge · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">Lock screen</string>
+    <string name="charging_effects_aod">Laging nakabukas</string>
+    <string name="charging_effects_color">Kulay</string>
+    <string name="charging_effects_green">"Berde"</string>
+    <string name="charging_effects_accent">Accent</string>
+    <string name="charging_effects_rainbow">Bahaghari</string>
+    <string name="charging_effects_opacity">Opacity</string>
+    <string name="charging_effects_glow">Glow</string>
+    <string name="charging_effects_image_opacity">Opacity ng larawan</string>
+    <string name="charging_effects_image_strength">Daloy ng larawan</string>
+    <string name="charging_effects_image_n">Larawan <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Stream ng bubble</string>
+    <string name="charging_effect_neon">Neon spray</string>
+    <string name="charging_effect_beams">Beams</string>
+    <string name="charging_effect_plasma">Plasma</string>
+    <string name="charging_effect_sparks">Quantum sparks</string>
+    <string name="charging_effect_nebula">Nebula</string>
+    <string name="charging_effect_matrix">Digital matrix</string>
+    <string name="charging_effect_geoflow">Geoflow</string>
+    <string name="charging_effect_image_flow">Daloy ng larawan</string>
+    <string name="charging_effect_image_lines">Mga linya ng larawan</string>
+</resources>

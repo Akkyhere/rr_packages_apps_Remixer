@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Ред со алатки</string>
     <string name="sidebar_tools_summary">Слика од екранот и светилка под вашите апликации</string>
     <string name="sidebar_footer">Рачката е тенка линија во вашата акцентна боја; повлечете ја за да ја поместите по работ. Со навигација со движења ја покрива само својот дел од работ, а назад работи на сите други места.</string>
+    <string name="pie_category_where">Каде се отвора</string>
+    <string name="pie_category_look">Изглед</string>
+    <string name="three_finger_swipe_title">Повлекување надолу со три прсти</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Без акција</item>
+        <item>"Слика од екранот"</item>
+        <item>Делумна слика од екранот</item>
+        <item>"Неодамнешни апликации"</item>
+        <item>Последна апликација</item>
+        <item>"Поделен екран"</item>
+        <item>"Отвори ја камерата"</item>
+        <item>Пушти или паузирај музика</item>
+        <item>Промени режим на ѕвонење</item>
+        <item>"Исклучи го екранот"</item>
+        <item>"Помошник"</item>
+    </string-array>
 </resources>

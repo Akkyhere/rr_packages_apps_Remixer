@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Hloubková tapeta</string>
+    <string name="depth_summary">Umístěte objekt z fotky před hodiny</string>
+    <string name="depth_use">Použít hloubkovou tapetu</string>
+    <string name="depth_stage_description">Náhled obrazovky uzamčení. Klepnutím přehrajete probuzení</string>
+    <string name="depth_remix">Předělat</string>
+    <string name="depth_wake">Probuzení</string>
+    <string name="depth_tilt_stepper">Naklonění <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Menší naklonění</string>
+    <string name="depth_tilt_more">Větší naklonění</string>
+    <string name="depth_live">Živé</string>
+    <string name="depth_legend_clock">Hodiny</string>
+    <string name="depth_legend_subject">Objekt</string>
+    <string name="depth_legend_wall">Pozadí</string>
+    <string name="depth_legend_unit">dp při plném naklonění</string>
+    <string name="depth_clock">Hodiny</string>
+    <string name="depth_clock_summary">Libovolné hodiny na obrazovce uzamčení, přizpůsobené objektu</string>
+    <string name="depth_clock_behind">Za objektem</string>
+    <string name="depth_tag_depth">Hloubka</string>
+    <string name="depth_tag_yours">Vlastní</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · před</string>
+    <string name="depth_adjust">Upravit hodiny</string>
+    <string name="depth_adjust_none">Kde obvykle sedí hodiny</string>
+    <string name="depth_adjust_down">dolů o <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">nahoru o <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">doprava o <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">doleva o <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Hotovo"</string>
+    <string name="depth_adjust_size">"Velikost"</string>
+    <string name="depth_adjust_fit">Přizpůsobit objektu</string>
+    <string name="depth_adjust_canvas">Hodiny na obrazovce uzamčení. Přetažením je přesunete, přetažením rohové úchytky změníte velikost</string>
+    <string name="depth_adjust_move_up">Posunout hodiny nahoru</string>
+    <string name="depth_adjust_move_down">Posunout hodiny dolů</string>
+    <string name="depth_adjust_move_left">Posunout hodiny doleva</string>
+    <string name="depth_adjust_move_right">Posunout hodiny doprava</string>
+    <string name="depth_framing_stacked">Pod sebou</string>
+    <string name="depth_framing_framed">Rámeček</string>
+    <string name="depth_framing_in_front">Před</string>
+    <string name="depth_depth">Hloubka</string>
+    <string name="depth_tilt">3D naklonění</string>
+    <string name="depth_tilt_summary">Gyroskop posune hodiny za objekt</string>
+    <string name="depth_tilt_value">hodiny ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Vypnuto"</string>
+    <string name="depth_tilt_subtle">Jemné</string>
+    <string name="depth_tilt_strong">Silný</string>
+    <string name="depth_fade">Spodní prolnutí</string>
+    <string name="depth_fade_summary">Prolne objekt s oblastí widgetů · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Vypnuto · objekt sahá až dolů</string>
+    <string name="depth_opacity">Průhlednost objektu</string>
+    <string name="depth_opacity_summary">Snižte pro prosvítání hodin · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Pohyb</string>
+    <string name="depth_aod_reveal">Odhalení AOD</string>
+    <string name="depth_aod_reveal_summary">Objekt zůstane jako tlumená barva s tenkou čárou akcentu; probuzení odhalí fotku kolem něj</string>
+    <string name="depth_unlock_lift">Zvednutí při odemknutí</string>
+    <string name="depth_unlock_lift_summary">Vyříznutý objekt se při odemykání zvedne a vyprchá</string>
+    <string name="depth_subject">Objekt</string>
+    <string name="depth_subject_ready">Vyříznutí pro tuto tapetu</string>
+    <string name="depth_subject_stale">Vyříznutí pro starší tapetu</string>
+    <string name="depth_subject_none">Vyberte obrázek s vyříznutím</string>
+    <string name="depth_remove">Odstranit objekt</string>
+    <string name="depth_remove_summary">Obrazovka uzamčení se vrátí k běžné fotce</string>
+    <string name="depth_remove_title">Odstranit objekt?</string>
+    <string name="depth_remove_message">Hloubková tapeta se vypne, dokud znovu nevyříznete objekt.</string>
+    <string name="depth_footer">Widgety, Now Bar a oznámení budou vždy nad objektem. Při stažení stínu objekt zmizí.</string>
+    <string name="depth_notice_none_title">Nejprve vyberte objekt</string>
+    <string name="depth_notice_none">Vyříznětě objekt z fotky na obrazovce uzamčení a umístěte ho před hodiny.</string>
+    <string name="depth_notice_stale_title">Tapeta se změnila.</string>
+    <string name="depth_notice_stale">Vyříznětě objekt znovu.</string>
+    <string name="depth_notice_unsupported_title">Hloubka není dostupná</string>
+    <string name="depth_notice_service_title">Obrazovku uzamčení nelze načíst</string>
+    <string name="depth_retry">"Zkusit znovu"</string>
+    <string name="depth_studio_title">Upravit objekt</string>
+    <string name="depth_share_label">Nastavit jako hloubkový objekt</string>
+    <string name="depth_studio_canvas">Editor objektu. Přetažením úchytu porovnáte stav před a po</string>
+    <string name="depth_close">Zavřít</string>
+    <string name="depth_reset">"Resetovat"</string>
+    <string name="depth_before">Před</string>
+    <string name="depth_after">Po</string>
+    <string name="depth_tool_auto">Automatické vyříznutí</string>
+    <string name="depth_tool_add">Přidat</string>
+    <string name="depth_tool_erase">"Vymazat"</string>
+    <string name="depth_tool_soft">Měkkost</string>
+    <string name="depth_tool_move">"Přesunout"</string>
+    <string name="depth_tool_undo">"Vrátit zpět"</string>
+    <string name="depth_move_hint">Přetažením zarovnejte</string>
+    <string name="depth_lined_up">Zarovnáno s fotkou</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · přichytí se</string>
+    <string name="depth_move_empty">Vyberte vyříznutí níže</string>
+    <string name="depth_smaller">"Menší"</string>
+    <string name="depth_bigger">Větší</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Přidat štětec</string>
+    <string name="depth_erase_brush">Štětec pro mazání</string>
+    <string name="depth_softness">Měkkost okraje</string>
+    <string name="depth_import">Použít obrázek s vyříznutím</string>
+    <string name="depth_import_none">PNG s průhledným pozadím</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · nalezen alfa kanál</string>
+    <string name="depth_import_current">Aktuální objekt</string>
+    <string name="depth_import_image">"Obrázek"</string>
+    <string name="depth_pick">Vybrat</string>
+    <string name="depth_replace">"Nahradit"</string>
+    <string name="depth_apply">"Použít"</string>
+    <string name="depth_saving">Ukládání…</string>
+    <string name="depth_saved">Objekt uložen</string>
+    <string name="depth_loading">Načítání tapety…</string>
+    <string name="depth_canvas_empty">Vyberte níže obrázek s vyříznutím nebo označte objekt tlačítkem Přidat</string>
+    <string name="depth_canvas_empty_auto">Klepněte na Automatické vyříznutí nebo vyberte obrázek s vyříznutím níže</string>
+    <string name="depth_auto_working">Hledání objektu…</string>
+    <string name="depth_auto_none">Žádný objekt nenalezen. Zkuste obrázek s vyříznutím.</string>
+    <string name="depth_auto_failed">Automatické vyříznutí nefungovalo. Zkuste obrázek s vyříznutím.</string>
+    <string name="depth_no_alpha">Tento obrázek nemá průhledné pozadí. Použijte vyříznutí: zkopírujte objekt v Fotkách nebo Galerii, nebo odstraňte pozadí v libovolném editoru</string>
+    <string name="depth_bad_image">Tento obrázek nelze otevřít</string>
+    <string name="depth_empty_image">Tento obrázek je zcela průhledný</string>
+    <string name="depth_error_invalid">Objekt nelze uložit. Zkuste to znovu</string>
+    <string name="depth_error_empty">Nic není vyříznuto. Nejprve označte část fotky</string>
+    <string name="depth_error_stale">Tapeta se změnila během úprav. Znovu otevřete Upravit objekt</string>
+    <string name="depth_error_unsupported">Hloubka vyžaduje fotku jako tapetu obrazovky uzamčení</string>
+    <string name="depth_error_service">Systémové UI neodpovědělo. Zkuste to znovu</string>
+</resources>

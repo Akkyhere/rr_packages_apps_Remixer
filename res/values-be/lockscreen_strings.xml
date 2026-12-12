@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Пакуль датчык набліжэння закрыты, экран не ўключаецца і не рэагуе на дотыкі</string>
     <string name="screen_on_time_title">Час працы экрана</string>
     <string name="screen_on_time_summary">Паказваць час працы экрана з апошняй поўнай зарадкі на экране блакіроўкі падчас зарадкі і на пліткі Battery Saver</string>
+    <string name="lockscreen_shortcut_swipe_title">Смахніце ўверх па ярлыках</string>
+    <string name="lockscreen_shortcut_swipe_summary">Перацягніце ярлык экрана блакіроўкі ўверх, каб выкарыстаць</string>
+    <string name="lockscreen_tap_ambient_title">Націсканне паказвае рэжым «заўсёды ўключаны»</string>
+    <string name="lockscreen_tap_ambient_summary">Націсканне, калі экран выключаны, паказвае рэжым «заўсёды ўключаны», а не будзіць тэлефон</string>
+    <string name="lock_category_unlock">Разблакіроўка</string>
+    <string name="unlock_to_home_title">Пасля разблакіроўкі</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Вярнуцца да апошняй праграмы</item>
+        <item>Пасля PIN-кода, узору або пароля ісці на галоўны экран</item>
+        <item>Заўсёды ісці на галоўны экран</item>
+    </string-array>
 </resources>

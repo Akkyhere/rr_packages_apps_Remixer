@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">צבעי סמלים</string>
+    <string name="icon_colors_default">"ברירת מחדל"</string>
+    <string name="icon_colors_accent">הדגשה</string>
+    <string name="icon_colors_custom">מותאם אישית</string>
+    <string name="icon_colors_wallpaper">"טפט"</string>
+    <string name="icon_colors_app">אפליקציה לבנה</string>
+    <string name="icon_colors_lock">"מסך הנעילה"</string>
+    <string name="icon_colors_lock_summary">סמלים, שם הספק וסוללה במסך הנעילה</string>
+    <string name="icon_colors_shade">כותרת הרשימה הנפתחת</string>
+    <string name="icon_colors_shade_summary">השעון, הסמלים והסוללה מעל הגדרות מהירות</string>
+    <string name="icon_colors_warnings">אזהרות סוללה</string>
+    <string name="icon_colors_warnings_summary">ירוק בטעינה, אדום במצב נמוך, כתום בחיסכון</string>
+    <string name="icon_colors_hue">"גוון"</string>
+    <string name="icon_colors_pick">בחר כל צבע</string>
+    <string name="icon_colors_pick_summary">כל צבע עובד. לכל פס כהה ובהיר מתקבלת גוון שלו שנשאר קריא.</string>
+    <string name="icon_colors_parts">צבע את אלה</string>
+    <string name="icon_colors_clock">שעון</string>
+    <string name="icon_colors_notifications">"התראות"</string>
+    <string name="icon_colors_signal">קליטת סלולר</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"סוללה"</string>
+    <string name="icon_colors_other">סמלים אחרים</string>
+    <string name="icon_colors_traffic">תעבורת רשת</string>
+    <string name="icon_colors_note">מוחל מיד, בלי הפעלה מחדש של SystemUI. קליטה ו-Wi-Fi שומרים על הסגנון שנבחר תחת סמלי קליטה ו-Wi-Fi.</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">信号和 Wi-Fi 图标</string>
+    <string name="remixer_signal_icon">移动信号</string>
+    <string name="remixer_wifi_icon">"WLAN"</string>
+    <string name="remixer_icon_deck_signal">信号</string>
+    <string name="remixer_icon_style_stock">默认</string>
+    <string name="remixer_icon_style_signal_deck">信号样式</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi 样式</string>
+    <string name="remixer_icon_style_deck_description">%1$s 样式：%2$s</string>
+    <string name="remixer_icon_style_previous">上一种样式</string>
+    <string name="remixer_icon_style_next">下一种样式</string>
+    <string name="remixer_icon_style_matched">配对</string>
+    <string name="remixer_icon_style_mixed">混搭</string>
+    <string name="remixer_icon_style_link">保持信号和 Wi-Fi 样式一致</string>
+    <string name="remixer_icon_style_unlink">混合信号和 Wi-Fi 样式</string>
+    <string name="remixer_icon_style_level">信号强度 %1$d</string>
+    <string name="remixer_icon_style_weaker">信号较弱</string>
+    <string name="remixer_icon_style_stronger">信号较强</string>
+    <string name="remixer_icon_style_no_internet">显示无网络</string>
+    <string name="remixer_icon_style_apply">"应用"</string>
+    <string name="remixer_icon_style_applied">已应用</string>
+    <string name="remixer_icon_style_restart_title">重启 System UI？</string>
+    <string name="remixer_icon_style_restart_message">状态栏将重启以加载新图标。</string>
+    <string name="remixer_icon_style_sims_title">独立的 SIM 卡图标</string>
+    <string name="remixer_icon_style_sims_summary">每张 SIM 卡使用你选择样式的独立图标，而不是 Android 的堆叠图标</string>
+    <string name="remixer_icon_style_restart">"重启"</string>
+    <string name="remixer_icon_style_failed">无法更改图标</string>
+</resources>

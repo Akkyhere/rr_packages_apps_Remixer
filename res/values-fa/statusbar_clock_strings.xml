@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline کنار ساعت</string>
     <string name="sb_clock_flatline_summary">خط ضربان قلب RR داخل تراشه: با موسیقی می‌تپد، با رسیدن اعلان اوج می‌گیرد</string>
+    <string name="sb_privacy_indicators_category">نشانگرهای حریم خصوصی</string>
+    <string name="sb_mic_camera_indicator_title">نشانگر میکروفون و دوربین</string>
+    <string name="sb_mic_camera_indicator_summary">وقتی برنامه‌ای از میکروفون یا دوربین استفاده می‌کند نشانگر نشان بده</string>
+    <string name="sb_location_indicator_title">نشانگر مکان</string>
+    <string name="sb_location_indicator_summary">وقتی برنامه‌ای از مکان استفاده می‌کند نشانگر نشان بده</string>
+    <string name="sb_projection_indicator_title">نشانگر اشتراک‌گذاری صفحه</string>
+    <string name="sb_projection_indicator_summary">وقتی صفحه اشتراک‌گذاری یا ضبط می‌شود نشانگر نشان بده</string>
 </resources>

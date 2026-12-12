@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Работна клупа</string>
+    <string name="workbench_settings_summary">До пет неодамнешни апликации на еден екран</string>
+    <string name="workbench_feature">Работна клупа</string>
+    <string name="workbench_feature_summary">Користете неодамнешни апликации заедно на еден екран</string>
+    <string name="workbench_stage_off">Работниот простор е исклучен</string>
+    <string name="workbench_stage_left">Лента на левата страна</string>
+    <string name="workbench_stage_top">Лента на врвот</string>
+    <string name="workbench_stage_flat">Рамни мали прозорци</string>
+    <string name="workbench_stage_clipped">Исечени мали прозорци</string>
+    <string name="workbench_stage_tilted">Искосени мали прозорци</string>
+    <string name="workbench_layout">Стандардно распоредување</string>
+    <string name="workbench_layout_left">На левата страна</string>
+    <string name="workbench_layout_left_summary">Мали прозорци во колона</string>
+    <string name="workbench_layout_top">На врвот</string>
+    <string name="workbench_layout_top_summary">Мали прозорци во редица</string>
+    <string name="workbench_windows">Мали прозорци</string>
+    <string name="workbench_windows_flat">Рамна</string>
+    <string name="workbench_windows_clipped">Исечени</string>
+    <string name="workbench_windows_tilted">Искосени</string>
+    <string name="workbench_ways_in">Начини за влез</string>
+    <string name="workbench_recents_menu">Мени на неодамнешни</string>
+    <string name="workbench_recents_menu_summary">Испрати во работен простор од менито на апликацијата</string>
+    <string name="workbench_tile_title">Плочка во брзи поставки</string>
+    <string name="workbench_tile_summary">Плочка за работниот простор во брзи поставки</string>
+    <string name="workbench_shortcut_title">Кратенка на почетниот екран</string>
+    <string name="workbench_shortcut_summary">Икона за работниот простор на почетниот екран</string>
+    <string name="workbench_shortcut_unavailable">Овој лончер не може да закачува кратенки</string>
+    <string name="workbench_add">Додај</string>
+    <string name="workbench_added">Додадено</string>
+    <string name="workbench_tile_adding">Додавање на работниот простор во брзи поставки</string>
+    <string name="workbench_shortcut_off">Работниот простор е исклучен</string>
+    <string name="workbench_shortcut_request">Изберете каде да ја ставите кратенката за работниот простор</string>
+    <string name="workbench_add_failed">Не можеше да се додаде на тој начин</string>
+    <string name="workbench_save_failed">Не можеше да се зачува таа поставка за работниот простор</string>
+</resources>

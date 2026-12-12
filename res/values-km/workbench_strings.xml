@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">តុការងារ</string>
+    <string name="workbench_settings_summary">កម្មវិធីថ្មីៗរហូតដល់ប្រាំនៅលើអេក្រង់មួយ</string>
+    <string name="workbench_feature">តុការងារ</string>
+    <string name="workbench_feature_summary">ប្រើកម្មវិធីថ្មីៗជាមួយគ្នានៅលើអេក្រង់មួយ</string>
+    <string name="workbench_stage_off">Workbench បិទហើយ</string>
+    <string name="workbench_stage_left">ខ្សែនៅខាងឆ្វេង</string>
+    <string name="workbench_stage_top">ខ្សែនៅលើ</string>
+    <string name="workbench_stage_flat">វិនដូតូចរាបស្មើ</string>
+    <string name="workbench_stage_clipped">វិនដូតូចកាត់ចេញ</string>
+    <string name="workbench_stage_tilted">វិនដូតូចទ្រេត</string>
+    <string name="workbench_layout">ប្លង់លំនាំដើម</string>
+    <string name="workbench_layout_left">នៅខាងឆ្វេង</string>
+    <string name="workbench_layout_left_summary">វិនដូតូចជាជួរឈរ</string>
+    <string name="workbench_layout_top">នៅលើ</string>
+    <string name="workbench_layout_top_summary">វិនដូតូចជាជួរដេក</string>
+    <string name="workbench_windows">វិនដូតូច</string>
+    <string name="workbench_windows_flat">រាបស្មើ</string>
+    <string name="workbench_windows_clipped">កាត់</string>
+    <string name="workbench_windows_tilted">ទ្រេត</string>
+    <string name="workbench_ways_in">វិធីចូល</string>
+    <string name="workbench_recents_menu">ម៉ឺនុយថ្មីៗ</string>
+    <string name="workbench_recents_menu_summary">ផ្ញើទៅ workbench នៅម៉ឺនុយកម្មវិធី</string>
+    <string name="workbench_tile_title">ប្រអប់ការកំណត់រហ័ស</string>
+    <string name="workbench_tile_summary">ប្រអប់ Workbench នៅក្នុងការកំណត់រហ័ស</string>
+    <string name="workbench_shortcut_title">ផ្លូវកាត់នៅអេក្រង់ដើម</string>
+    <string name="workbench_shortcut_summary">រូបតំណាង Workbench នៅអេក្រង់ដើម</string>
+    <string name="workbench_shortcut_unavailable">ឧបករណ៍ចាប់ផ្តើមនេះមិនអាចខ្ទាស់ផ្លូវកាត់បានទេ</string>
+    <string name="workbench_add">បន្ថែម</string>
+    <string name="workbench_added">បានបន្ថែម</string>
+    <string name="workbench_tile_adding">កំពុងបន្ថែម Workbench ទៅការកំណត់រហ័ស</string>
+    <string name="workbench_shortcut_off">Workbench បិទហើយ</string>
+    <string name="workbench_shortcut_request">ជ្រើសរើសកន្លែងដាក់ផ្លូវកាត់ Workbench</string>
+    <string name="workbench_add_failed">មិនអាចបន្ថែមតាមវិធីនោះបានទេ</string>
+    <string name="workbench_save_failed">មិនអាចរក្សាទុកការកំណត់ Workbench នោះបានទេ</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="back_arrow_slow">Amaẓay</string>
+    <string name="back_arrow_style">Aɣanib</string>
+    <string name="back_arrow_size">Tiddi</string>
+    <string name="back_arrow_none">Ulac</string>
+    <string name="back_arrow_tint_theme">Agalis</string>
+</resources>

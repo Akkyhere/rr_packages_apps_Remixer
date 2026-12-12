@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Ön</string>
+    <string name="island_summary">Pågående aktiviteter runt kameran</string>
+    <string name="island_show">Visa ön</string>
+    <string name="island_preview">Förhandsvisning: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Alla"</string>
+    <string name="island_size">"Storlek"</string>
+    <string name="island_pill">Pill</string>
+    <string name="island_pill_summary">Hur lång ön är. 100 är standard</string>
+    <string name="island_thickness">Tjocklek</string>
+    <string name="island_thickness_summary">Hur hög ön är. Lägre gör den tunnare</string>
+    <string name="island_lens">Kamerahål</string>
+    <string name="island_lens_summary">Cirkeln runt kamerahålet. 100 matchar hålet och det täcks alltid</string>
+    <string name="island_look">Läge</string>
+    <string name="island_rim">Kantfärg</string>
+    <string name="island_apply">"Använd"</string>
+    <string name="island_applied">Tillämpad</string>
+    <string name="island_sweep">Svep</string>
+    <string name="island_surface">Yta</string>
+    <string name="island_rim_strength">Styrka på kantglöd</string>
+    <string name="island_rim_strength_summary">Konturens intensitet runt pillret och det öppna kortet</string>
+    <string name="island_card_density">Kortets täthet</string>
+    <string name="island_motion">Rörelse och gester</string>
+    <string name="island_motion_summary">När du går hem från appen</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">En andra aktivitet delas av som en bubbla</string>
+    <string name="island_card_swipe">Sidoswipe på kortet</string>
+    <string name="island_bubble_swipe">Sidoswipe på bubblan</string>
+    <string name="island_tap_action">Tryckåtgärd</string>
+    <string name="island_hold_action">Långtryckåtgärd</string>
+    <string name="island_card_timeout">Automatisk ihopfällning av kortet</string>
+    <string name="island_sweep_category">Kantsvep</string>
+    <string name="island_sweep_glow">Statusglöd vid svep</string>
+    <string name="island_sweep_glow_summary">Kort ljusbana runt kanten vid valda öhändelser</string>
+    <string name="island_sweep_color">Svepfärg</string>
+    <string name="island_sweep_style">Svepstil</string>
+    <string name="island_sweep_events">Utlösare för svep</string>
+    <string name="island_shows">Vad som visas</string>
+    <string name="island_shows_ringer">Ringsignal</string>
+    <string name="island_calls_messages">Samtal och meddelanden</string>
+    <string name="island_photo_first">Foto först</string>
+    <string name="island_photo_first_summary">Avsändarens eller uppringarens foto i 3 s, sedan appikonen</string>
+    <string name="island_messages_popup">Meddelanden i stället för popup-fönster</string>
+    <string name="island_messages_popup_summary">Konversationer visas i ön, inte som en banderoll</string>
+    <string name="island_message_preview">Förhandsvisning av meddelande</string>
+    <string name="island_message_preview_summary">Visa vad meddelandet säger, inte bara vem som skickade det</string>
+    <string name="island_all_popups">Alla popup-aviseringar</string>
+    <string name="island_all_popups_summary">Skicka banderollaviseringar till ön med det säkra filtret</string>
+    <string name="island_extras">Extra på kortet</string>
+    <string name="island_music_art_blur">Suddig albumbakgrund</string>
+    <string name="island_music_art_blur_summary">Mjuk omslagsfärgning bakom musikkortet</string>
+    <string name="island_charging_persistent">Behåll vid laddning</string>
+    <string name="island_charging_persistent_summary">Stanna i statusfältet tills den kopplas ur</string>
+    <string name="island_buds_persistent">Behåll hörlurar i ön</string>
+    <string name="island_buds_persistent_summary">Av visar ett kort anslutningsmeddelande; på behålls så länge den är ansluten</string>
+    <string name="island_battery">"Batteri"</string>
+    <string name="island_calm_bars">Lugna staplar</string>
+    <string name="island_calm_bars_summary">Musikstaplarna står stilla i albumfärgen</string>
+    <string name="island_hide_fullscreen">Dölj i helskärmsappar</string>
+    <string name="island_hide_fullscreen_summary">Spel och video använder hela skärmen</string>
+    <string name="island_fullscreen_mode">Beteende i helskärm</string>
+    <string name="island_hide_landscape">Dölj i liggande läge</string>
+    <string name="island_footer">Inget ritas när inget ändras. Timers tickar en gång per sekund, och bara när du kan se dem.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Glas</item>
+        <item>Neon</item>
+        <item>Spöke</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Aktivitet"</item>
+        <item>Accent</item>
+        <item>"Grå"</item>
+        <item>"Av"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dynamisk Monet-nyans</item>
+        <item>Svart AMOLED</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Kompakt</item>
+        <item>Standard</item>
+        <item>Luftig</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Flyg in</item>
+        <item>Lyft</item>
+        <item>Absorbera</item>
+        <item>"Av"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Smart (avfärda enstaka, sida flera)</item>
+        <item>Avfärda alltid</item>
+        <item>Byt endast kort</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Stäng"</item>
+        <item>Byt med huvudpillret</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Öppet kort</item>
+        <item>"Öppna appen"</item>
+        <item>Primär åtgärd (spela/pausa)</item>
+        <item>Minimera till ring</item>
+        <item>"Stäng"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Av"</item>
+        <item>"5 sekunder"</item>
+        <item>8 sekunder</item>
+        <item>"15 sekunder"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Aktivitets- / albumfärg</item>
+        <item>Accentfärg</item>
+        <item>Prismaspektrum</item>
+        <item>Ren vit</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Skarp (0,9 s)</item>
+        <item>Balanserad (1,2 s)</item>
+        <item>Mjuk (1,8 s)</item>
+        <item>Dubbel bana</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Ny varning"</item>
+        <item>Låtbyte</item>
+        <item>"Laddar"</item>
+        <item>Öppet kort</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Dölj alla</item>
+        <item>Endast samtal och kritiska varningar</item>
+        <item>Endast spökkameraring</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Musik"</item>
+        <item>Meddelande</item>
+        <item>Timer</item>
+        <item>Samtal</item>
+        <item>"Laddar"</item>
+        <item>Poäng</item>
+        <item>"Lås upp"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Musik"</item>
+        <item>"Meddelanden"</item>
+        <item>"Samtal"</item>
+        <item>Timer</item>
+        <item>Stoppur</item>
+        <item>"Skärminspelning"</item>
+        <item>"Laddar"</item>
+        <item>Liveresultat</item>
+        <item>Navigering</item>
+        <item>Liveuppdateringar</item>
+        <item>Röstinspelning</item>
+        <item>"Lås upp"</item>
+        <item>Varningsreglage</item>
+        <item>Ficklampa</item>
+        <item>"Nedladdningar"</item>
+        <item>Hörlurar</item>
+        <item>"Surfzon"</item>
+        <item>VPN</item>
+        <item>"Nu spelas"</item>
+        <item>"Casta"</item>
+        <item>"Låg batterinivå"</item>
+        <item>"Stör ej"</item>
+        <item>"Urklipp"</item>
+    </string-array>
+</resources>

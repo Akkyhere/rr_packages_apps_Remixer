@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Ugjennomsiktig i batterisparing</string>
     <string name="liquid_glass_battery_saver_summary">Slår av glass mens batterisparing er på</string>
     <string name="liquid_glass_footer">Glass slås også av mens telefonen er svært varm.</string>
+    <string name="liquid_glass_island_title">RR-øy</string>
+    <string name="liquid_glass_island_summary">Pillen og kortene, når øyets utseende er Glass</string>
+    <string name="liquid_glass_folders_title">Mapper på startskjermen</string>
+    <string name="liquid_glass_folders_summary">Mapper mens de er åpne</string>
+    <string name="liquid_glass_folder_cards_title">Kort for mapper på startskjermen</string>
+    <string name="liquid_glass_folder_cards_summary">Lukkede mapper på startskjermen og i dokken</string>
+    <string name="liquid_glass_folder_cards_category">Mappekort</string>
+    <string name="liquid_glass_folder_card_opacity_title">Ugjennomsiktighet</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Hvor mye kortene dekker bakgrunnen, med eller uten glass</string>
 </resources>

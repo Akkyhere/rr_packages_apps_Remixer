@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Εμφάνιση καιρού μέσα στις όψεις ρολογιού που έχουν χώρο γι\' αυτόν</string>
     <string name="remixer_weather_service">Υπηρεσία καιρού</string>
     <string name="remixer_weather_page_summary">Καιρός οθόνης κλειδώματος και τι εμφανίζει</string>
+    <string name="weather_category_source">Πηγή</string>
 </resources>

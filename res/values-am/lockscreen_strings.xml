@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">የቅርበት ዳሳሹ ሲሸፈን ማያ ገጹ አይነቃም እና ንክኪዎችን ችላ ይላል</string>
     <string name="screen_on_time_title">ማያ ገጹ የበራበት ጊዜ</string>
     <string name="screen_on_time_summary">ከመጨረሻው ሙሉ ባትሪ መሙላት ጀምሮ የማያ ገጹ የበራበትን ጊዜ በማያ ገጽ ቁልፍ ላይ በመሙላት ወቅት እና በባትሪ ቆጣቢ ሰቅ ላይ አሳይ</string>
+    <string name="lockscreen_shortcut_swipe_title">በአቋራጮች ላይ ወደ ላይ ያንሸራትቱ</string>
+    <string name="lockscreen_shortcut_swipe_summary">ለመጠቀም የማያ ገጽ ቁልፍ አቋራጭን ወደ ላይ ይጎትቱ</string>
+    <string name="lockscreen_tap_ambient_title">ለማሳየት ይንኩ</string>
+    <string name="lockscreen_tap_ambient_summary">ማያ ገጹ ሲጠፋ መታ ማድረግ ስልኩን ከማንቃት ይልቅ ሁልጊዜ የሚታየውን ማሳያ ያሳያል</string>
+    <string name="lock_category_unlock">በመክፈት ላይ</string>
+    <string name="unlock_to_home_title">ከተከፈተ በኋላ</string>
+    <string-array name="unlock_to_home_entries">
+        <item>ወደ መጨረሻው መተግበሪያ ተመለስ</item>
+        <item>ከPIN፣ ጥለት ወይም የይለፍ ቃል በኋላ ወደ መነሻ ሂድ</item>
+        <item>ሁልጊዜ ወደ መነሻ ሂድ</item>
+    </string-array>
 </resources>

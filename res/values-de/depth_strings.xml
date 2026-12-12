@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Tiefen-Hintergrund</string>
+    <string name="depth_summary">Motiv deines Fotos vor die Uhr setzen</string>
+    <string name="depth_use">Tiefen-Hintergrund verwenden</string>
+    <string name="depth_stage_description">Vorschau des Sperrbildschirms. Tippen, um das Aufwecken erneut abzuspielen</string>
+    <string name="depth_remix">Remixen</string>
+    <string name="depth_wake">Aufwachen</string>
+    <string name="depth_tilt_stepper">Neigung <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Weniger Neigung</string>
+    <string name="depth_tilt_more">Mehr Neigung</string>
+    <string name="depth_live">Live</string>
+    <string name="depth_legend_clock">Uhr</string>
+    <string name="depth_legend_subject">Motiv</string>
+    <string name="depth_legend_wall">Wand</string>
+    <string name="depth_legend_unit">dp bei voller Neigung</string>
+    <string name="depth_clock">Uhr</string>
+    <string name="depth_clock_summary">Beliebige Sperrbildschirm-Uhr, angepasst an dein Motiv</string>
+    <string name="depth_clock_behind">Hinter dem Motiv</string>
+    <string name="depth_tag_depth">Tiefe</string>
+    <string name="depth_tag_yours">Eigene</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · vorne</string>
+    <string name="depth_adjust">Uhr anpassen</string>
+    <string name="depth_adjust_none">Dort, wo die Anzeige normalerweise sitzt</string>
+    <string name="depth_adjust_down">nach unten <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">nach oben <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">nach rechts <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">nach links <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Fertig"</string>
+    <string name="depth_adjust_size">"Größe"</string>
+    <string name="depth_adjust_fit">An Motiv anpassen</string>
+    <string name="depth_adjust_canvas">Sperrbildschirm-Uhr. Zum Verschieben ziehen oder am Eckgriff ziehen, um die Größe zu ändern</string>
+    <string name="depth_adjust_move_up">Uhr nach oben verschieben</string>
+    <string name="depth_adjust_move_down">Uhr nach unten verschieben</string>
+    <string name="depth_adjust_move_left">Uhr nach links verschieben</string>
+    <string name="depth_adjust_move_right">Uhr nach rechts verschieben</string>
+    <string name="depth_framing_stacked">Gestapelt</string>
+    <string name="depth_framing_framed">Gerahmt</string>
+    <string name="depth_framing_in_front">Vorne</string>
+    <string name="depth_depth">Tiefe</string>
+    <string name="depth_tilt">3D-Neigung</string>
+    <string name="depth_tilt_summary">Das Gyroskop schiebt die Uhr hinter das Motiv</string>
+    <string name="depth_tilt_value">Uhr ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Aus"</string>
+    <string name="depth_tilt_subtle">Dezent</string>
+    <string name="depth_tilt_strong">Stark</string>
+    <string name="depth_fade">Unteres Verblassen</string>
+    <string name="depth_fade_summary">Verschmilzt das Motiv mit dem Widgetbereich · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Aus · das Motiv reicht bis nach unten</string>
+    <string name="depth_opacity">Motiv-Deckkraft</string>
+    <string name="depth_opacity_summary">Senke sie, damit die Uhr durchscheint · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Bewegung</string>
+    <string name="depth_aod_reveal">AOD-Enthüllung</string>
+    <string name="depth_aod_reveal_summary">Das Motiv bleibt als gedämpfte Tinte mit einer Akzentlinie; beim Aufwachen wird das Foto um es herum sichtbar</string>
+    <string name="depth_unlock_lift">Entsperr-Anhebung</string>
+    <string name="depth_unlock_lift_summary">Der Ausschnitt hebt sich beim Entsperren ab und verblasst</string>
+    <string name="depth_subject">Motiv</string>
+    <string name="depth_subject_ready">Ausschnitt für diesen Hintergrund</string>
+    <string name="depth_subject_stale">Ausschnitt für einen älteren Hintergrund</string>
+    <string name="depth_subject_none">Ausschnittbild auswählen</string>
+    <string name="depth_remove">Motiv entfernen</string>
+    <string name="depth_remove_summary">Der Sperrbildschirm wechselt zurück zum einfachen Foto</string>
+    <string name="depth_remove_title">Motiv entfernen?</string>
+    <string name="depth_remove_message">Der Tiefen-Hintergrund wird ausgeschaltet, bis du erneut ein Motiv ausschneidest.</string>
+    <string name="depth_footer">Widgets, Now Bar und Benachrichtigungen bleiben immer über dem Motiv. Das Motiv verblasst, wenn du die Benachrichtigungsleiste herunterziehst.</string>
+    <string name="depth_notice_none_title">Wähle zuerst ein Motiv aus</string>
+    <string name="depth_notice_none">Schneide das Motiv aus deinem Sperrbildschirm-Foto aus, um es vor die Uhr zu setzen.</string>
+    <string name="depth_notice_stale_title">Der Hintergrund wurde geändert.</string>
+    <string name="depth_notice_stale">Schneide das Motiv erneut aus.</string>
+    <string name="depth_notice_unsupported_title">Tiefe ist nicht verfügbar</string>
+    <string name="depth_notice_service_title">Sperrbildschirm konnte nicht geladen werden</string>
+    <string name="depth_retry">"Noch einmal versuchen"</string>
+    <string name="depth_studio_title">Motiv bearbeiten</string>
+    <string name="depth_share_label">Als Tiefen-Motiv festlegen</string>
+    <string name="depth_studio_canvas">Motiv-Editor. Ziehe den Griff, um vorher und nachher zu vergleichen</string>
+    <string name="depth_close">Schließen</string>
+    <string name="depth_reset">"Zurücksetzen"</string>
+    <string name="depth_before">Vorher</string>
+    <string name="depth_after">Nachher</string>
+    <string name="depth_tool_auto">Automatisch ausschneiden</string>
+    <string name="depth_tool_add">Hinzufügen</string>
+    <string name="depth_tool_erase">"Löschen"</string>
+    <string name="depth_tool_soft">Weichheit</string>
+    <string name="depth_tool_move">"Verschieben"</string>
+    <string name="depth_tool_undo">"Rückgängig machen"</string>
+    <string name="depth_move_hint">Zum Ausrichten ziehen</string>
+    <string name="depth_lined_up">Am Foto ausgerichtet</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · rastet ein, um zu passen</string>
+    <string name="depth_move_empty">Wähle unten einen Ausschnitt aus, um ihn zu platzieren</string>
+    <string name="depth_smaller">"Kleiner"</string>
+    <string name="depth_bigger">Größer</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Hinzufügen-Pinsel</string>
+    <string name="depth_erase_brush">Radierer</string>
+    <string name="depth_softness">Kantenweichheit</string>
+    <string name="depth_import">Ausschnittbild verwenden</string>
+    <string name="depth_import_none">Eine PNG-Datei mit transparentem Hintergrund</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · Alphakanal gefunden</string>
+    <string name="depth_import_current">Aktuelles Motiv</string>
+    <string name="depth_import_image">"Bild"</string>
+    <string name="depth_pick">Auswählen</string>
+    <string name="depth_replace">"Ersetzen"</string>
+    <string name="depth_apply">"Anwenden"</string>
+    <string name="depth_saving">Wird gespeichert…</string>
+    <string name="depth_saved">Motiv gespeichert</string>
+    <string name="depth_loading">Hintergrund wird geladen…</string>
+    <string name="depth_canvas_empty">Wähle unten ein Ausschnittbild aus oder male das Motiv mit „Hinzufügen“ aus</string>
+    <string name="depth_canvas_empty_auto">Tippe auf „Automatisch ausschneiden“ oder wähle unten ein Ausschnittbild aus</string>
+    <string name="depth_auto_working">Motiv wird gesucht…</string>
+    <string name="depth_auto_none">Kein Motiv gefunden. Versuche ein Ausschnittbild.</string>
+    <string name="depth_auto_failed">Automatisch ausschneiden hat nicht funktioniert. Versuche ein Ausschnittbild.</string>
+    <string name="depth_no_alpha">Dieses Bild hat keinen transparenten Hintergrund. Verwende einen Ausschnitt: Kopiere das Motiv in Fotos oder Galerie oder entferne den Hintergrund in einem beliebigen Bearbeitungsprogramm</string>
+    <string name="depth_bad_image">Dieses Bild konnte nicht geöffnet werden</string>
+    <string name="depth_empty_image">Dieses Bild ist vollständig transparent</string>
+    <string name="depth_error_invalid">Motiv konnte nicht gespeichert werden. Versuche es erneut</string>
+    <string name="depth_error_empty">Nichts ist ausgewählt. Füge zuerst einen Teil des Fotos hinzu</string>
+    <string name="depth_error_stale">Der Hintergrund wurde während der Bearbeitung geändert. Öffne „Motiv bearbeiten“ erneut</string>
+    <string name="depth_error_unsupported">Für die Tiefe muss ein Foto als Sperrbildschirm-Hintergrund gesetzt sein</string>
+    <string name="depth_error_service">SystemUI hat nicht geantwortet. Versuche es erneut</string>
+</resources>

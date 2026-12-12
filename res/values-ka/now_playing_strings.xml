@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"ხატულა"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel კლასიკური</string>
+    <string name="remixer_now_playing_classic_tag">უფრო ძველი Pixel-ები</string>
+    <string name="remixer_now_playing_art">ალბომის ყდა</string>
+    <string name="remixer_now_playing_art_tag">სიმღერის ყდა</string>
+    <string name="remixer_now_playing_island">კუნძული ამასაც იყენებს</string>
+    <string name="remixer_now_playing_island_summary">ზოლის დასაწყისი და ბარათის სურათი</string>
+    <string name="remixer_now_playing_note">ალბომის სურათი ყოველი დამთხვევის შემდეგ მცირე ხნით გვიანდება. სანამ ის მოვა, ან თუ სიმღერას ყდა არ აქვს, მის ადგილას Pixel 2026-ის ხატულა გამოჩნდება.</string>
+</resources>

@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline við hlið tímans</string>
     <string name="sb_clock_flatline_summary">Hjartsláttarlína RR inni í merkinu: slær í takt við tónlist, skýtur upp þegar tilkynning berst</string>
+    <string name="sb_privacy_indicators_category">Persónuverndarvísar</string>
+    <string name="sb_mic_camera_indicator_title">Hljóðnema- og myndavélarvísir</string>
+    <string name="sb_mic_camera_indicator_summary">Sýna vísi þegar forrit notar hljóðnema eða myndavél</string>
+    <string name="sb_location_indicator_title">Staðsetningarvísir</string>
+    <string name="sb_location_indicator_summary">Sýna vísi þegar forrit notar staðsetningu</string>
+    <string name="sb_projection_indicator_title">Vísir fyrir skjádeilingu</string>
+    <string name="sb_projection_indicator_summary">Sýna vísi þegar skjárinn er deilt eða tekinn upp</string>
 </resources>

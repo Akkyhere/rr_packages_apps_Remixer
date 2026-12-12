@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Wys weer binne klokgesigte wat plek daarvoor het</string>
     <string name="remixer_weather_service">Weerdiens</string>
     <string name="remixer_weather_page_summary">Weer op die ontsluitskerm en wat dit wys</string>
+    <string name="weather_category_source">Bron</string>
 </resources>

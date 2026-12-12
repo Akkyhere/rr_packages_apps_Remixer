@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Сүрөтчө түстөрү</string>
+    <string name="icon_colors_default">"Демейки"</string>
+    <string name="icon_colors_accent">Акцент</string>
+    <string name="icon_colors_custom">Ыңгайлаштырылган</string>
+    <string name="icon_colors_wallpaper">"Тушкагаз"</string>
+    <string name="icon_colors_app">Ак колдонмо</string>
+    <string name="icon_colors_lock">"Кулпуланган экран"</string>
+    <string name="icon_colors_lock_summary">Кулпуланган экрандагы сүрөтчөлөр, оператордун аты жана батарея</string>
+    <string name="icon_colors_shade">Абал тилкесинин башы</string>
+    <string name="icon_colors_shade_summary">Ыкчам параметрлердин үстүндөгү саат, сүрөтчөлөр жана батарея</string>
+    <string name="icon_colors_warnings">Батареянын эскертмелери</string>
+    <string name="icon_colors_warnings_summary">Жашыл — кубаттоо, кызыл — аз, кызгылт сары — үнөмдөгүч</string>
+    <string name="icon_colors_hue">"Кошумча түс"</string>
+    <string name="icon_colors_pick">Каалаган түстү тандаңыз</string>
+    <string name="icon_colors_pick_summary">Каалаган түс иштейт. Караңгы жана жарык тилкелердин ар бирине окууга ыңгайлуу тон берилет.</string>
+    <string name="icon_colors_parts">Муларды бою</string>
+    <string name="icon_colors_clock">"Саат"</string>
+    <string name="icon_colors_notifications">"Билдирмелер"</string>
+    <string name="icon_colors_signal">Мобилдик сигнал</string>
+    <string name="icon_colors_wifi">"Wi‑Fi"</string>
+    <string name="icon_colors_battery">"Батарея"</string>
+    <string name="icon_colors_other">Башка сүрөтчөлөр</string>
+    <string name="icon_colors_traffic">Тармак трафиги</string>
+    <string name="icon_colors_note">Дароо колдонулат, System UI кайра иштетилбейт. Сигнал менен Wi-Fi \"Сигнал жана Wi-Fi сүрөтчөлөрү\" астында тандалган стилди сактайт.</string>
+</resources>

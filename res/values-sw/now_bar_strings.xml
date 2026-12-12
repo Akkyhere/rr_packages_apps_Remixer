@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Badilisha"</string>
     <string name="now_bar_glance_settings">Mipangilio ya programu ya Google</string>
     <string name="now_bar_glance_settings_summary">Mahali ambapo At a Glance na Michezo yake zinawekwa, pale programu ya Google inapozitoa kwenye kifaa hiki</string>
+    <string name="now_bar_modes">Usinisumbue na modi</string>
+    <string name="now_bar_modes_summary">Modi inayowashwa na muda wake unapoisha</string>
+    <string name="now_bar_above_fingerprint">Juu ya kihisi cha alama ya kidole</string>
+    <string name="now_bar_above_fingerprint_summary">Huweka sehemu ya hali bila aikoni ya alama ya kidole</string>
+    <string name="now_bar_show_activities">Shughuli</string>
+    <string name="now_bar_show_live">Moja kwa moja</string>
+    <string name="now_bar_show_device">"Kifaa"</string>
 </resources>

@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">बॅटरी सेव्हरमध्ये घन</string>
     <string name="liquid_glass_battery_saver_summary">बॅटरी सेव्हर चालू असताना ग्लास बंद होतो</string>
     <string name="liquid_glass_footer">फोन खूप तापलेला असतानाही ग्लास बंद होतो.</string>
+    <string name="liquid_glass_island_title">RR आयलंड</string>
+    <string name="liquid_glass_island_summary">पिल आणि त्याची कार्डे, जेव्हा आयलंडचा लूक ग्लास असतो</string>
+    <string name="liquid_glass_folders_title">होम स्क्रीन फोल्डर्स</string>
+    <string name="liquid_glass_folders_summary">उघडे असताना फोल्डर्स</string>
+    <string name="liquid_glass_folder_cards_title">होम स्क्रीन फोल्डर कार्डे</string>
+    <string name="liquid_glass_folder_cards_summary">होम स्क्रीन आणि डॉकवरील बंद फोल्डर</string>
+    <string name="liquid_glass_folder_cards_category">फोल्डर कार्डे</string>
+    <string name="liquid_glass_folder_card_opacity_title">अपारदर्शकता</string>
+    <string name="liquid_glass_folder_card_opacity_summary">कार्डे वॉलपेपरवर किती झाकतात, ग्लाससह किंवा त्याशिवाय</string>
 </resources>

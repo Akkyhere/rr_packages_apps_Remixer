@@ -185,4 +185,8 @@
     <string name="hide_developer_status_none">"Приложения не выбраны"</string>
     <string name="hide_developer_status_empty">Выберите приложения, которые не работают, пока включены параметры разработчика или отладка по USB</string>
     <string name="hide_developer_status_clear">Очистить</string>
+    <string name="ts_import_keybox_summary">Импортируйте XML-файл keybox или извлеките его из перехвата</string>
+    <string name="ts_keybox_extract_failed">Не удалось прочитать keybox из этого файла: %s</string>
+    <string name="ts_auto_target">Автодобавление новых приложений</string>
+    <string name="ts_auto_target_summary">Новые установленные приложения будут автоматически добавляться в список целей. Магазины, инструменты root и системные, а также прокси-клиенты всегда пропускаются.</string>
 </resources>

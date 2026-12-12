@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Nije odabrana nijedna aplikacija"</string>
     <string name="hide_developer_status_empty">Odaberi aplikacije koje ne rade dok su opcije za programere ili USB otklanjanje pogrešaka uključeni</string>
     <string name="hide_developer_status_clear">Očisti</string>
+    <string name="ts_import_keybox_summary">Uvezite XML datoteku keybox ili je izdvojite iz snimke</string>
+    <string name="ts_keybox_extract_failed">Nije moguće pročitati keybox iz te datoteke: %s</string>
+    <string name="ts_auto_target">Automatski dodaj nove aplikacije</string>
+    <string name="ts_auto_target_summary">Automatski dodaje nedavno instalirane aplikacije na popis ciljeva. Trgovine, alati za root i sustav te klijenti proxyja uvijek se preskaču.</string>
 </resources>

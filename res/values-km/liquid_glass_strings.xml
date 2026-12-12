@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">ដាច់ខាតនៅពេលសន្សំថាមពល</string>
     <string name="liquid_glass_battery_saver_summary">បិទកញ្ចក់ពេលមុខងារសន្សំថាមពលកំពុងបើក</string>
     <string name="liquid_glass_footer">កញ្ចក់ក៏បិទពេលទូរស័ព្ទកំដៅខ្លាំងដែរ។</string>
+    <string name="liquid_glass_island_title">RR Island</string>
+    <string name="liquid_glass_island_summary">ប្រអប់ និងកាតរបស់វា នៅពេលរូបរាងកោះគឺ Glass</string>
+    <string name="liquid_glass_folders_title">ថតនៅអេក្រង់ដើម</string>
+    <string name="liquid_glass_folders_summary">ថតនៅពេលបើក</string>
+    <string name="liquid_glass_folder_cards_title">កាតថូផ្ទាំងអេក្រង់ដើម</string>
+    <string name="liquid_glass_folder_cards_summary">ថតឯកសារបិទនៅលើអេក្រង់ដើម និងដុក</string>
+    <string name="liquid_glass_folder_cards_category">កាតថតឯកសារ</string>
+    <string name="liquid_glass_folder_card_opacity_title">ភាពថ្លា</string>
+    <string name="liquid_glass_folder_card_opacity_summary">កាតគ្របលើផ្ទាំងរូបភាពច្រើនប៉ុណ្ណា ដោយមានឬគ្មានកញ្ចក់</string>
 </resources>

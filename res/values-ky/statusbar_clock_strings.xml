@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Убакыттын жанындагы Flatline</string>
     <string name="sb_clock_flatline_summary">RR жүрөктүн кагуусу сызыгы чипте: музыка менен кагылат, билдирме келгенде чокуга чыгат</string>
+    <string name="sb_privacy_indicators_category">Купуялык индикаторлору</string>
+    <string name="sb_mic_camera_indicator_title">Микрофон жана камера индикатору</string>
+    <string name="sb_mic_camera_indicator_summary">Колдонмо микрофон же камераны колдонгондо индикатор көрсөтүлсүн</string>
+    <string name="sb_location_indicator_title">Жайгашкан жер индикатору</string>
+    <string name="sb_location_indicator_summary">Колдонмо жайгашкан жерди колдонгондо индикатор көрсөтүлсүн</string>
+    <string name="sb_projection_indicator_title">Экран бөлүшүлгөндө же жазылганда индикатор көрсөтүлсүн</string>
+    <string name="sb_projection_indicator_summary">Экран бөлүшүлгөндө же жазылганда индикатор көрсөтүлсүн</string>
 </resources>

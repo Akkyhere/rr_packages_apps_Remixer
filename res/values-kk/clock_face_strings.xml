@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Құлыптаулы экранды қайта іске қосу керек пе?</string>
     <string name="clock_faces_restart_message">Жүйелік сағат пен арнайы үлгілер арасында ауысқанда SystemUI қайта іске қосылады. Экран бір секундқа қараңғыланады.</string>
     <string name="clock_faces_note">Алдын ала қарау SystemUI арқылы құлыптаулы экран тұсқағазында салынады. Түс, өлшем және орын құлыптаулы экранда бірден өзгереді.</string>
+    <string name="clock_faces_grid">Торлы сағаттар</string>
+    <string name="clock_faces_grid_tower">Күн бір биік сызықта.</string>
+    <string name="clock_faces_grid_pillar">Сағат пен минут. Минут екінші түсті алады.</string>
+    <string name="clock_faces_grid_stagger">Төрт сан, оң жақтағы жұп 46 dp жоғары орнатылған.</string>
+    <string name="clock_faces_grid_block">Tower сияқты, қорытпасыз және бұрыштары төртбұрышты.</string>
+    <string name="clock_faces_grid_gala">Сағат пен минут жуан serif цифрларымен, сағат жоғарыда.</string>
+    <string name="clock_faces_grid_column">Төрт қатар қойылған цифрлар, ортасында күн.</string>
+    <string name="clock_faces_grid_marquee">Күн үлкен, ортада орналасқан уақыттың үстінде.</string>
+    <string name="clock_faces_grid_ledger">Күн, ақпарат жолы және уақыт бір жиекте.</string>
+    <string name="clock_faces_grid_stack">Сағат пен минут бір жиекте, сағат үстінде.</string>
+    <string name="clock_faces_grid_ticker">Бір жолда: уақыт, күн мен ақпарат, үлкен жеңіл күн.</string>
+    <string name="clock_faces_grid_card">Күн мен ақпарат, содан кейін уақыт, одан кейін үлкен күн.</string>
+    <string name="clock_faces_color_hue">"Реңк"</string>
+    <string name="clock_faces_brightness">"Жарықтығы"</string>
+    <string name="clock_faces_brightness_value">Жарықтық · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Мәтін"</string>
+    <string name="clock_faces_weight">Салмақ</string>
+    <string name="clock_faces_weight_value">Салмақ · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Салмақ · Қаріптің өзінікі</string>
+    <string name="clock_faces_weight_drawn">Салмақ сызылған цифрлардың жуандығын анықтайды.</string>
+    <string name="clock_faces_typeface">Қаріп түрі</string>
+    <string name="clock_faces_grid_size_hint">Құлыптаулы экран торындағы бағандар × жолдар</string>
+    <string name="clock_faces_grid_position">Орны</string>
+    <string name="clock_faces_grid_left">"Сол жақ"</string>
+    <string name="clock_faces_grid_center">Ортасы</string>
+    <string name="clock_faces_grid_right">"Оң жақ"</string>
+    <string name="clock_faces_info">Ақпарат жолы</string>
+    <string name="clock_faces_info_off">"Өшірулі"</string>
+    <string name="clock_faces_info_own">Сіздің мәтініңіз</string>
+    <string name="clock_faces_info_countdown">Кері санау</string>
+    <string name="clock_faces_info_text">"Мәтін"</string>
+    <string name="clock_faces_info_text_empty">Сағаттың астына жол жазу үшін түртіңіз</string>
+    <string name="clock_faces_info_label">Белгі</string>
+    <string name="clock_faces_info_label_empty">"Жоқ"</string>
+    <string name="clock_faces_info_date">"Күн"</string>
+    <string name="clock_faces_info_date_empty">Санайтын күнді таңдаңыз</string>
+    <string name="clock_faces_give_way">Хабарландыруларға орын босатыңыз</string>
+    <string name="clock_faces_give_way_summary">Хабарландырулар немесе медиаплеер көрсетілгенде кішірейеді, әрі үнемі қосулы дисплейге жылжып өтеді</string>
+    <string name="clock_faces_give_way_size">Хабарландырулармен өлшемі</string>
+    <string name="clock_faces_give_way_size_value">Хабарландырулармен өлшемі · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Тор сағаттары мүмкін болса, келесі кішірек өлшемге өтеді.</string>
+    <string name="clock_faces_aod_title">Үнемі қосулы экран</string>
+    <string name="clock_faces_aod_same">Құлыптаулы экранмен бірдей</string>
+    <string name="clock_faces_aod_same_desc">Үнемі қосулы дисплей көрсететін құлыптаулы экран циферблаты</string>
+    <string name="clock_faces_aod_system">Жүйелік сағат өзінің үнемі қосулы көрінісін сақтайды. Осында пайдалану үшін Сағат циферблаттарында өзіңіз таңдаңыз.</string>
+    <string name="clock_faces_aod_note">Әр циферблат үнемі қосулы дисплейде көрсетілгендей ақ және сәл көлеңкеленген түрде бейнеленеді. Өлшемі, орны, салмағы және ақпарат жолы Сағат циферблаттарынан алынады. Экран үнемі қосулы режимге өткенде циферблат ауысады, ояңғанда қайта оралады.</string>
 </resources>

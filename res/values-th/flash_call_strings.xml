@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"สายเรียกเข้า"</string>
+    <string name="flashlight_on_call_title">กะพริบไฟฉายเมื่อมีสายเรียกเข้า</string>
+    <string name="flashlight_on_call_ignore_dnd_title">เพิกเฉยต่อห้ามรบกวน</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">กะพริบแม้ห้ามรบกวนจะทำงานอยู่</string>
+    <string name="flashlight_on_call_rate_title">อัตราการกะพริบ</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"ปิดใช้"</item>
+        <item>เมื่อกำลังดังริง</item>
+        <item>เมื่อเสียงริงเงียบ</item>
+        <item>เมื่อเงียบสนิท (ไม่มีเสียงริงหรือการสั่น)</item>
+        <item>"ทุกครั้ง"</item>
+    </string-array>
+</resources>

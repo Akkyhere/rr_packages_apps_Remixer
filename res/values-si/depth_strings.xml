@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">ගැඹුර වෝල්පේපරය</string>
+    <string name="depth_summary">ඔබේ ඡායාරූපයේ විෂය ඔරලෝසුවට ඉදිරියෙන් තබන්න</string>
+    <string name="depth_use">ගැඹුර වෝල්පේපරය භාවිතා කරන්න</string>
+    <string name="depth_stage_description">අගුලු තිරයේ පෙරදසුන. අවදි වීම නැවත බැලීමට තට්ටු කරන්න</string>
+    <string name="depth_remix">ඔබට අවශ්‍ය ලෙස වෙනස් කරන්න</string>
+    <string name="depth_wake">අවදි වීම</string>
+    <string name="depth_tilt_stepper">ඇලවීම <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">අඩු ඇලවීම</string>
+    <string name="depth_tilt_more">වැඩි ඇලවීම</string>
+    <string name="depth_live">සජීවී</string>
+    <string name="depth_legend_clock">"ඔරලෝසුව"</string>
+    <string name="depth_legend_subject">විෂය</string>
+    <string name="depth_legend_wall">පසුබිම</string>
+    <string name="depth_legend_unit">සම්පූර්ණ ඇලවීමේදී dp</string>
+    <string name="depth_clock">"ඔරලෝසුව"</string>
+    <string name="depth_clock_summary">ඕනෑම අගුලු තිර ඔරලෝසුවක්, ඔබේ විෂයට ගැළපෙන පරිදි</string>
+    <string name="depth_clock_behind">විෂයට පිටුපසින්</string>
+    <string name="depth_tag_depth">ගැඹුර</string>
+    <string name="depth_tag_yours">ඔබේ</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · ඉදිරියෙන්</string>
+    <string name="depth_adjust">ඔරලෝසුව සකසන්න</string>
+    <string name="depth_adjust_none">ඔරලෝසුව සාමාන්‍යයෙන් පිහිටන තැන</string>
+    <string name="depth_adjust_down">පහළට <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ඉහළට <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">දකුණට <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">වමට <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"නිමයි"</string>
+    <string name="depth_adjust_size">"තරම"</string>
+    <string name="depth_adjust_fit">විෂයට ගළපන්න</string>
+    <string name="depth_adjust_canvas">අගුලු තිර ඔරලෝසුව. ගෙනයාමට අදින්න, හෝ ප්‍රමාණය වෙනස් කිරීමට කෙළවරේ අදින්න</string>
+    <string name="depth_adjust_move_up">ඔරලෝසුව ඉහළට ගෙන යන්න</string>
+    <string name="depth_adjust_move_down">ඔරලෝසුව පහළට ගෙන යන්න</string>
+    <string name="depth_adjust_move_left">ඔරලෝසුව වමට ගෙන යන්න</string>
+    <string name="depth_adjust_move_right">ඔරලෝසුව දකුණට ගෙන යන්න</string>
+    <string name="depth_framing_stacked">ගොඩගැසූ</string>
+    <string name="depth_framing_framed">රාමුගත</string>
+    <string name="depth_framing_in_front">ඉදිරියෙන්</string>
+    <string name="depth_depth">ගැඹුර</string>
+    <string name="depth_tilt">3D ඇලවීම</string>
+    <string name="depth_tilt_summary">ජයිරෝ මගින් ඔරලෝසුව විෂය පිටුපසට ලිස්සයි</string>
+    <string name="depth_tilt_value">ඔරලෝසුව ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"ක්‍රියාවිරහිතයි"</string>
+    <string name="depth_tilt_subtle">සූක්ෂ්ම</string>
+    <string name="depth_tilt_strong">ශක්තිමත්</string>
+    <string name="depth_fade">පහළ මැකී යාම</string>
+    <string name="depth_fade_summary">විෂය විජට් ප්‍රදේශයට මිශ්‍ර කරයි · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">ක්‍රියාවිරහිත · විෂය පහළට දිවයයි</string>
+    <string name="depth_opacity">විෂයේ අපාරදෘශ්‍යතාව</string>
+    <string name="depth_opacity_summary">ඔරලෝසුව පෙනීමට පහත් කරන්න · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">චලනය</string>
+    <string name="depth_aod_reveal">AOD හෙළිදරව්ව</string>
+    <string name="depth_aod_reveal_summary">විෂය උච්චාරණ රේඛාවක් සහිත මංද තීන්තයක් ලෙස තබයි; අවදි වීමේදී එය වටා ඡායාරූපය හෙළි වේ</string>
+    <string name="depth_unlock_lift">අගුලු ඇරීමේ ඉහළ යාම</string>
+    <string name="depth_unlock_lift_summary">අගුලු ඇරෙන විට කැපූ කොටස ඉහළ ගොස් මැකී යයි</string>
+    <string name="depth_subject">විෂය</string>
+    <string name="depth_subject_ready">මෙම වෝල්පේපරය සඳහා කැපූ කොටස</string>
+    <string name="depth_subject_stale">පැරණි වෝල්පේපරය සඳහා කැපූ කොටස</string>
+    <string name="depth_subject_none">කැපූ රූපයක් තෝරන්න</string>
+    <string name="depth_remove">විෂය ඉවත් කරන්න</string>
+    <string name="depth_remove_summary">අගුලු තිරය සරල ඡායාරූපයට නැවත යයි</string>
+    <string name="depth_remove_title">විෂය ඉවත් කරන්නද?</string>
+    <string name="depth_remove_message">ඔබ නැවත විෂයය කපා ගන්නා තෙක් ගැඹුර වෝල්පේපරය අක්‍රිය වේ.</string>
+    <string name="depth_footer">විජට්, Now Bar සහ දැනුම්දීම් සැමවිටම විෂයට ඉහළින් පවතී. දැනුම්දීම් තිරය පහළට අදින විට විෂය මැකී යයි.</string>
+    <string name="depth_notice_none_title">පළමුව විෂයක් තෝරන්න</string>
+    <string name="depth_notice_none">ඔරලෝසුව ඉදිරියට ගැනීමට අගුලු තිරයේ ඡායාරූපයෙන් විෂය කපන්න.</string>
+    <string name="depth_notice_stale_title">වෝල්පේපරය වෙනස් විය.</string>
+    <string name="depth_notice_stale">විෂය නැවත කපන්න.</string>
+    <string name="depth_notice_unsupported_title">ගැඹුර ලබා ගත නොහැක</string>
+    <string name="depth_notice_service_title">අගුලු තිරය පූරණය කළ නොහැක</string>
+    <string name="depth_retry">"නැවත උත්සාහ කරන්න"</string>
+    <string name="depth_studio_title">විෂය සංස්කරණය කරන්න</string>
+    <string name="depth_share_label">ගැඹුර විෂය ලෙස සකසන්න</string>
+    <string name="depth_studio_canvas">විෂය සංස්කාරකය. පෙර සහ පසු සසඳා බැලීමට හසුරුව අදින්න</string>
+    <string name="depth_close">වසන්න</string>
+    <string name="depth_reset">"යළි සකසන්න"</string>
+    <string name="depth_before">පෙර</string>
+    <string name="depth_after">පසු</string>
+    <string name="depth_tool_auto">ස්වයං කැපීම</string>
+    <string name="depth_tool_add">එකතු කරන්න</string>
+    <string name="depth_tool_erase">"මකන්න"</string>
+    <string name="depth_tool_soft">මෘදුතාව</string>
+    <string name="depth_tool_move">"ගෙන යන්න"</string>
+    <string name="depth_tool_undo">"අස් කරන්න"</string>
+    <string name="depth_move_hint">පෙළගැස්වීමට අදින්න</string>
+    <string name="depth_lined_up">ඡායාරූපය සමග පෙළගස්වා ඇත</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · ගැලපීමට ස්නැප් වේ</string>
+    <string name="depth_move_empty">ස්ථානගත කිරීමට පහත කැපූ රූපයක් තෝරන්න</string>
+    <string name="depth_smaller">"වඩා කුඩා"</string>
+    <string name="depth_bigger">විශාල</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">එකතු කිරීමේ බුරුසුව</string>
+    <string name="depth_erase_brush">මකන බුරුසුව</string>
+    <string name="depth_softness">දාර මෘදුතාව</string>
+    <string name="depth_import">කැපූ රූපයක් භාවිත කරන්න</string>
+    <string name="depth_import_none">පසුබිම පාරදෘශ්‍ය PNG එකක්</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · ඇල්ෆා හමු විය</string>
+    <string name="depth_import_current">වත්මන් විෂයය</string>
+    <string name="depth_import_image">"රූපය"</string>
+    <string name="depth_pick">තෝරන්න</string>
+    <string name="depth_replace">"ප්‍රතිස්ථාපනය කරන්න"</string>
+    <string name="depth_apply">"යොදන්න"</string>
+    <string name="depth_saving">සුරකිමින්…</string>
+    <string name="depth_saved">විෂය සුරකින ලදී</string>
+    <string name="depth_loading">වෝල්පේපරය පූරණය වෙමින්…</string>
+    <string name="depth_canvas_empty">පහත කැපූ රූපයක් තෝරන්න, නැතහොත් එකතු කිරීමෙන් ඡායාරූපයේ විෂය අඳින්න</string>
+    <string name="depth_canvas_empty_auto">ස්වයං කැපීම තට්ටු කරන්න, නැතහොත් පහත කැපූ රූපයක් තෝරන්න</string>
+    <string name="depth_auto_working">විෂයය සොයමින්…</string>
+    <string name="depth_auto_none">විෂයයක් හමු නොවීය. කපන ලද රූපයක් උත්සාහ කරන්න.</string>
+    <string name="depth_auto_failed">ස්වයං කැපීම ක්‍රියා නොකළේය. කපන ලද රූපයක් උත්සාහ කරන්න.</string>
+    <string name="depth_no_alpha">මෙම රූපයට පාරදෘශ්‍ය පසුබිමක් නැත. කැපූ රූපයක් භාවිත කරන්න: Photos හෝ Gallery හි විෂය පිටපත් කරන්න, නැතහොත් ඕනෑම සංස්කාරකයක පසුබිම ඉවත් කරන්න</string>
+    <string name="depth_bad_image">එම රූපය විවෘත කළ නොහැකි විය</string>
+    <string name="depth_empty_image">එම රූපය සම්පූර්ණයෙන්ම පාරදෘශ්‍යයි</string>
+    <string name="depth_error_invalid">විෂය සුරැකිය නොහැකි විය. නැවත උත්සාහ කරන්න</string>
+    <string name="depth_error_empty">කිසිවක් තෝරා ගෙන නැත. පළමුව ඡායාරූපයෙන් කොටසක් එක් කරන්න</string>
+    <string name="depth_error_stale">සංස්කරණය කරන විට වෝල්පේපරය වෙනස් විය. විෂය සංස්කරණය නැවත විවෘත කරන්න</string>
+    <string name="depth_error_unsupported">ගැඹුර සඳහා අගුලු තිර වෝල්පේපරය ලෙස ඡායාරූපයක් අවශ්‍යයි</string>
+    <string name="depth_error_service">SystemUI පිළිතුරු දුන්නේ නැත. නැවත උත්සාහ කරන්න</string>
+</resources>

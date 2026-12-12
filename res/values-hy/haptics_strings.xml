@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Ավելացնել հավելվածի ծանուցումներ</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · հպեք փոխելու, սեղմեք եզրի գույնի համար</string>
     <string name="haptic_remix_no_contacts">Կոնտակտներից համար չստացվեց</string>
+    <string name="haptic_remix_app_edge_color">Եզրային լույս <xliff:g id="app" example="Messages">%1$s</xliff:g>-ի համար</string>
 </resources>

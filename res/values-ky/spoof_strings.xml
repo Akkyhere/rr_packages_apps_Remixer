@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Бир да колдонмо тандалган жок"</string>
     <string name="hide_developer_status_empty">Иштеп чыгуучунун параметрлери же USB мүчүлүштүктөрдү оңдоо күйүк болгондо иштебей турган тиркемелерди тандоо</string>
     <string name="hide_developer_status_clear">Тазалоо</string>
+    <string name="ts_import_keybox_summary">keybox XML файлын импорттоңуз же жазуудан алыңыз</string>
+    <string name="ts_keybox_extract_failed">Бул файлдан keybox окуй алган жок: %s</string>
+    <string name="ts_auto_target">Жаңы колдонмолорду автоматтык түрдө кошуу</string>
+    <string name="ts_auto_target_summary">Жаңы орнотулган колдонмолор автоматтык түрдө максаттар тизмесине кошулат. Дүкөндөр, root жана системалык куралдар жана прокси клиенттери ар дайым өткөрүлүп жиберилет.</string>
 </resources>

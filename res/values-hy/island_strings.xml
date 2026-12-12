@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Կղզյակ</string>
+    <string name="island_summary">Կենդանի ակտիվություններ տեսախցիկի շուրջ</string>
+    <string name="island_show">Ցույց տալ island-ը</string>
+    <string name="island_preview">Նախադիտում․ <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Բոլորը"</string>
+    <string name="island_size">"Չափսը"</string>
+    <string name="island_pill">Գլան</string>
+    <string name="island_pill_summary">Island-ի երկարությունը։ 100-ը սովորականն է</string>
+    <string name="island_thickness">Հաստություն</string>
+    <string name="island_thickness_summary">Island-ի բարձրությունը։ Ավելի ցածր արժեքը այն ավելի բարակ է դարձնում</string>
+    <string name="island_lens">Տեսախցիկի անցք</string>
+    <string name="island_lens_summary">Տեսախցիկի անցքի շուրջ շրջանակը։ 100-ը համապատասխանում է անցքին և միշտ ծածկված է մնում</string>
+    <string name="island_look">Տեսք</string>
+    <string name="island_rim">Եզրի գույն</string>
+    <string name="island_apply">"Կիրառել"</string>
+    <string name="island_applied">Կիրառված է</string>
+    <string name="island_sweep">Սահք</string>
+    <string name="island_surface">Մակերես</string>
+    <string name="island_rim_strength">Եզրի փայլի ուժգնություն</string>
+    <string name="island_rim_strength_summary">Pill-ի և բաց քարտի շուրջ եզրագծի ինտենսիվություն</string>
+    <string name="island_card_density">Քարտի խտություն</string>
+    <string name="island_motion">Շարժում և ժեստեր</string>
+    <string name="island_motion_summary">Երբ վերադառնում եք հիմնական էկրան իր հավելվածից</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Երկրորդ ակտիվությունը անջատվում է որպես պղպջակ</string>
+    <string name="island_card_swipe">Քարտի կողային սահեցում</string>
+    <string name="island_bubble_swipe">Պղպջակի կողային սահքի գործողություն</string>
+    <string name="island_tap_action">Հպման գործողություն</string>
+    <string name="island_hold_action">Երկար սեղմման գործողություն</string>
+    <string name="island_card_timeout">Քարտի ավտոմատ ծալում</string>
+    <string name="island_sweep_category">Եզրային սահք</string>
+    <string name="island_sweep_glow">Կարգավիճակի սահքի փայլ</string>
+    <string name="island_sweep_glow_summary">Island-ի ընտրված իրադարձությունների ժամանակ եզրի լույսի կարճ պտույտ</string>
+    <string name="island_sweep_color">Սահքի գույն</string>
+    <string name="island_sweep_style">Սահքի ոճ</string>
+    <string name="island_sweep_events">Սահքի գործարկիչներ</string>
+    <string name="island_shows">Ինչ է ցուցադրվում</string>
+    <string name="island_shows_ringer">Զանգի ձայն</string>
+    <string name="island_calls_messages">Զանգեր և հաղորդագրություններ</string>
+    <string name="island_photo_first">Նախ լուսանկար</string>
+    <string name="island_photo_first_summary">Զանգողի կամ ուղարկողի լուսանկարը 3 վրկ, ապա հավելվածի պատկերակը</string>
+    <string name="island_messages_popup">Հաղորդագրություններ՝ պop-up-ների փոխարեն</string>
+    <string name="island_messages_popup_summary">Զրույցները ցուցադրվում են island-ում, ոչ թե որպես heads-up</string>
+    <string name="island_message_preview">Հաղորդագրության նախադիտում</string>
+    <string name="island_message_preview_summary">Ցույց տալ, թե ինչ է ասում հաղորդագրությունը, ոչ միայն ով է ուղարկել</string>
+    <string name="island_all_popups">Բոլոր ելնող ծանուցումները</string>
+    <string name="island_all_popups_summary">Ուղղորդել արագ ծանուցումները կղզյակ՝ անվտանգ ֆիլտրով</string>
+    <string name="island_extras">Քարտի լրացումներ</string>
+    <string name="island_music_art_blur">Խամրած ալբոմի ֆոն</string>
+    <string name="island_music_art_blur_summary">Փափուկ շապիկի գունավորում Երաժշտության քարտի հետևում</string>
+    <string name="island_charging_persistent">Պահել լիցքավորման ընթացքում</string>
+    <string name="island_charging_persistent_summary">Մնալ կարգավիճակի գոտում, մինչև չանջատվի լիցքավորիչից</string>
+    <string name="island_buds_persistent">Պահել ականջակալները island-ում</string>
+    <string name="island_buds_persistent_summary">Անջատված՝ ցուցադրվում է կարճ միացման հաղորդագրություն, միացված՝ մնում է միացման ընթացքում</string>
+    <string name="island_battery">"Մարտկոց"</string>
+    <string name="island_calm_bars">Հանգիստ գծիկներ</string>
+    <string name="island_calm_bars_summary">Երաժշտության գծիկները մնում են անշարժ՝ ալբոմի գույնով</string>
+    <string name="island_hide_fullscreen">Թաքցնել լրիվ էկրանի հավելվածներում</string>
+    <string name="island_hide_fullscreen_summary">Խաղերն ու տեսանյութը պահում են ամբողջ էկրանը</string>
+    <string name="island_fullscreen_mode">Լրիվ էկրանի վարքագիծ</string>
+    <string name="island_hide_landscape">Թաքցնել հորիզոնական դիրքում</string>
+    <string name="island_footer">Ոչինչ չի նկարվում, երբ ոչինչ չի փոխվում։ Taymer-ները թիկնում են վայրկյանը մեկ անգամ, և միայն այն ժամանակ, երբ դուք դրանք տեսնում եք։</string>
+    <string-array name="island_looks">
+        <item>Հալո</item>
+        <item>Ապակե</item>
+        <item>Նեոն</item>
+        <item>Ուրվական</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Գործունեություն"</item>
+        <item>Շեշտ</item>
+        <item>"Մոխրագույն"</item>
+        <item>"Անջատված է"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Դինամիկ Monet երանգ</item>
+        <item>Pitch AMOLED սև</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Սեղմ</item>
+        <item>Սովորական</item>
+        <item>Ընդարձակ</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Թռիչք ներս</item>
+        <item>Վերելք</item>
+        <item>Կլանում</item>
+        <item>"Անջատված է"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Խելացի (մեկը փակել, մի քանիսը էջավորել)</item>
+        <item>Միշտ փակել</item>
+        <item>Միայն քարտերը փոխել</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Փակել"</item>
+        <item>Փոխարինել հիմնական գոտով</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Բացել քարտը</item>
+        <item>"Բացել հավելվածը"</item>
+        <item>Հիմնական գործողություն (նվագարկել/դադար)</item>
+        <item>Նվազեցնել մինչև օղակ</item>
+        <item>"Փակել"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Անջատված է"</item>
+        <item>"5 վայրկյան"</item>
+        <item>8 վայրկյան</item>
+        <item>"15 վայրկյան"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Ակտիվություն / ալբոմի գույն</item>
+        <item>Շեշտադրման գույն</item>
+        <item>Պրիզմայի սպեկտր</item>
+        <item>Մաքուր սպիտակ</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Սուր (0.9 վ)</item>
+        <item>Հավասարակշռված (1.2 վ)</item>
+        <item>Մետաքսե (1.8 վ)</item>
+        <item>Կրկնակի ուղեծիր</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Նոր զգուշացումներ"</item>
+        <item>Track change</item>
+        <item>"Լիցքավորում"</item>
+        <item>Card open</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Թաքցնել բոլորը</item>
+        <item>Միայն զանգեր և կրիտիկական ծանուցումներ</item>
+        <item>Միայն ուրվական տեսախցիկի օղակ</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Երաժշտություն"</item>
+        <item>"Գրել"</item>
+        <item>Ժամաչափ</item>
+        <item>Զանգ</item>
+        <item>"Լիցքավորում"</item>
+        <item>Միավորներ</item>
+        <item>"Ապակողպել"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Երաժշտություն"</item>
+        <item>"Հաղորդագրություններ"</item>
+        <item>"Զանգեր"</item>
+        <item>Ժամաչափներ</item>
+        <item>Վայրկենաչափ</item>
+        <item>"Էկրանի տեսագրում"</item>
+        <item>"Լիցքավորում"</item>
+        <item>Կենդանի արդյունքներ</item>
+        <item>Նավիգացիա</item>
+        <item>Կենդանի թարմացումներ</item>
+        <item>Voice rec</item>
+        <item>"Ապակողպել"</item>
+        <item>Ծավալի սլայդեր</item>
+        <item>"Լապտեր"</item>
+        <item>"Ներբեռնումներ"</item>
+        <item>Ականջակալներ</item>
+        <item>"Թեժ կետ"</item>
+        <item>VPN</item>
+        <item>"Այժմ հնչում է"</item>
+        <item>"Հեռարձակում"</item>
+        <item>"Մարտկոցի լիցքը քիչ է"</item>
+        <item>"Չանհանգստացնել"</item>
+        <item>"Սեղմատախտակ"</item>
+    </string-array>
+</resources>

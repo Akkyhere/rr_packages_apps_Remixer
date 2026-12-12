@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">ಲಾಂಚರ್</string>
+    <string name="quick_switch_title">ತ್ವರಿತ ಬದಲಾವಣೆ</string>
+    <string name="quick_switch_intro">ನಿಮ್ಮ ಹೋಮ್ ಸ್ಕ್ರೀನ್ ಮತ್ತು ಇತ್ತೀಚಿನವು ಒಂದು ಸಮಯದಲ್ಲಿ ಒಂದು ಲಾಂಚರ್‌ನಿಂದ ಬರುತ್ತವೆ.</string>
+    <string name="quick_switch_rr_launcher">RR ಲಾಂಚರ್</string>
+    <string name="quick_switch_pixel_launcher">ಪಿಕ್ಸೆಲ್ ಲಾಂಚರ್</string>
+    <string name="quick_switch_in_use">"ಬಳಕೆಯಲ್ಲಿದೆ"</string>
+    <string name="quick_switch_selected">"ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ"</string>
+    <string name="quick_switch_double_tap_title">ಡಬಲ್ ಟ್ಯಾಪ್ ಮಾಡಿ ನಿದ್ರೆಗೆ ಹೋಗಿ</string>
+    <string name="quick_switch_double_tap_summary">ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನ ಖಾಲಿ ಜಾಗದಲ್ಲಿ</string>
+    <string name="quick_switch_hide_pill_title">ಜೆಸ್ಚರ್ ಪಿಲ್ ಮರೆಮಾಡಿ</string>
+    <string name="quick_switch_foot">ಪ್ರತಿ ಲಾಂಚರ್ ತನ್ನದೇ ಆದ ಹೋಮ್ ಸ್ಕ್ರೀನ್ ಇರಿಸುತ್ತದೆ. ನಿಯಾನ್ ಐಕಾನ್‌ಗಳು, ಸ್ಲಿಮ್ ಮತ್ತು ಸ್ಪಿನ್ ಇತ್ತೀಚಿನವುಗಳು RR ಲಾಂಚರ್‌ನಲ್ಲಿಯೇ ಉಳಿಯುತ್ತವೆ.</string>
+    <string name="quick_switch_restart_into">ಮರುಪ್ರಾರಂಭಿಸಿ ಮತ್ತು <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ಬಳಸಿ</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ಗೆ ಬದಲಾಯಿಸಬೇಕೇ?</string>
+    <string name="quick_switch_confirm_message">ಬದಲಾಯಿಸಲು ಫೋನ್ ತನ್ನ ಸಿಸ್ಟಮ್ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸುತ್ತದೆ. ತೆರೆದಿರುವ ಆ್ಯಪ್‌ಗಳು ಮುಚ್ಚುತ್ತವೆ. ನೀವು ಹಿಂತಿರುಗಿದಾಗ ನಿಮ್ಮ <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> ಹೋಮ್ ಸ್ಕ್ರೀನ್ ಉಳಿಸಲಾಗಿರುತ್ತದೆ.</string>
+    <string name="quick_switch_confirm_restart">"ಮರುಪ್ರಾರಂಭಿಸಿ"</string>
+</resources>

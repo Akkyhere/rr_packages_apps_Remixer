@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Werkbank</string>
+    <string name="workbench_settings_summary">Tot vijf recente apps op één scherm</string>
+    <string name="workbench_feature">Werkbank</string>
+    <string name="workbench_feature_summary">Gebruik recente apps samen op één scherm</string>
+    <string name="workbench_stage_off">Werkbank is uit</string>
+    <string name="workbench_stage_left">Strook aan de linkerkant</string>
+    <string name="workbench_stage_top">Strook bovenaan</string>
+    <string name="workbench_stage_flat">Platte kleine vensters</string>
+    <string name="workbench_stage_clipped">Afgesneden kleine vensters</string>
+    <string name="workbench_stage_tilted">Schuine kleine vensters</string>
+    <string name="workbench_layout">Standaardindeling</string>
+    <string name="workbench_layout_left">Aan de linkerkant</string>
+    <string name="workbench_layout_left_summary">Kleine vensters in een kolom</string>
+    <string name="workbench_layout_top">Bovenaan</string>
+    <string name="workbench_layout_top_summary">Kleine vensters in een rij</string>
+    <string name="workbench_windows">Kleine vensters</string>
+    <string name="workbench_windows_flat">Plat</string>
+    <string name="workbench_windows_clipped">Afgesneden</string>
+    <string name="workbench_windows_tilted">Schuin</string>
+    <string name="workbench_ways_in">Manieren om te openen</string>
+    <string name="workbench_recents_menu">Menu Recent</string>
+    <string name="workbench_recents_menu_summary">Naar werkbank sturen via het menu van een app</string>
+    <string name="workbench_tile_title">Tegel in snelle instellingen</string>
+    <string name="workbench_tile_summary">Een Werkbank-tegel in snelle instellingen</string>
+    <string name="workbench_shortcut_title">Snelkoppeling op startscherm</string>
+    <string name="workbench_shortcut_summary">Een Werkbank-pictogram op het startscherm</string>
+    <string name="workbench_shortcut_unavailable">Deze launcher kan geen snelkoppelingen vastzetten</string>
+    <string name="workbench_add">Toevoegen</string>
+    <string name="workbench_added">Toegevoegd</string>
+    <string name="workbench_tile_adding">Werkbank toevoegen aan snelle instellingen</string>
+    <string name="workbench_shortcut_off">De werkbank is uit</string>
+    <string name="workbench_shortcut_request">Kies waar de snelkoppeling naar Werkbank komt</string>
+    <string name="workbench_add_failed">Die manier kon niet worden toegevoegd</string>
+    <string name="workbench_save_failed">Die instelling voor Werkbank kon niet worden opgeslagen</string>
+</resources>

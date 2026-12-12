@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="screen_off_speed">Cyflymder</string>
+    <string name="screen_off_speed_slow">Araf</string>
+    <string name="screen_off_equalizer">Cyfartalydd</string>
+    <string name="screen_off_scan">Sganio</string>
+    <string name="screen_off_blink">Fflachio</string>
+    <string name="screen_off_scale">Graddfa</string>
+    <string name="screen_off_shutter">Caead</string>
+</resources>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Wallpaper kedalaman</string>
+    <string name="depth_summary">Letakkan subjek foto Anda di depan jam</string>
+    <string name="depth_use">Gunakan wallpaper kedalaman</string>
+    <string name="depth_stage_description">Pratinjau layar kunci. Ketuk untuk memutar ulang saat bangun</string>
+    <string name="depth_remix">Remix sekarang</string>
+    <string name="depth_wake">Bangun</string>
+    <string name="depth_tilt_stepper">Kemiringan <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Kemiringan lebih sedikit</string>
+    <string name="depth_tilt_more">Kemiringan lebih banyak</string>
+    <string name="depth_live">Langsung</string>
+    <string name="depth_legend_clock">Jam</string>
+    <string name="depth_legend_subject">Subjek</string>
+    <string name="depth_legend_wall">Dinding</string>
+    <string name="depth_legend_unit">dp pada kemiringan penuh</string>
+    <string name="depth_clock">Jam</string>
+    <string name="depth_clock_summary">Jam layar kunci apa pun, disesuaikan dengan subjek Anda</string>
+    <string name="depth_clock_behind">Di belakang subjek</string>
+    <string name="depth_tag_depth">Kedalaman</string>
+    <string name="depth_tag_yours">Milik Anda</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · di depan</string>
+    <string name="depth_adjust">Sesuaikan jam</string>
+    <string name="depth_adjust_none">Posisi biasa tempat jam berada</string>
+    <string name="depth_adjust_down">ke bawah <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ke atas <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">ke kanan <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ke kiri <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Selesai"</string>
+    <string name="depth_adjust_size">"Ukuran"</string>
+    <string name="depth_adjust_fit">Sesuaikan dengan subjek</string>
+    <string name="depth_adjust_canvas">Jam layar kunci. Seret untuk memindahkan, atau seret gagangnya di sudut untuk mengubah ukuran</string>
+    <string name="depth_adjust_move_up">Pindahkan jam ke atas</string>
+    <string name="depth_adjust_move_down">Pindahkan jam ke bawah</string>
+    <string name="depth_adjust_move_left">Pindahkan jam ke kiri</string>
+    <string name="depth_adjust_move_right">Pindahkan jam ke kanan</string>
+    <string name="depth_framing_stacked">Bertumpuk</string>
+    <string name="depth_framing_framed">Berbingkai</string>
+    <string name="depth_framing_in_front">Di depan</string>
+    <string name="depth_depth">Kedalaman</string>
+    <string name="depth_tilt">Kemiringan 3D</string>
+    <string name="depth_tilt_summary">Giroskop memindahkan jam ke belakang subjek</string>
+    <string name="depth_tilt_value">jam ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Nonaktif"</string>
+    <string name="depth_tilt_subtle">Halus</string>
+    <string name="depth_tilt_strong">Kuat</string>
+    <string name="depth_fade">Pudar bawah</string>
+    <string name="depth_fade_summary">Menyatukan subjek dengan area widget · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Mati · subjek turun ke bagian bawah</string>
+    <string name="depth_opacity">Opasitas subjek</string>
+    <string name="depth_opacity_summary">Turunkan agar jam terlihat · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Gerakan</string>
+    <string name="depth_aod_reveal">Kemunculan AOD</string>
+    <string name="depth_aod_reveal_summary">Subjek tetap tampil redup dengan garis tipis aksen; saat bangun, foto muncul di sekitarnya</string>
+    <string name="depth_unlock_lift">Angkat saat buka kunci</string>
+    <string name="depth_unlock_lift_summary">Potongan subjek terangkat dan memudar saat Anda membuka kunci</string>
+    <string name="depth_subject">Subjek</string>
+    <string name="depth_subject_ready">Potong untuk wallpaper ini</string>
+    <string name="depth_subject_stale">Potongan untuk wallpaper lama</string>
+    <string name="depth_subject_none">Pilih gambar potongan</string>
+    <string name="depth_remove">Hapus subjek</string>
+    <string name="depth_remove_summary">Layar kunci kembali ke foto biasa</string>
+    <string name="depth_remove_title">Hapus subjek?</string>
+    <string name="depth_remove_message">Wallpaper kedalaman dimatikan sampai Anda memotong subjek lagi.</string>
+    <string name="depth_footer">Widget, Now Bar, dan notifikasi selalu berada di atas subjek. Subjek memudar saat Anda menarik panel notifikasi.</string>
+    <string name="depth_notice_none_title">Pilih subjek terlebih dahulu</string>
+    <string name="depth_notice_none">Potong subjek dari foto layar kunci Anda untuk meletakkannya di depan jam.</string>
+    <string name="depth_notice_stale_title">Wallpaper telah berubah.</string>
+    <string name="depth_notice_stale">Potong subjek lagi.</string>
+    <string name="depth_notice_unsupported_title">Kedalaman tidak tersedia</string>
+    <string name="depth_notice_service_title">Tidak dapat memuat layar kunci</string>
+    <string name="depth_retry">"Coba lagi"</string>
+    <string name="depth_studio_title">Edit subjek</string>
+    <string name="depth_share_label">Jadikan subjek kedalaman</string>
+    <string name="depth_studio_canvas">Editor subjek. Seret gagang untuk membandingkan sebelum dan sesudah</string>
+    <string name="depth_close">Tutup</string>
+    <string name="depth_reset">Reset</string>
+    <string name="depth_before">Sebelum</string>
+    <string name="depth_after">Sesudah</string>
+    <string name="depth_tool_auto">Potong otomatis</string>
+    <string name="depth_tool_add">Tambahkan</string>
+    <string name="depth_tool_erase">"Hapus"</string>
+    <string name="depth_tool_soft">Kelembutan</string>
+    <string name="depth_tool_move">"Pindahkan"</string>
+    <string name="depth_tool_undo">"Urungkan"</string>
+    <string name="depth_move_hint">Seret untuk menyejajarkan</string>
+    <string name="depth_lined_up">Sejajar dengan foto</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · menempel agar pas</string>
+    <string name="depth_move_empty">Pilih potongan di bawah untuk menempatkannya</string>
+    <string name="depth_smaller">"Lebih Kecil"</string>
+    <string name="depth_bigger">Lebih besar</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Kuas tambah</string>
+    <string name="depth_erase_brush">Kuas hapus</string>
+    <string name="depth_softness">Kelembutan tepi</string>
+    <string name="depth_import">Gunakan gambar potongan</string>
+    <string name="depth_import_none">PNG dengan latar belakang transparan</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa ditemukan</string>
+    <string name="depth_import_current">Subjek saat ini</string>
+    <string name="depth_import_image">"Gambar"</string>
+    <string name="depth_pick">Pilih</string>
+    <string name="depth_replace">"Ganti"</string>
+    <string name="depth_apply">"Terapkan"</string>
+    <string name="depth_saving">Menyimpan…</string>
+    <string name="depth_saved">Subjek disimpan</string>
+    <string name="depth_loading">Memuat wallpaper…</string>
+    <string name="depth_canvas_empty">Pilih gambar potongan di bawah, atau cat subjek dengan Tambah</string>
+    <string name="depth_canvas_empty_auto">Ketuk Potong otomatis, atau pilih gambar potongan di bawah</string>
+    <string name="depth_auto_working">Mencari subjek…</string>
+    <string name="depth_auto_none">Subjek tidak ditemukan. Coba gambar potongan.</string>
+    <string name="depth_auto_failed">Potong otomatis gagal. Coba gambar potongan.</string>
+    <string name="depth_no_alpha">Gambar ini tidak memiliki latar belakang transparan. Gunakan potongan: salin subjek di Foto atau Galeri, atau hapus latar belakang di editor apa pun</string>
+    <string name="depth_bad_image">Tidak dapat membuka gambar itu</string>
+    <string name="depth_empty_image">Gambar itu sepenuhnya transparan</string>
+    <string name="depth_error_invalid">Tidak dapat menyimpan subjek. Coba lagi</string>
+    <string name="depth_error_empty">Belum ada yang dipilih. Tambahkan bagian foto terlebih dahulu</string>
+    <string name="depth_error_stale">Wallpaper berubah saat Anda mengedit. Buka Edit subjek lagi</string>
+    <string name="depth_error_unsupported">Kedalaman memerlukan foto sebagai wallpaper layar kunci</string>
+    <string name="depth_error_service">System UI tidak merespons. Coba lagi</string>
+</resources>

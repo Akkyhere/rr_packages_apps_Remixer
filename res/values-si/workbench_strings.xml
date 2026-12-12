@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">වැඩපොළ</string>
+    <string name="workbench_settings_summary">එක් තිරයක මෑත යෙදුම් පහක් දක්වා</string>
+    <string name="workbench_feature">වැඩපොළ</string>
+    <string name="workbench_feature_summary">මෑත යෙදුම් එක් තිරයක එකට භාවිත කරන්න</string>
+    <string name="workbench_stage_off">Workbench අක්‍රියයි</string>
+    <string name="workbench_stage_left">වම් පස තීරුව</string>
+    <string name="workbench_stage_top">ඉහළ තීරුව</string>
+    <string name="workbench_stage_flat">පැතලි කුඩා කවුළු</string>
+    <string name="workbench_stage_clipped">කපන ලද කුඩා කවුළු</string>
+    <string name="workbench_stage_tilted">ඇල කළ කුඩා කවුළු</string>
+    <string name="workbench_layout">පෙරනිමි පිරිසැලසුම</string>
+    <string name="workbench_layout_left">වම් පසින්</string>
+    <string name="workbench_layout_left_summary">තීරුවක කුඩා කවුළු</string>
+    <string name="workbench_layout_top">ඉහළින්</string>
+    <string name="workbench_layout_top_summary">පේළියක කුඩා කවුළු</string>
+    <string name="workbench_windows">කුඩා කවුළු</string>
+    <string name="workbench_windows_flat">පැතලි</string>
+    <string name="workbench_windows_clipped">කපන ලද</string>
+    <string name="workbench_windows_tilted">ඇල</string>
+    <string name="workbench_ways_in">ඇතුළු වීමේ ක්‍රම</string>
+    <string name="workbench_recents_menu">මෑත මෙනුව</string>
+    <string name="workbench_recents_menu_summary">යෙදුමක මෙනුවෙන් workbench වෙත යවන්න</string>
+    <string name="workbench_tile_title">ක්ෂණික සැකසීම් කැබැල්ල</string>
+    <string name="workbench_tile_summary">ක්ෂණික සැකසීම්වල Workbench කැබැල්ල</string>
+    <string name="workbench_shortcut_title">මුල් පිටු තිර කෙටි මග</string>
+    <string name="workbench_shortcut_summary">මුල් පිටු තිරයේ Workbench නිරූපකය</string>
+    <string name="workbench_shortcut_unavailable">මෙම දියත්කරුවාට කෙටි මං ඇමිණිය නොහැක</string>
+    <string name="workbench_add">එකතු කරන්න</string>
+    <string name="workbench_added">එකතු කළ</string>
+    <string name="workbench_tile_adding">ක්ෂණික සැකසීම්වලට Workbench එක් කරමින්</string>
+    <string name="workbench_shortcut_off">Workbench අක්‍රියයි</string>
+    <string name="workbench_shortcut_request">Workbench කෙටි මග තැබිය යුත්තේ කොහේද තෝරන්න</string>
+    <string name="workbench_add_failed">එම ක්‍රමය ඇතුළු කළ නොහැකි විය</string>
+    <string name="workbench_save_failed">එම Workbench සැකසීම සුරැකිය නොහැකි විය</string>
+</resources>

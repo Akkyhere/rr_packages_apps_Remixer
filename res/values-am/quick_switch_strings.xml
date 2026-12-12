@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">ላውንቸር</string>
+    <string name="quick_switch_title">ፈጣን መቀየር</string>
+    <string name="quick_switch_intro">የመነሻ ገፅዎ እና የቅርብ ጊዜዎቹ በአንድ ጊዜ ከአንድ ላውንቸር ይመጣሉ።</string>
+    <string name="quick_switch_rr_launcher">RR ላውንቸር</string>
+    <string name="quick_switch_pixel_launcher">Pixel ላውንቸር</string>
+    <string name="quick_switch_in_use">"በጥቅም ላይ"</string>
+    <string name="quick_switch_selected">"ተመርጧል"</string>
+    <string name="quick_switch_double_tap_title">ለመተኛት ሁለቴ ነካ ያድርጉ</string>
+    <string name="quick_switch_double_tap_summary">በመነሻ ገፁ ባዶ ቦታ ላይ</string>
+    <string name="quick_switch_hide_pill_title">የእጅ ምልክት አሞሌውን ደብቅ</string>
+    <string name="quick_switch_foot">እያንዳንዱ ላውንቸር የራሱ የመነሻ ገፅ አለው። ኒዮን አዶዎች፣ Slim እና Spin የቅርብ ጊዜዎች በRR ላውንቸር ይቆያሉ።</string>
+    <string name="quick_switch_restart_into">እንደገና ጀምር እና <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ተጠቀም</string>
+    <string name="quick_switch_confirm_title">ወደ <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ይቀየር?</string>
+    <string name="quick_switch_confirm_message">ስልኩ ለመቀየር ስርዓቱን እንደገና ይጀምራል። ክፍት መተግበሪያዎች ይዘጋሉ። የ<xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> መነሻ ገፅዎ ሲመለሱ እንዲገኝ ተቀምጧል።</string>
+    <string name="quick_switch_confirm_restart">"ዳግም ጀምር"</string>
+</resources>

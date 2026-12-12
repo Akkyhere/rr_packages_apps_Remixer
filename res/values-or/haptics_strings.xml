@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">ଏକ ଆପର ବିଜ୍ଞପ୍ତି ଯୋଡ଼ନ୍ତୁ</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · ବଦଳାଇବାକୁ ଟାପ କରନ୍ତୁ, ଏଜ ରଙ୍ଗ ପାଇଁ ଲମ୍ବା ଚାପନ୍ତୁ</string>
     <string name="haptic_remix_no_contacts">ଯୋଗାଯୋଗରୁ କୌଣସି ନମ୍ବର ମିଳିଲା ନାହିଁ</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g> ପାଇଁ ଏଜ ଲାଇଟ</string>
 </resources>

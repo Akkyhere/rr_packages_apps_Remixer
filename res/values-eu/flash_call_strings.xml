@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Sarrerako deiak"</string>
+    <string name="flashlight_on_call_title">Linterna keinatu deia sartzean</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ez kontuan hartu Ez molestatzeko modua</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Keinatu Ez molestatzeko modua aktibo dagoenean ere</string>
+    <string name="flashlight_on_call_rate_title">Keinatze-tasa</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Desgaituta"</item>
+        <item>Tonua jotzen duenean</item>
+        <item>Tonua isilik dagoenean</item>
+        <item>Guztiz isilik dagoenean (tonurik eta dardararik gabe)</item>
+        <item>"Beti"</item>
+    </string-array>
+</resources>

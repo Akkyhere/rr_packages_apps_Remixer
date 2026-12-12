@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Laaianimasie</string>
+    <string name="charging_animation_summary">Speel een keer wanneer jy inprop</string>
+    <string name="charging_animation_switch">Animeer wanneer ingeprop</string>
+    <string name="charging_previous">Vorige styl</string>
+    <string name="charging_next">Volgende styl</string>
+    <string name="charging_try">Probeer op sluitskerm</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Maakers</string>
+    <string name="charging_tab_roms">Ander ROM\'s</string>
+    <string name="charging_apply">"Pas toe"</string>
+    <string name="charging_applied">Toegepas</string>
+    <string name="charging_off">"Af"</string>
+    <string name="charging_off_source">Niks speel wanneer jy inprop nie</string>
+    <string name="charging_style_rr_neon">Neonherlewing</string>
+    <string name="charging_style_rr_defib">Defibrillator</string>
+    <string name="charging_style_rr_pulse">Pulsring</string>
+    <string name="charging_style_pixel">Pixel-rimpeling</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">One UI-kapsule</string>
+    <string name="charging_style_hyperos">HyperOS-borrels</string>
+    <string name="charging_style_originos">OriginOS-bol</string>
+    <string name="charging_style_supercharge">SuperLaai</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Glyf-rimpeling</string>
+    <string name="charging_style_bliss_flash">"Flits"</string>
+    <string name="charging_style_bliss_glow">Gloeipuls</string>
+    <string name="charging_style_bliss_battery">Batteryvulling</string>
+    <string name="charging_source_rr">RR-oorspronklik</string>
+    <string name="charging_source_oneplus">OnePlus · die verhoog wys \'n skets</string>
+    <string name="charging_source_samsung">Samsung-styl</string>
+    <string name="charging_source_xiaomi">Xiaomi-styl</string>
+    <string name="charging_source_vivo">vivo-styl</string>
+    <string name="charging_source_huawei">Huawei-styl</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"Niks"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Normaal</string>
+    <string name="charging_speed_fast">"Vinnig"</string>
+    <string name="charging_speed_super">Baie vinnig</string>
+    <string name="charging_label_normal">"Laai tans"</string>
+    <string name="charging_label_fast">"Laai vinnig"</string>
+    <string name="charging_label_super">Super vinnige laai</string>
+    <string name="charging_effects_title">Sluitskerm-effekte</string>
+    <string name="charging_effects_switch">Effekte tydens laai</string>
+    <string name="charging_effects_off">"Af"</string>
+    <string name="charging_effects_on">Aan · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Effekte deur Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> van <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Laai · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Sluitskerm"</string>
+    <string name="charging_effects_aod">Altyd aan</string>
+    <string name="charging_effects_color">Kleur</string>
+    <string name="charging_effects_green">"Groen"</string>
+    <string name="charging_effects_accent">Aksent</string>
+    <string name="charging_effects_rainbow">Reënboog</string>
+    <string name="charging_effects_opacity">Ondoorsigtigheid</string>
+    <string name="charging_effects_glow">Gloed</string>
+    <string name="charging_effects_image_opacity">Beelddeursigtigheid</string>
+    <string name="charging_effects_image_strength">Beeldvloei</string>
+    <string name="charging_effects_image_n">Beeld <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Borrelstroom</string>
+    <string name="charging_effect_neon">Neonverstuiwing</string>
+    <string name="charging_effect_beams">Balke</string>
+    <string name="charging_effect_plasma">Plasma</string>
+    <string name="charging_effect_sparks">Kwantumvonke</string>
+    <string name="charging_effect_nebula">Nevel</string>
+    <string name="charging_effect_matrix">Digitale matriks</string>
+    <string name="charging_effect_geoflow">Geovloei</string>
+    <string name="charging_effect_image_flow">Beeldvloei</string>
+    <string name="charging_effect_image_lines">Beeldlyne</string>
+</resources>

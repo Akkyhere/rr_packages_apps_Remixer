@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_apply">قوللان</string>
+    <string name="charging_off">تاقاق</string>
+    <string name="charging_style_bliss_flash">چاقماق لامپا</string>
+    <string name="charging_source_nothing">يوق</string>
+    <string name="charging_speed_fast">تېز</string>
+    <string name="charging_speed_super">ئىنتايىن تېز</string>
+    <string name="charging_label_normal">توكلاۋاتىدۇ</string>
+    <string name="charging_effects_off">تاقاق</string>
+    <string name="charging_effects_lockscreen">قۇلۇپ ئېكران</string>
+    <string name="charging_effects_green">يېشىل</string>
+</resources>

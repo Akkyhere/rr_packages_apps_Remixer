@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">Шуурхай шилжүүлэх</string>
+    <string name="quick_switch_intro">Таны үндсэн нүүр ба саяхныг нэг удаад нэг launcher-ээс авна.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Ашиглаж байгаа"</string>
+    <string name="quick_switch_selected">"Сонгосон"</string>
+    <string name="quick_switch_double_tap_title">Хоёр удаа товшиж унтраах</string>
+    <string name="quick_switch_double_tap_summary">Үндсэн нүүрний хоосон зай дээр</string>
+    <string name="quick_switch_hide_pill_title">Зангаа самбарыг нуух</string>
+    <string name="quick_switch_foot">Launcher бүр өөрийн үндсэн нүүрийг хадгална. Neon дүрс, Slim болон Spin саяхныг RR Launcher-т үлдэнэ.</string>
+    <string name="quick_switch_restart_into">Дахин эхлүүлж <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>-г ашиглах</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> руу шилжих үү?</string>
+    <string name="quick_switch_confirm_message">Утас шилжихийн тулд системээ дахин эхлүүлнэ. Нээлттэй аппууд хаагдана. Таны <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> үндсэн нүүр буцаж ирэхийн тулд хадгалагдсан хэвээр үлдэнэ.</string>
+    <string name="quick_switch_confirm_restart">"Дахин эхлүүлэх"</string>
+</resources>

@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Aldatu"</string>
     <string name="now_bar_glance_settings">Google aplikazioaren ezarpenak</string>
     <string name="now_bar_glance_settings_summary">Non konfiguratzen den At a Glance eta bere Kirolak, Google aplikazioak gailu honetan eskaintzen dituenean</string>
+    <string name="now_bar_modes">Ez molestatzeko modua eta moduak</string>
+    <string name="now_bar_modes_summary">Aktibo dagoen modua eta noiz amaituko den</string>
+    <string name="now_bar_above_fingerprint">Hatz-markaren sentsorearen gainean</string>
+    <string name="now_bar_above_fingerprint_summary">Barra hatz-markaren ikonotik urrun mantentzen du</string>
+    <string name="now_bar_show_activities">Jarduerak</string>
+    <string name="now_bar_show_live">Zuzenean</string>
+    <string name="now_bar_show_device">"Gailua"</string>
 </resources>

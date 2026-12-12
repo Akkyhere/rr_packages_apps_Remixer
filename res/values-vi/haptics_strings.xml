@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Thêm thông báo của ứng dụng</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · chạm để đổi, nhấn giữ để đổi màu viền</string>
     <string name="haptic_remix_no_contacts">Danh bạ không trả về số nào</string>
+    <string name="haptic_remix_app_edge_color">Viền sáng cho <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

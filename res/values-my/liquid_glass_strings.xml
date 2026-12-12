@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">ဘက်ထရီ အားပေးမုဒ်တွင် အစိုင်အခဲ</string>
     <string name="liquid_glass_battery_saver_summary">ဘက်ထရီ အားပေးမုဒ် ဖွင့်ထားစဉ် ဖန်ခွက်ကို ပိတ်သည်</string>
     <string name="liquid_glass_footer">ဖုန်းအလွန်ပူနေသည့်အခါလည်း ဖန်ခွက်ကို ပိတ်သည်။</string>
+    <string name="liquid_glass_island_title">RR ကျွန်း</string>
+    <string name="liquid_glass_island_summary">ကျွန်း၏ပုံစံသည် Glass ဖြစ်သည့်အခါ ပင်နှင့် ၎င်း၏ ကတ်များ</string>
+    <string name="liquid_glass_folders_title">ပင်မစာမျက်နှာဖိုင်တွဲများ</string>
+    <string name="liquid_glass_folders_summary">ဖွင့်ထားစဉ်အတွင်းရှိ ဖိုင်တွဲများ</string>
+    <string name="liquid_glass_folder_cards_title">ပင်မစာမျက်နှာ ဖိုင်တွဲကတ်များ</string>
+    <string name="liquid_glass_folder_cards_summary">ပင်မစာမျက်နှာနှင့် dock ပေါ်ရှိ ပိတ်ထားသော ဖိုင်တွဲများ</string>
+    <string name="liquid_glass_folder_cards_category">ဖိုင်တွဲ ကတ်များ</string>
+    <string name="liquid_glass_folder_card_opacity_title">အလင်းမျက်နှာပြင် ပွင့်လင်းမှု</string>
+    <string name="liquid_glass_folder_card_opacity_summary">ကတ်များက နောက်ခံကို ဘယ်လောက်ဖုံးသလဲ၊ ဖန်ရှိ သို့မဟုတ် မရှိ</string>
 </resources>

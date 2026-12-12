@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Canvia"</string>
     <string name="now_bar_glance_settings">Configuració de l\'aplicació Google</string>
     <string name="now_bar_glance_settings_summary">On es configuren At a Glance i els seus Esports, quan l\'aplicació Google els ofereix en aquest dispositiu</string>
+    <string name="now_bar_modes">No molestis i modes</string>
+    <string name="now_bar_modes_summary">El mode activat i quan acaba</string>
+    <string name="now_bar_above_fingerprint">Per sobre del sensor d\'empremtes</string>
+    <string name="now_bar_above_fingerprint_summary">Manté la barra lliure de la icona d\'empremtes</string>
+    <string name="now_bar_show_activities">Activitats</string>
+    <string name="now_bar_show_live">En directe</string>
+    <string name="now_bar_show_device">"Dispositiu"</string>
 </resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"உள்வரும் அழைப்புகள்"</string>
+    <string name="flashlight_on_call_title">உள்வரும் அழைப்பில் ஒளிவிளக்கை ஒளிரச் செய்</string>
+    <string name="flashlight_on_call_ignore_dnd_title">தொந்தரவு செய்ய வேண்டாம் பயன்முறையை புறக்கணி</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">தொந்தரவு செய்ய வேண்டாம் இயக்கத்தில் இருந்தாலும் ஒளிரச் செய்</string>
+    <string name="flashlight_on_call_rate_title">சிமிட்டும் வீதம்</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"முடக்கப்பட்டது"</item>
+        <item>ஒலிக்கும்போது</item>
+        <item>ரிங்கர் அமைதியாக இருக்கும்போது</item>
+        <item>முழுமையாக அமைதியாக இருக்கும்போது (ரிங்கர் அல்லது அதிர்வு இல்லை)</item>
+        <item>"எப்போதும்"</item>
+    </string-array>
+</resources>

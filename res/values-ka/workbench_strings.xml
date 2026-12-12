@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">სამუშაო მაგიდა</string>
+    <string name="workbench_settings_summary">ბოლოდროინდელი აპები ერთ ეკრანზე, მაქსიმუმ ხუთი</string>
+    <string name="workbench_feature">სამუშაო მაგიდა</string>
+    <string name="workbench_feature_summary">ბოლოდროინდელი აპების ერთად გამოყენება ერთ ეკრანზე</string>
+    <string name="workbench_stage_off">სამუშაო მაგიდა გამორთულია</string>
+    <string name="workbench_stage_left">ზოლი მარცხნივ</string>
+    <string name="workbench_stage_top">ზოლი ზემოთ</string>
+    <string name="workbench_stage_flat">ბრტყელი პატარა ფანჯრები</string>
+    <string name="workbench_stage_clipped">მოჭრილი პატარა ფანჯრები</string>
+    <string name="workbench_stage_tilted">დახრილი პატარა ფანჯრები</string>
+    <string name="workbench_layout">ნაგულისხმევი განლაგება</string>
+    <string name="workbench_layout_left">მარცხნივ</string>
+    <string name="workbench_layout_left_summary">პატარა ფანჯრები სვეტად</string>
+    <string name="workbench_layout_top">ზემოთ</string>
+    <string name="workbench_layout_top_summary">პატარა ფანჯრები მწკრივად</string>
+    <string name="workbench_windows">პატარა ფანჯრები</string>
+    <string name="workbench_windows_flat">ბრტყელი</string>
+    <string name="workbench_windows_clipped">მოჭრილი</string>
+    <string name="workbench_windows_tilted">დახრილი</string>
+    <string name="workbench_ways_in">შესვლის გზები</string>
+    <string name="workbench_recents_menu">ბოლოდროინდელის მენიუ</string>
+    <string name="workbench_recents_menu_summary">აპის მენიუში სამუშაო მაგიდაზე გაგზავნა</string>
+    <string name="workbench_tile_title">სწრაფი პარამეტრების ფილა</string>
+    <string name="workbench_tile_summary">სამუშაო მაგიდის ფილა სწრაფ პარამეტრებში</string>
+    <string name="workbench_shortcut_title">მთავარი ეკრანის მალსახმობი</string>
+    <string name="workbench_shortcut_summary">სამუშაო მაგიდის ხატულა მთავარ ეკრანზე</string>
+    <string name="workbench_shortcut_unavailable">ეს გამშვები ვერამაგრებს მალსახმობებს</string>
+    <string name="workbench_add">დამატება</string>
+    <string name="workbench_added">დამატებული</string>
+    <string name="workbench_tile_adding">სამუშაო მაგიდა ემატება სწრაფ პარამეტრებს</string>
+    <string name="workbench_shortcut_off">სამუშაო მაგიდა გამორთულია</string>
+    <string name="workbench_shortcut_request">აირჩიეთ, სად განთავსდეს Workbench-ის მალსახმობი</string>
+    <string name="workbench_add_failed">ამ გზით დამატება ვერ მოხერხდა</string>
+    <string name="workbench_save_failed">Workbench-ის ეს პარამეტრი ვერ შეინახა</string>
+</resources>

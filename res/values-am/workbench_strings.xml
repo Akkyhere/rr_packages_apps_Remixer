@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">መስሪያ ቦታ</string>
+    <string name="workbench_settings_summary">እስከ አምስት የቅርብ ጊዜ መተግበሪያዎች በአንድ ማያ</string>
+    <string name="workbench_feature">መስሪያ ቦታ</string>
+    <string name="workbench_feature_summary">የቅርብ ጊዜ መተግበሪያዎችን በአንድ ማያ አብረው ይጠቀሙ</string>
+    <string name="workbench_stage_off">Workbench ጠፍቷል</string>
+    <string name="workbench_stage_left">በግራ በኩል ያለ ሰቅ</string>
+    <string name="workbench_stage_top">ከላይ ያለ ሰቅ</string>
+    <string name="workbench_stage_flat">ጠፍጣፋ ትናንሽ መስኮቶች</string>
+    <string name="workbench_stage_clipped">የተቆረጡ ትናንሽ መስኮቶች</string>
+    <string name="workbench_stage_tilted">ዘንበል ያሉ ትናንሽ መስኮቶች</string>
+    <string name="workbench_layout">ነባሪ አቀማመጥ</string>
+    <string name="workbench_layout_left">በግራ በኩል</string>
+    <string name="workbench_layout_left_summary">በአምድ የተደረደሩ ትናንሽ መስኮቶች</string>
+    <string name="workbench_layout_top">ከላይ</string>
+    <string name="workbench_layout_top_summary">በረድፍ የተደረደሩ ትናንሽ መስኮቶች</string>
+    <string name="workbench_windows">ትናንሽ መስኮቶች</string>
+    <string name="workbench_windows_flat">ጠፍጣፋ</string>
+    <string name="workbench_windows_clipped">የተቆረጠ</string>
+    <string name="workbench_windows_tilted">ዘንበል ያለ</string>
+    <string name="workbench_ways_in">መግቢያ መንገዶች</string>
+    <string name="workbench_recents_menu">የቅርብ ጊዜዎቹ ምናሌ</string>
+    <string name="workbench_recents_menu_summary">በመተግበሪያ ምናሌ ላይ ወደ workbench ላክ</string>
+    <string name="workbench_tile_title">ፈጣን ቅንብሮች ሰቅ</string>
+    <string name="workbench_tile_summary">በፈጣን ቅንብሮች ውስጥ Workbench ሰቅ</string>
+    <string name="workbench_shortcut_title">የመነሻ ማያ አቋራጭ</string>
+    <string name="workbench_shortcut_summary">በመነሻ ማያ ላይ የWorkbench አዶ</string>
+    <string name="workbench_shortcut_unavailable">ይህ ማስጀመሪያ አቋራጮችን መሰካት አይችልም</string>
+    <string name="workbench_add">ጨምር</string>
+    <string name="workbench_added">የተጨመረ</string>
+    <string name="workbench_tile_adding">Workbench ወደ ፈጣን ቅንብሮች በመጨመር ላይ</string>
+    <string name="workbench_shortcut_off">Workbench ጠፍቷል</string>
+    <string name="workbench_shortcut_request">የWorkbench አቋራጭ የት እንደሚቀመጥ ይምረጡ</string>
+    <string name="workbench_add_failed">በዚያ መንገድ ማከል አልተቻለም</string>
+    <string name="workbench_save_failed">ይህን የWorkbench ቅንብር ማስቀመጥ አልተቻለም</string>
+</resources>

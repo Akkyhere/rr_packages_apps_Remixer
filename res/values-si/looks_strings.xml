@@ -65,4 +65,8 @@
         <item>සෑම අගුළු හැරීමකදීම වෙනස් ලුක්</item>
         <item>සෑම දිනකම වෙනස් ලුක්</item>
     </string-array>
+    <string name="looks_rename">"යළි නම් කරන්න"</string>
+    <string name="looks_part_shortcuts">අගුලු තිර කෙටි මං</string>
+    <string name="looks_shortcuts_swipe">ඉහළට ස්වයිප් කරන්න හෝ භාවිතා කිරීමට ස්පර්ශ කර අල්ලාගෙන සිටින්න</string>
+    <string name="looks_shortcuts_hold">භාවිතා කිරීමට ස්පර්ශ කර අල්ලාගෙන සිටින්න</string>
 </resources>

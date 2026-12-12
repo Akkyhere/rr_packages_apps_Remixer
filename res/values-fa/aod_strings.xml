@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"نمایشگر همیشه روشن"</string>
+    <string name="aod_mode">هنگام نمایش</string>
+    <string name="aod_mode_settings">طبق تنظیمات</string>
+    <string name="aod_mode_all_day">"همه روز"</string>
+    <string name="aod_mode_scheduled">"زمان‌بندی‌شده"</string>
+    <string name="aod_mode_tap_lift">با لمس یا برداشتن انگشت</string>
+    <string name="aod_mode_notifications">فقط اعلان‌های جدید</string>
+    <string name="aod_mode_scheduled_window">زمان‌بندی‌شده · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">شروع</string>
+    <string name="aod_to">پایان</string>
+    <string name="aod_face">"چهره"</string>
+    <string name="aod_minmode_title">حالت حداقلی نمایش همیشه روشن</string>
+    <string name="aod_minmode_summary">به برنامه‌های پشتیبانی‌شده مانند Google Maps اجازه بده به جای نمایش همیشه روشن، صفحه کم‌مصرف نشان دهند</string>
+    <string name="aod_footer">«تمام روز»، «با لمس یا برداشتن انگشت» و «فقط اعلان‌های جدید» تنظیمات نمایش همیشه روشن را فقط یک‌بار تغییر می‌دهند؛ بعداً می‌توانی آن‌ها را در تنظیمات تغییر دهی. «زمان‌بندی‌شده» نمایش همیشه روشن را از زمان شروع، از دفعه بعدی که صفحه خاموش شود روشن می‌کند و در زمان پایان خاموش می‌کند. هنگامی که «شب‌نما» اجرا می‌شود یا بهینه‌ساز باتری نمایش همیشه روشن را متوقف کند، منتظر می‌ماند.</string>
+</resources>

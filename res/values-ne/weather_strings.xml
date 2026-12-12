@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">ठाउँ भएका घडीको डिजाइनभित्र मौसम देखाउनुहोस्</string>
     <string name="remixer_weather_service">मौसम सेवा</string>
     <string name="remixer_weather_page_summary">लक स्क्रिनको मौसम र त्यसले के देखाउँछ</string>
+    <string name="weather_category_source">स्रोत</string>
 </resources>

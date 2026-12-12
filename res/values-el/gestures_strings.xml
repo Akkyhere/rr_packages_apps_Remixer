@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Σειρά εργαλείων</string>
     <string name="sidebar_tools_summary">Στιγμιότυπο οθόνης και φακός κάτω από τις εφαρμογές σας</string>
     <string name="sidebar_footer">Η λαβή είναι μια λεπτή γραμμή με το χρώμα έμφασης· σύρετέ την για να τη μετακινήσετε κατά μήκος της άκρης. Με πλοήγηση με χειρονομίες καλύπτει μόνο το δικό της τμήμα της άκρης, και η επιστροφή λειτουργεί παντού αλλού.</string>
+    <string name="pie_category_where">Πού ανοίγει</string>
+    <string name="pie_category_look">Εμφάνιση</string>
+    <string name="three_finger_swipe_title">Σάρωση προς τα κάτω με τρία δάχτυλα</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Καμία ενέργεια</item>
+        <item>"Στιγμιότυπο οθόνης"</item>
+        <item>Μερικό στιγμιότυπο οθόνης</item>
+        <item>"Πρόσφατες εφαρμογές"</item>
+        <item>Τελευταία εφαρμογή</item>
+        <item>"Διαχωρισμός οθόνης"</item>
+        <item>"Άνοιγμα κάμερας"</item>
+        <item>Αναπαραγωγή ή παύση μουσικής</item>
+        <item>Αλλαγή λειτουργίας κουδουνίσματος</item>
+        <item>Απενεργοποίηση οθόνης</item>
+        <item>"Βοηθός"</item>
+    </string-array>
 </resources>

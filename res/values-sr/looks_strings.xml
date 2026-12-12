@@ -65,4 +65,8 @@
         <item>Другачије подешавање при сваком откључавању</item>
         <item>Другачије подешавање сваки дан</item>
     </string-array>
+    <string name="looks_rename">"Преименуј"</string>
+    <string name="looks_part_shortcuts">Пречице на закључаном екрану</string>
+    <string name="looks_shortcuts_swipe">Превуците нагоре или држите за коришћење</string>
+    <string name="looks_shortcuts_hold">Држите за коришћење</string>
 </resources>

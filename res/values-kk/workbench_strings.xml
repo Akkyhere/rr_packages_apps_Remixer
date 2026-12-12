@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Жұмыс үстелі</string>
+    <string name="workbench_settings_summary">Бір экранда бес жақындағы қолданбаға дейін</string>
+    <string name="workbench_feature">Жұмыс үстелі</string>
+    <string name="workbench_feature_summary">Жақындағы қолданбаларды бір экранда бірге пайдалану</string>
+    <string name="workbench_stage_off">Workbench өшірулі</string>
+    <string name="workbench_stage_left">Солдағы жолақ</string>
+    <string name="workbench_stage_top">Жоғарыдағы жолақ</string>
+    <string name="workbench_stage_flat">Жалпақ шағын терезелер</string>
+    <string name="workbench_stage_clipped">Кесілген шағын терезелер</string>
+    <string name="workbench_stage_tilted">Қисайған шағын терезелер</string>
+    <string name="workbench_layout">Әдепкі орналасу</string>
+    <string name="workbench_layout_left">Солда</string>
+    <string name="workbench_layout_left_summary">Бағанда орналасқан шағын терезелер</string>
+    <string name="workbench_layout_top">Жоғарыда</string>
+    <string name="workbench_layout_top_summary">Жолда орналасқан шағын терезелер</string>
+    <string name="workbench_windows">Шағын терезелер</string>
+    <string name="workbench_windows_flat">Жазық</string>
+    <string name="workbench_windows_clipped">Кесілген</string>
+    <string name="workbench_windows_tilted">Қисайған</string>
+    <string name="workbench_ways_in">Кіру жолдары</string>
+    <string name="workbench_recents_menu">Жақындағылар мәзірі</string>
+    <string name="workbench_recents_menu_summary">Қолданба мәзірінде Workbench-ке жіберу</string>
+    <string name="workbench_tile_title">Жылдам параметрлер плиткасы</string>
+    <string name="workbench_tile_summary">Жылдам параметрлерде Workbench плиткасы</string>
+    <string name="workbench_shortcut_title">Негізгі экрандағы таңбаша</string>
+    <string name="workbench_shortcut_summary">Негізгі экранда Workbench белгішесі</string>
+    <string name="workbench_shortcut_unavailable">Бұл іске қосу құралы таңбашаларды бекіте алмайды</string>
+    <string name="workbench_add">Қосу</string>
+    <string name="workbench_added">Қосылған</string>
+    <string name="workbench_tile_adding">Workbench жылдам параметрлерге қосылуда</string>
+    <string name="workbench_shortcut_off">Workbench өшірулі</string>
+    <string name="workbench_shortcut_request">Workbench таңбашасын қай жерге қоятыныңызды таңдаңыз</string>
+    <string name="workbench_add_failed">Бұл жолмен кіру мүмкін болмады</string>
+    <string name="workbench_save_failed">Workbench параметрін сақтау мүмкін болмады</string>
+</resources>

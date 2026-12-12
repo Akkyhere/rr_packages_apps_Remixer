@@ -5,4 +5,14 @@
     <string name="clock_faces_color_default">كۆڭۈلدىكى</string>
     <string name="clock_faces_size">چوڭلۇقى</string>
     <string name="clock_faces_restart">قايتا قوزغات</string>
+    <string name="clock_faces_color_hue">رەڭگى</string>
+    <string name="clock_faces_brightness">يورۇقلۇق</string>
+    <string name="clock_faces_text">تېكىست</string>
+    <string name="clock_faces_grid_position">ئورنى</string>
+    <string name="clock_faces_grid_left">سول</string>
+    <string name="clock_faces_grid_right">ئوڭ</string>
+    <string name="clock_faces_info_off">تاقاق</string>
+    <string name="clock_faces_info_text">تېكىست</string>
+    <string name="clock_faces_info_label_empty">يوق</string>
+    <string name="clock_faces_info_date">چېسلا</string>
 </resources>

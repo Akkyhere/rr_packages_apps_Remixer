@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Uruchomić ponownie ekran blokady?</string>
     <string name="clock_faces_restart_message">Przełączanie między zegarem systemowym a własnymi wyglądami uruchamia ponownie SystemUI. Ekran na sekundę gaśnie.</string>
     <string name="clock_faces_note">Podglądy rysuje SystemUI na tapecie ekranu blokady. Kolor, rozmiar i położenie zmieniają ekran blokady od razu.</string>
+    <string name="clock_faces_grid">Zegary siatkowe</string>
+    <string name="clock_faces_grid_tower">Data nad jedną wysoką linią.</string>
+    <string name="clock_faces_grid_pillar">Godzina nad minutą. Minuty mają drugi kolor.</string>
+    <string name="clock_faces_grid_stagger">Cztery cyfry, prawa para o 46 dp wyżej.</string>
+    <string name="clock_faces_grid_block">Jak Tower, bez dwukropka i z kwadratowymi rogami.</string>
+    <string name="clock_faces_grid_gala">Godziny nad minutami szerokimi cyframi szeryfowymi.</string>
+    <string name="clock_faces_grid_column">Cztery ułożone jedna na drugiej cyfry z datą pośrodku.</string>
+    <string name="clock_faces_grid_marquee">Data nad dużym, wycentrowanym czasem.</string>
+    <string name="clock_faces_grid_ledger">Data, linia informacji i czas, wszystkie przy jednej krawędzi.</string>
+    <string name="clock_faces_grid_stack">Godzina nad minutą przy jednej krawędzi.</string>
+    <string name="clock_faces_grid_ticker">Jeden rząd: czas, dzień i informacja oraz duża jasna data.</string>
+    <string name="clock_faces_grid_card">Dzień i informacja, czas, a potem duża data.</string>
+    <string name="clock_faces_color_hue">"Odcień"</string>
+    <string name="clock_faces_brightness">"Jasność"</string>
+    <string name="clock_faces_brightness_value">Jasność · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Tekst</string>
+    <string name="clock_faces_weight">Grubość</string>
+    <string name="clock_faces_weight_value">Grubość · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Grubość · Własna twarzy zegara</string>
+    <string name="clock_faces_weight_drawn">Grubość ustawia szerokość obrysu rysowanych cyfr.</string>
+    <string name="clock_faces_typeface">Krój pisma</string>
+    <string name="clock_faces_grid_size_hint">Kolumny × wiersze na siatce ekranu blokady</string>
+    <string name="clock_faces_grid_position">Położenie</string>
+    <string name="clock_faces_grid_left">Po lewej</string>
+    <string name="clock_faces_grid_center">Środek</string>
+    <string name="clock_faces_grid_right">Po prawej</string>
+    <string name="clock_faces_info">Linia informacji</string>
+    <string name="clock_faces_info_off">"Wyłączono"</string>
+    <string name="clock_faces_info_own">Twój tekst</string>
+    <string name="clock_faces_info_countdown">Odliczanie</string>
+    <string name="clock_faces_info_text">Tekst</string>
+    <string name="clock_faces_info_text_empty">Dotknij, aby napisać linię pod zegarem</string>
+    <string name="clock_faces_info_label">Etykieta</string>
+    <string name="clock_faces_info_label_empty">"Brak"</string>
+    <string name="clock_faces_info_date">"Data"</string>
+    <string name="clock_faces_info_date_empty">Wybierz dzień, do którego odliczasz</string>
+    <string name="clock_faces_give_way">Zrób miejsce na powiadomienia</string>
+    <string name="clock_faces_give_way_summary">Zmniejsza się, gdy pojawiają się powiadomienia lub odtwarzacz multimediów, i płynnie przechodzi na tryb ambient</string>
+    <string name="clock_faces_give_way_size">Rozmiar przy powiadomieniach</string>
+    <string name="clock_faces_give_way_size_value">Rozmiar przy powiadomieniach · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Zegary siatkowe przechodzą na swój następny, mniejszy rozmiar, jeśli taki istnieje.</string>
+    <string name="clock_faces_aod_title">Twarz trybu ambient</string>
+    <string name="clock_faces_aod_same">Tak jak na ekranie blokady</string>
+    <string name="clock_faces_aod_same_desc">Twoja twarz ekranu blokady tak, jak rysuje ją tryb ambient</string>
+    <string name="clock_faces_aod_system">Zegar systemowy zachowuje własny wygląd trybu ambient. Wybierz własną twarz w Twarzach zegara, aby użyć jej tutaj.</string>
+    <string name="clock_faces_aod_note">Każda twarz jest rysowana tak, jak pokazuje ją tryb ambient: na biało i nieco przyciemniona. Rozmiar, położenie, grubość i linia informacji pochodzą z Twarzy zegara. Twarz zmienia się na tryb ambient, gdy ekran przechodzi w ten tryb, i wraca, gdy się budzi.</string>
 </resources>

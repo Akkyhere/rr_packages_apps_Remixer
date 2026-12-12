@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">ଆଇକନ ରଙ୍ଗ</string>
+    <string name="icon_colors_default">"ଡିଫଲ୍ଟ"</string>
+    <string name="icon_colors_accent">ଆକ୍ସେଣ୍ଟ</string>
+    <string name="icon_colors_custom">କଷ୍ଟମ</string>
+    <string name="icon_colors_wallpaper">"ୱାଲପେପର"</string>
+    <string name="icon_colors_app">ଧଳା ଆପ</string>
+    <string name="icon_colors_lock">"ଲକ ସ୍କ୍ରିନ"</string>
+    <string name="icon_colors_lock_summary">ଲକ ସ୍କ୍ରିନରେ ଆଇକନ, କେରିୟର ନାମ ଓ ବ୍ୟାଟେରୀ</string>
+    <string name="icon_colors_shade">ଶେଡ ହେଡର</string>
+    <string name="icon_colors_shade_summary">କ୍ୱିକ ସେଟିଂସ ଉପରେ ଘଣ୍ଟା, ଆଇକନ ଓ ବ୍ୟାଟେରୀ</string>
+    <string name="icon_colors_warnings">ବ୍ୟାଟେରୀ ସତର୍କତା</string>
+    <string name="icon_colors_warnings_summary">ଚାର୍ଜ ସବୁଜ, କମ ଲାଲ, ସେଭର ଏମ୍ବର</string>
+    <string name="icon_colors_hue">ହ୍ୟୁ</string>
+    <string name="icon_colors_pick">ଯେକୌଣସି ରଙ୍ଗ ବାଛନ୍ତୁ</string>
+    <string name="icon_colors_pick_summary">ଯେକୌଣସି ରଙ୍ଗ କାମ କରେ। ଗାଢ଼ ଓ ହାଲୁକା ବାର ପ୍ରତ୍ୟେକ ଏଥିର ଏକ ଶେଡ ପାଇବ ଯାହା ସହଜରେ ପଢ଼ାଯାଏ।</string>
+    <string name="icon_colors_parts">ଏଗୁଡ଼ିକୁ ରଙ୍ଗ କରନ୍ତୁ</string>
+    <string name="icon_colors_clock">"ଘଣ୍ଟା"</string>
+    <string name="icon_colors_notifications">"ବିଜ୍ଞପ୍ତି"</string>
+    <string name="icon_colors_signal">ମୋବାଇଲ ସିଗନାଲ</string>
+    <string name="icon_colors_wifi">"ୱାଇ-ଫାଇ"</string>
+    <string name="icon_colors_battery">"ବେଟେରୀ"</string>
+    <string name="icon_colors_other">ଅନ୍ୟ ଆଇକନ</string>
+    <string name="icon_colors_traffic">ନେଟୱର୍କ ଟ୍ରାଫିକ</string>
+    <string name="icon_colors_note">ତୁରନ୍ତ ପ୍ରଯୁଜ୍ୟ, ସିଷ୍ଟମ UI ପୁନରାରମ୍ଭ ଆବଶ୍ୟକ ନାହିଁ। ସିଗନାଲ ଓ ୱାଇ-ଫାଇ ସିଗନାଲ ଓ ୱାଇ-ଫାଇ ଆଇକନ ଅଧୀନରେ ବାଛିଥିବା ଶୈଳୀ ରଖିବ।</string>
+</resources>

@@ -65,4 +65,8 @@
         <item>Un look diferent cada vegada que desbloquegis</item>
         <item>Un look diferent cada dia</item>
     </string-array>
+    <string name="looks_rename">"Canvia el nom"</string>
+    <string name="looks_part_shortcuts">Dreceres de la pantalla de bloqueig</string>
+    <string name="looks_shortcuts_swipe">Llisca amunt o mantén premut per utilitzar-ho</string>
+    <string name="looks_shortcuts_hold">Mantén premut per utilitzar-ho</string>
 </resources>

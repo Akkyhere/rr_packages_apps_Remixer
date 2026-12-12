@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Verktygsrad</string>
     <string name="sidebar_tools_summary">Skärmbild och ficklampa under dina appar</string>
     <string name="sidebar_footer">Handtaget är en tunn linje i din accentfärg; dra det för att flytta det längs kanten. Med gestnavigering täcker det bara sin egen del av kanten, och tillbaka fungerar överallt annars.</string>
+    <string name="pie_category_where">Var den öppnas</string>
+    <string name="pie_category_look">Läge</string>
+    <string name="three_finger_swipe_title">Svep neråt med tre fingrar</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Ingen åtgärd</item>
+        <item>"Skärmbild"</item>
+        <item>Delvis skärmbild</item>
+        <item>"Senaste apparna"</item>
+        <item>Senaste app</item>
+        <item>"Delad skärm"</item>
+        <item>"Öppna kameran"</item>
+        <item>Spela upp eller pausa musik</item>
+        <item>Ange läge för ringsignal</item>
+        <item>"Stäng av skärmen"</item>
+        <item>"Assistent"</item>
+    </string-array>
 </resources>

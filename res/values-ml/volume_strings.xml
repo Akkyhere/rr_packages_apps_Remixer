@@ -3,4 +3,23 @@
     <string name="volume_page_title">വോളിയം പാനൽ</string>
     <string name="volume_page_summary">നിയോൺ, ഗ്ലാസ്, പിൽ അല്ലെങ്കിൽ ക്ലാസിക് RR</string>
     <string name="volume_timeout_title">ഇതിനുശേഷം മറയ്ക്കുക</string>
+    <string name="volume_previous">മുൻ ലുക്ക്</string>
+    <string name="volume_next">അടുത്ത ലുക്ക്</string>
+    <string name="volume_try">പരീക്ഷിക്കുക</string>
+    <string name="volume_chip_left">"ഇടത്"</string>
+    <string name="volume_chip_ringer">റിംഗർ</string>
+    <string name="volume_chip_ticks">ടിക്കുകൾ</string>
+    <string name="volume_chip_percent">ശതമാനം</string>
+    <string-array name="volume_style_descriptions">
+        <item>സ്റ്റോക്ക് പാനൽ</item>
+        <item>ഇരുണ്ടത്, തിളങ്ങുന്ന ആക്സന്റ് ഔട്ട്ലൈനോടുകൂടി</item>
+        <item>ഫ്രോസ്റ്റഡും സുതാര്യവും</item>
+        <item>വലിച്ചുനീക്കാവുന്ന ഒരൊറ്റ വീതിയുള്ള പിൽ, ഹാൻഡിൽ ഇല്ല</item>
+        <item>മുകളിൽ ആക്സന്റ് ബാറോടുകൂടി</item>
+        <item>Bento ദ്രുത ക്രമീകരണവുമായി ഒത്തുപോകുന്നു</item>
+        <item>Shapes ദ്രുത ക്രമീകരണവുമായി ഒത്തുപോകുന്നു</item>
+        <item>നേർത്ത ഔട്ട്ലൈനുകളും ലൈൻ ഐക്കണുകളും</item>
+        <item>റിംഗറും സ്ലൈഡറുകളും രണ്ട് ഷേഡുകളിൽ</item>
+        <item>സോളിഡ്, മൃദുവായ ഔട്ട്ലൈനുകളോടെ</item>
+    </string-array>
 </resources>

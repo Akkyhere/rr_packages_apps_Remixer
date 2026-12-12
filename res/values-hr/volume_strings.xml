@@ -3,4 +3,23 @@
     <string name="volume_page_title">Ploča glasnoće</string>
     <string name="volume_page_summary">Neon, staklo, pilula ili klasični RR</string>
     <string name="volume_timeout_title">Sakrij nakon</string>
+    <string name="volume_previous">Prethodni izgled</string>
+    <string name="volume_next">Sljedeći izgled</string>
+    <string name="volume_try">Isprobaj</string>
+    <string name="volume_chip_left">"Lijevo"</string>
+    <string name="volume_chip_ringer">Zvono</string>
+    <string name="volume_chip_ticks">Oznake</string>
+    <string name="volume_chip_percent">Postotak</string>
+    <string-array name="volume_style_descriptions">
+        <item>Standardna ploča</item>
+        <item>Tamno, sa svijetlim naglašenim obrubom</item>
+        <item>Zamućeno i prozirno</item>
+        <item>Jedna široka pilula koju povlačite, bez ručke</item>
+        <item>Pri vrhu, s naglašenom trakom</item>
+        <item>Odgovara brzim postavkama Bento</item>
+        <item>Odgovara brzim postavkama Oblici</item>
+        <item>Tanke konture i linijske ikone</item>
+        <item>Zvono i klizači u dvije nijanse</item>
+        <item>Puno, s mekim konturama</item>
+    </string-array>
 </resources>

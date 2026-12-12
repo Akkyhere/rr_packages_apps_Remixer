@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">Rellògiu</string>
+    <string name="depth_clock">Rellògiu</string>
+    <string name="depth_adjust_done">Fatu</string>
+    <string name="depth_adjust_size">Mannària</string>
+    <string name="depth_tilt_off">Istudadu</string>
+    <string name="depth_retry">Torra·bi a proare</string>
+    <string name="depth_reset">Torra a impostare</string>
+    <string name="depth_tool_move">Tràmuda</string>
+    <string name="depth_tool_undo">Iscontza</string>
+    <string name="depth_smaller">Prus minore</string>
+    <string name="depth_import_image">Immàgine</string>
+    <string name="depth_replace">Sostitui</string>
+    <string name="depth_apply">Àplica</string>
+</resources>

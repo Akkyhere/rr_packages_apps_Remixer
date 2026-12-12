@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Palaging naka-on na screen"</string>
+    <string name="aod_mode">Kailan ito lilitaw</string>
+    <string name="aod_mode_settings">Ayon sa nakatakda sa Settings</string>
+    <string name="aod_mode_all_day">"Buong araw"</string>
+    <string name="aod_mode_scheduled">"Nakaiskedyul"</string>
+    <string name="aod_mode_tap_lift">Tap o angat</string>
+    <string name="aod_mode_notifications">Mga bagong notification lang</string>
+    <string name="aod_mode_scheduled_window">Naka-iskedyul · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Magsisimula</string>
+    <string name="aod_to">Magtatapos</string>
+    <string name="aod_face">"Mukha"</string>
+    <string name="aod_minmode_title">Minimal na always-on mode</string>
+    <string name="aod_minmode_summary">Payagan ang mga suportadong app, gaya ng Google Maps, na magpakita ng low-power na screen sa halip na always-on display</string>
+    <string name="aod_footer">Ang All day, Tap o angat, at Mga bagong notification lang ay babaguhin lang ang mga setting ng always-on display nang isang beses; maaari mo itong palitan sa Settings mamaya. Ang Naka-iskedyul ay bubuksan ang always-on display sa simula, mula sa susunod na pag-off ng screen, at papatayin ito sa pagtatapos. Maghihintay ito habang tumatakbo ang Nightstand o kapag pinahinto ng Battery Saver ang always-on display.</string>
+</resources>

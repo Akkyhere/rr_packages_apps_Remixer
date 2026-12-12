@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"桌布"</string>
+    <string name="glass_preview_background_light">淺色</string>
+    <string name="glass_preview_background_lines">線條</string>
+    <string name="glass_preview_buttons">按鍵</string>
+    <string name="glass_preview_panels">"面板"</string>
+    <string name="glass_preview_now_playing">"目前播放"</string>
+    <string name="glass_preview_tile_internet">"網際網路"</string>
+    <string name="glass_preview_channel">Liquid Glass 預覽</string>
+    <string name="glass_preview_sample_text">這是一條示例通知</string>
+    <string name="glass_melt_try_title">試試融化效果</string>
+    <string name="glass_melt_try_hint">將水滴相互拖動。完成後點選返回</string>
+</resources>

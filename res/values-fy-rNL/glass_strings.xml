@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_smoke_none">Gjin</string>
+    <string name="glass_rim_light_none">Gjin</string>
+    <string name="glass_rainbow_none">Gjin</string>
+    <string name="glass_shadow_none">Gjin</string>
+    <string name="glass_touch_glow_size_small">Lyts</string>
+    <string name="glass_squish_off">Ut</string>
+    <string name="glass_tap_buzz_off">Ut</string>
+    <string name="glass_tap_buzz_medium">Gemiddeld</string>
+    <string name="glass_selector_magnify_off">Ut</string>
+    <string name="glass_morph_speed_slow">Stadich</string>
+    <string name="glass_morph_speed_fast">Fluch</string>
+    <string name="glass_morph_power_menu_title">Opsjes yn ôfslútmenu</string>
+    <string name="glass_clock_weight_heavy">Swier</string>
+    <string name="glass_clock_roundness_crisp">Skerp</string>
+</resources>

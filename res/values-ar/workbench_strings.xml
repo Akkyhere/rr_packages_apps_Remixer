@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">طاولة العمل</string>
+    <string name="workbench_settings_summary">حتى خمسة تطبيقات حديثة على شاشة واحدة</string>
+    <string name="workbench_feature">طاولة العمل</string>
+    <string name="workbench_feature_summary">استخدم التطبيقات الحديثة معاً على شاشة واحدة</string>
+    <string name="workbench_stage_off">مساحة العمل معطّلة</string>
+    <string name="workbench_stage_left">شريط على اليسار</string>
+    <string name="workbench_stage_top">شريط في الأعلى</string>
+    <string name="workbench_stage_flat">نوافذ صغيرة مسطحة</string>
+    <string name="workbench_stage_clipped">نوافذ صغيرة مقصوصة</string>
+    <string name="workbench_stage_tilted">نوافذ صغيرة مائلة</string>
+    <string name="workbench_layout">التخطيط الافتراضي</string>
+    <string name="workbench_layout_left">على اليسار</string>
+    <string name="workbench_layout_left_summary">نوافذ صغيرة في عمود</string>
+    <string name="workbench_layout_top">في الأعلى</string>
+    <string name="workbench_layout_top_summary">نوافذ صغيرة في صف</string>
+    <string name="workbench_windows">نوافذ صغيرة</string>
+    <string name="workbench_windows_flat">مسطّح</string>
+    <string name="workbench_windows_clipped">مقصوصة</string>
+    <string name="workbench_windows_tilted">مائلة</string>
+    <string name="workbench_ways_in">طرق الوصول</string>
+    <string name="workbench_recents_menu">قائمة التطبيقات الحديثة</string>
+    <string name="workbench_recents_menu_summary">الإرسال إلى مساحة العمل من قائمة التطبيق</string>
+    <string name="workbench_tile_title">بلاطة الإعدادات السريعة</string>
+    <string name="workbench_tile_summary">بلاطة مساحة العمل في الإعدادات السريعة</string>
+    <string name="workbench_shortcut_title">اختصار الشاشة الرئيسية</string>
+    <string name="workbench_shortcut_summary">أيقونة مساحة العمل على الشاشة الرئيسية</string>
+    <string name="workbench_shortcut_unavailable">هذا المشغل لا يدعم تثبيت الاختصارات</string>
+    <string name="workbench_add">إضافة</string>
+    <string name="workbench_added">المضاف</string>
+    <string name="workbench_tile_adding">جارٍ إضافة مساحة العمل إلى الإعدادات السريعة</string>
+    <string name="workbench_shortcut_off">مساحة العمل معطّلة</string>
+    <string name="workbench_shortcut_request">اختر مكان اختصار مساحة العمل</string>
+    <string name="workbench_add_failed">تعذّر إضافة هذه الطريقة</string>
+    <string name="workbench_save_failed">تعذّر حفظ إعداد مساحة العمل هذا</string>
+</resources>

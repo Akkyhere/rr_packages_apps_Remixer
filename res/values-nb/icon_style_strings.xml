@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Signal- og Wi-Fi-ikoner</string>
+    <string name="remixer_signal_icon">Mobilsignal</string>
+    <string name="remixer_wifi_icon">"Wifi"</string>
+    <string name="remixer_icon_deck_signal">Signal</string>
+    <string name="remixer_icon_style_stock">Standard</string>
+    <string name="remixer_icon_style_signal_deck">Signalkort</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi-kort</string>
+    <string name="remixer_icon_style_deck_description">%1$s-kort: %2$s</string>
+    <string name="remixer_icon_style_previous">Forrige stil</string>
+    <string name="remixer_icon_style_next">Neste stil</string>
+    <string name="remixer_icon_style_matched">Matchende par</string>
+    <string name="remixer_icon_style_mixed">Bland og match</string>
+    <string name="remixer_icon_style_link">Hold signal og Wi-Fi like</string>
+    <string name="remixer_icon_style_unlink">Bland signal- og Wi-Fi-stiler</string>
+    <string name="remixer_icon_style_level">Styrke %1$d</string>
+    <string name="remixer_icon_style_weaker">Svakere signal</string>
+    <string name="remixer_icon_style_stronger">Sterkere signal</string>
+    <string name="remixer_icon_style_no_internet">Vis ingen internett</string>
+    <string name="remixer_icon_style_apply">"Bruk"</string>
+    <string name="remixer_icon_style_applied">Brukt</string>
+    <string name="remixer_icon_style_restart_title">Starte systemgrensesnittet på nytt?</string>
+    <string name="remixer_icon_style_restart_message">Statusraden starter på nytt for å laste de nye ikonene.</string>
+    <string name="remixer_icon_style_sims_title">Separate SIM-ikoner</string>
+    <string name="remixer_icon_style_sims_summary">Hvert SIM får sitt eget ikon i din stil, i stedet for Androids samlede ikon</string>
+    <string name="remixer_icon_style_restart">"Start på nytt"</string>
+    <string name="remixer_icon_style_failed">Kunne ikke endre ikonene</string>
+</resources>

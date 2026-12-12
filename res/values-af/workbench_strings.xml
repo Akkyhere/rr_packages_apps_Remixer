@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Werkbank</string>
+    <string name="workbench_settings_summary">Tot vyf onlangse programme op een skerm</string>
+    <string name="workbench_feature">Werkbank</string>
+    <string name="workbench_feature_summary">Gebruik onlangse programme saam op een skerm</string>
+    <string name="workbench_stage_off">Werkbank is af</string>
+    <string name="workbench_stage_left">Strook aan die linkerkant</string>
+    <string name="workbench_stage_top">Strook bo</string>
+    <string name="workbench_stage_flat">Plat klein vensters</string>
+    <string name="workbench_stage_clipped">Afgeknipte klein vensters</string>
+    <string name="workbench_stage_tilted">Geskuinsde klein vensters</string>
+    <string name="workbench_layout">Standaard uitleg</string>
+    <string name="workbench_layout_left">Aan die linkerkant</string>
+    <string name="workbench_layout_left_summary">Klein vensters in \'n kolom</string>
+    <string name="workbench_layout_top">Bo</string>
+    <string name="workbench_layout_top_summary">Klein vensters in \'n ry</string>
+    <string name="workbench_windows">Klein vensters</string>
+    <string name="workbench_windows_flat">Plat</string>
+    <string name="workbench_windows_clipped">Afgeknip</string>
+    <string name="workbench_windows_tilted">Geskuins</string>
+    <string name="workbench_ways_in">Toegangspunte</string>
+    <string name="workbench_recents_menu">Onlangs-kieslys</string>
+    <string name="workbench_recents_menu_summary">Stuur na werkbank op \'n program se kieslys</string>
+    <string name="workbench_tile_title">Kitsinstellings-teël</string>
+    <string name="workbench_tile_summary">\'n Werkbank-teël in kitsinstellings</string>
+    <string name="workbench_shortcut_title">Tuisskerm-kortpad</string>
+    <string name="workbench_shortcut_summary">\'n Werkbank-ikoon op die tuisskerm</string>
+    <string name="workbench_shortcut_unavailable">Hierdie launcher kan nie kortpaaie vaspen nie</string>
+    <string name="workbench_add">Voeg by</string>
+    <string name="workbench_added">Bygevoeg</string>
+    <string name="workbench_tile_adding">Werkbank word by kitsinstellings gevoeg</string>
+    <string name="workbench_shortcut_off">Werkbank is af</string>
+    <string name="workbench_shortcut_request">Kies waar die Werkbank-kortpad moet wees</string>
+    <string name="workbench_add_failed">Kon nie daardie manier byvoeg nie</string>
+    <string name="workbench_save_failed">Kon nie daardie Werkbank-instelling stoor nie</string>
+</resources>

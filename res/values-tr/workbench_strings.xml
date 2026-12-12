@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Çalışma alanı</string>
+    <string name="workbench_settings_summary">Tek ekranda en fazla beş son uygulama</string>
+    <string name="workbench_feature">Çalışma alanı</string>
+    <string name="workbench_feature_summary">Son uygulamaları tek ekranda birlikte kullanın</string>
+    <string name="workbench_stage_off">Çalışma alanı kapalı</string>
+    <string name="workbench_stage_left">Solda şerit</string>
+    <string name="workbench_stage_top">Üstte şerit</string>
+    <string name="workbench_stage_flat">Düz küçük pencereler</string>
+    <string name="workbench_stage_clipped">Kırpılmış küçük pencereler</string>
+    <string name="workbench_stage_tilted">Eğik küçük pencereler</string>
+    <string name="workbench_layout">Varsayılan düzen</string>
+    <string name="workbench_layout_left">Solda</string>
+    <string name="workbench_layout_left_summary">Sütun hâlinde küçük pencereler</string>
+    <string name="workbench_layout_top">Üstte</string>
+    <string name="workbench_layout_top_summary">Sıra hâlinde küçük pencereler</string>
+    <string name="workbench_windows">Küçük pencereler</string>
+    <string name="workbench_windows_flat">Düz</string>
+    <string name="workbench_windows_clipped">Kırpılmış</string>
+    <string name="workbench_windows_tilted">Eeğik</string>
+    <string name="workbench_ways_in">Erişim yolları</string>
+    <string name="workbench_recents_menu">Son Kullanılanlar menüsü</string>
+    <string name="workbench_recents_menu_summary">Bir uygulamanın menüsünde çalışma alanına gönder</string>
+    <string name="workbench_tile_title">Hızlı Ayarlar kutucuğu</string>
+    <string name="workbench_tile_summary">Hızlı Ayarlar\'da bir Çalışma Alanı kutucuğu</string>
+    <string name="workbench_shortcut_title">Ana ekran kısayolu</string>
+    <string name="workbench_shortcut_summary">Ana ekranda bir Çalışma Alanı simgesi</string>
+    <string name="workbench_shortcut_unavailable">Bu başlatıcı kısayol sabitleyemiyor</string>
+    <string name="workbench_add">Ekle</string>
+    <string name="workbench_added">Eklenen</string>
+    <string name="workbench_tile_adding">Çalışma Alanı Hızlı Ayarlar\'a ekleniyor</string>
+    <string name="workbench_shortcut_off">Çalışma alanı kapalı</string>
+    <string name="workbench_shortcut_request">Workbench kısayolunun yerini seçin</string>
+    <string name="workbench_add_failed">Bu yol eklenemedi</string>
+    <string name="workbench_save_failed">Workbench ayarı kaydedilemedi</string>
+</resources>

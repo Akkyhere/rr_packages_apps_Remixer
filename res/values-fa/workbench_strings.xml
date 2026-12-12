@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">میز کار</string>
+    <string name="workbench_settings_summary">تا پنج برنامه اخیر روی یک صفحه</string>
+    <string name="workbench_feature">میز کار</string>
+    <string name="workbench_feature_summary">استفاده از برنامه‌های اخیر با هم روی یک صفحه</string>
+    <string name="workbench_stage_off">میزکار خاموش است</string>
+    <string name="workbench_stage_left">نوار سمت چپ</string>
+    <string name="workbench_stage_top">نوار بالا</string>
+    <string name="workbench_stage_flat">پنجره‌های کوچک صاف</string>
+    <string name="workbench_stage_clipped">پنجره‌های کوچک برش‌خورده</string>
+    <string name="workbench_stage_tilted">پنجره‌های کوچک کج</string>
+    <string name="workbench_layout">چیدمان پیش‌فرض</string>
+    <string name="workbench_layout_left">سمت چپ</string>
+    <string name="workbench_layout_left_summary">پنجره‌های کوچک در یک ستون</string>
+    <string name="workbench_layout_top">بالا</string>
+    <string name="workbench_layout_top_summary">پنجره‌های کوچک در یک ردیف</string>
+    <string name="workbench_windows">پنجره‌های کوچک</string>
+    <string name="workbench_windows_flat">تخت</string>
+    <string name="workbench_windows_clipped">برش‌خورده</string>
+    <string name="workbench_windows_tilted">کج</string>
+    <string name="workbench_ways_in">راه‌های ورود</string>
+    <string name="workbench_recents_menu">منوی موارد اخیر</string>
+    <string name="workbench_recents_menu_summary">ارسال به میزکار در منوی برنامه</string>
+    <string name="workbench_tile_title">کاشی تنظیمات فوری</string>
+    <string name="workbench_tile_summary">یک کاشی میزکار در تنظیمات فوری</string>
+    <string name="workbench_shortcut_title">میانبر صفحه اصلی</string>
+    <string name="workbench_shortcut_summary">یک آیکون میزکار در صفحه اصلی</string>
+    <string name="workbench_shortcut_unavailable">این لانچر نمی‌تواند میانبر پین کند</string>
+    <string name="workbench_add">افزودن</string>
+    <string name="workbench_added">افزوده‌شده</string>
+    <string name="workbench_tile_adding">افزودن میزکار به تنظیمات فوری</string>
+    <string name="workbench_shortcut_off">میزکار خاموش است</string>
+    <string name="workbench_shortcut_request">محل میان‌بر Workbench را انتخاب کنید</string>
+    <string name="workbench_add_failed">آن روش نتوانست اضافه شود</string>
+    <string name="workbench_save_failed">آن تنظیم Workbench ذخیره نشد</string>
+</resources>

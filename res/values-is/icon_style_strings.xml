@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Merki fyrir síma og Wi-Fi</string>
+    <string name="remixer_signal_icon">Farsímasamband</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Samband</string>
+    <string name="remixer_icon_style_stock">Sjálfgefið</string>
+    <string name="remixer_icon_style_signal_deck">Merkjasett</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi sett</string>
+    <string name="remixer_icon_style_deck_description">%1$s sett: %2$s</string>
+    <string name="remixer_icon_style_previous">Fyrri stíll</string>
+    <string name="remixer_icon_style_next">Næsti stíll</string>
+    <string name="remixer_icon_style_matched">Samsvarandi par</string>
+    <string name="remixer_icon_style_mixed">Blanda saman</string>
+    <string name="remixer_icon_style_link">Halda merkjum fyrir síma og Wi-Fi samsvarandi</string>
+    <string name="remixer_icon_style_unlink">Blanda stílum fyrir síma og Wi-Fi</string>
+    <string name="remixer_icon_style_level">Styrkur %1$d</string>
+    <string name="remixer_icon_style_weaker">Veikara samband</string>
+    <string name="remixer_icon_style_stronger">Sterkara samband</string>
+    <string name="remixer_icon_style_no_internet">Sýna ekkert net</string>
+    <string name="remixer_icon_style_apply">"Nota"</string>
+    <string name="remixer_icon_style_applied">Sett</string>
+    <string name="remixer_icon_style_restart_title">Endurræsa kerfisviðmót?</string>
+    <string name="remixer_icon_style_restart_message">Stöðustikan endurræsist til að hlaða nýju táknunum.</string>
+    <string name="remixer_icon_style_sims_title">Aðskilin SIM-tákn</string>
+    <string name="remixer_icon_style_sims_summary">Hvert SIM fær sitt eigið tákn í þínum stíl, í stað samanstaflaðs tákns Android</string>
+    <string name="remixer_icon_style_restart">"Endurræsa"</string>
+    <string name="remixer_icon_style_failed">Ekki tókst að breyta táknunum</string>
+</resources>

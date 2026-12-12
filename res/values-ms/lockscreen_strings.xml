@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Semasa penderia jarak ditutup, skrin tidak dihidupkan dan sentuhan diabaikan</string>
     <string name="screen_on_time_title">Masa skrin hidup</string>
     <string name="screen_on_time_summary">Tunjukkan masa skrin hidup sejak cas penuh terakhir pada skrin kunci semasa mengecas dan pada jubin Penjimat Bateri</string>
+    <string name="lockscreen_shortcut_swipe_title">Leret ke atas pada pintasan</string>
+    <string name="lockscreen_shortcut_swipe_summary">Seret pintasan skrin kunci ke atas untuk menggunakannya</string>
+    <string name="lockscreen_tap_ambient_title">Ketik untuk tunjuk ambien</string>
+    <string name="lockscreen_tap_ambient_summary">Ketikan semasa skrin mati memaparkan paparan ambien dan bukannya membangunkan telefon</string>
+    <string name="lock_category_unlock">Membuka kunci</string>
+    <string name="unlock_to_home_title">Selepas membuka kunci</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Kembali ke aplikasi terakhir</item>
+        <item>Pergi ke skrin utama selepas PIN, corak atau kata laluan</item>
+        <item>Sentiasa pergi ke skrin utama</item>
+    </string-array>
 </resources>

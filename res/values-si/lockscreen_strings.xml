@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">සමීපතා සංවේදකය වසා ඇති විට, තිරය අවදි නොවන අතර ස්පර්ශ නොසලකයි</string>
     <string name="screen_on_time_title">තිර-ක්‍රියාත්මක කාලය</string>
     <string name="screen_on_time_summary">ආරෝපණය වෙමින් සහ බැටරි සේවර් ටයිල් එකේ අගුලු තිරයේ අවසන් සම්පූර්ණ ආරෝපණයෙන් පසු තිර-ක්‍රියාත්මක කාලය පෙන්වන්න</string>
+    <string name="lockscreen_shortcut_swipe_title">කෙටි මං මත ඉහළට ස්වයිප් කරන්න</string>
+    <string name="lockscreen_shortcut_swipe_summary">භාවිතා කිරීමට අගුලු තිර කෙටි මගක් ඉහළට ඇදගෙන යන්න</string>
+    <string name="lockscreen_tap_ambient_title">පරිසරය පෙන්වීමට තට්ටු කරන්න</string>
+    <string name="lockscreen_tap_ambient_summary">තිරය ක්‍රියාවිරහිත විට තට්ටු කිරීමෙන් දුරකථනය අවදි කිරීම වෙනුවට පරිසර සංදර්ශකය පෙන්වයි</string>
+    <string name="lock_category_unlock">අගුලු ඇරීම</string>
+    <string name="unlock_to_home_title">අගුලු ඇරීමෙන් පසු</string>
+    <string-array name="unlock_to_home_entries">
+        <item>අවසන් යෙදුමට ආපසු යන්න</item>
+        <item>PIN, රටාව හෝ මුරපදයකින් පසු මුල් පිටුවට යන්න</item>
+        <item>සැමවිටම මුල් පිටුවට යන්න</item>
+    </string-array>
 </resources>

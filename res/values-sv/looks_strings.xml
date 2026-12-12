@@ -65,4 +65,8 @@
         <item>En annan Look vid varje upplåsning</item>
         <item>En annan Look varje dag</item>
     </string-array>
+    <string name="looks_rename">"Byt namn"</string>
+    <string name="looks_part_shortcuts">Genvägar på låsskärmen</string>
+    <string name="looks_shortcuts_swipe">Svep uppåt eller tryck länge för att använda</string>
+    <string name="looks_shortcuts_hold">Tryck länge för att använda</string>
 </resources>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">আইলেণ্ড</string>
+    <string name="island_summary">কেমেৰাৰ চাৰিফালে লাইভ কাৰ্যকলাপ</string>
+    <string name="island_show">আইলেণ্ড দেখুৱাওক</string>
+    <string name="island_preview">পূৰ্বদৰ্শন: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"আটাইবোৰ"</string>
+    <string name="island_size">"আকাৰ"</string>
+    <string name="island_pill">পিল</string>
+    <string name="island_pill_summary">আইলেণ্ডটো কিমান দীঘল। ১০০ সাধাৰণ</string>
+    <string name="island_thickness">বহল</string>
+    <string name="island_thickness_summary">আইলেণ্ডটো কিমান উচ্চ। কম কৰিলে পাতল হয়</string>
+    <string name="island_lens">কেমেৰা কাটআউট</string>
+    <string name="island_lens_summary">কেমেৰা কাটআউটৰ চাৰিফালৰ বৃত্ত। ১০০ কাটআউটৰ সমান, আৰু ই সদায় ঢাকি থাকে</string>
+    <string name="island_look">ৰূপ</string>
+    <string name="island_rim">কাণৰ ৰং</string>
+    <string name="island_apply">"প্ৰয়োগ কৰক"</string>
+    <string name="island_applied">প্ৰয়োগ কৰা হ\'ল</string>
+    <string name="island_sweep">সোঁৱৰণ</string>
+    <string name="island_surface">পৃষ্ঠ</string>
+    <string name="island_rim_strength">কাণৰ জিলিকনিৰ শক্তি</string>
+    <string name="island_rim_strength_summary">Pill আৰু খোলা কাৰ্ডৰ চাৰিফালৰ ৰেখাৰ তীব্ৰতা</string>
+    <string name="island_card_density">কাৰ্ডৰ ঘনত্ব</string>
+    <string name="island_motion">গতি আৰু ভঙ্গিমা</string>
+    <string name="island_motion_summary">যেতিয়া ইয়াৰ এপৰ পৰা গৃহলৈ যায়</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">এটা দ্বিতীয় কাৰ্যকলাপ বাবল হিচাপে পৃথক হয়</string>
+    <string name="island_card_swipe">কাৰ্ডত বাওঁ-সোঁ ছোৱাইপ</string>
+    <string name="island_bubble_swipe">বাবলত বাওঁ-সোঁ ছোৱাইপ</string>
+    <string name="island_tap_action">টিপাৰ কাৰ্য</string>
+    <string name="island_hold_action">দীঘল টিপাৰ কাৰ্য</string>
+    <string name="island_card_timeout">কাৰ্ড স্বয়ংক্ৰিয়ভাৱে সংকোচন</string>
+    <string name="island_sweep_category">কিনাৰৰ সোঁৱৰণ</string>
+    <string name="island_sweep_glow">স্থিতি দণ্ডৰ জিলিকনি</string>
+    <string name="island_sweep_glow_summary">বাছনি কৰা আইলেণ্ড ঘটনাত কিনাৰত চমু পোহৰৰ প্ৰদক্ষিণ</string>
+    <string name="island_sweep_color">সোঁৱৰণৰ ৰং</string>
+    <string name="island_sweep_style">সোঁৱৰণৰ শৈলী</string>
+    <string name="island_sweep_events">সোঁৱৰণ ট্ৰিগাৰ</string>
+    <string name="island_shows">কি দেখুৱায়</string>
+    <string name="island_shows_ringer">ৰিংগাৰ</string>
+    <string name="island_calls_messages">কল আৰু বাৰ্তা</string>
+    <string name="island_photo_first">প্ৰথমে ফট’</string>
+    <string name="island_photo_first_summary">কলকাৰী বা প্ৰেৰকৰ ফট’ ৩ s ৰ বাবে, তাৰ পিছত এপৰ আইকন</string>
+    <string name="island_messages_popup">পপ-আপৰ সলনি বাৰ্তা</string>
+    <string name="island_messages_popup_summary">বাৰ্তালাপ হেডৰ-আপৰ সলনি আইলেণ্ডত দেখা যায়</string>
+    <string name="island_message_preview">বাৰ্তাৰ পূৰ্বদৰ্শন</string>
+    <string name="island_message_preview_summary">কোনে পঠালে মাত্ৰ নহয়, বাৰ্তাত কি আছে দেখুৱাওক</string>
+    <string name="island_all_popups">সকলো পপ-আপ জাননী</string>
+    <string name="island_all_popups_summary">নিৰাপদ ফিল্টাৰ ব্যৱহাৰ কৰি হেডৰ-আপ সতৰ্কবাণী আইলেণ্ডলৈ পঠাওক</string>
+    <string name="island_extras">কাৰ্ডৰ অতিৰিক্ত</string>
+    <string name="island_music_art_blur">ঝাপচা এলবাম পটভূমি</string>
+    <string name="island_music_art_blur_summary">সংগীত কাৰ্ডৰ পিছফালে কভাৰ আৰ্টৰ মৃদু ৰং</string>
+    <string name="island_charging_persistent">চাৰ্জ হওঁতে ৰাখক</string>
+    <string name="island_charging_persistent_summary">আনপ্লাগ নকৰা লৈকে স্থিতি দণ্ডত থাকক</string>
+    <string name="island_buds_persistent">ইয়ারবাড আইলেণ্ডত ৰাখক</string>
+    <string name="island_buds_persistent_summary">বন্ধ থাকিলে চমু সংযোগ বাৰ্তা দেখা যায়; সক্ৰিয় থাকিলে সংযোগ থকালৈকে থাকে</string>
+    <string name="island_battery">"বেটাৰী"</string>
+    <string name="island_calm_bars">শান্ত বাৰ</string>
+    <string name="island_calm_bars_summary">সংগীতৰ বাৰ এলবামৰ ৰংত স্থিৰ থাকে</string>
+    <string name="island_hide_fullscreen">পূৰ্ণপৰ্দাৰ এপত লুকাওক</string>
+    <string name="island_hide_fullscreen_summary">গেম আৰু ভিডিঅ\'ই সম্পূৰ্ণ পৰ্দা ৰাখে</string>
+    <string name="island_fullscreen_mode">পূৰ্ণপৰ্দাৰ আচৰণ</string>
+    <string name="island_hide_landscape">আনুভূমিকত লুকাওক</string>
+    <string name="island_footer">একো সলনি নহ’লে একো আঁকা নহয়। টাইমাৰ প্ৰতি ছেকেণ্ডত এবাৰ চলে, আৰু আপুনি দেখিলেহে।</string>
+    <string-array name="island_looks">
+        <item>হেলো</item>
+        <item>গ্লাছ</item>
+        <item>নিঅ\'ন</item>
+        <item>ঘোষ্ট</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"কাৰ্যকলাপ"</item>
+        <item>এক্সেণ্ট</item>
+        <item>"ধোঁৱাবৰণীয়া"</item>
+        <item>"অফ আছে"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>ডায়নামিক Monet টিন্ট</item>
+        <item>পিচ AMOLED ব্লেক</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>কমপেক্ট</item>
+        <item>সাধাৰণ</item>
+        <item>প্ৰশস্ত</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>উৰি আহি সোমোৱা</item>
+        <item>উঠা</item>
+        <item>শোষণ</item>
+        <item>"অফ আছে"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>স্মাৰ্ট (এটা অপসাৰণ, একাধিক পৃষ্ঠা)</item>
+        <item>সদায় অপসাৰণ</item>
+        <item>কেৱল কাৰ্ড সলনি কৰক</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"অগ্ৰাহ্য কৰক"</item>
+        <item>মূল Pill ৰ সৈতে সলনি কৰক</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>খোলা কাৰ্ড</item>
+        <item>"এপ্‌টো খোলক"</item>
+        <item>প্ৰধান কাৰ্য (চলাওক/থামাওক)</item>
+        <item>ৰিঙলৈ সৰু কৰক</item>
+        <item>"অগ্ৰাহ্য কৰক"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"অফ আছে"</item>
+        <item>"৫ ছেকেণ্ড"</item>
+        <item>৮ ছেকেণ্ড</item>
+        <item>"১৫ ছেকেণ্ড"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>কাৰ্যকলাপ / এলবামৰ ৰং</item>
+        <item>এক্সেণ্ট ৰং</item>
+        <item>প্ৰিজম বৰ্ণালী</item>
+        <item>বিশুদ্ধ বগা</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>তীক্ষ্ণ (০.৯ s)</item>
+        <item>সমতুল্য (১.২ s)</item>
+        <item>মসৃণ (১.৮ s)</item>
+        <item>দ্বৈত প্ৰদক্ষিণ</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"নতুন সতৰ্কবাণী"</item>
+        <item>ট্ৰেক সলনি</item>
+        <item>"চাৰ্জ কৰি থকা হৈছে"</item>
+        <item>কাৰ্ড খোলা</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>সকলো লুকাওক</item>
+        <item>কেৱল কল আৰু জৰুৰী সতৰ্কবাণী</item>
+        <item>কেৱল ঘোষ্ট কেমেৰাৰ ৰিং</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"সংগীত"</item>
+        <item>"বাৰ্তা"</item>
+        <item>টাইমাৰ</item>
+        <item>কল</item>
+        <item>"চাৰ্জ কৰি থকা হৈছে"</item>
+        <item>স্ক\'ৰ</item>
+        <item>"আনলক"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"সংগীত"</item>
+        <item>"বাৰ্তা"</item>
+        <item>"কল"</item>
+        <item>টাইমাৰবোৰ</item>
+        <item>স্টপৱাচ্চ</item>
+        <item>"স্ক্ৰীন ৰেকৰ্ড কৰা"</item>
+        <item>"চাৰ্জ কৰি থকা হৈছে"</item>
+        <item>লাইভ স্ক\'ৰ</item>
+        <item>নেভিগেশ্বন</item>
+        <item>লাইভ আপডেট</item>
+        <item>ভইচ ৰেকৰ্ড</item>
+        <item>"আনলক"</item>
+        <item>এলাৰ্ট স্লাইডাৰ</item>
+        <item>ফ্লেশলাইট</item>
+        <item>"ডাউনল\'ডসমূহ"</item>
+        <item>ইয়াৰবাড</item>
+        <item>"হটস্পট"</item>
+        <item>"ভিপিএন"</item>
+        <item>"সদ্য পৰিৱেশিত গীত"</item>
+        <item>"কাষ্ট"</item>
+        <item>"বেটাৰী কমিছে"</item>
+        <item>"অসুবিধা নিদিব"</item>
+        <item>"ক্লিপব\'ৰ্ড"</item>
+    </string-array>
+</resources>

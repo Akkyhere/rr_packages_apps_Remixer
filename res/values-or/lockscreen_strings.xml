@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">ପ୍ରକ୍ସିମିଟି ସେନ୍ସର ଢାଙ୍କି ହେଲେ, ସ୍କ୍ରିନ ଜାଗ୍ରତ ହୁଏ ନାହିଁ ଏବଂ ସ୍ପର୍ଶ ଅଣଦେଖା ହୁଏ</string>
     <string name="screen_on_time_title">ସ୍କ୍ରିନ-ଅନ ସମୟ</string>
     <string name="screen_on_time_summary">ଚାର୍ଜ ହେବା ସମୟରେ ଓ ବ୍ୟାଟେରୀ ସେଭର ଟାଇଲରେ ଶେଷ ସମ୍ପୂର୍ଣ୍ଣ ଚାର୍ଜ ପରଠାରୁ ସ୍କ୍ରିନ-ଅନ ସମୟ ଲକ ସ୍କ୍ରିନରେ ଦେଖାନ୍ତୁ</string>
+    <string name="lockscreen_shortcut_swipe_title">ସର୍ଟକଟରେ ଉପରକୁ ସ୍ୱାଇପ କରନ୍ତୁ</string>
+    <string name="lockscreen_shortcut_swipe_summary">ବ୍ୟବହାର କରିବାକୁ ଲକ ସ୍କ୍ରିନ ସର୍ଟକଟକୁ ଉପରକୁ ଟାଣନ୍ତୁ</string>
+    <string name="lockscreen_tap_ambient_title">ଆମ୍ବିଆଣ୍ଟ ଦେଖାଇବାକୁ ଟ୍ୟାପ କରନ୍ତୁ</string>
+    <string name="lockscreen_tap_ambient_summary">ସ୍କ୍ରିନ ବନ୍ଦ ଥିଲାବେଳେ ଏକ ଟ୍ୟାପ ଫୋନ ଜାଗ୍ରତ ନକରି ଆମ୍ବିଆଣ୍ଟ ଡିସପ୍ଲେ ଦେଖାଏ</string>
+    <string name="lock_category_unlock">ଅନଲକ ହେଉଛି</string>
+    <string name="unlock_to_home_title">ଅନଲକ ପରେ</string>
+    <string-array name="unlock_to_home_entries">
+        <item>ଶେଷ ଏପକୁ ଫେରନ୍ତୁ</item>
+        <item>PIN, ପାଟର୍ନ କିମ୍ବା ପାସୱାର୍ଡ ପରେ ହୋମକୁ ଯାଆନ୍ତୁ</item>
+        <item>ସର୍ବଦା ହୋମକୁ ଯାଆନ୍ତୁ</item>
+    </string-array>
 </resources>

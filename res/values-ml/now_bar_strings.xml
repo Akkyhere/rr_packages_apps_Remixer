@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"മാറ്റുക"</string>
     <string name="now_bar_glance_settings">Google ആപ്പ് ക്രമീകരണം</string>
     <string name="now_bar_glance_settings_summary">ഈ ഉപകരണത്തിൽ Google ആപ്പ് നൽകുമ്പോൾ, At a Glance-ഉം അതിന്റെ Sports-ഉം സജ്ജീകരിക്കുന്ന ഇടം</string>
+    <string name="now_bar_modes">ശല്യപ്പെടുത്തരുത്, മോഡുകൾ</string>
+    <string name="now_bar_modes_summary">ഓണായിരിക്കുന്ന മോഡും അത് അവസാനിക്കുന്ന സമയവും</string>
+    <string name="now_bar_above_fingerprint">ഫിംഗർപ്രിന്റ് സെൻസറിന് മുകളിൽ</string>
+    <string name="now_bar_above_fingerprint_summary">ഫിംഗർപ്രിന്റ് ഐക്കണിൽ നിന്ന് ബാർ മാറ്റി നിർത്തുന്നു</string>
+    <string name="now_bar_show_activities">പ്രവർത്തനങ്ങൾ</string>
+    <string name="now_bar_show_live">ലൈവ്</string>
+    <string name="now_bar_show_device">"ഉപകരണം"</string>
 </resources>

@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">ಬ್ಯಾಟರಿ ಸೇವರ್‌ನಲ್ಲಿ ಘನ</string>
     <string name="liquid_glass_battery_saver_summary">ಬ್ಯಾಟರಿ ಸೇವರ್ ಆನ್ ಇರುವಾಗ ಗ್ಲಾಸ್ ಆಫ್ ಆಗುತ್ತದೆ</string>
     <string name="liquid_glass_footer">ಫೋನ್ ತುಂಬಾ ಬಿಸಿಯಾದಾಗಲೂ ಗ್ಲಾಸ್ ಆಫ್ ಆಗುತ್ತದೆ.</string>
+    <string name="liquid_glass_island_title">RR ಐಲ್ಯಾಂಡ್</string>
+    <string name="liquid_glass_island_summary">ಐಲ್ಯಾಂಡ್‌ನ ನೋಟ ಗ್ಲಾಸ್ ಆಗಿದ್ದಾಗ ಪಿಲ್ ಮತ್ತು ಅದರ ಕಾರ್ಡ್‌ಗಳು</string>
+    <string name="liquid_glass_folders_title">ಹೋಮ್ ಸ್ಕ್ರೀನ್ ಫೋಲ್ಡರ್‌ಗಳು</string>
+    <string name="liquid_glass_folders_summary">ತೆರೆದಿರುವಾಗ ಫೋಲ್ಡರ್‌ಗಳು</string>
+    <string name="liquid_glass_folder_cards_title">ಹೋಮ್ ಸ್ಕ್ರೀನ್ ಫೋಲ್ಡರ್ ಕಾರ್ಡ್‌ಗಳು</string>
+    <string name="liquid_glass_folder_cards_summary">ಹೋಮ್ ಸ್ಕ್ರೀನ್ ಮತ್ತು ಡಾಕ್‌ನಲ್ಲಿರುವ ಮುಚ್ಚಿದ ಫೋಲ್ಡರ್‌ಗಳು</string>
+    <string name="liquid_glass_folder_cards_category">ಫೋಲ್ಡರ್ ಕಾರ್ಡ್‌ಗಳು</string>
+    <string name="liquid_glass_folder_card_opacity_title">ಅಪಾರದರ್ಶಕತೆ</string>
+    <string name="liquid_glass_folder_card_opacity_summary">ಗ್ಲಾಸ್ ಇದ್ದರೂ ಇಲ್ಲದಿದ್ದರೂ ಕಾರ್ಡ್‌ಗಳು ವಾಲ್‌ಪೇಪರ್ ಅನ್ನು ಎಷ್ಟು ಮುಚ್ಚುತ್ತವೆ</string>
 </resources>

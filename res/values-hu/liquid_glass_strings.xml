@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Tömör üzemmód energiatakarékosban</string>
     <string name="liquid_glass_battery_saver_summary">Kikapcsolja az üvegeffektust, amíg az energiatakarékos mód be van kapcsolva</string>
     <string name="liquid_glass_footer">Az üvegeffektus akkor is kikapcsol, ha a telefon nagyon felmelegszik.</string>
+    <string name="liquid_glass_island_title">RR sziget</string>
+    <string name="liquid_glass_island_summary">A pirula és a kártyái, ha a sziget stílusa Üveg</string>
+    <string name="liquid_glass_folders_title">Kezdőképernyő mappái</string>
+    <string name="liquid_glass_folders_summary">Nyitott mappák</string>
+    <string name="liquid_glass_folder_cards_title">Kezdőképernyő-mappák kártyái</string>
+    <string name="liquid_glass_folder_cards_summary">Zárt mappák a kezdőképernyőn és a dokkban</string>
+    <string name="liquid_glass_folder_cards_category">Mappakártyák</string>
+    <string name="liquid_glass_folder_card_opacity_title">Átlátszatlanság</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Mennyire takarják a kártyák a háttérképet, üvegeffektussal vagy anélkül</string>
 </resources>

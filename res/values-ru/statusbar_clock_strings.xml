@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline рядом со временем</string>
     <string name="sb_clock_flatline_summary">Линия пульса RR внутри чипа: бьётся в такт музыке и подскакивает при новом уведомлении</string>
+    <string name="sb_privacy_indicators_category">Индикаторы конфиденциальности</string>
+    <string name="sb_mic_camera_indicator_title">Индикатор микрофона и камеры</string>
+    <string name="sb_mic_camera_indicator_summary">Показывать индикатор, когда приложение использует микрофон или камеру</string>
+    <string name="sb_location_indicator_title">Индикатор местоположения</string>
+    <string name="sb_location_indicator_summary">Показывать индикатор, когда приложение использует местоположение</string>
+    <string name="sb_projection_indicator_title">Индикатор демонстрации экрана</string>
+    <string name="sb_projection_indicator_summary">Показывать индикатор, когда экран передаётся или записывается</string>
 </resources>

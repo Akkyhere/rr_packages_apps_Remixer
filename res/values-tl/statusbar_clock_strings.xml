@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline sa tabi ng oras</string>
     <string name="sb_clock_flatline_summary">Ang heartbeat line ng RR sa loob ng chip: tumitibok kasabay ng musika, tumataas kapag may dumating na notification</string>
+    <string name="sb_privacy_indicators_category">Mga indicator ng privacy</string>
+    <string name="sb_mic_camera_indicator_title">Indicator ng mic at camera</string>
+    <string name="sb_mic_camera_indicator_summary">Magpakita ng indicator kapag gumagamit ng mic o camera ang app</string>
+    <string name="sb_location_indicator_title">Indicator ng lokasyon</string>
+    <string name="sb_location_indicator_summary">Magpakita ng indicator kapag gumagamit ng lokasyon ang app</string>
+    <string name="sb_projection_indicator_title">Indicator ng pag-share ng screen</string>
+    <string name="sb_projection_indicator_summary">Magpakita ng indicator kapag ibinabahagi o nire-record ang screen</string>
 </resources>

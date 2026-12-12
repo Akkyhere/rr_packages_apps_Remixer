@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">गहिराइ वालपेपर</string>
+    <string name="depth_summary">तपाईंको फोटोको विषयलाई घडीको अगाडि राख्नुहोस्</string>
+    <string name="depth_use">गहिराइ वालपेपर प्रयोग गर्नुहोस्</string>
+    <string name="depth_stage_description">लक स्क्रिन पूर्वावलोकन। पुनः हेर्न ट्याप गर्नुहोस्</string>
+    <string name="depth_remix">रिमिक्स गर्नुहोस्</string>
+    <string name="depth_wake">उठ्नुहोस्</string>
+    <string name="depth_tilt_stepper"><xliff:g id="level" example="Subtle">%1$s</xliff:g> झुकाउनुहोस्</string>
+    <string name="depth_tilt_less">कम झुकाउ</string>
+    <string name="depth_tilt_more">बढी झुकाउ</string>
+    <string name="depth_live">लाइभ</string>
+    <string name="depth_legend_clock">"घडी"</string>
+    <string name="depth_legend_subject">विषय</string>
+    <string name="depth_legend_wall">भित्ता</string>
+    <string name="depth_legend_unit">पूर्ण झुकाउमा dp</string>
+    <string name="depth_clock">"घडी"</string>
+    <string name="depth_clock_summary">कुनै पनि लक स्क्रिन घडी, तपाईंको विषयमा मिलाइएको</string>
+    <string name="depth_clock_behind">विषयको पछाडि</string>
+    <string name="depth_tag_depth">गहिराइ</string>
+    <string name="depth_tag_yours">तपाईंको</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · अगाडि</string>
+    <string name="depth_adjust">घडी मिलाउनुहोस्</string>
+    <string name="depth_adjust_none">जहाँ अनुहार सामान्यतया बस्छ</string>
+    <string name="depth_adjust_down">तल <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">माथि <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">दायाँ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">बायाँ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"भयो"</string>
+    <string name="depth_adjust_size">"आकार"</string>
+    <string name="depth_adjust_fit">विषयमा मिलाउनुहोस्</string>
+    <string name="depth_adjust_canvas">लक स्क्रिन घडी। सार्न तान्नुहोस्, वा आकार बदल्न कुनाको नब तान्नुहोस्</string>
+    <string name="depth_adjust_move_up">घडीलाई माथि सार्नुहोस्</string>
+    <string name="depth_adjust_move_down">घडीलाई तल सार्नुहोस्</string>
+    <string name="depth_adjust_move_left">घडीलाई बायाँ सार्नुहोस्</string>
+    <string name="depth_adjust_move_right">घडीलाई दायाँ सार्नुहोस्</string>
+    <string name="depth_framing_stacked">तहगत</string>
+    <string name="depth_framing_framed">फ्रेममा</string>
+    <string name="depth_framing_in_front">अगाडि</string>
+    <string name="depth_depth">गहिराइ</string>
+    <string name="depth_tilt">३D झुकाइ</string>
+    <string name="depth_tilt_summary">जाइरोले घडीलाई विषयको पछाडि सार्छ</string>
+    <string name="depth_tilt_value">घडी ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"अफ छ"</string>
+    <string name="depth_tilt_subtle">सूक्ष्म</string>
+    <string name="depth_tilt_strong">बलियो</string>
+    <string name="depth_fade">तल फिका</string>
+    <string name="depth_fade_summary">विषयलाई विजेट क्षेत्रसँग मिसाउँछ · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">बन्द · विषय तलसम्म जान्छ</string>
+    <string name="depth_opacity">विषयको अपारदर्शिता</string>
+    <string name="depth_opacity_summary">घडी देखिन यसलाई घटाउनुहोस् · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">गति</string>
+    <string name="depth_aod_reveal">AOD प्रकट</string>
+    <string name="depth_aod_reveal_summary">विषय एक्सेन्ट पातलो रेखासहित मधुरो मसीको रूपमा रहन्छ; ब्युँउँदा वरपरको फोटो देखिन्छ</string>
+    <string name="depth_unlock_lift">अनलक उठाइ</string>
+    <string name="depth_unlock_lift_summary">अनलक गर्दा कटआउट उठ्छ र बिस्तारै हराउँछ</string>
+    <string name="depth_subject">विषय</string>
+    <string name="depth_subject_ready">यो वालपेपरका लागि काटिएको</string>
+    <string name="depth_subject_stale">पुरानो वालपेपरका लागि काटिएको</string>
+    <string name="depth_subject_none">कटआउट छवि छान्नुहोस्</string>
+    <string name="depth_remove">विषय हटाउनुहोस्</string>
+    <string name="depth_remove_summary">लक स्क्रिन सादा फोटोमा फर्कन्छ</string>
+    <string name="depth_remove_title">विषय हटाउने हो?</string>
+    <string name="depth_remove_message">फेरि विषय काटेसम्म गहिराइ वालपेपर बन्द हुन्छ।</string>
+    <string name="depth_footer">विजेटहरू, Now Bar र नोटिफिकेसनहरू सधैँ विषयभन्दा माथि रहन्छन्। शेड तल तान्दा विषय बिस्तारै हराउँछ।</string>
+    <string name="depth_notice_none_title">पहिले विषय छान्नुहोस्</string>
+    <string name="depth_notice_none">घडीको अगाडि राख्न लक स्क्रिन फोटोबाट विषय काट्नुहोस्।</string>
+    <string name="depth_notice_stale_title">वालपेपर परिवर्तन भयो।</string>
+    <string name="depth_notice_stale">विषय फेरि काट्नुहोस्।</string>
+    <string name="depth_notice_unsupported_title">गहिराइ उपलब्ध छैन</string>
+    <string name="depth_notice_service_title">लक स्क्रिन लोड गर्न सकिएन</string>
+    <string name="depth_retry">"फेरि प्रयास गर्नुहोस्"</string>
+    <string name="depth_studio_title">विषय सम्पादन गर्नुहोस्</string>
+    <string name="depth_share_label">गहिराइ विषयको रूपमा सेट गर्नुहोस्</string>
+    <string name="depth_studio_canvas">विषय सम्पादक। पहिले र पछिको तुलना गर्न ह्यान्डल तान्नुहोस्</string>
+    <string name="depth_close">बन्द गर्नुहोस्</string>
+    <string name="depth_reset">"रिसेट गर्नुहोस्"</string>
+    <string name="depth_before">पहिले</string>
+    <string name="depth_after">पछि</string>
+    <string name="depth_tool_auto">स्वतः काट्नुहोस्</string>
+    <string name="depth_tool_add">थप्नुहोस्</string>
+    <string name="depth_tool_erase">"मेट्नुहोस्"</string>
+    <string name="depth_tool_soft">नरमपन</string>
+    <string name="depth_tool_move">"सार्नुहोस्"</string>
+    <string name="depth_tool_undo">"अन्डू गर्नुहोस्"</string>
+    <string name="depth_move_hint">मिलाउन तान्नुहोस्</string>
+    <string name="depth_lined_up">फोटोसँग मिलाइएको</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · फिट हुन टाँस्छ</string>
+    <string name="depth_move_empty">राख्न तलको कटआउट छान्नुहोस्</string>
+    <string name="depth_smaller">"अझ सानो"</string>
+    <string name="depth_bigger">ठूलो</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">थप ब्रस</string>
+    <string name="depth_erase_brush">मेटाउने ब्रस</string>
+    <string name="depth_softness">किनारा नरमपन</string>
+    <string name="depth_import">कटआउट छवि प्रयोग गर्नुहोस्</string>
+    <string name="depth_import_none">पारदर्शी पृष्ठभूमि भएको PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · अल्फा भेटियो</string>
+    <string name="depth_import_current">हालको विषय</string>
+    <string name="depth_import_image">"फोटो"</string>
+    <string name="depth_pick">छान्नुहोस्</string>
+    <string name="depth_replace">"प्रतिस्थापन गर्नुहोस्"</string>
+    <string name="depth_apply">"लागू गर्नुहोस्"</string>
+    <string name="depth_saving">सेभ गर्दै…</string>
+    <string name="depth_saved">विषय सेभ भयो</string>
+    <string name="depth_loading">वालपेपर लोड गर्दै…</string>
+    <string name="depth_canvas_empty">तलको कटआउट छवि छान्नुहोस्, वा थप सँग विषय रङ्ग गर्नुहोस्</string>
+    <string name="depth_canvas_empty_auto">स्वतः काट्नुहोस् ट्याप गर्नुहोस्, वा तलको कटआउट छवि छान्नुहोस्</string>
+    <string name="depth_auto_working">विषय खोज्दै…</string>
+    <string name="depth_auto_none">कुनै विषय भेटिएन। कटआउट छवि प्रयास गर्नुहोस्।</string>
+    <string name="depth_auto_failed">स्वतः काट्न सकिएन। कटआउट छवि प्रयास गर्नुहोस्।</string>
+    <string name="depth_no_alpha">यो छविको पारदर्शी पृष्ठभूमि छैन। कटआउट प्रयोग गर्नुहोस्: फोटोज वा ग्यालरीमा विषय कपी गर्नुहोस्, वा कुनै पनि सम्पादकमा पृष्ठभूमि हटाउनुहोस्</string>
+    <string name="depth_bad_image">त्यो छवि खोल्न सकिएन</string>
+    <string name="depth_empty_image">त्यो छवि पूर्ण रूपमा पारदर्शी छ</string>
+    <string name="depth_error_invalid">विषय सेभ गर्न सकिएन। फेरि प्रयास गर्नुहोस्</string>
+    <string name="depth_error_empty">केही छानिएको छैन। पहिले फोटोको केही भाग थप्नुहोस्</string>
+    <string name="depth_error_stale">सम्पादन गर्दा वालपेपर परिवर्तन भयो। विषय सम्पादन गर्नुहोस् फेरि खोल्नुहोस्</string>
+    <string name="depth_error_unsupported">गहिराइको लागि लक स्क्रिन वालपेपरको रूपमा फोटो चाहिन्छ</string>
+    <string name="depth_error_service">System UI ले जवाफ दिएन। फेरि प्रयास गर्नुहोस्</string>
+</resources>

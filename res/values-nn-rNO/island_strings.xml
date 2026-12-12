@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_preview_all">Alle</string>
+    <string name="island_size">Storleik</string>
+    <string name="island_apply">Bruk</string>
+    <string name="island_battery">Batteri</string>
+</resources>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">အနက်အတိမ်အနက်နောက်ခံ</string>
+    <string name="depth_summary">သင့်ဓာတ်ပုံ၏ အဓိကအရာကို နာရီရှေ့တွင် ထားပါ</string>
+    <string name="depth_use">အနက်အတိမ်အနက်နောက်ခံကို သုံးရန်</string>
+    <string name="depth_stage_description">လော့ခ်စခရင် အစမ်းကြည့်ရှုခြင်း။ ထပ်ဖွင့်ကြည့်ရန် တို့ပါ</string>
+    <string name="depth_remix">ပြန်ပြင်ဖန်တီးပါ</string>
+    <string name="depth_wake">နိုးခြင်း</string>
+    <string name="depth_tilt_stepper">စောင်းခြင်း <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">နည်းနည်းစောင်းရန်</string>
+    <string name="depth_tilt_more">ပိုစောင်းရန်</string>
+    <string name="depth_live">တိုက်ရိုက်</string>
+    <string name="depth_legend_clock">"နာရီ"</string>
+    <string name="depth_legend_subject">အဓိကအရာ</string>
+    <string name="depth_legend_wall">နံရံ</string>
+    <string name="depth_legend_unit">dp အပြည့်စောင်းချိန်တွင်</string>
+    <string name="depth_clock">"နာရီ"</string>
+    <string name="depth_clock_summary">လော့ခ်စခရင်နာရီအမျိုးမျိုးကို အဓိကအရာနှင့် ကိုက်ညီအောင် ချိန်ညှိသည်</string>
+    <string name="depth_clock_behind">အဓိကအရာနောက်ကွယ်တွင်</string>
+    <string name="depth_tag_depth">အနက်အတိမ်</string>
+    <string name="depth_tag_yours">ကိုယ်ပိုင်</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · ရှေ့တွင်</string>
+    <string name="depth_adjust">နာရီချိန်ညှိရန်</string>
+    <string name="depth_adjust_none">မျက်နှာပြင် ပုံမှန်ထားသည့်နေရာ</string>
+    <string name="depth_adjust_down">အောက်သို့ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">အပေါ်သို့ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">ညာသို့ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ဘယ်သို့ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"ပြီးပြီ"</string>
+    <string name="depth_adjust_size">"အရွယ်အစား"</string>
+    <string name="depth_adjust_fit">အဓိကအရာနှင့် ကိုက်ညီအောင်</string>
+    <string name="depth_adjust_canvas">လော့ခ်စခရင်နာရီ။ ရွှေ့ရန် ဆွဲပါ၊ ဒေါင့်ခလုတ်ကို ဆွဲ၍ အရွယ်ပြောင်းပါ</string>
+    <string name="depth_adjust_move_up">နာရီကို အပေါ်သို့ ရွှေ့ရန်</string>
+    <string name="depth_adjust_move_down">နာရီကို အောက်သို့ ရွှေ့ရန်</string>
+    <string name="depth_adjust_move_left">နာရီကို ဘယ်သို့ ရွှေ့ရန်</string>
+    <string name="depth_adjust_move_right">နာရီကို ညာသို့ ရွှေ့ရန်</string>
+    <string name="depth_framing_stacked">ထပ်ပုံ</string>
+    <string name="depth_framing_framed">ဘောင်ခတ်ထား</string>
+    <string name="depth_framing_in_front">ရှေ့တွင်</string>
+    <string name="depth_depth">အနက်အတိမ်</string>
+    <string name="depth_tilt">3D စောင်း</string>
+    <string name="depth_tilt_summary">ဂိုင်ရိုက နာရီကို အဓိကအရာနောက်ကွယ်သို့ ရွှေ့ပေးသည်</string>
+    <string name="depth_tilt_value">နာရီ ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"ပိတ်"</string>
+    <string name="depth_tilt_subtle">ဖျော့ဖျော့</string>
+    <string name="depth_tilt_strong">အားကောင်း</string>
+    <string name="depth_fade">အောက်ခြေမှိန်ခြင်း</string>
+    <string name="depth_fade_summary">အဓိကအရာကို widget ဧရိယာနှင့် ပေါင်းစပ်သည် · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">ပိတ်ထား · အဓိကအရာသည် အောက်ခြေသို့ ဆင်းသွားသည်</string>
+    <string name="depth_opacity">အဓိကအရာ အလင်းအမှောင်</string>
+    <string name="depth_opacity_summary">နာရီ ထင်ရှားစေရန် နှိမ့်ချပါ · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">လှုပ်ရှားမှု</string>
+    <string name="depth_aod_reveal">AOD ဖော်ပြခြင်း</string>
+    <string name="depth_aod_reveal_summary">အဓိကအရာသည် မှိန်သောမင်အဖြစ် အလေးအနက်အရောင်ဖြင့် ကျန်ရှိသည်၊ နိုးသောအခါ ပုံကို ပတ်လည်တွင် ဖော်ပြသည်</string>
+    <string name="depth_unlock_lift">လော့ခ်ဖွင့်သည့်အခါ ထိန်းသိမ်းခြင်း</string>
+    <string name="depth_unlock_lift_summary">ဖြတ်ထုတ်ထားသောအပိုင်းသည် လော့ခ်ဖွင့်သည့်အခါ မြင့်တက်ပြီး ပျောက်ကွယ်သွားသည်</string>
+    <string name="depth_subject">အဓိကအရာ</string>
+    <string name="depth_subject_ready">ဤနောက်ခံအတွက် ဖြတ်ထုတ်ထားသည်</string>
+    <string name="depth_subject_stale">အဟောင်းနောက်ခံအတွက် ဖြတ်ထုတ်ထားသည်</string>
+    <string name="depth_subject_none">ဖြတ်ထုတ်ထားသောပုံကို ရွေးပါ</string>
+    <string name="depth_remove">အဓိကအရာကို ဖယ်ရှားရန်</string>
+    <string name="depth_remove_summary">လော့ခ်စခရင်သည် ရိုးရိုးဓာတ်ပုံသို့ ပြန်သွားမည်</string>
+    <string name="depth_remove_title">အဓိကအရာကို ဖယ်ရှားမလား?</string>
+    <string name="depth_remove_message">သင်ထပ်မံဖြတ်ထုတ်သည်အထိ အနက်အတိမ်အနက်နောက်ခံ ပိတ်သွားမည်။</string>
+    <string name="depth_footer">Widget များ၊ Now Bar နှင့် အကြောင်းကြားချက်များသည် အမြဲအဓိကအရာအပေါ်တွင် ရှိနေမည်။ အကြောင်းကြားချက်ဘောင်ကို ဆွဲချသည့်အခါ အဓိကအရာ ပျောက်ကွယ်မည်။</string>
+    <string name="depth_notice_none_title">ပထမဆုံး အဓိကအရာကို ရွေးပါ</string>
+    <string name="depth_notice_none">နာရီရှေ့တွင် ထားရန် လော့ခ်စခရင်ဓာတ်ပုံမှ အဓိကအရာကို ဖြတ်ထုတ်ပါ။</string>
+    <string name="depth_notice_stale_title">နောက်ခံပြောင်းလဲသွားပြီ။</string>
+    <string name="depth_notice_stale">အဓိကအရာကို ထပ်မံဖြတ်ထုတ်ပါ။</string>
+    <string name="depth_notice_unsupported_title">အနက်အတိမ်အနက် မရနိုင်ပါ</string>
+    <string name="depth_notice_service_title">လော့ခ်စခရင်ကို ဖွင့်၍ မရပါ</string>
+    <string name="depth_retry">"ထပ်စမ်းကြည့်ရန်"</string>
+    <string name="depth_studio_title">အဓိကအရာကို တည်းဖြတ်ရန်</string>
+    <string name="depth_share_label">အနက်အတိမ်အနက်အဓိကအရာအဖြစ် သတ်မှတ်ရန်</string>
+    <string name="depth_studio_canvas">အဓိကအရာတည်းဖြတ်သူ။ ယခင်နှင့်နောက်ပိုင်းကို နှိုင်းယှဉ်ရန် လက်ကိုင်ကို ဆွဲပါ</string>
+    <string name="depth_close">ပိတ်ရန်</string>
+    <string name="depth_reset">"ပြင်ဆင်သတ်မှတ်ရန်"</string>
+    <string name="depth_before">မတိုင်မီ</string>
+    <string name="depth_after">ပြီးနောက်</string>
+    <string name="depth_tool_auto">အလိုအလျောက် ဖြတ်ခြင်း</string>
+    <string name="depth_tool_add">ထည့်</string>
+    <string name="depth_tool_erase">"ဖျက်ရန်"</string>
+    <string name="depth_tool_soft">ပျော့ပြောင်းမှု</string>
+    <string name="depth_tool_move">"ရွှေ့ရန်"</string>
+    <string name="depth_tool_undo">"နောက်ပြန်ရန်"</string>
+    <string name="depth_move_hint">ညီအောင် ဆွဲပါ</string>
+    <string name="depth_lined_up">ဓာတ်ပုံနှင့် ညီညွတ်နေသည်</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · ကိုက်ညီအောင် ကပ်သည်</string>
+    <string name="depth_move_empty">နေရာချရန် အောက်မှ ဖြတ်ထုတ်ပုံတစ်ခုကို ရွေးပါ</string>
+    <string name="depth_smaller">"ပိုသေး"</string>
+    <string name="depth_bigger">ပိုကြီးရန်</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">ဘရပ်ရှ် ထည့်ရန်</string>
+    <string name="depth_erase_brush">ဖျက်သည့်ဘရပ်ရှ်</string>
+    <string name="depth_softness">အနားပျော့ပြောင်းမှု</string>
+    <string name="depth_import">ဖြတ်ထုတ်ထားသောပုံကို သုံးရန်</string>
+    <string name="depth_import_none">နောက်ခံကြည်လင်သော PNG ဖိုင်</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · အဖုံးပြတ်ကို တွေ့ရှိသည်</string>
+    <string name="depth_import_current">လက်ရှိအဓိကအရာ</string>
+    <string name="depth_import_image">"ပုံ"</string>
+    <string name="depth_pick">ရွေးရန်</string>
+    <string name="depth_replace">"အစားထိုးပါ"</string>
+    <string name="depth_apply">"အသုံးပြုရန်"</string>
+    <string name="depth_saving">သိမ်းနေသည်…</string>
+    <string name="depth_saved">အဓိကအရာ သိမ်းပြီးပါပြီ</string>
+    <string name="depth_loading">နောက်ခံကို လုပ်ဆောင်နေသည်…</string>
+    <string name="depth_canvas_empty">အောက်မှ ဖြတ်ထုတ်ထားသောပုံကို ရွေးပါ၊ သို့မဟုတ် ထည့်ခြင်းဖြင့် အဓိကအရာကို ဆွဲပါ</string>
+    <string name="depth_canvas_empty_auto">အလိုအလျောက် ဖြတ်ခြင်းကို နှိပ်ပါ၊ သို့မဟုတ် အောက်မှ ဖြတ်ထုတ်ထားသောပုံကို ရွေးပါ</string>
+    <string name="depth_auto_working">အဓိကအရာကို ရှာနေသည်…</string>
+    <string name="depth_auto_none">အဓိကအရာ မတွေ့ပါ။ ဖြတ်ထုတ်ထားသောပုံကို စမ်းကြည့်ပါ။</string>
+    <string name="depth_auto_failed">အလိုအလျောက်ဖြတ်ခြင်း မအောင်မြင်ပါ။ ဖြတ်ထုတ်ထားသောပုံကို စမ်းကြည့်ပါ။</string>
+    <string name="depth_no_alpha">ဤပုံတွင် နောက်ခံကြည်လင်မှု မရှိပါ။ ဖြတ်ထုတ်ထားသောပုံကို သုံးပါ- Photos သို့မဟုတ် Gallery တွင် အဓိကအရာကို ကူးယူပါ၊ သို့မဟုတ် မည်သည့်တည်းဖြတ်ကိရိယာတွင်မဆို နောက်ခံကို ဖယ်ရှားပါ</string>
+    <string name="depth_bad_image">ထိုပုံကို ဖွင့်၍ မရပါ</string>
+    <string name="depth_empty_image">ထိုပုံသည် လုံးဝကြည်လင်နေသည်</string>
+    <string name="depth_error_invalid">အဓိကအရာကို သိမ်း၍ မရပါ။ ထပ်စမ်းကြည့်ပါ</string>
+    <string name="depth_error_empty">ဘာမှ ဖြတ်ထုတ်ထားခြင်း မရှိပါ။ ဓာတ်ပုံမှ အချို့ကို အရင်ထည့်ပါ</string>
+    <string name="depth_error_stale">တည်းဖြတ်နေစဉ် နောက်ခံ ပြောင်းလဲသွားသည်။ အဓိကအရာကို တည်းဖြတ်ရန် ထပ်ဖွင့်ပါ</string>
+    <string name="depth_error_unsupported">အနက်အတိမ်အနက်အတွက် လော့ခ်စခရင်နောက်ခံအဖြစ် ဓာတ်ပုံ လိုအပ်သည်</string>
+    <string name="depth_error_service">စနစ် UI က တုံ့ပြန်မှု မရှိပါ။ ထပ်စမ်းကြည့်ပါ</string>
+</resources>

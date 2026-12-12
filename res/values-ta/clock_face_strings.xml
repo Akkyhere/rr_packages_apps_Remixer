@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">பூட்டுத் திரையை மறுதொடக்கம் செய்யவா?</string>
     <string name="clock_faces_restart_message">சிஸ்டம் கடிகாரத்திற்கும் தனிப்பயன் வடிவங்களுக்கும் இடையில் மாற்றும்போது SystemUI மறுதொடக்கம் ஆகும். ஒரு வினாடிக்கு திரை இருண்டுவிடும்.</string>
     <string name="clock_faces_note">முன்னோட்டங்கள் உங்கள் பூட்டுத் திரை வால்பேப்பரில் SystemUI வரையும். நிறம், அளவு மற்றும் நிலை உடனடியாக பூட்டுத் திரையில் மாறும்.</string>
+    <string name="clock_faces_grid">கட்ட கடிகாரங்கள்</string>
+    <string name="clock_faces_grid_tower">ஒரு நீண்ட கோட்டின் மேல் தேதி.</string>
+    <string name="clock_faces_grid_pillar">மணி நிமிடத்துக்கு மேல். நிமிடம் இரண்டாம் வண்ணத்தைப் பெறும்.</string>
+    <string name="clock_faces_grid_stagger">நான்கு இலக்கங்கள், சரியான ஜோடி 46 dp உயரத்தில்.</string>
+    <string name="clock_faces_grid_block">Tower போன்றது, ஆனால் காற்புள்ளி இல்லை, சதுர மூலைகள்.</string>
+    <string name="clock_faces_grid_gala">அகலமான செரிஃப் இலக்கங்களில் மணி நிமிடத்துக்கு மேல்.</string>
+    <string name="clock_faces_grid_column">நடுவில் தேதியுடன் நான்கு அடுக்கு இலக்கங்கள்.</string>
+    <string name="clock_faces_grid_marquee">மையத்தில் பெரிய நேரத்துக்கு மேல் தேதி.</string>
+    <string name="clock_faces_grid_ledger">தேதி, தகவல் வரி, நேரம் அனைத்தும் ஒரே ஓரத்தில்.</string>
+    <string name="clock_faces_grid_stack">ஒரே ஓரத்தில் மணி நிமிடத்துக்கு மேல்.</string>
+    <string name="clock_faces_grid_ticker">ஒரே வரி: நேரம், நாள் மற்றும் தகவல், பெரிய மெல்லிய தேதி.</string>
+    <string name="clock_faces_grid_card">நாள் மற்றும் தகவல், நேரம், பின்னர் பெரிய தேதி.</string>
+    <string name="clock_faces_color_hue">"நிறச்சாயல்"</string>
+    <string name="clock_faces_brightness">"ஒளிர்வு"</string>
+    <string name="clock_faces_brightness_value">பிரகாசம் · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">உரை</string>
+    <string name="clock_faces_weight">எடை</string>
+    <string name="clock_faces_weight_value">எடை · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">எடை · முகத்தின் சொந்தம்</string>
+    <string name="clock_faces_weight_drawn">எடை வரையப்பட்ட இலக்கங்களின் கோட்டின் தடிமனை அமைக்கும்.</string>
+    <string name="clock_faces_typeface">எழுத்து வடிவம்</string>
+    <string name="clock_faces_grid_size_hint">பூட்டுத் திரை கட்டத்தில் நெடுவரிசைகள் × வரிசைகள்</string>
+    <string name="clock_faces_grid_position">நிலை</string>
+    <string name="clock_faces_grid_left">"இடது"</string>
+    <string name="clock_faces_grid_center">மையம்</string>
+    <string name="clock_faces_grid_right">"வலது"</string>
+    <string name="clock_faces_info">தகவல் வரி</string>
+    <string name="clock_faces_info_off">"ஆஃப்"</string>
+    <string name="clock_faces_info_own">உன் உரை</string>
+    <string name="clock_faces_info_countdown">கவுண்டவுன்</string>
+    <string name="clock_faces_info_text">உரை</string>
+    <string name="clock_faces_info_text_empty">கடிகாரத்துக்குக் கீழே ஒரு வரி எழுத தட்டு</string>
+    <string name="clock_faces_info_label">லேபிள்</string>
+    <string name="clock_faces_info_label_empty">"ஏதுமில்லை"</string>
+    <string name="clock_faces_info_date">"தேதி"</string>
+    <string name="clock_faces_info_date_empty">எண்ணுவதற்கான நாளைத் தேர்ந்தெடு</string>
+    <string name="clock_faces_give_way">அறிவிப்புகளுக்கு இடம் ஒதுக்கு</string>
+    <string name="clock_faces_give_way_summary">அறிவிப்புகளோ மீடியா பிளேயரோ தெரியும்போது சுருங்கி, சுற்றுப்புறக் காட்சிக்கு வழுக்கிச் செல்லும்</string>
+    <string name="clock_faces_give_way_size">அறிவிப்புகளுடன் அளவு</string>
+    <string name="clock_faces_give_way_size_value">அறிவிப்புகளுடன் அளவு · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">கட்ட கடிகாரங்கள் அடுத்த சிறிய அளவு இருந்தால் அதற்குக் குறையும்.</string>
+    <string name="clock_faces_aod_title">சுற்றுப்புறக் காட்சி முகம்</string>
+    <string name="clock_faces_aod_same">பூட்டுத் திரையைப் போன்றே</string>
+    <string name="clock_faces_aod_same_desc">சுற்றுப்புறக் காட்சி வரையும் விதத்தில் உன் பூட்டுத் திரை முகம்</string>
+    <string name="clock_faces_aod_system">கணினி கடிகாரம் அதன் சொந்த சுற்றுப்புறத் தோற்றத்தை வைத்திருக்கும். இங்கே பயன்படுத்த கடிகார முகங்களில் தனிப்பயன் முகத்தைத் தேர்ந்தெடு.</string>
+    <string name="clock_faces_aod_note">ஒவ்வொரு முகமும் சுற்றுப்புறக் காட்சி காட்டுவது போலவே வெண்மையாகவும் சற்று மங்கலாகவும் வரையப்படும். அளவு, நிலை, எடை மற்றும் தகவல் வரி கடிகார முகங்களிலிருந்து வரும். திரை சுற்றுப்புறக் காட்சிக்குச் செல்லும்போது முகம் வந்து, எழுந்ததும் திரும்பும்.</string>
 </resources>

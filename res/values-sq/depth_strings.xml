@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Sfondi me thellësi</string>
+    <string name="depth_summary">Vendos subjektin e fotos tënde përpara orës</string>
+    <string name="depth_use">Përdor sfondin me thellësi</string>
+    <string name="depth_stage_description">Pamja paraprake e ekranit të kyçjes. Prek për ta rifilluar zgjimin</string>
+    <string name="depth_remix">Ripërpunoje</string>
+    <string name="depth_wake">Zgjimi</string>
+    <string name="depth_tilt_stepper">Pjerrësia <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Më pak pjerrësi</string>
+    <string name="depth_tilt_more">Më shumë pjerrësi</string>
+    <string name="depth_live">Drejtpërdrejt</string>
+    <string name="depth_legend_clock">Ora</string>
+    <string name="depth_legend_subject">Subjekti</string>
+    <string name="depth_legend_wall">Muri</string>
+    <string name="depth_legend_unit">dp në pjerrësinë maksimale</string>
+    <string name="depth_clock">Ora</string>
+    <string name="depth_clock_summary">Çdo orë e ekranit të kyçjes, e përshtatur me subjektin</string>
+    <string name="depth_clock_behind">Prapa subjektit</string>
+    <string name="depth_tag_depth">Thellësia</string>
+    <string name="depth_tag_yours">Yt</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · përpara</string>
+    <string name="depth_adjust">Rregullo orën</string>
+    <string name="depth_adjust_none">Aty ku zakonisht ndodhet orari</string>
+    <string name="depth_adjust_down">poshtë <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">lart <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">djathtas <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">majtas <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"U krye"</string>
+    <string name="depth_adjust_size">"Madhësia"</string>
+    <string name="depth_adjust_fit">Përshtat me subjektin</string>
+    <string name="depth_adjust_canvas">Ora e ekranit të kyçjes. Tërhiqe për ta lëvizur, ose tërhiq dorezën e qoshes për ta ndryshuar madhësinë</string>
+    <string name="depth_adjust_move_up">Lëvize orën lart</string>
+    <string name="depth_adjust_move_down">Lëvize orën poshtë</string>
+    <string name="depth_adjust_move_left">Lëvize orën majtas</string>
+    <string name="depth_adjust_move_right">Lëvize orën djathtas</string>
+    <string name="depth_framing_stacked">Të grumbulluara</string>
+    <string name="depth_framing_framed">Me kornizë</string>
+    <string name="depth_framing_in_front">Përpara</string>
+    <string name="depth_depth">Thellësia</string>
+    <string name="depth_tilt">Pjerrësi 3D</string>
+    <string name="depth_tilt_summary">Xhiroskopi e fut orën prapa subjektit</string>
+    <string name="depth_tilt_value">ora ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Joaktiv"</string>
+    <string name="depth_tilt_subtle">Të butë</string>
+    <string name="depth_tilt_strong">E fortë</string>
+    <string name="depth_fade">Zbehje në fund</string>
+    <string name="depth_fade_summary">Përzien subjektin me zonën e miniaplikacioneve · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Joaktiv · subjekti shkon deri në fund</string>
+    <string name="depth_opacity">Opaciteti i subjektit</string>
+    <string name="depth_opacity_summary">Ul për ta lënë orën të duket · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Lëvizja</string>
+    <string name="depth_aod_reveal">Zbulimi i AOD</string>
+    <string name="depth_aod_reveal_summary">Subjekti mbetet si bojë e errët me një vijë të hollë të theksit; zgjimi zbulon fotografinë përreth</string>
+    <string name="depth_unlock_lift">Ngritja gjatë shkyçjes</string>
+    <string name="depth_unlock_lift_summary">Figura e prerë ngrihet dhe zbehet kur shkyç</string>
+    <string name="depth_subject">Subjekti</string>
+    <string name="depth_subject_ready">Prerë për këtë sfond</string>
+    <string name="depth_subject_stale">Prerë për një sfond më të vjetër</string>
+    <string name="depth_subject_none">Zgjidh një imazh të prerë</string>
+    <string name="depth_remove">Hiq subjektin</string>
+    <string name="depth_remove_summary">Ekrani i kyçjes kthehet te fotoja e thjeshtë</string>
+    <string name="depth_remove_title">Të hiqet subjekti?</string>
+    <string name="depth_remove_message">Sfondi me thellësi çaktivizohet derisa të prish përsëri një subjekt.</string>
+    <string name="depth_footer">Miniaplikacionet, Now Bar dhe njoftimet qëndrojnë gjithmonë mbi subjektin. Subjekti zbehet kur e tërheq hijen.</string>
+    <string name="depth_notice_none_title">Zgjidh fillimisht një subjekt</string>
+    <string name="depth_notice_none">Pre subjektin nga fotoja e ekranit të kyçjes për ta vendosur përpara orës.</string>
+    <string name="depth_notice_stale_title">Sfondi ndryshoi.</string>
+    <string name="depth_notice_stale">Pre subjektin përsëri.</string>
+    <string name="depth_notice_unsupported_title">Thellësia nuk është e disponueshme</string>
+    <string name="depth_notice_service_title">Ekrani i kyçjes nuk u ngarkua</string>
+    <string name="depth_retry">"Provo përsëri"</string>
+    <string name="depth_studio_title">Redakto subjektin</string>
+    <string name="depth_share_label">Cakto si subjekt thellësie</string>
+    <string name="depth_studio_canvas">Redaktuesi i subjektit. Tërhiq dorezën për të krahasuar para dhe pas</string>
+    <string name="depth_close">Mbyll</string>
+    <string name="depth_reset">"Rivendos"</string>
+    <string name="depth_before">Para</string>
+    <string name="depth_after">Pas</string>
+    <string name="depth_tool_auto">Prerje automatike</string>
+    <string name="depth_tool_add">Shto</string>
+    <string name="depth_tool_erase">"Spastro"</string>
+    <string name="depth_tool_soft">Butësia</string>
+    <string name="depth_tool_move">"Zhvendos"</string>
+    <string name="depth_tool_undo">"Zhbëj"</string>
+    <string name="depth_move_hint">Tërhiq për ta vendosur drejt</string>
+    <string name="depth_lined_up">Vendosur me fotografinë</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · ngjitet për t\'u përshtatur</string>
+    <string name="depth_move_empty">Zgjidh një prerje më poshtë për ta vendosur</string>
+    <string name="depth_smaller">"Më të vogla"</string>
+    <string name="depth_bigger">Më i madh</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Shto furçë</string>
+    <string name="depth_erase_brush">Fshi furçën</string>
+    <string name="depth_softness">Butësia e skajit</string>
+    <string name="depth_import">Përdor një imazh të prerë</string>
+    <string name="depth_import_none">Një PNG me sfond transparent</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa u gjet</string>
+    <string name="depth_import_current">Subjekti aktual</string>
+    <string name="depth_import_image">"Imazh"</string>
+    <string name="depth_pick">Zgjidh</string>
+    <string name="depth_replace">"Zëvendëso"</string>
+    <string name="depth_apply">"Zbato"</string>
+    <string name="depth_saving">Duke ruajtur…</string>
+    <string name="depth_saved">Subjekti u ruajt</string>
+    <string name="depth_loading">Duke ngarkuar sfondin…</string>
+    <string name="depth_canvas_empty">Zgjidh një imazh të prerë më poshtë, ose pikturo subjektin me Shto</string>
+    <string name="depth_canvas_empty_auto">Prek Prerje automatike, ose zgjidh një imazh të prerë më poshtë</string>
+    <string name="depth_auto_working">Duke gjetur subjektin…</string>
+    <string name="depth_auto_none">Nuk u gjet asnjë subjekt. Provo një imazh të prerë.</string>
+    <string name="depth_auto_failed">Prerja automatike nuk funksionoi. Provo një imazh të prerë.</string>
+    <string name="depth_no_alpha">Ky imazh nuk ka sfond transparent. Përdor një prerje: kopjo subjektin në Photos ose Gallery, ose hiq sfondin në çdo redaktues</string>
+    <string name="depth_bad_image">Nuk u hap ai imazh</string>
+    <string name="depth_empty_image">Ai imazh është plotësisht transparent</string>
+    <string name="depth_error_invalid">Subjekti nuk u ruajt. Provo përsëri</string>
+    <string name="depth_error_empty">Asgjë nuk është zgjedhur. Shto fillimisht pak nga fotoja</string>
+    <string name="depth_error_stale">Sfondi ndryshoi ndërsa redaktoje. Hap përsëri Redakto subjektin</string>
+    <string name="depth_error_unsupported">Thellësia kërkon një foto si sfond të ekranit të kyçjes</string>
+    <string name="depth_error_service">SystemUI nuk u përgjigj. Provo përsëri</string>
+</resources>

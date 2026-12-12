@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Перезапустить экран блокировки?</string>
     <string name="clock_faces_restart_message">Переключение между системными часами и своими циферблатами перезапускает SystemUI. Экран погаснет на секунду.</string>
     <string name="clock_faces_note">SystemUI рисует предпросмотр поверх обоев экрана блокировки. Цвет, размер и положение меняются на экране блокировки сразу.</string>
+    <string name="clock_faces_grid">Сетчатые часы</string>
+    <string name="clock_faces_grid_tower">Дата над одной высокой линией.</string>
+    <string name="clock_faces_grid_pillar">Часы над минутами. Минуты окрашиваются вторым цветом.</string>
+    <string name="clock_faces_grid_stagger">Четыре цифры, правая пара смещена на 46 dp выше.</string>
+    <string name="clock_faces_grid_block">Как Tower, без двоеточия и с квадратными углами.</string>
+    <string name="clock_faces_grid_gala">Часы над минутами широкими засечными цифрами.</string>
+    <string name="clock_faces_grid_column">Четыре цифры в столбик, дата посередине.</string>
+    <string name="clock_faces_grid_marquee">Дата над крупным временем по центру.</string>
+    <string name="clock_faces_grid_ledger">Дата, строка информации и время по одному краю.</string>
+    <string name="clock_faces_grid_stack">Часы над минутами по одному краю.</string>
+    <string name="clock_faces_grid_ticker">Одна строка: время, день и информация, крупная светлая дата.</string>
+    <string name="clock_faces_grid_card">День и информация, время, затем крупная дата.</string>
+    <string name="clock_faces_color_hue">"Оттенок"</string>
+    <string name="clock_faces_brightness">"Яркость"</string>
+    <string name="clock_faces_brightness_value">Яркость · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Текст</string>
+    <string name="clock_faces_weight">Толщина</string>
+    <string name="clock_faces_weight_value">Толщина · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Толщина · как у циферблата</string>
+    <string name="clock_faces_weight_drawn">Толщина задаёт ширину линий нарисованных цифр.</string>
+    <string name="clock_faces_typeface">Шрифт</string>
+    <string name="clock_faces_grid_size_hint">Столбцы × строки в сетке заблокированного экрана</string>
+    <string name="clock_faces_grid_position">Расположение</string>
+    <string name="clock_faces_grid_left">"Левый"</string>
+    <string name="clock_faces_grid_center">По центру</string>
+    <string name="clock_faces_grid_right">"Правый"</string>
+    <string name="clock_faces_info">Строка информации</string>
+    <string name="clock_faces_info_off">"Отключено"</string>
+    <string name="clock_faces_info_own">Ваш текст</string>
+    <string name="clock_faces_info_countdown">Обратный отсчёт</string>
+    <string name="clock_faces_info_text">Текст</string>
+    <string name="clock_faces_info_text_empty">Нажмите, чтобы написать строку под часами</string>
+    <string name="clock_faces_info_label">Подпись</string>
+    <string name="clock_faces_info_label_empty">"Нет"</string>
+    <string name="clock_faces_info_date">"Дата"</string>
+    <string name="clock_faces_info_date_empty">Выберите день, до которого считать</string>
+    <string name="clock_faces_give_way">Освободить место для уведомлений</string>
+    <string name="clock_faces_give_way_summary">Уменьшается, когда показываются уведомления или медиаплеер, и плавно переходит в режим «всегда включён»</string>
+    <string name="clock_faces_give_way_size">Размер при уведомлениях</string>
+    <string name="clock_faces_give_way_size_value">Размер при уведомлениях · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Сетчатые часы уменьшаются до следующего меньшего размера, если он есть.</string>
+    <string name="clock_faces_aod_title">Циферблат «всегда включён»</string>
+    <string name="clock_faces_aod_same">Как на заблокированном экране</string>
+    <string name="clock_faces_aod_same_desc">Ваш циферблат заблокированного экрана так, как его показывает режим «всегда включён»</string>
+    <string name="clock_faces_aod_system">Системные часы сохраняют свой вид для режима «всегда включён». Выберите свой циферблат в разделе «Циферблаты часов», чтобы использовать его здесь.</string>
+    <string name="clock_faces_aod_note">Каждый циферблат выводится так, как его показывает режим «всегда включён»: белым и немного приглушённым. Размер, положение, толщина и строка информации берутся из «Циферблатов часов». Циферблат сменяется при переходе в режим «всегда включён» и возвращается при пробуждении.</string>
 </resources>

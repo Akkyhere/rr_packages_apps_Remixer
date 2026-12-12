@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">ອະນິເມຊັນການສາກໄຟ</string>
+    <string name="charging_animation_summary">ຫຼິ້ນຄັ້ງດຽວເມື່ອສຽບສາຍ</string>
+    <string name="charging_animation_switch">ເຄື່ອນໄຫວເມື່ອສຽບສາຍ</string>
+    <string name="charging_previous">ແບບກ່ອນໜ້າ</string>
+    <string name="charging_next">ແບບຕໍ່ໄປ</string>
+    <string name="charging_try">ລອງເບິ່ງໜ້າຈໍລັອກ</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">ຜູ້ຜະລິດ</string>
+    <string name="charging_tab_roms">ROM ອື່ນ</string>
+    <string name="charging_apply">"ນຳໃຊ້"</string>
+    <string name="charging_applied">ນຳໃຊ້ແລ້ວ</string>
+    <string name="charging_off">"ປິດ"</string>
+    <string name="charging_off_source">ບໍ່ມີສຽງເມື່ອສຽບສາຍ</string>
+    <string name="charging_style_rr_neon">ການຟື້ນຄືນນີໂອນ</string>
+    <string name="charging_style_rr_defib">ເຄື່ອງກະຕຸກຫົວໃຈ</string>
+    <string name="charging_style_rr_pulse">ວົງຈັງຫວະ</string>
+    <string name="charging_style_pixel">ລະລອກ Pixel</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">ແຄບຊູນ One UI</string>
+    <string name="charging_style_hyperos">ຟອງ HyperOS</string>
+    <string name="charging_style_originos">ລູກແກ້ວ OriginOS</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">ລະລອກ Glyph</string>
+    <string name="charging_style_bliss_flash">"ແຟລຊ"</string>
+    <string name="charging_style_bliss_glow">ແສງເຕັ້ນ</string>
+    <string name="charging_style_bliss_battery">ເຕີມແບັດເຕີຣີ</string>
+    <string name="charging_source_rr">RR ເດີມ</string>
+    <string name="charging_source_oneplus">OnePlus · ໜ້າຈໍສະແດງຮູບສະເກັດ</string>
+    <string name="charging_source_samsung">ແບບ Samsung</string>
+    <string name="charging_source_xiaomi">ແບບ Xiaomi</string>
+    <string name="charging_source_vivo">ແບບ vivo</string>
+    <string name="charging_source_huawei">ແບບ Huawei</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"ບໍ່ມີຫຍັງ"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">ປົກກະຕິ</string>
+    <string name="charging_speed_fast">"ໄວ"</string>
+    <string name="charging_speed_super">ໄວຫຼາຍ</string>
+    <string name="charging_label_normal">"ກຳລັງສາກໄຟ"</string>
+    <string name="charging_label_fast">"ກຳລັງສາກໄວ"</string>
+    <string name="charging_label_super">ສາກໄວຫຼາຍ</string>
+    <string name="charging_effects_title">ເອັບເຟັກໜ້າຈໍລັອກ</string>
+    <string name="charging_effects_switch">ເອັບເຟັກຂະນະສາກໄຟ</string>
+    <string name="charging_effects_off">"ປິດ"</string>
+    <string name="charging_effects_on">ເປີດ · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">ເອັບເຟັກໂດຍ Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> ຈາກ <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">ກຳລັງສາກ · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"ໜ້າຈໍລັອກ"</string>
+    <string name="charging_effects_aod">ເປີດຕະຫຼອດ</string>
+    <string name="charging_effects_color">ສີ</string>
+    <string name="charging_effects_green">"ສີຂຽວ"</string>
+    <string name="charging_effects_accent">ສີເນັ້ນ</string>
+    <string name="charging_effects_rainbow">ສາຍຮຸ້ງ</string>
+    <string name="charging_effects_opacity">ຄວາມໂປ່ງໃສ</string>
+    <string name="charging_effects_glow">ແສງເຮືອງ</string>
+    <string name="charging_effects_image_opacity">ຄວາມທຶບຂອງຮູບ</string>
+    <string name="charging_effects_image_strength">ການໄຫຼຂອງຮູບ</string>
+    <string name="charging_effects_image_n">ຮູບ <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">ສາຍຟອງ</string>
+    <string name="charging_effect_neon">ສີພົ່ນນີອອນ</string>
+    <string name="charging_effect_beams">ລຳແສງ</string>
+    <string name="charging_effect_plasma">"ພລາສມາ"</string>
+    <string name="charging_effect_sparks">ປະກາຍຄວອນຕຳ</string>
+    <string name="charging_effect_nebula">ເນບູລາ</string>
+    <string name="charging_effect_matrix">ແມັດທຣິກດິຈິຕອນ</string>
+    <string name="charging_effect_geoflow">Geoflow</string>
+    <string name="charging_effect_image_flow">ການໄຫຼຂອງຮູບ</string>
+    <string name="charging_effect_image_lines">ເສັ້ນຮູບ</string>
+</resources>

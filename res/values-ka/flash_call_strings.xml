@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"შემომავალი ზარები"</string>
+    <string name="flashlight_on_call_title">შემომავალი ზარისას ფანრის ციმციმი</string>
+    <string name="flashlight_on_call_ignore_dnd_title">არ შემაწუხოთ-ის უგულებელყოფა</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">ციმციმი მაშინაც, როცა არ შემაწუხოთ აქტიურია</string>
+    <string name="flashlight_on_call_rate_title">ციმციმის სიხშირე</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>გამორთული</item>
+        <item>ზარის დროს</item>
+        <item>როცა ზარი მდუმარეა</item>
+        <item>როცა სრულიად მდუმარეა (ზარისა და ვიბრაციის გარეშე)</item>
+        <item>"ყოველთვის"</item>
+    </string-array>
+</resources>

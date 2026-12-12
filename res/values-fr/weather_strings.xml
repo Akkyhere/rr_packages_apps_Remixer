@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Affiche la météo sur les cadrans qui ont la place</string>
     <string name="remixer_weather_service">Service météo</string>
     <string name="remixer_weather_page_summary">La météo de l\'écran de verrouillage et ce qu\'elle affiche</string>
+    <string name="weather_category_source">Source</string>
 </resources>

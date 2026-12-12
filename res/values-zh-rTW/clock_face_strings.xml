@@ -37,4 +37,49 @@
     <string name="clock_faces_restart_title">要重啟鎖定螢幕嗎？</string>
     <string name="clock_faces_restart_message">在系統時鐘和自定義錶盤之間切換會重啟 SystemUI。螢幕會變暗一秒鐘。</string>
     <string name="clock_faces_note">預覽由 SystemUI 繪製在你的鎖定螢幕桌布上。顏色、大小和位置會立即改變鎖定螢幕。</string>
+    <string name="clock_faces_grid">網格時鐘</string>
+    <string name="clock_faces_grid_tower">日期位於一條高豎線之上。</string>
+    <string name="clock_faces_grid_pillar">小時在分鐘之上。分鐘使用第二種顏色。</string>
+    <string name="clock_faces_grid_stagger">四位數字，右側一對高出 46 dp。</string>
+    <string name="clock_faces_grid_block">類似 Tower，無冒號，方角。</string>
+    <string name="clock_faces_grid_gala">小時在分鐘之上，使用寬體襯線數字。</string>
+    <string name="clock_faces_grid_column">四位數字堆疊，日期位於中間。</string>
+    <string name="clock_faces_grid_marquee">日期位於居中的大號時間之上。</string>
+    <string name="clock_faces_grid_ledger">日期、資訊行和時間，全部位於同一邊緣。</string>
+    <string name="clock_faces_grid_stack">小時在分鐘之上，位於同一邊緣。</string>
+    <string name="clock_faces_grid_ticker">單行：時間、星期和資訊，日期為大號細體。</string>
+    <string name="clock_faces_grid_card">星期和資訊，時間，然後是大號日期。</string>
+    <string name="clock_faces_color_hue">"色調"</string>
+    <string name="clock_faces_brightness">"亮度"</string>
+    <string name="clock_faces_brightness_value">亮度 · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">文字</string>
+    <string name="clock_faces_weight">粗細</string>
+    <string name="clock_faces_weight_value">粗細 · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">粗細 · 錶盤自帶</string>
+    <string name="clock_faces_weight_drawn">粗細決定所繪數字的筆畫寬度。</string>
+    <string name="clock_faces_typeface">字型</string>
+    <string name="clock_faces_grid_size_hint">鎖定螢幕網格的列數 × 行數</string>
+    <string name="clock_faces_grid_position">位置</string>
+    <string name="clock_faces_grid_left">"左"</string>
+    <string name="clock_faces_grid_center">居中</string>
+    <string name="clock_faces_grid_right">"右"</string>
+    <string name="clock_faces_info">資訊行</string>
+    <string name="clock_faces_info_off">"關閉"</string>
+    <string name="clock_faces_info_own">你的文字</string>
+    <string name="clock_faces_info_text">文字</string>
+    <string name="clock_faces_info_text_empty">輕觸以在時鐘下方輸入一行文字</string>
+    <string name="clock_faces_info_label">標籤</string>
+    <string name="clock_faces_info_label_empty">"無"</string>
+    <string name="clock_faces_info_date">"日期"</string>
+    <string name="clock_faces_info_date_empty">選擇要倒計時到的日期</string>
+    <string name="clock_faces_give_way">為通知留出空間</string>
+    <string name="clock_faces_give_way_summary">顯示通知或媒體播放器時縮小，並滑入螢幕保持開啟</string>
+    <string name="clock_faces_give_way_size">有通知時的尺寸</string>
+    <string name="clock_faces_give_way_size_value">有通知時的尺寸 · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">網格時鐘會縮小到下一個更小的尺寸（如果有的話）。</string>
+    <string name="clock_faces_aod_title">螢幕保持開啟錶盤</string>
+    <string name="clock_faces_aod_same">與鎖定螢幕相同</string>
+    <string name="clock_faces_aod_same_desc">你的鎖定螢幕錶盤，以螢幕保持開啟的方式呈現</string>
+    <string name="clock_faces_aod_system">系統時鐘保留其自身的螢幕保持開啟外觀。若要在此使用自定義錶盤，請在時鐘錶盤中選擇一個。</string>
+    <string name="clock_faces_aod_note">每個錶盤都按螢幕保持開啟的方式繪製：白色並略微變暗。大小、位置、粗細和資訊行來自時鐘錶盤。螢幕進入螢幕保持開啟時錶盤切換上來，喚醒時切換回去。</string>
 </resources>

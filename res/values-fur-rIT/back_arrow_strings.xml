@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="back_arrow_left">Ôr di çampe</string>
+    <string name="back_arrow_right">Ôr di diestre</string>
+    <string name="back_arrow_slow">Lente</string>
+    <string name="back_arrow_style">Stîl</string>
+    <string name="back_arrow_size">Dimension</string>
+    <string name="back_arrow_none">Nissun</string>
+    <string name="back_arrow_tint_theme">Fonts</string>
+</resources>

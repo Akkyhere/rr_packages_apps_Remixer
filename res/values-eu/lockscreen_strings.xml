@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Hurbiltasun-sentsorea estalita dagoen bitartean, pantailak ez du piztu eta ukitzeei ez die erantzuten</string>
     <string name="screen_on_time_title">Pantaila piztuta egon den denbora</string>
     <string name="screen_on_time_summary">Erakutsi azken karga osoaz geroztik pantaila piztuta egon den denbora pantaila blokeatuan kargatzen ari denean eta Bateria-aurrezlea lauzan</string>
+    <string name="lockscreen_shortcut_swipe_title">Irristatu gora lasterbideetan</string>
+    <string name="lockscreen_shortcut_swipe_summary">Arrastatu pantaila blokeatuko lasterbide bat gora erabiltzeko</string>
+    <string name="lockscreen_tap_ambient_title">Sakatu ingurune-modua erakusteko</string>
+    <string name="lockscreen_tap_ambient_summary">Pantaila itzalita dagoenean sakatzeak ingurune-pantaila erakutsiko du telefonoa piztu beharrean</string>
+    <string name="lock_category_unlock">Desblokeatzen</string>
+    <string name="unlock_to_home_title">Desblokeatu ondoren</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Itzuli azken aplikaziora</item>
+        <item>Joan hasierara PIN, patroi edo pasahitzaren ondoren</item>
+        <item>Joan beti hasierara</item>
+    </string-array>
 </resources>

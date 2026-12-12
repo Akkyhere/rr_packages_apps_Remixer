@@ -65,4 +65,8 @@
         <item>Một bộ cài đặt khác mỗi lần mở khóa</item>
         <item>Một bộ cài đặt khác mỗi ngày</item>
     </string-array>
+    <string name="looks_rename">"Đổi tên"</string>
+    <string name="looks_part_shortcuts">Phím tắt màn hình khóa</string>
+    <string name="looks_shortcuts_swipe">Vuốt lên hoặc chạm và giữ để dùng</string>
+    <string name="looks_shortcuts_hold">Chạm và giữ để dùng</string>
 </resources>

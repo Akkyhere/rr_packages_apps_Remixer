@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Safu ya zana</string>
     <string name="sidebar_tools_summary">Picha ya skrini na tochi chini ya programu zako</string>
     <string name="sidebar_footer">Mpini ni mstari mwembamba wa rangi yako ya lafudhi; uburute ili kuusogeza kando ya ukingo. Kwa miguso ya kuvinjari kwa ishara, unashughulikia sehemu yake tu ya ukingo, na kurudi nyuma hufanya kazi kila mahali pengine.</string>
+    <string name="pie_category_where">Inapofunguka</string>
+    <string name="pie_category_look">Mwonekano</string>
+    <string name="three_finger_swipe_title">Telezesha vidole vitatu chini</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Hakuna kitendo</item>
+        <item>"Picha ya skrini"</item>
+        <item>Picha ya skrini kwa sehemu</item>
+        <item>"Programu za hivi karibuni"</item>
+        <item>Programu iliyotumika mwisho</item>
+        <item>"Gawa skrini"</item>
+        <item>"Fungua kamera"</item>
+        <item>Cheza au simamisha muziki</item>
+        <item>Badilisha hali ya mlio</item>
+        <item>"Zima skrini"</item>
+        <item>"Programu ya Mratibu"</item>
+    </string-array>
 </resources>

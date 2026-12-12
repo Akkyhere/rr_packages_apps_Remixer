@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Meja kerja</string>
+    <string name="workbench_settings_summary">Sehingga lima aplikasi terbaharu pada satu skrin</string>
+    <string name="workbench_feature">Meja kerja</string>
+    <string name="workbench_feature_summary">Gunakan aplikasi terbaharu bersama pada satu skrin</string>
+    <string name="workbench_stage_off">Meja kerja dimatikan</string>
+    <string name="workbench_stage_left">Jalur di sebelah kiri</string>
+    <string name="workbench_stage_top">Jalur di atas</string>
+    <string name="workbench_stage_flat">Tetingkap kecil rata</string>
+    <string name="workbench_stage_clipped">Tetingkap kecil terpotong</string>
+    <string name="workbench_stage_tilted">Tetingkap kecil condong</string>
+    <string name="workbench_layout">Reka letak lalai</string>
+    <string name="workbench_layout_left">Di sebelah kiri</string>
+    <string name="workbench_layout_left_summary">Tetingkap kecil dalam lajur</string>
+    <string name="workbench_layout_top">Di atas</string>
+    <string name="workbench_layout_top_summary">Tetingkap kecil dalam baris</string>
+    <string name="workbench_windows">Tetingkap kecil</string>
+    <string name="workbench_windows_flat">Rata</string>
+    <string name="workbench_windows_clipped">Terpotong</string>
+    <string name="workbench_windows_tilted">Condong</string>
+    <string name="workbench_ways_in">Cara masuk</string>
+    <string name="workbench_recents_menu">Menu terbaharu</string>
+    <string name="workbench_recents_menu_summary">Hantar ke meja kerja dari menu aplikasi</string>
+    <string name="workbench_tile_title">Jubin tetapan pantas</string>
+    <string name="workbench_tile_summary">Jubin Meja Kerja dalam tetapan pantas</string>
+    <string name="workbench_shortcut_title">Pintasan skrin utama</string>
+    <string name="workbench_shortcut_summary">Ikon Terbaharu pada skrin utama</string>
+    <string name="workbench_shortcut_unavailable">Pelancar ini tidak boleh menyemat pintasan</string>
+    <string name="workbench_add">Tambah</string>
+    <string name="workbench_added">Ditambah</string>
+    <string name="workbench_tile_adding">Menambah Meja Kerja ke tetapan pantas</string>
+    <string name="workbench_shortcut_off">Meja kerja dimatikan</string>
+    <string name="workbench_shortcut_request">Pilih tempat untuk meletakkan pintasan Meja Kerja</string>
+    <string name="workbench_add_failed">Tidak dapat menambah cara masuk itu</string>
+    <string name="workbench_save_failed">Tidak dapat menyimpan tetapan Meja Kerja itu</string>
+</resources>

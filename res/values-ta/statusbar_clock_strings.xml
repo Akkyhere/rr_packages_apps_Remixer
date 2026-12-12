@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">நேரத்தின் அருகில் Flatline</string>
     <string name="sb_clock_flatline_summary">சிப்பினுள் RR-இன் இதயத் துடிப்பு கோடு: இசையுடன் துடிக்கும், அறிவிப்பு வரும்போது உச்சம் தொடும்</string>
+    <string name="sb_privacy_indicators_category">தனியுரிமைக் குறிகாட்டிகள்</string>
+    <string name="sb_mic_camera_indicator_title">மைக் மற்றும் கேமரா குறிகாட்டி</string>
+    <string name="sb_mic_camera_indicator_summary">ஒரு செயலி மைக் அல்லது கேமராவைப் பயன்படுத்தும்போது குறிகாட்டியைக் காட்டு</string>
+    <string name="sb_location_indicator_title">இருப்பிடக் குறிகாட்டி</string>
+    <string name="sb_location_indicator_summary">ஒரு செயலி இருப்பிடத்தைப் பயன்படுத்தும்போது குறிகாட்டியைக் காட்டு</string>
+    <string name="sb_projection_indicator_title">திரைப் பகிர்வு குறிகாட்டி</string>
+    <string name="sb_projection_indicator_summary">திரை பகிரப்படும்போது அல்லது பதிவு செய்யப்படும்போது குறிகாட்டியைக் காட்டு</string>
 </resources>

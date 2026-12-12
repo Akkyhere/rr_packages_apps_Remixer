@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">आइकन रङहरू</string>
+    <string name="icon_colors_default">"डिफल्ट"</string>
+    <string name="icon_colors_accent">एक्सेन्ट</string>
+    <string name="icon_colors_custom">कस्टम</string>
+    <string name="icon_colors_wallpaper">"वालपेपर"</string>
+    <string name="icon_colors_app">सेतो एप</string>
+    <string name="icon_colors_lock">"लक स्क्रिन"</string>
+    <string name="icon_colors_lock_summary">लक स्क्रिनमा आइकनहरू, क्यारियर नाम र ब्याट्री</string>
+    <string name="icon_colors_shade">शेड हेडर</string>
+    <string name="icon_colors_shade_summary">द्रुत सेटिङभन्दा माथि घडी, आइकनहरू र ब्याट्री</string>
+    <string name="icon_colors_warnings">ब्याट्री चेतावनीहरू</string>
+    <string name="icon_colors_warnings_summary">चार्ज हुँदा हरियो, कम हुँदा रातो, सेभर हुँदा सुन्तला</string>
+    <string name="icon_colors_hue">"रङ्ग"</string>
+    <string name="icon_colors_pick">कुनै पनि रङ छान्नुहोस्</string>
+    <string name="icon_colors_pick_summary">कुनै पनि रङ काम गर्छ। गाढा र हल्का पट्टीहरूले प्रत्येकले यसको एउटा छाया पाउँछन् जुन पढ्न सजिलो रहन्छ।</string>
+    <string name="icon_colors_parts">यी रङ लगाउनुहोस्</string>
+    <string name="icon_colors_clock">"घडी"</string>
+    <string name="icon_colors_notifications">"नोटिफिकेसनहरू"</string>
+    <string name="icon_colors_signal">मोबाइल सिग्नल</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"ब्याट्री"</string>
+    <string name="icon_colors_other">अन्य आइकनहरू</string>
+    <string name="icon_colors_traffic">नेटवर्क ट्राफिक</string>
+    <string name="icon_colors_note">तुरुन्तै लागू हुन्छ, System UI पुनः सुरु गर्न आवश्यक छैन। सिग्नल र वाइ-फाइले सिग्नल र वाइ-फाइ आइकनहरू अन्तर्गत छानेको शैली कायम राख्छन्।</string>
+</resources>

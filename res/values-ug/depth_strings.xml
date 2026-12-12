@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">سائەت</string>
+    <string name="depth_clock">سائەت</string>
+    <string name="depth_adjust_done">تامام</string>
+    <string name="depth_adjust_size">چوڭلۇقى</string>
+    <string name="depth_tilt_off">تاقاق</string>
+    <string name="depth_retry">قايتا سىنا</string>
+    <string name="depth_reset">ئەسلىگە قايتۇر</string>
+    <string name="depth_tool_move">يۆتكە</string>
+    <string name="depth_tool_undo">يېنىۋال</string>
+    <string name="depth_smaller">كىچىكرەك</string>
+    <string name="depth_replace">ئالماشتۇرۈش</string>
+    <string name="depth_apply">قوللان</string>
+</resources>

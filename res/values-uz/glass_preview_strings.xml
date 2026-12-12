@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Fon rasmi"</string>
+    <string name="glass_preview_background_light">"Oq"</string>
+    <string name="glass_preview_background_lines">Chiziqlar</string>
+    <string name="glass_preview_buttons">"Tugmalar"</string>
+    <string name="glass_preview_panels">"Panellar"</string>
+    <string name="glass_preview_now_playing">Hozir ijro etilmoqda</string>
+    <string name="glass_preview_tile_internet">"Internet"</string>
+    <string name="glass_preview_channel">Liquid Glass ko‘rinishi</string>
+    <string name="glass_preview_sample_text">Bu namunaviy bildirishnoma</string>
+    <string name="glass_melt_try_title">Erishni sinab ko‘ring</string>
+    <string name="glass_melt_try_hint">Tomchilarni bir-biriga torting. Tugatgach, orqaga qayting</string>
+</resources>

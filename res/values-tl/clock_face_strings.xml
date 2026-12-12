@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">I-restart ang lock screen?</string>
     <string name="clock_faces_restart_message">Kapag lumipat sa pagitan ng system clock at mga custom na estilo, magre-restart ang SystemUI. Magdidilim ang screen nang isang segundo.</string>
     <string name="clock_faces_note">Iginuguhit ng SystemUI ang mga preview sa wallpaper ng iyong lock screen. Agad na magbabago ang lock screen kapag binago ang kulay, laki at posisyon.</string>
+    <string name="clock_faces_grid">Grid na clock</string>
+    <string name="clock_faces_grid_tower">Ang petsa sa ibabaw ng isang mataas na linya.</string>
+    <string name="clock_faces_grid_pillar">Oras sa itaas ng minuto. Ang minuto ay gumagamit ng pangalawang kulay.</string>
+    <string name="clock_faces_grid_stagger">Apat na digit, ang tamang pares ay 46 dp na mas mataas.</string>
+    <string name="clock_faces_grid_block">Tulad ng Tower pero walang colon at parisukat ang mga sulok.</string>
+    <string name="clock_faces_grid_gala">Oras sa itaas ng minuto gamit ang malalapad na serif digit.</string>
+    <string name="clock_faces_grid_column">Apat na nakapatong na digit, nasa gitna ang petsa.</string>
+    <string name="clock_faces_grid_marquee">Ang petsa sa ibabaw ng malaki at nasa gitnang oras.</string>
+    <string name="clock_faces_grid_ledger">Petsa, info line at oras, lahat nasa iisang gilid.</string>
+    <string name="clock_faces_grid_stack">Oras sa itaas ng minuto sa iisang gilid.</string>
+    <string name="clock_faces_grid_ticker">Isang hanay: oras, araw at info, malaking magaan na petsa.</string>
+    <string name="clock_faces_grid_card">Araw at info, ang oras, saka ang malaking petsa.</string>
+    <string name="clock_faces_color_hue">Hue</string>
+    <string name="clock_faces_brightness">Liwanag</string>
+    <string name="clock_faces_brightness_value">Liwanag · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Teksto"</string>
+    <string name="clock_faces_weight">Kapal</string>
+    <string name="clock_faces_weight_value">Kapal · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Kapal · Sarili ng face</string>
+    <string name="clock_faces_weight_drawn">Itinatakda ng kapal ang lapad ng guhit ng iginuhit na mga digit.</string>
+    <string name="clock_faces_typeface">Typeface</string>
+    <string name="clock_faces_grid_size_hint">Mga column × row sa grid ng lock screen</string>
+    <string name="clock_faces_grid_position">Posisyon</string>
+    <string name="clock_faces_grid_left">"Kaliwa"</string>
+    <string name="clock_faces_grid_center">Gitna</string>
+    <string name="clock_faces_grid_right">"Kanan"</string>
+    <string name="clock_faces_info">Info line</string>
+    <string name="clock_faces_info_off">"Naka-off"</string>
+    <string name="clock_faces_info_own">Iyong teksto</string>
+    <string name="clock_faces_info_countdown">Countdown</string>
+    <string name="clock_faces_info_text">"Teksto"</string>
+    <string name="clock_faces_info_text_empty">Mag-tap para magsulat ng linya sa ilalim ng orasan</string>
+    <string name="clock_faces_info_label">Label</string>
+    <string name="clock_faces_info_label_empty">"Wala"</string>
+    <string name="clock_faces_info_date">"Petsa"</string>
+    <string name="clock_faces_info_date_empty">Piliin ang araw na pagbibilangan</string>
+    <string name="clock_faces_give_way">Maglaan ng espasyo para sa mga notification</string>
+    <string name="clock_faces_give_way_summary">Lumiliit habang may lumalabas na notification o media player, at dumudulas papunta sa always-on display</string>
+    <string name="clock_faces_give_way_size">Laki kasama ng mga notification</string>
+    <string name="clock_faces_give_way_size_value">Laki kasama ng mga notification · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Lumiliit ang mga grid na clock sa susunod na mas maliit na laki, kung meron.</string>
+    <string name="clock_faces_aod_title">Always-on na face</string>
+    <string name="clock_faces_aod_same">Kapareho ng lock screen</string>
+    <string name="clock_faces_aod_same_desc">Ang face ng iyong lock screen, gaya ng pagguhit ng always-on display</string>
+    <string name="clock_faces_aod_system">Pinapanatili ng system clock ang sarili nitong always-on na itsura. Pumili ng custom na face sa Clock faces para magamit ito dito.</string>
+    <string name="clock_faces_aod_note">Iginuguhit ang bawat face gaya ng pagpapakita ng always-on display: puti at bahagyang pinadilim. Ang laki, posisyon, kapal at info line ay galing sa Clock faces. Pumapalit ang face habang napupunta ang screen sa always-on display at bumabalik kapag nagising.</string>
 </resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">Hurtigbytte</string>
+    <string name="quick_switch_intro">Startskjermen og nylige apper kommer fra én launcher om gangen.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"I bruk"</string>
+    <string name="quick_switch_selected">"Valgt"</string>
+    <string name="quick_switch_double_tap_title">Dobbelttrykk for å sove</string>
+    <string name="quick_switch_double_tap_summary">På tomt område på startskjermen</string>
+    <string name="quick_switch_hide_pill_title">Skjul bevegelsespillen</string>
+    <string name="quick_switch_foot">Hver launcher beholder sin egen startskjerm. Neonikoner, Slim og Spin for nylige apper hører til RR Launcher.</string>
+    <string name="quick_switch_restart_into">Start på nytt og bruk <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Bytte til <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Telefonen starter systemet på nytt for å bytte. Åpne apper lukkes. Startskjermen din i <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> lagres til du kommer tilbake.</string>
+    <string name="quick_switch_confirm_restart">"Start på nytt"</string>
+</resources>

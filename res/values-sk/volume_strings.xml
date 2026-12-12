@@ -3,4 +3,23 @@
     <string name="volume_page_title">Panel hlasitosti</string>
     <string name="volume_page_summary">Neónový, sklenený, pilulkový alebo klasický RR</string>
     <string name="volume_timeout_title">Skryť po</string>
+    <string name="volume_previous">Predchádzajúci vzhľad</string>
+    <string name="volume_next">Ďalší vzhľad</string>
+    <string name="volume_try">Vyskúšať</string>
+    <string name="volume_chip_left">Vľavo</string>
+    <string name="volume_chip_ringer">Zvonenie</string>
+    <string name="volume_chip_ticks">Zárezy</string>
+    <string name="volume_chip_percent">Percentá</string>
+    <string-array name="volume_style_descriptions">
+        <item>Štandardný panel</item>
+        <item>Tmavý, so žiariacim zvýrazneným obrysom</item>
+        <item>Matný a priesvitný</item>
+        <item>Jedna široká pilulka, ktorú potiahnete, bez úchytu</item>
+        <item>Naprieč hornou časťou, so zvýrazneným pruhom</item>
+        <item>Zhoduje sa s rýchlymi nastaveniami Bento</item>
+        <item>Zhoduje sa s rýchlymi nastaveniami Shapes</item>
+        <item>Tenké obrysy a čiarové ikony</item>
+        <item>Zvonenie a posuvníky v dvoch odtieňoch</item>
+        <item>Plný, s jemnými obrysmi</item>
+    </string-array>
 </resources>

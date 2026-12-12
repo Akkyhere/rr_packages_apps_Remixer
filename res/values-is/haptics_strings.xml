@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Bæta við tilkynningum forrits</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · pikkaðu til að breyta, haltu inni fyrir lit kantsins</string>
     <string name="haptic_remix_no_contacts">Engt númer barst frá Tengiliðum</string>
+    <string name="haptic_remix_app_edge_color">Kantljós fyrir <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

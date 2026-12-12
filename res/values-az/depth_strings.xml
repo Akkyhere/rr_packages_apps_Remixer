@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Dərinlik divar kağızı</string>
+    <string name="depth_summary">Fotonuzun obyektini saatın önünə qoyun</string>
+    <string name="depth_use">Dərinlik divar kağızını işlədin</string>
+    <string name="depth_stage_description">Ekran kilidi önizləməsi. Oyanışı təkrar izləmək üçün toxunun</string>
+    <string name="depth_remix">Yenidən tərtib edin</string>
+    <string name="depth_wake">Oyanış</string>
+    <string name="depth_tilt_stepper">Əyilmə <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Az əyilmə</string>
+    <string name="depth_tilt_more">Çox əyilmə</string>
+    <string name="depth_live">Canlı</string>
+    <string name="depth_legend_clock">Saat</string>
+    <string name="depth_legend_subject">Obyekt</string>
+    <string name="depth_legend_wall">Divar</string>
+    <string name="depth_legend_unit">dp tam əyilmədə</string>
+    <string name="depth_clock">Saat</string>
+    <string name="depth_clock_summary">İstənilən ekran kilidi saatı, obyektinizə uyğunlaşdırılmış</string>
+    <string name="depth_clock_behind">Obyektin arxasında</string>
+    <string name="depth_tag_depth">Dərinlik</string>
+    <string name="depth_tag_yours">Sizin</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · önündə</string>
+    <string name="depth_adjust">Saatı tənzimləyin</string>
+    <string name="depth_adjust_none">Saatın adətən yerləşdiyi yer</string>
+    <string name="depth_adjust_down">aşağı <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">yuxarı <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">sağa <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">sola <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Hazırdır"</string>
+    <string name="depth_adjust_size">"Ölçü"</string>
+    <string name="depth_adjust_fit">Obyektə uyğunlaşdırın</string>
+    <string name="depth_adjust_canvas">Ekran kilidi saatı. Yerini dəyişmək üçün sürüşdürün, ölçüsünü dəyişmək üçün küncündəki tutacağı sürüşdürün</string>
+    <string name="depth_adjust_move_up">Saatı yuxarı aparın</string>
+    <string name="depth_adjust_move_down">Saatı aşağı aparın</string>
+    <string name="depth_adjust_move_left">Saatı sola aparın</string>
+    <string name="depth_adjust_move_right">Saatı sağa aparın</string>
+    <string name="depth_framing_stacked">Üst-üstə</string>
+    <string name="depth_framing_framed">Çərçivəli</string>
+    <string name="depth_framing_in_front">Önündə</string>
+    <string name="depth_depth">Dərinlik</string>
+    <string name="depth_tilt">3D əyilmə</string>
+    <string name="depth_tilt_summary">Giroskop saatı obyektin arxasına sürüşdürür</string>
+    <string name="depth_tilt_value">saat ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Deaktiv"</string>
+    <string name="depth_tilt_subtle">Yumşaq</string>
+    <string name="depth_tilt_strong">Güclü</string>
+    <string name="depth_fade">Aşağı solma</string>
+    <string name="depth_fade_summary">Obyekti vidcetlər sahəsinə qarışdırır · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Söndürülüb · obyekt aşağıya qədər uzanır</string>
+    <string name="depth_opacity">Obyektin şəffaflığı</string>
+    <string name="depth_opacity_summary">Saatın görünməsi üçün aşağı salın · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Hərəkət</string>
+    <string name="depth_aod_reveal">AOD açılması</string>
+    <string name="depth_aod_reveal_summary">Obyekt vurğu xətti ilə solğun rəngdə qalır; oyanarkən ətrafdakı foto görünür</string>
+    <string name="depth_unlock_lift">Kilid açılarkən qalxma</string>
+    <string name="depth_unlock_lift_summary">Kilidi açdıqca kəsilmiş hissə qalxır və solur</string>
+    <string name="depth_subject">Obyekt</string>
+    <string name="depth_subject_ready">Bu divar kağızı üçün kəsilib</string>
+    <string name="depth_subject_stale">Köhnə divar kağızı üçün kəsilib</string>
+    <string name="depth_subject_none">Kəsilmiş şəkil seçin</string>
+    <string name="depth_remove">Obyekti silin</string>
+    <string name="depth_remove_summary">Ekran kilidi yenidən sadə fotoya qayıdır</string>
+    <string name="depth_remove_title">Obyekt silinsin?</string>
+    <string name="depth_remove_message">Obyekti yenidən kəsənə qədər dərinlik divar kağızı söndürülür.</string>
+    <string name="depth_footer">Vidcetlər, Now Bar və bildirişlər həmişə obyektin üstündə qalır. Paneli aşağı çəkdikdə obyekt solur.</string>
+    <string name="depth_notice_none_title">Əvvəlcə obyekt seçin</string>
+    <string name="depth_notice_none">Saatın önünə çıxarmaq üçün ekran kilidi fotosundan obyekti kəsin.</string>
+    <string name="depth_notice_stale_title">Divar kağızı dəyişdi.</string>
+    <string name="depth_notice_stale">Obyekti yenidən kəsin.</string>
+    <string name="depth_notice_unsupported_title">Dərinlik əlçatan deyil</string>
+    <string name="depth_notice_service_title">Ekran kilidini yükləmək olmadı</string>
+    <string name="depth_retry">"Yenidən cəhd edin"</string>
+    <string name="depth_studio_title">Obyekti redaktə edin</string>
+    <string name="depth_share_label">Dərinlik obyekti kimi təyin edin</string>
+    <string name="depth_studio_canvas">Obyekt redaktoru. Əvvəl və sonranı müqayisə etmək üçün tutacağı sürüşdürün</string>
+    <string name="depth_close">Bağla</string>
+    <string name="depth_reset">"Sıfırlayın"</string>
+    <string name="depth_before">Əvvəl</string>
+    <string name="depth_after">Sonra</string>
+    <string name="depth_tool_auto">Avtomatik kəsmə</string>
+    <string name="depth_tool_add">Əlavə et</string>
+    <string name="depth_tool_erase">"Silin"</string>
+    <string name="depth_tool_soft">Yumşaqlıq</string>
+    <string name="depth_tool_move">"Köçürün"</string>
+    <string name="depth_tool_undo">"Geri qaytarın"</string>
+    <string name="depth_move_hint">Düzləndirmək üçün sürüşdürün</string>
+    <string name="depth_lined_up">Fotoya uyğun düzləndirildi</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · uyğunlaşdırmaq üçün yapışır</string>
+    <string name="depth_move_empty">Yerləşdirmək üçün aşağıdan kəsilmiş şəkil seçin</string>
+    <string name="depth_smaller">"Daha kiçik"</string>
+    <string name="depth_bigger">Böyük</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Əlavə etmə fırçası</string>
+    <string name="depth_erase_brush">Silmə fırçası</string>
+    <string name="depth_softness">Kənar yumşaqlığı</string>
+    <string name="depth_import">Kəsilmiş şəkil istifadə edin</string>
+    <string name="depth_import_none">Şəffaf fonlu PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · şəffaflıq tapıldı</string>
+    <string name="depth_import_current">Hazırkı obyekt</string>
+    <string name="depth_import_image">"Şəkil"</string>
+    <string name="depth_pick">Seçin</string>
+    <string name="depth_replace">"Əvəz edin"</string>
+    <string name="depth_apply">"Tətbiq edin"</string>
+    <string name="depth_saving">Saxlanılır…</string>
+    <string name="depth_saved">Obyekt saxlanıldı</string>
+    <string name="depth_loading">Divar kağızı yüklənir…</string>
+    <string name="depth_canvas_empty">Aşağıdan kəsilmiş şəkil seçin və ya Əlavə et ilə fotonu boyayın</string>
+    <string name="depth_canvas_empty_auto">Avtomatik kəsmə üzərinə toxunun və ya aşağıdan kəsilmiş şəkil seçin</string>
+    <string name="depth_auto_working">Obyekt axtarılır…</string>
+    <string name="depth_auto_none">Obyekt tapılmadı. Kəsilmiş şəkil sınayın.</string>
+    <string name="depth_auto_failed">Avtomatik kəsmə alınmadı. Kəsilmiş şəkil sınayın.</string>
+    <string name="depth_no_alpha">Bu şəklin şəffaf fonu yoxdur. Kəsilmiş şəkil istifadə edin: Fotolar və ya Qalereyada obyekti kopyalayın, ya da istənilən redaktorda fonu silin</string>
+    <string name="depth_bad_image">Bu şəkil açılmadı</string>
+    <string name="depth_empty_image">Bu şəkil tam şəffafdır</string>
+    <string name="depth_error_invalid">Obyekt saxlanılmadı. Yenidən cəhd edin</string>
+    <string name="depth_error_empty">Heç nə seçilməyib. Əvvəlcə fotodan bir hissə əlavə edin</string>
+    <string name="depth_error_stale">Redaktə zamanı divar kağızı dəyişdi. Obyekti redaktə edin bölməsini yenidən açın</string>
+    <string name="depth_error_unsupported">Dərinlik üçün ekran kilidi divar kağızı kimi foto lazımdır</string>
+    <string name="depth_error_service">Sistem UI cavab vermədi. Yenidən cəhd edin</string>
+</resources>

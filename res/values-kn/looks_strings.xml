@@ -73,4 +73,8 @@
         <item>ಪ್ರತಿ ಅನ್‌ಲಾಕ್‌ಗೆ ಬೇರೆ ನೋಟ್</item>
         <item>ಪ್ರತಿ ದಿನಕ್ಕೆ ಬೇರೆ ನೋಟ್</item>
     </string-array>
+    <string name="looks_rename">"ಮರುಹೆಸರಿಸಿ"</string>
+    <string name="looks_part_shortcuts">ಲಾಕ್ ಸ್ಕ್ರೀನ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು</string>
+    <string name="looks_shortcuts_swipe">ಬಳಸಲು ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ ಅಥವಾ ಸ್ಪರ್ಶಿಸಿ ಹಿಡಿಯಿರಿ</string>
+    <string name="looks_shortcuts_hold">ಬಳಸಲು ಸ್ಪರ್ಶಿಸಿ ಹಿಡಿಯಿರಿ</string>
 </resources>

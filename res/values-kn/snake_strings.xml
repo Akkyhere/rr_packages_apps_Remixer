@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"ಹಾವು"</string>
+    <string name="snake_new_game">ಹೊಸ ಆಟ</string>
+    <string name="snake_level">ಮಟ್ಟ</string>
+    <string name="snake_maze">ಮೇಜ್</string>
+    <string name="snake_screen">"ಸ್ಕ್ರೀನ್"</string>
+    <string name="snake_top_score">ಅತ್ಯುತ್ತಮ ಸ್ಕೋರ್</string>
+    <string name="snake_maze_none">ಮೇಜ್ ಇಲ್ಲ</string>
+    <string name="snake_maze_box">ಬಾಕ್ಸ್</string>
+    <string name="snake_maze_tunnel">ಟನಲ್</string>
+    <string name="snake_screen_classic">ಕ್ಲಾಸಿಕ್</string>
+    <string name="snake_screen_blue">"ನೀಲಿ"</string>
+    <string name="snake_screen_night">ರಾತ್ರಿ</string>
+    <string name="snake_paused">"ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ"</string>
+    <string name="snake_continue">"ಮುಂದುವರಿಸಿ"</string>
+    <string name="snake_game_over">ಆಟ ಮುಗಿಯಿತು!</string>
+    <string name="snake_your_score">ನಿಮ್ಮ ಸ್ಕೋರ್</string>
+    <string name="snake_new_top">ಹೊಸ ಅತ್ಯುತ್ತಮ ಸ್ಕೋರ್</string>
+    <string name="snake_top">ಅಗ್ರ <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">ಮತ್ತೆ ಆಡಿ</string>
+    <string name="snake_menu">"ಮೆನು"</string>
+    <string name="snake_info">ಮಟ್ಟ <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">ನಿರ್ದೇಶಿಸಲು ಪರದೆಯ ಮೇಲೆ ಸ್ವೈಪ್ ಮಾಡಿ, ಅಥವಾ 2 4 6 8 ಬಳಸಿ</string>
+    <string name="snake_back">ರಿಂಗ್ ಸಿಂಕ್‌ಗೆ ಹಿಂತಿರುಗಿ</string>
+    <string name="snake_key_up">ಮೇಲೆ</string>
+    <string name="snake_key_down">ಕೆಳಗೆ</string>
+    <string name="snake_key_left">"ಎಡ"</string>
+    <string name="snake_key_right">"ಬಲ"</string>
+    <string name="snake_key_ok">"ಸರಿ"</string>
+</resources>

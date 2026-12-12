@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"გველი"</string>
+    <string name="snake_new_game">ახალი თამაში</string>
+    <string name="snake_level">დონე</string>
+    <string name="snake_maze">labyrinth</string>
+    <string name="snake_screen">"ეკრანი"</string>
+    <string name="snake_top_score">საუკეთესო ქულა</string>
+    <string name="snake_maze_none">labyrinth არ არის</string>
+    <string name="snake_maze_box">ყუთი</string>
+    <string name="snake_maze_tunnel">გვირაბი</string>
+    <string name="snake_screen_classic">კლასიკური</string>
+    <string name="snake_screen_blue">"ლურჯი"</string>
+    <string name="snake_screen_night">ღამე</string>
+    <string name="snake_paused">შეჩერებულია</string>
+    <string name="snake_continue">"გაგრძელება"</string>
+    <string name="snake_game_over">თამაში დამთავრდა!</string>
+    <string name="snake_your_score">თქვენი ქულა</string>
+    <string name="snake_new_top">ახალი საუკეთესო ქულა</string>
+    <string name="snake_top">საუკეთესო <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">ხელახლა თამაში</string>
+    <string name="snake_menu">"მენიუ"</string>
+    <string name="snake_info">დონე <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">ეკრანზე გადასრიალებით მართეთ, ან გამოიყენეთ 2 4 6 8</string>
+    <string name="snake_back">დაბრუნება Ring sync-ზე</string>
+    <string name="snake_key_up">ზევით</string>
+    <string name="snake_key_down">ქვევით</string>
+    <string name="snake_key_left">"მარცხენა"</string>
+    <string name="snake_key_right">"მარჯვენა"</string>
+    <string name="snake_key_ok">"კარგი"</string>
+</resources>

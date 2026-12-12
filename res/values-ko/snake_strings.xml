@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"뱀"</string>
+    <string name="snake_new_game">새 게임</string>
+    <string name="snake_level">레벨</string>
+    <string name="snake_maze">미로</string>
+    <string name="snake_screen">"화면"</string>
+    <string name="snake_top_score">최고 점수</string>
+    <string name="snake_maze_none">미로 없음</string>
+    <string name="snake_maze_box">상자</string>
+    <string name="snake_maze_tunnel">터널</string>
+    <string name="snake_screen_classic">클래식</string>
+    <string name="snake_screen_blue">"파란색"</string>
+    <string name="snake_screen_night">야간</string>
+    <string name="snake_paused">일시 정지됨</string>
+    <string name="snake_continue">"계속"</string>
+    <string name="snake_game_over">게임 오버!</string>
+    <string name="snake_your_score">내 점수</string>
+    <string name="snake_new_top">새 최고 점수</string>
+    <string name="snake_top">최고 <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">다시 하기</string>
+    <string name="snake_menu">"메뉴"</string>
+    <string name="snake_info">레벨 <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">화면을 스와이프하여 방향을 조종하거나 2 4 6 8 키를 사용하세요</string>
+    <string name="snake_back">Ring sync로 돌아가기</string>
+    <string name="snake_key_up">위</string>
+    <string name="snake_key_down">아래</string>
+    <string name="snake_key_left">"왼쪽"</string>
+    <string name="snake_key_right">"오른쪽"</string>
+    <string name="snake_key_ok">"확인"</string>
+</resources>

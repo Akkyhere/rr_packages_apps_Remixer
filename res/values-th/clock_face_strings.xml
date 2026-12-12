@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">รีสตาร์ตหน้าจอล็อกใช่ไหม?</string>
     <string name="clock_faces_restart_message">การสลับระหว่างนาฬิกาของระบบและรูปแบบที่กำหนดเองจะรีสตาร์ต SystemUI หน้าจอจะดับไปหนึ่งวินาที</string>
     <string name="clock_faces_note">ตัวอย่างจะถูกวาดโดย SystemUI บนวอลเปเปอร์หน้าจอล็อกของคุณ สี ขนาด และตำแหน่งจะเปลี่ยนหน้าจอล็อกทันที</string>
+    <string name="clock_faces_grid">นาฬิกาแบบตาราง</string>
+    <string name="clock_faces_grid_tower">วันที่อยู่เหนือบรรทัดยาวบรรทัดเดียว</string>
+    <string name="clock_faces_grid_pillar">ชั่วโมงอยู่เหนือนาที นาทีใช้สีที่สอง</string>
+    <string name="clock_faces_grid_stagger">ตัวเลขสี่หลัก คู่ขวาเลื่อนขึ้น 46 dp</string>
+    <string name="clock_faces_grid_block">เหมือน Tower แต่ไม่มีเครื่องหมายโคลอนและมุมเหลี่ยม</string>
+    <string name="clock_faces_grid_gala">ชั่วโมงอยู่เหนือนาทีด้วยตัวเลขเซอริฟกว้าง</string>
+    <string name="clock_faces_grid_column">ตัวเลขสี่หลักซ้อนกันโดยมีวันที่อยู่ตรงกลาง</string>
+    <string name="clock_faces_grid_marquee">วันที่อยู่เหนือเวลาขนาดใหญ่ที่จัดกึ่งกลาง</string>
+    <string name="clock_faces_grid_ledger">วันที่ บรรทัดข้อมูล และเวลา อยู่ชิดขอบเดียวกันทั้งหมด</string>
+    <string name="clock_faces_grid_stack">ชั่วโมงอยู่เหนือนาทีชิดขอบเดียว</string>
+    <string name="clock_faces_grid_ticker">แถวเดียว: เวลา วัน และข้อมูล พร้อมวันที่ตัวบางขนาดใหญ่</string>
+    <string name="clock_faces_grid_card">วันและข้อมูล แล้วตามด้วยเวลา และวันที่ขนาดใหญ่</string>
+    <string name="clock_faces_color_hue">"สี"</string>
+    <string name="clock_faces_brightness">"ความสว่าง"</string>
+    <string name="clock_faces_brightness_value">ความสว่าง · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"ส่งข้อความ"</string>
+    <string name="clock_faces_weight">ความหนา</string>
+    <string name="clock_faces_weight_value">ความหนา · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">ความหนา · ตามที่หน้าปัดกำหนด</string>
+    <string name="clock_faces_weight_drawn">ความหนากำหนดความกว้างของเส้นของตัวเลขที่วาด</string>
+    <string name="clock_faces_typeface">รูปแบบตัวอักษร</string>
+    <string name="clock_faces_grid_size_hint">คอลัมน์ × แถว บนตารางหน้าจอล็อก</string>
+    <string name="clock_faces_grid_position">ตำแหน่ง</string>
+    <string name="clock_faces_grid_left">"ซ้าย"</string>
+    <string name="clock_faces_grid_center">กึ่งกลาง</string>
+    <string name="clock_faces_grid_right">"ขวา"</string>
+    <string name="clock_faces_info">บรรทัดข้อมูล</string>
+    <string name="clock_faces_info_off">"ปิด"</string>
+    <string name="clock_faces_info_own">ข้อความของคุณ</string>
+    <string name="clock_faces_info_countdown">นับถอยหลัง</string>
+    <string name="clock_faces_info_text">"ส่งข้อความ"</string>
+    <string name="clock_faces_info_text_empty">แตะเพื่อพิมพ์ข้อความใต้นาฬิกา</string>
+    <string name="clock_faces_info_label">ป้ายชื่อ</string>
+    <string name="clock_faces_info_label_empty">"ไม่มี"</string>
+    <string name="clock_faces_info_date">"วันที่"</string>
+    <string name="clock_faces_info_date_empty">เลือกวันที่ที่จะนับถึง</string>
+    <string name="clock_faces_give_way">เว้นที่สำหรับการแจ้งเตือน</string>
+    <string name="clock_faces_give_way_summary">หดลงเมื่อมีการแจ้งเตือนหรือตัวเล่นสื่อแสดงอยู่ และเลื่อนเข้าสู่จอแสดงตลอดเวลา</string>
+    <string name="clock_faces_give_way_size">ขนาดเมื่อมีการแจ้งเตือน</string>
+    <string name="clock_faces_give_way_size_value">ขนาดเมื่อมีการแจ้งเตือน · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">นาฬิกาแบบตารางจะลดขนาดลงสู่ขนาดที่สั้นลงถัดไปเมื่อมี</string>
+    <string name="clock_faces_aod_title">หน้าปัดแสดงตลอดเวลา</string>
+    <string name="clock_faces_aod_same">เหมือนหน้าจอล็อก</string>
+    <string name="clock_faces_aod_same_desc">หน้าปัดหน้าจอล็อกของคุณ แสดงตามที่จอแสดงตลอดเวลาวาด</string>
+    <string name="clock_faces_aod_system">นาฬิกาของระบบจะคงรูปลักษณ์แสดงตลอดเวลาของตัวเอง เลือกหน้าปัดกำหนดเองในหน้าปัดนาฬิกาเพื่อใช้ที่นี่</string>
+    <string name="clock_faces_aod_note">แต่ละหน้าปัดจะแสดงตามที่จอแสดงตลอดเวลาแสดง คือเป็นสีขาวและหรี่ลงเล็กน้อย ขนาด ตำแหน่ง ความหนา และบรรทัดข้อมูลมาจากหน้าปัดนาฬิกา หน้าปัดจะสลับเข้าเมื่อหน้าจอเข้าสู่โหมดแสดงตลอดเวลา และสลับกลับเมื่อตื่น</string>
 </resources>

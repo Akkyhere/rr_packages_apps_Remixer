@@ -3,4 +3,23 @@
     <string name="volume_page_title">အသံအဆင့်ပြား</string>
     <string name="volume_page_summary">နီယွန်၊ ဖန်ခွက်၊ ပလ်ပ် သို့မဟုတ် ဂန္ထဝင် RR</string>
     <string name="volume_timeout_title">ပြီးနောက် ဖျောက်ရန်</string>
+    <string name="volume_previous">ယခင် အပြင်အဆင်</string>
+    <string name="volume_next">နောက်တစ်ခု အပြင်အဆင်</string>
+    <string name="volume_try">စမ်းကြည့်ရန်</string>
+    <string name="volume_chip_left">"ဘယ်"</string>
+    <string name="volume_chip_ringer">အသံလွှင့်ခလုတ်</string>
+    <string name="volume_chip_ticks">အမှတ်အသားများ</string>
+    <string name="volume_chip_percent">ရာခိုင်နှုန်း</string>
+    <string-array name="volume_style_descriptions">
+        <item>စတော့ပြားပြင်</item>
+        <item>မှောင်ပြီး အရောင်လက်သော အစွန်းမျဉ်း</item>
+        <item>ဝါးပြီး ဖြာသွားသော</item>
+        <item>ဆွဲရွှေ့နိုင်သော ကျယ်ပြန့်သည့် တစ်ခုတည်းသော ပုလ်စ်၊ ဘောင်မရှိ</item>
+        <item>အပေါ်ဘက်တွင် အဓိကအရောင်ဘားနှင့်</item>
+        <item>Bento အမြန်ဆက်တင်နှင့် ကိုက်ညီသည်</item>
+        <item>Shapes အမြန်ဆက်တင်နှင့် ကိုက်ညီသည်</item>
+        <item>ပါးလွှာသော မျဉ်းသားနှင့် မျဉ်းအိုင်ကွန်များ</item>
+        <item>အသံမြှင့်နှင့် ဘားများ အရောင်နှစ်မျိုးဖြင့်</item>
+        <item>အပြည့်ဖြစ်ပြီး ပျော့ပျောင်းသော မျဉ်းသားများ</item>
+    </string-array>
 </resources>

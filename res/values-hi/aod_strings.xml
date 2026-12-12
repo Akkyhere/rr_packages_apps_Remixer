@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"हमेशा चालू रहने वाला डिसप्ले"</string>
+    <string name="aod_mode">कब दिखे</string>
+    <string name="aod_mode_settings">सेटिंग्स में जैसा सेट है</string>
+    <string name="aod_mode_all_day">"सभी दिन"</string>
+    <string name="aod_mode_scheduled">"शेड्यूल की गई"</string>
+    <string name="aod_mode_tap_lift">टैप करें या उठाएं</string>
+    <string name="aod_mode_notifications">केवल नई सूचनाएं</string>
+    <string name="aod_mode_scheduled_window">शेड्यूल्ड · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">शुरू</string>
+    <string name="aod_to">समाप्त</string>
+    <string name="aod_face">"फ़ेस"</string>
+    <string name="aod_minmode_title">न्यूनतम हमेशा-चालू मोड</string>
+    <string name="aod_minmode_summary">Google Maps जैसे समर्थित ऐप्स को हमेशा-चालू डिस्प्ले की जगह कम-पावर स्क्रीन दिखाने दें</string>
+    <string name="aod_footer">हर दिन, टैप करें या उठाएं और नई सूचनाएं केवल एक बार ऑल्वेज़-ऑन डिस्प्ले सेटिंग बदलती हैं; आप इन्हें बाद में सेटिंग में बदल सकते हैं। शेड्यूल्ड में ऑल्वेज़-ऑन डिस्प्ले शुरुआत में चालू होता है, अगली बार स्क्रीन बंद होने से, और अंत में बंद हो जाता है। नाइटस्टैंड चलने या बैटरी सेवर द्वारा ऑल्वेज़-ऑन डिस्प्ले रोके जाने पर यह प्रतीक्षा करता है।</string>
+</resources>

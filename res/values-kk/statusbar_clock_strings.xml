@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Уақыттың жанындағы Flatline</string>
     <string name="sb_clock_flatline_summary">RR жүрек соғысы сызығы чипте: музыкамен соғады, хабарландыру келгенде шыңдайды</string>
+    <string name="sb_privacy_indicators_category">Құпиялық индикаторлары</string>
+    <string name="sb_mic_camera_indicator_title">Микрофон және камера индикаторы</string>
+    <string name="sb_mic_camera_indicator_summary">Қолданба микрофон немесе камераны пайдаланғанда индикатор көрсету</string>
+    <string name="sb_location_indicator_title">Орын индикаторы</string>
+    <string name="sb_location_indicator_summary">Қолданба геодеректі пайдаланғанда индикатор көрсету</string>
+    <string name="sb_projection_indicator_title">Экран бөлісу индикаторы</string>
+    <string name="sb_projection_indicator_summary">Экран бөлінгенде немесе жазылғанда индикатор көрсету</string>
 </resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Ikona"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klasický</string>
+    <string name="remixer_now_playing_classic_tag">Staršie Pixely</string>
+    <string name="remixer_now_playing_art">Obal albumu</string>
+    <string name="remixer_now_playing_art_tag">Obal skladby</string>
+    <string name="remixer_now_playing_island">Používa ho aj ostrovček</string>
+    <string name="remixer_now_playing_island_summary">Začiatok pilulky a obrázok karty</string>
+    <string name="remixer_now_playing_note">Obal albumu sa zobrazí chvíľu po každej zhode. Dovtedy, alebo keď skladba nemá obal, sa zobrazí ikona Pixel 2026.</string>
+</resources>

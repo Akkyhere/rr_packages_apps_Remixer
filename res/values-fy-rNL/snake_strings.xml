@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_screen_blue">Blau</string>
+    <string name="snake_screen_night">Nacht</string>
+    <string name="snake_paused">Pausearre</string>
+    <string name="snake_key_left">Linkerkant</string>
+    <string name="snake_key_right">Rjochterkant</string>
+</resources>

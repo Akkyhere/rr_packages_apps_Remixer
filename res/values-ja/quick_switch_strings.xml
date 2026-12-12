@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">ランチャー</string>
+    <string name="quick_switch_title">クイック切り替え</string>
+    <string name="quick_switch_intro">ホーム画面と最近使ったアプリは、一度に1つのランチャーから表示されます。</string>
+    <string name="quick_switch_rr_launcher">RR ランチャー</string>
+    <string name="quick_switch_pixel_launcher">Pixel ランチャー</string>
+    <string name="quick_switch_in_use">"使用中"</string>
+    <string name="quick_switch_selected">"選択済み"</string>
+    <string name="quick_switch_double_tap_title">ダブルタップでスリープ</string>
+    <string name="quick_switch_double_tap_summary">ホーム画面の空いている場所で</string>
+    <string name="quick_switch_hide_pill_title">ジェスチャー ピルを非表示</string>
+    <string name="quick_switch_foot">各ランチャーはそれぞれのホーム画面を保持します。ネオンアイコン、Slim と Spin の最近使ったアプリは RR ランチャーのままです。</string>
+    <string name="quick_switch_restart_into">再起動して <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> を使用</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> に切り替えますか？</string>
+    <string name="quick_switch_confirm_message">切り替えのため端末のシステムを再起動します。開いているアプリは閉じられます。<xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> のホーム画面は保存され、戻ったときに使えます。</string>
+    <string name="quick_switch_confirm_restart">"再起動"</string>
+</resources>

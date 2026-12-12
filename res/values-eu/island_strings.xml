@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Uhartea</string>
+    <string name="island_summary">Kameraren inguruko jarduera zuzenak</string>
+    <string name="island_show">Erakutsi uhartea</string>
+    <string name="island_preview">Aurrebista: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Guztiak"</string>
+    <string name="island_size">"Tamaina"</string>
+    <string name="island_pill">Pilula</string>
+    <string name="island_pill_summary">Uhartearen luzera. 100 da ohikoa.</string>
+    <string name="island_thickness">Lodiera</string>
+    <string name="island_thickness_summary">Uhartearen altuera. Baxuagoa denean meheagoa da.</string>
+    <string name="island_lens">Kameraren zuloa</string>
+    <string name="island_lens_summary">Kameraren zuloaren inguruko zirkulua. 100 zuloarekin bat dator, eta estalita geratzen da.</string>
+    <string name="island_look">Look</string>
+    <string name="island_rim">Ertzaren kolorea</string>
+    <string name="island_apply">"Aplikatu"</string>
+    <string name="island_applied">Aplikatuta</string>
+    <string name="island_sweep">Zeharkaldia</string>
+    <string name="island_surface">Gainazala</string>
+    <string name="island_rim_strength">Ertzaren distira-indarra</string>
+    <string name="island_rim_strength_summary">Pilularen eta txartel irekiaren inguruko ertzaren intentsitatea</string>
+    <string name="island_card_density">Txartelaren dentsitatea</string>
+    <string name="island_motion">Mugimendua eta keinuak</string>
+    <string name="island_motion_summary">Aplikaziotik orri nagusira joaten zarenean</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Bigarren jarduera bat burbuila gisa bereizten da</string>
+    <string name="island_card_swipe">Txartelaren alboko keinua</string>
+    <string name="island_bubble_swipe">Burbuilaren alboko keinua</string>
+    <string name="island_tap_action">Sakatze-ekintza</string>
+    <string name="island_hold_action">Luze sakatzeko ekintza</string>
+    <string name="island_card_timeout">Txartelaren auto-tolestea</string>
+    <string name="island_sweep_category">Ertzaren zeharkaldia</string>
+    <string name="island_sweep_glow">Egoera-barraren zeharkaldi-distira</string>
+    <string name="island_sweep_glow_summary">Uharteko aukeratutako gertaeretan ertzeko argi-orbita labur bat</string>
+    <string name="island_sweep_color">Zeharkaldiaren kolorea</string>
+    <string name="island_sweep_style">Zeharkaldiaren estiloa</string>
+    <string name="island_sweep_events">Zeharkaldiaren eragileak</string>
+    <string name="island_shows">Zer agertzen den</string>
+    <string name="island_shows_ringer">Tonua</string>
+    <string name="island_calls_messages">Deiak eta mezuak</string>
+    <string name="island_photo_first">Lehenik argazkia</string>
+    <string name="island_photo_first_summary">Deitzailearen edo bidaltzailearen argazkia 3 s-z, gero aplikazioaren ikonoa</string>
+    <string name="island_messages_popup">Mezuak agertzen diren leihoen ordez</string>
+    <string name="island_messages_popup_summary">Elkarrizketak uhartean erakusten dira, ez gainerako jakinarazpen gisa.</string>
+    <string name="island_message_preview">Mezuaren aurrebista</string>
+    <string name="island_message_preview_summary">Erakutsi mezuak zer dioen, ez bakarrik nork bidali duen</string>
+    <string name="island_all_popups">Leiho gainerakoko jakinarazpen guztiak</string>
+    <string name="island_all_popups_summary">Iragazki seguruaren bidez, gainerako alertak uhartera bideratu</string>
+    <string name="island_extras">Txartelaren gehigarriak</string>
+    <string name="island_music_art_blur">Albumaren atzealde lausoa</string>
+    <string name="island_music_art_blur_summary">Musika-txartelaren atzean azaleko arte-irudiaren tonu leuna</string>
+    <string name="island_charging_persistent">Mantendu kargatzen ari denean</string>
+    <string name="island_charging_persistent_summary">Egoera-barran gelditu deskonektatu arte</string>
+    <string name="island_buds_persistent">Mantendu belarriko entzungailuak uhartean</string>
+    <string name="island_buds_persistent_summary">Desaktibatuta konektatzeko mezu labur bat erakusten da; aktibatuta konektatuta dagoen bitartean geratzen da</string>
+    <string name="island_battery">"Bateria"</string>
+    <string name="island_calm_bars">Barra lasaiak</string>
+    <string name="island_calm_bars_summary">Musika-barrak geldirik mantentzen dira albumaren kolorean</string>
+    <string name="island_hide_fullscreen">Ezkutatu pantaila osoko aplikazioetan</string>
+    <string name="island_hide_fullscreen_summary">Jokoek eta bideoek pantaila osoa mantentzen dute</string>
+    <string name="island_fullscreen_mode">Pantaila osoaren portaera</string>
+    <string name="island_hide_landscape">Ezkutatu horizontal moduan</string>
+    <string name="island_footer">Ezer aldatzen ez denean ez da ezer marrazten. Tenporizadoreek segundoro klikatzen dute, eta ikusten dituzunean soilik.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Kristala</item>
+        <item>Neoia</item>
+        <item>Fantasma</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Jarduerak"</item>
+        <item>Azentua</item>
+        <item>"Grisa"</item>
+        <item>"Desaktibatuta"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Monet tonu dinamikoa</item>
+        <item>Beltz AMOLED sakona</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Trinkoa</item>
+        <item>Estandarra</item>
+        <item>Zabala</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Sartu hegaldian</item>
+        <item>Altxatu</item>
+        <item>Xurgatu</item>
+        <item>"Desaktibatuta"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Adimentsua (bakarra baztertu, anitza orrialdekatu)</item>
+        <item>Beti baztertu</item>
+        <item>Txartelak soilik aldatu</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Baztertu"</item>
+        <item>Pilula nagusiarekin trukatu</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Txartel irekia</item>
+        <item>"Ireki aplikazioa"</item>
+        <item>Ekintza nagusia (erreproduzitu/pausatu)</item>
+        <item>Eraztunera minimizatu</item>
+        <item>"Baztertu"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Desaktibatuta"</item>
+        <item>"5 segundo"</item>
+        <item>8 segundo</item>
+        <item>"15 segundo"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Jardueraren / albumaren kolorea</item>
+        <item>Azentu-kolorea</item>
+        <item>Prisma espektroa</item>
+        <item>Zuri garbia</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Argia (0,9 s)</item>
+        <item>Orekatua (1,2 s)</item>
+        <item>Leuna (1,8 s)</item>
+        <item>Orbita bikoitza</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Alerta berriak"</item>
+        <item>Aldatu pista</item>
+        <item>"Kargatzen"</item>
+        <item>Txartela irekitzea</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Ezkutatu dena</item>
+        <item>Dei eta alerta kritikoak soilik</item>
+        <item>Kamera-eraztun fantasma soilik</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Musika"</item>
+        <item>Mezua</item>
+        <item>Tenporizadorea</item>
+        <item>Deia</item>
+        <item>"Kargatzen"</item>
+        <item>Puntuazioa</item>
+        <item>"Desblokeatu"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Musika"</item>
+        <item>"Mezuak"</item>
+        <item>"Deiak"</item>
+        <item>Tenporizadoreak</item>
+        <item>Kronometroa</item>
+        <item>"Pantaila-grabaketa"</item>
+        <item>"Kargatzen"</item>
+        <item>Zuzeneko emaitzak</item>
+        <item>Nabigazioa</item>
+        <item>Zuzeneko eguneraketak</item>
+        <item>Ahots-grabaketa</item>
+        <item>"Desblokeatu"</item>
+        <item>Alerta-graduatzailea</item>
+        <item>Linterna</item>
+        <item>"Deskargak"</item>
+        <item>Belarritakoak</item>
+        <item>"Wifi-gunea"</item>
+        <item>"VPNa"</item>
+        <item>"Orain erreproduzitzen"</item>
+        <item>"Igorri"</item>
+        <item>"Bateria gutxi"</item>
+        <item>"Ez molestatzeko modua"</item>
+        <item>"Arbela"</item>
+    </string-array>
+</resources>

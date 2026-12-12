@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">લૉન્ચર</string>
+    <string name="quick_switch_title">ઝડપી સ્વિચ</string>
+    <string name="quick_switch_intro">તમારી હોમ સ્ક્રીન અને તાજેતરના એક સમયે એક લૉન્ચરમાંથી આવે છે.</string>
+    <string name="quick_switch_rr_launcher">RR લૉન્ચર</string>
+    <string name="quick_switch_pixel_launcher">Pixel લૉન્ચર</string>
+    <string name="quick_switch_in_use">"ઉપયોગમાં છે"</string>
+    <string name="quick_switch_selected">"પસંદ કરેલી"</string>
+    <string name="quick_switch_double_tap_title">ડબલ ટૅપ કરીને સ્લીપ કરો</string>
+    <string name="quick_switch_double_tap_summary">હોમ સ્ક્રીનની ખાલી જગ્યા પર</string>
+    <string name="quick_switch_hide_pill_title">જેસ્ચર પિલ છુપાવો</string>
+    <string name="quick_switch_foot">દરેક લૉન્ચર પોતાની હોમ સ્ક્રીન રાખે છે. નિયોન આઇકન, Slim અને Spin તાજેતરના RR લૉન્ચર સાથે રહે છે.</string>
+    <string name="quick_switch_restart_into">ફરી શરૂ કરો અને <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> વાપરો</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> પર સ્વિચ કરીએ?</string>
+    <string name="quick_switch_confirm_message">સ્વિચ કરવા માટે ફોન તેની સિસ્ટમ ફરી શરૂ કરશે. ખુલ્લી ઍપ બંધ થશે. તમે પાછા આવો ત્યારે તમારી <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> હોમ સ્ક્રીન સચવાયેલી રહેશે.</string>
+    <string name="quick_switch_confirm_restart">"ફરી શરૂ કરો"</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Pantaila etengabe piztuta mantentzea"</string>
+    <string name="aod_mode">Noiz agertzen den</string>
+    <string name="aod_mode_settings">Ezarpenetan ezarritako moduan</string>
+    <string name="aod_mode_all_day">Egun osoa</string>
+    <string name="aod_mode_scheduled">"Programatuta"</string>
+    <string name="aod_mode_tap_lift">Sakatu edo altxatu</string>
+    <string name="aod_mode_notifications">Jakinarazpen berriak soilik</string>
+    <string name="aod_mode_scheduled_window">Programatuta · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Hasi</string>
+    <string name="aod_to">Amaitu</string>
+    <string name="aod_face">"Aurpegia"</string>
+    <string name="aod_minmode_title">Gutxieneko beti piztuta modua</string>
+    <string name="aod_minmode_summary">Google Maps bezalako onartutako aplikazioei beti piztuta pantailaren ordez energia-gutxiko pantaila erakusteko baimena eman</string>
+    <string name="aod_footer">Egun osoa, Sakatu edo altxatu eta Jakinarazpen berriak soilik aukerek pantaila beti piztuta dagoen ezarpenak behin aldatzen dituzte; geroago Ezarpenetan alda ditzakezu. Programatua aukerak pantaila beti piztuta dagoena hasieran piztuko du, pantaila hurrengoz itzaltzen denetik aurrera, eta amaieran itzali. Ingurune-modua edo Bateria aurreztailea martxan dagoen bitartean, itxaron egiten du.</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Sissetulevad kõned"</string>
+    <string name="flashlight_on_call_title">Vilguta taskulampi sissetuleva kõne korral</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ignoreeri režiimi Mitte segada</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Vilgu ka siis, kui režiim Mitte segada on aktiivne</string>
+    <string name="flashlight_on_call_rate_title">Vilkumissagedus</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Keelatud"</item>
+        <item>Kui heliseb</item>
+        <item>Kui helin on vaigistatud</item>
+        <item>Täiesti vaikses režiimis (helinata ja vibratsioonita)</item>
+        <item>"Alati"</item>
+    </string-array>
+</resources>

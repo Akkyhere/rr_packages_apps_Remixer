@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Riga degli strumenti</string>
     <string name="sidebar_tools_summary">Screenshot e torcia sotto le tue app</string>
     <string name="sidebar_footer">La maniglia è una linea sottile del colore primario; trascinala per spostarla lungo il bordo. Con i gesti di navigazione copre solo la sua parte del bordo, e il ritorno funziona nel resto.</string>
+    <string name="pie_category_where">Dove si apre</string>
+    <string name="pie_category_look">Preset</string>
+    <string name="three_finger_swipe_title">Scorrimento verso il basso con tre dita</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Nessuna azione</item>
+        <item>"Screenshot"</item>
+        <item>Screenshot parziale</item>
+        <item>"App recenti"</item>
+        <item>Ultima app</item>
+        <item>"Schermo diviso"</item>
+        <item>"Apri fotocamera"</item>
+        <item>Riproduci o metti in pausa la musica</item>
+        <item>Cambia modalità suoneria</item>
+        <item>Spegni lo schermo</item>
+        <item>"Assistente"</item>
+    </string-array>
 </resources>

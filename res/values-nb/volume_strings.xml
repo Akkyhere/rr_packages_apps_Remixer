@@ -3,4 +3,23 @@
     <string name="volume_page_title">Volumpanel</string>
     <string name="volume_page_summary">Neon, glass, pille eller klassisk RR</string>
     <string name="volume_timeout_title">Skjul etter</string>
+    <string name="volume_previous">Forrige look</string>
+    <string name="volume_next">Neste look</string>
+    <string name="volume_try">Prøv den</string>
+    <string name="volume_chip_left">"Venstre"</string>
+    <string name="volume_chip_ringer">Ringevolum</string>
+    <string name="volume_chip_ticks">Streker</string>
+    <string name="volume_chip_percent">Prosent</string>
+    <string-array name="volume_style_descriptions">
+        <item>Det vanlige panelet</item>
+        <item>Mørkt, med en lysende aksentkontur</item>
+        <item>Matt og gjennomsiktig</item>
+        <item>Én bred pille du drar, uten håndtak</item>
+        <item>Øverst, med en aksentlinje</item>
+        <item>Samsvarer med Bento-hurtiginnstillingene</item>
+        <item>Samsvarer med Shapes-hurtiginnstillingene</item>
+        <item>Tynne konturer og linjeikoner</item>
+        <item>Ringer og skyvere i to toner</item>
+        <item>Fast, med myke konturer</item>
+    </string-array>
 </resources>

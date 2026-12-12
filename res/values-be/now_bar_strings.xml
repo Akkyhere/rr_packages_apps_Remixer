@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Змяніць"</string>
     <string name="now_bar_glance_settings">Налады праграмы Google</string>
     <string name="now_bar_glance_settings_summary">Тут настройваюцца At a Glance і яго Sports, калі праграма Google прапануе іх на гэтай прыладзе</string>
+    <string name="now_bar_modes">Не турбаваць і рэжымы</string>
+    <string name="now_bar_modes_summary">Рэжым, які ўключаны, і калі ён заканчваецца</string>
+    <string name="now_bar_above_fingerprint">Над датчыкам адбітка пальца</string>
+    <string name="now_bar_above_fingerprint_summary">Не дае панэлі перакрываць значок адбітка пальца</string>
+    <string name="now_bar_show_activities">Дзеянні</string>
+    <string name="now_bar_show_live">Жыва</string>
+    <string name="now_bar_show_device">"Прылада"</string>
 </resources>

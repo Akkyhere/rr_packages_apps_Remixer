@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">ڕوونمای هەمیشە چالاک (Always-on display)</string>
+    <string name="aod_mode_all_day">هەموو ڕۆژێک</string>
+    <string name="aod_mode_scheduled">خشتە بۆ دانراو</string>
+    <string name="aod_face">ڕووخسار</string>
+</resources>

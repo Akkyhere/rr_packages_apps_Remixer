@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">যেসব ঘড়ির ফেসে জায়গা আছে সেখানে আবহাওয়া দেখান</string>
     <string name="remixer_weather_service">আবহাওয়া সেবা</string>
     <string name="remixer_weather_page_summary">লক স্ক্রিনের আবহাওয়া ও তার বিষয়বস্তু</string>
+    <string name="weather_category_source">উৎস</string>
 </resources>

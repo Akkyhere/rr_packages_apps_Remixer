@@ -65,4 +65,8 @@
         <item>Інший образ при кожному розблокуванні</item>
         <item>Інший образ щодня</item>
     </string-array>
+    <string name="looks_rename">"Перейменувати"</string>
+    <string name="looks_part_shortcuts">Ярлики заблокованого екрана</string>
+    <string name="looks_shortcuts_swipe">Проведіть вгору або утримуйте, щоб використати</string>
+    <string name="looks_shortcuts_hold">Утримуйте, щоб використати</string>
 </resources>

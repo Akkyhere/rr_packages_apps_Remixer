@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Непроѕирно при штедач на батерија</string>
     <string name="liquid_glass_battery_saver_summary">Го исклучува стаклото додека штедачот на батерија е вклучен</string>
     <string name="liquid_glass_footer">Стаклото се исклучува и кога телефонот е многу врел.</string>
+    <string name="liquid_glass_island_title">RR Island</string>
+    <string name="liquid_glass_island_summary">Пилулата и нејзините картички, кога изгледот на островот е Glass</string>
+    <string name="liquid_glass_folders_title">Фасцикли на почетниот екран</string>
+    <string name="liquid_glass_folders_summary">Фасцикли додека се отворени</string>
+    <string name="liquid_glass_folder_cards_title">Картички на папки на почетниот екран</string>
+    <string name="liquid_glass_folder_cards_summary">Затворени папки на почетниот екран и на доковите</string>
+    <string name="liquid_glass_folder_cards_category">Картички на папки</string>
+    <string name="liquid_glass_folder_card_opacity_title">Непроѕирност</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Колку картичките го покриваат тапетот, со или без стакло</string>
 </resources>

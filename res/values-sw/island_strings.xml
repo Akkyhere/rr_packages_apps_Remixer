@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Kisiwa</string>
+    <string name="island_summary">Shughuli za moja kwa moja karibu na kamera</string>
+    <string name="island_show">Onyesha kisiwa</string>
+    <string name="island_preview">Onyesho la kukagua: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Zote"</string>
+    <string name="island_size">"Ukubwa"</string>
+    <string name="island_pill">Kidonge</string>
+    <string name="island_pill_summary">Urefu wa kisiwa. 100 ndiyo kawaida</string>
+    <string name="island_thickness">Unene</string>
+    <string name="island_thickness_summary">Urefu wa kisiwa. Thamani ndogo huifanya nyembamba zaidi</string>
+    <string name="island_lens">Shimo la kamera</string>
+    <string name="island_lens_summary">Duara linalozunguka tundu la kamera. 100 linalingana na tundu, na hubaki limefunikwa</string>
+    <string name="island_look">Mwonekano</string>
+    <string name="island_rim">Rangi ya ukingo</string>
+    <string name="island_apply">"Tumia"</string>
+    <string name="island_applied">Imetumika</string>
+    <string name="island_sweep">Mwangaza unaopita</string>
+    <string name="island_surface">Uso</string>
+    <string name="island_rim_strength">Nguvu ya mwangaza wa ukingo</string>
+    <string name="island_rim_strength_summary">Ukubwa wa mstari wa mwangaza kuzunguka kidonge na kadi iliyofunguliwa</string>
+    <string name="island_card_density">Msongamano wa kadi</string>
+    <string name="island_motion">Mwendo na miguso</string>
+    <string name="island_motion_summary">Unapoenda nyumbani kutoka programu yake</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Shughuli ya pili hujitenga kama kiputo</string>
+    <string name="island_card_swipe">Kitendo cha kutelezesha kadi kando</string>
+    <string name="island_bubble_swipe">Kitendo cha kutelezesha kiputo kando</string>
+    <string name="island_tap_action">Kitendo cha kugusa</string>
+    <string name="island_hold_action">Kitendo cha kugusa kwa muda mrefu</string>
+    <string name="island_card_timeout">Kukunja kadi kiotomatiki</string>
+    <string name="island_sweep_category">Mwangaza wa ukingo</string>
+    <string name="island_sweep_glow">Mwangaza wa hali</string>
+    <string name="island_sweep_glow_summary">Mzunguko mfupi wa mwanga kwenye ukingo wa kisiwa kwa matukio uliyochagua</string>
+    <string name="island_sweep_color">Rangi ya mzunguko</string>
+    <string name="island_sweep_style">Mtindo wa mwangaza</string>
+    <string name="island_sweep_events">Vichochezi vya mzunguko</string>
+    <string name="island_shows">Kinachoonyeshwa</string>
+    <string name="island_shows_ringer">Mlio wa simu</string>
+    <string name="island_calls_messages">Simu na ujumbe</string>
+    <string name="island_photo_first">Picha kwanza</string>
+    <string name="island_photo_first_summary">Picha ya mpigaji au mtumaji kwa sekunde 3, kisha aikoni ya programu</string>
+    <string name="island_messages_popup">Ujumbe badala ya dirisha ibukizi</string>
+    <string name="island_messages_popup_summary">Mazungumzo yanaonekana kwenye kisiwa, si kama arifa ya juu</string>
+    <string name="island_message_preview">Hakiki ya ujumbe</string>
+    <string name="island_message_preview_summary">Onyesha kile ujumbe unasema, si mtumaji tu</string>
+    <string name="island_all_popups">Arifa zote ibukizi</string>
+    <string name="island_all_popups_summary">Elekeza arifa za juu kwenye kisiwa kwa kutumia kichujio salama</string>
+    <string name="island_extras">Vitu vya ziada vya kadi</string>
+    <string name="island_music_art_blur">Mandhari ya albamu yenye ukungu</string>
+    <string name="island_music_art_blur_summary">Rangi laini ya jalada nyuma ya kadi ya Muziki</string>
+    <string name="island_charging_persistent">Endelea wakati wa kuchaji</string>
+    <string name="island_charging_persistent_summary">Kaa kwenye sehemu ya kuonyesha hali hadi uchomoe</string>
+    <string name="island_buds_persistent">Weka vifaa vya masikioni kwenye kisiwa</string>
+    <string name="island_buds_persistent_summary">Ikiwa imezimwa, huonyesha ujumbe mfupi wa kuunganishwa; ikiwashwa, hubaki wakati umeunganishwa</string>
+    <string name="island_battery">"Betri"</string>
+    <string name="island_calm_bars">Pau tulivu</string>
+    <string name="island_calm_bars_summary">Pau za muziki hazisogei kwa rangi ya albamu</string>
+    <string name="island_hide_fullscreen">Ficha kwenye programu za skrini nzima</string>
+    <string name="island_hide_fullscreen_summary">Michezo na video huhifadhi skrini nzima</string>
+    <string name="island_fullscreen_mode">Tabia ya skrini nzima</string>
+    <string name="island_hide_landscape">Ficha ukiwa mlalo</string>
+    <string name="island_footer">Hakuna kinachochorwa wakati hakuna kinachobadilika. Vipima muda hudunda mara moja kwa sekunde, na tu unapoviona.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Kioo</item>
+        <item>Neon</item>
+        <item>Kivuli</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Shughuli"</item>
+        <item>Lafudhi</item>
+        <item>"Kijivu"</item>
+        <item>"Imezimwa"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Rangi ya Monet inayobadilika</item>
+        <item>Nyeusi ya AMOLED kamili</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Fupi</item>
+        <item>Kawaida</item>
+        <item>Pana</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Kuruka ndani</item>
+        <item>Kuinuka</item>
+        <item>Meza</item>
+        <item>"Imezimwa"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Mahiri (futa moja, kurasa nyingi)</item>
+        <item>Futa kila wakati</item>
+        <item>Badilisha kadi tu</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Ondoa"</item>
+        <item>Badilishana na kidonge kikuu</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Kadi iliyofunguliwa</item>
+        <item>"Fungua programu"</item>
+        <item>Kitendo kikuu (cheza/sitisha)</item>
+        <item>Punguza hadi duara</item>
+        <item>"Ondoa"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Imezimwa"</item>
+        <item>"Sekunde 5"</item>
+        <item>Sekunde 8</item>
+        <item>"Sekunde 15"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Shughuli / rangi ya albamu</item>
+        <item>Rangi ya lafudhi</item>
+        <item>Wigo wa upinde wa mvua</item>
+        <item>Nyeupe safi</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Makali (sekunde 0.9)</item>
+        <item>Sawia (sekunde 1.2)</item>
+        <item>Laini (sekunde 1.8)</item>
+        <item>Mzunguko mara mbili</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Arifu mpya"</item>
+        <item>Mabadiliko ya wimbo</item>
+        <item>"Inachaji"</item>
+        <item>Kadi imefunguliwa</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Ficha zote</item>
+        <item>Simu na arifa muhimu pekee</item>
+        <item>Pete ya kamera ya roho pekee</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Muziki"</item>
+        <item>"Ujumbe"</item>
+        <item>Kipima wakati</item>
+        <item>Simu</item>
+        <item>"Inachaji"</item>
+        <item>Alama</item>
+        <item>"Fungua"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Muziki"</item>
+        <item>"Ujumbe"</item>
+        <item>"Simu"</item>
+        <item>Vipima muda</item>
+        <item>Saa ya kusitisha</item>
+        <item>"Rekodi ya skrini"</item>
+        <item>"Inachaji"</item>
+        <item>Alama za moja kwa moja</item>
+        <item>Viungo muhimu</item>
+        <item>Masasisho ya Moja kwa Moja</item>
+        <item>Rekodi ya sauti</item>
+        <item>"Fungua"</item>
+        <item>Kitelezi cha tahadhari</item>
+        <item>"Tochi"</item>
+        <item>"Vipakuliwa"</item>
+        <item>Vifaa vya sikio</item>
+        <item>"Mtandaopepe"</item>
+        <item>VPN</item>
+        <item>"Kitambua Ngoma"</item>
+        <item>"Tuma"</item>
+        <item>"Chaji ya betri imepungua"</item>
+        <item>"Usinisumbue"</item>
+        <item>"Ubao wa kunakili"</item>
+    </string-array>
+</resources>

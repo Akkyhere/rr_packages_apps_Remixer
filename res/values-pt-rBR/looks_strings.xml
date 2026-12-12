@@ -73,4 +73,8 @@
         <item>Uma aparência diferente a cada desbloqueio</item>
         <item>Uma aparência diferente a cada dia</item>
     </string-array>
+    <string name="looks_rename">"Renomear"</string>
+    <string name="looks_part_shortcuts">Atalhos da tela de bloqueio</string>
+    <string name="looks_shortcuts_swipe">Deslize para cima ou toque e segure para usar</string>
+    <string name="looks_shortcuts_hold">Toque e segure para usar</string>
 </resources>

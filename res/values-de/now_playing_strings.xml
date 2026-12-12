@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Symbol"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klassisch</string>
+    <string name="remixer_now_playing_classic_tag">Ältere Pixel</string>
+    <string name="remixer_now_playing_art">Albumcover</string>
+    <string name="remixer_now_playing_art_tag">Das Cover des Songs</string>
+    <string name="remixer_now_playing_island">Die Insel nutzt es auch</string>
+    <string name="remixer_now_playing_island_summary">Das Bild der Pille und der Karte</string>
+    <string name="remixer_now_playing_note">Das Albumcover erscheint kurz nach jedem Treffer. Bis es da ist oder wenn ein Song kein Cover hat, wird das Pixel-2026-Symbol angezeigt.</string>
+</resources>

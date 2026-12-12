@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">နေရာရှိသော နာရီမျက်နှာပြင်များအတွင်း ရာသီဥတု ပြ</string>
     <string name="remixer_weather_service">ရာသီဥတု ဝန်ဆောင်မှု</string>
     <string name="remixer_weather_page_summary">လော့ခ်စခရင် ရာသီဥတုနှင့် ပြသမည့်အရာများ</string>
+    <string name="weather_category_source">ရင်းမြစ်</string>
 </resources>

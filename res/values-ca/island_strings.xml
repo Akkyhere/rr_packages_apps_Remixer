@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Illa</string>
+    <string name="island_summary">Activitats en directe al voltant de la càmera</string>
+    <string name="island_show">Mostra l\'illa</string>
+    <string name="island_preview">Vista prèvia: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Tot"</string>
+    <string name="island_size">"Mida"</string>
+    <string name="island_pill">Píndola</string>
+    <string name="island_pill_summary">Com de llarga és l\'illa. 100 és l\'estàndard</string>
+    <string name="island_thickness">Gruix</string>
+    <string name="island_thickness_summary">Com d\'alta és l\'illa. Un valor més baix la fa més fina</string>
+    <string name="island_lens">Retall de la càmera</string>
+    <string name="island_lens_summary">El cercle al voltant del retall de la càmera. 100 coincideix amb el retall i es manté cobert</string>
+    <string name="island_look">Aspecte</string>
+    <string name="island_rim">Color de la vora</string>
+    <string name="island_apply">"Aplica"</string>
+    <string name="island_applied">Aplicat</string>
+    <string name="island_sweep">Escombrada</string>
+    <string name="island_surface">Superfície</string>
+    <string name="island_rim_strength">Intensitat del resplendor de la vora</string>
+    <string name="island_rim_strength_summary">Intensitat del contorn al voltant de la píndola i de la targeta oberta</string>
+    <string name="island_card_density">Densitat de la targeta</string>
+    <string name="island_motion">Moviment i gestos</string>
+    <string name="island_motion_summary">Quan tornes a l\'inici des de la seva app</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Una segona activitat se separa com a bombolla</string>
+    <string name="island_card_swipe">Lliscament lateral de la targeta</string>
+    <string name="island_bubble_swipe">Lliscament lateral de la bombolla</string>
+    <string name="island_tap_action">Acció en tocar</string>
+    <string name="island_hold_action">Acció en mantenir premut</string>
+    <string name="island_card_timeout">Replegament automàtic de la targeta</string>
+    <string name="island_sweep_category">Escombrada de la vora</string>
+    <string name="island_sweep_glow">Resplendor d\'escombrada d\'estat</string>
+    <string name="island_sweep_glow_summary">Breu òrbita de llum a la vora en els esdeveniments d\'illa escollits</string>
+    <string name="island_sweep_color">Color de l\'escombrada</string>
+    <string name="island_sweep_style">Estil de l\'escombrada</string>
+    <string name="island_sweep_events">Disparadors de l\'escombrada</string>
+    <string name="island_shows">Què es mostra</string>
+    <string name="island_shows_ringer">Timbre</string>
+    <string name="island_calls_messages">Trucades i missatges</string>
+    <string name="island_photo_first">Primer la foto</string>
+    <string name="island_photo_first_summary">La foto de qui truca o envia durant 3 s, i després la icona de l\'app</string>
+    <string name="island_messages_popup">Missatges en lloc de finestres emergents</string>
+    <string name="island_messages_popup_summary">Les converses es mostren a l\'illa, no com a notificació emergent</string>
+    <string name="island_message_preview">Vista prèvia del missatge</string>
+    <string name="island_message_preview_summary">Mostra el contingut del missatge, no només qui l\'envia</string>
+    <string name="island_all_popups">Totes les notificacions emergents</string>
+    <string name="island_all_popups_summary">Envia les alertes emergents a l\'illa amb el filtre segur</string>
+    <string name="island_extras">Extres de la targeta</string>
+    <string name="island_music_art_blur">Fons difuminat de l\'àlbum</string>
+    <string name="island_music_art_blur_summary">Tonalitat suau de la portada darrere la targeta de Música</string>
+    <string name="island_charging_persistent">Mantén mentre carrega</string>
+    <string name="island_charging_persistent_summary">Es queda a la barra d\'estat fins que es desconnecti</string>
+    <string name="island_buds_persistent">Mantén els auriculars a l\'illa</string>
+    <string name="island_buds_persistent_summary">Desactivat mostra un breu avís de connexió; activat es manté mentre estan connectats</string>
+    <string name="island_battery">"Bateria"</string>
+    <string name="island_calm_bars">Barres tranquil·les</string>
+    <string name="island_calm_bars_summary">Les barres de música es mantenen quietes en el color de l\'àlbum</string>
+    <string name="island_hide_fullscreen">Amaga en apps a pantalla completa</string>
+    <string name="island_hide_fullscreen_summary">Els jocs i els vídeos mantenen tota la pantalla</string>
+    <string name="island_fullscreen_mode">Comportament a pantalla completa</string>
+    <string name="island_hide_landscape">Amaga en horitzontal</string>
+    <string name="island_footer">No es dibuixa res mentre no canvia res. Els temporitzadors avancen un cop per segon, i només mentre els veus.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Vidre</item>
+        <item>Neó</item>
+        <item>Fantasma</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Activitat"</item>
+        <item>Accent</item>
+        <item>"Gris"</item>
+        <item>"Desactivat"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Tonalitat Monet dinàmica</item>
+        <item>Negre AMOLED pur</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Compacte</item>
+        <item>Estàndard</item>
+        <item>Espaiós</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Entrada volant</item>
+        <item>Elevació</item>
+        <item>Absorbeix</item>
+        <item>"Desactivat"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Intel·ligent (descarta una, pàgina diverses)</item>
+        <item>Descarta sempre</item>
+        <item>Només canvia de targeta</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Ignora"</item>
+        <item>Intercanvia amb la píndola principal</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Targeta oberta</item>
+        <item>"Obre l\'aplicació"</item>
+        <item>Acció principal (reproduir/pausar)</item>
+        <item>Minimitza a l\'anell</item>
+        <item>"Ignora"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Desactivat"</item>
+        <item>"5 segons"</item>
+        <item>8 segons</item>
+        <item>"15 segons"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Color de l\'activitat / àlbum</item>
+        <item>Color d\'accent</item>
+        <item>Espectre de prisma</item>
+        <item>Blanc pur</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Nítid (0,9 s)</item>
+        <item>Equilibrat (1,2 s)</item>
+        <item>Suau (1,8 s)</item>
+        <item>Doble òrbita</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Alertes noves"</item>
+        <item>Canvi de pista</item>
+        <item>"S\'està carregant"</item>
+        <item>Obertura de la targeta</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Amaga-ho tot</item>
+        <item>Només trucades i alertes crítiques</item>
+        <item>Només l\'anell fantasma de la càmera</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Música"</item>
+        <item>"Missatge"</item>
+        <item>Temporitzador</item>
+        <item>Trucada</item>
+        <item>"S\'està carregant"</item>
+        <item>Puntuació</item>
+        <item>"Desbloqueja"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Música"</item>
+        <item>"Missatges"</item>
+        <item>"Trucades"</item>
+        <item>Temporitzadors</item>
+        <item>Cronòmetre</item>
+        <item>"Gravació de pantalla"</item>
+        <item>"S\'està carregant"</item>
+        <item>Marcadors en directe</item>
+        <item>Navegació</item>
+        <item>Actualitzacions en directe</item>
+        <item>Enregistrament de veu</item>
+        <item>"Desbloqueja"</item>
+        <item>Control lliscant d\'alerta</item>
+        <item>Llanterna</item>
+        <item>"Baixades"</item>
+        <item>Auriculars</item>
+        <item>"Punt d\'accés Wi-Fi"</item>
+        <item>VPN</item>
+        <item>"Està sonant"</item>
+        <item>"Emet"</item>
+        <item>"Bateria baixa"</item>
+        <item>"No molestis"</item>
+        <item>"Porta-retalls"</item>
+    </string-array>
+</resources>

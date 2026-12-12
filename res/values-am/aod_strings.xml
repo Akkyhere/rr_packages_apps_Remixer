@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"ሁልጊዜ የሚበራ ማሳያ"</string>
+    <string name="aod_mode">መቼ ይታያል</string>
+    <string name="aod_mode_settings">በቅንብሮች ውስጥ እንደተዋቀረ</string>
+    <string name="aod_mode_all_day">"ሙሉ ቀን"</string>
+    <string name="aod_mode_scheduled">"መርሃግብር ተይዞለታል"</string>
+    <string name="aod_mode_tap_lift">መታ ያድርጉ ወይም ያንሱ</string>
+    <string name="aod_mode_notifications">አዲስ ማሳወቂያዎች ብቻ</string>
+    <string name="aod_mode_scheduled_window">ተይዞለታል · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">ይጀምራል</string>
+    <string name="aod_to">ያበቃል</string>
+    <string name="aod_face">"መልክ"</string>
+    <string name="aod_minmode_title">አነስተኛ ሁልጊዜ የሚታይ ሁነታ</string>
+    <string name="aod_minmode_summary">እንደ Google Maps ያሉ የሚደገፉ መተግበሪያዎች ሁልጊዜ የሚታየውን ማያ ገጽ ፈንታ ዝቅተኛ ኃይል ያለው ማያ ገጽ እንዲያሳዩ ይፍቀዱ</string>
+    <string name="aod_footer">ቀኑን ሙሉ፣ መታ ያድርጉ ወይም ያንሱ እና አዲስ ማሳወቂያዎች ብቻ የሚሉት ሁነታዎች ሁልጊዜ የሚታየውን ማያ ገጽ ቅንብሮች አንድ ጊዜ ብቻ ይቀይራሉ፤ በኋላ በቅንብሮች ውስጥ መቀየር ይችላሉ። ተይዞለታል የሚለው ሲጀምር ሁልጊዜ የሚታየውን ማያ ገጽ ያበራል፣ ከሚቀጥለው ጊዜ ማያ ገጹ ሲጠፋ ጀምሮ፤ ሲያበቃ ደግሞ ያጠፋዋል። Nightstand ሲሰራ ወይም የባትሪ ቆጣቢ ሁልጊዜ የሚታየውን ማያ ገጽ ሲያቆም ይጠብቃል።</string>
+</resources>

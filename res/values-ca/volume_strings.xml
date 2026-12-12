@@ -3,4 +3,23 @@
     <string name="volume_page_title">Panell de volum</string>
     <string name="volume_page_summary">Neó, Vidre, Píndola o RR clàssic</string>
     <string name="volume_timeout_title">Amaga després de</string>
+    <string name="volume_previous">Vista anterior</string>
+    <string name="volume_next">Vista següent</string>
+    <string name="volume_try">Prova-ho</string>
+    <string name="volume_chip_left">"Esquerra"</string>
+    <string name="volume_chip_ringer">Timbre</string>
+    <string name="volume_chip_ticks">Marques</string>
+    <string name="volume_chip_percent">Percentatge</string>
+    <string-array name="volume_style_descriptions">
+        <item>El panell estàndard</item>
+        <item>Fosc, amb un contorn lluminós de color d\'accent</item>
+        <item>Glaçat i transparent</item>
+        <item>Una píndola ampla que arrossegues, sense nansa</item>
+        <item>A la part superior, amb una barra d\'accent</item>
+        <item>Coincideix amb la configuració ràpida Bento</item>
+        <item>Coincideix amb la configuració ràpida Shapes</item>
+        <item>Contorns fins i icones de línia</item>
+        <item>To i control lliscant en dues tonalitats</item>
+        <item>Sòlid, amb contorns suaus</item>
+    </string-array>
 </resources>

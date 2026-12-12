@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Display sempre attivo"</string>
+    <string name="aod_mode">Quando viene mostrato</string>
+    <string name="aod_mode_settings">Come impostato nelle Impostazioni</string>
+    <string name="aod_mode_all_day">"Tutto il giorno"</string>
+    <string name="aod_mode_scheduled">"Programmata"</string>
+    <string name="aod_mode_tap_lift">Tocca o solleva</string>
+    <string name="aod_mode_notifications">Solo nuove notifiche</string>
+    <string name="aod_mode_scheduled_window">Programmato · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Inizio</string>
+    <string name="aod_to">Fine</string>
+    <string name="aod_face">"Volto"</string>
+    <string name="aod_minmode_title">Modalità minima sempre attiva</string>
+    <string name="aod_minmode_summary">Consenti alle app supportate, come Google Maps, di mostrare una schermata a basso consumo invece della schermata sempre attiva</string>
+    <string name="aod_footer">Tutto il giorno, Tocca o solleva e Solo nuove notifiche modificano le impostazioni della schermata sempre attiva una sola volta; puoi cambiarle più tardi nelle Impostazioni. Programmata attiva la schermata sempre attiva all\'orario di inizio, dalla volta successiva in cui lo schermo si spegne, e la disattiva all\'orario di fine. Attende mentre è attiva la Modalità comodino o quando il Risparmio energia sospende la schermata sempre attiva.</string>
+</resources>

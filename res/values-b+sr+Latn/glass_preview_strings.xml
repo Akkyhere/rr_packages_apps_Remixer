@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Pozadina"</string>
+    <string name="glass_preview_background_light">"Blago"</string>
+    <string name="glass_preview_background_lines">Linije</string>
+    <string name="glass_preview_buttons">"Dugmad"</string>
+    <string name="glass_preview_panels">"Okna"</string>
+    <string name="glass_preview_now_playing">"Sada se reprodukuje"</string>
+    <string name="glass_preview_tile_internet">"Internet"</string>
+    <string name="glass_preview_channel">Pregled Liquid Glass</string>
+    <string name="glass_preview_sample_text">Ovo je primer obaveštenja</string>
+    <string name="glass_melt_try_title">Probajte topljenje</string>
+    <string name="glass_melt_try_hint">Prevucite kapi jednu u drugu. Nazad kada završite.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Icon colors</string>
+    <string name="icon_colors_default">"Կանխադրված"</string>
+    <string name="icon_colors_accent">Շեշտ</string>
+    <string name="icon_colors_custom">Հատուկ</string>
+    <string name="icon_colors_wallpaper">"Պաստառ"</string>
+    <string name="icon_colors_app">White app</string>
+    <string name="icon_colors_lock">"Կողպէկրան"</string>
+    <string name="icon_colors_lock_summary">Պատկերակները, օպերատորի անունը և մարտկոցը կողպէկրանին</string>
+    <string name="icon_colors_shade">Shade header</string>
+    <string name="icon_colors_shade_summary">Ժամացույց, պատկերակներ և մարտկոց՝ Արագ կարգավորումներից վերևում</string>
+    <string name="icon_colors_warnings">Մարտկոցի զգուշացումներ</string>
+    <string name="icon_colors_warnings_summary">Կանաչ՝ լիցքավորում, կարմիր՝ ցածր, նարնջագույն՝ խնայում</string>
+    <string name="icon_colors_hue">"Գուներանգ"</string>
+    <string name="icon_colors_pick">Pick any color</string>
+    <string name="icon_colors_pick_summary">Ցանկացած գույն հնարավոր է։ Մուգ և բաց գոտիներից յուրաքանչյուրը ստանում է դրա երանգը, որը մնում է հեշտ ընթեռնելի։</string>
+    <string name="icon_colors_parts">Color these</string>
+    <string name="icon_colors_clock">"Ժամացույց"</string>
+    <string name="icon_colors_notifications">"Ծանուցումներ"</string>
+    <string name="icon_colors_signal">Բջջային ազդանշան</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Մարտկոց"</string>
+    <string name="icon_colors_other">Other icons</string>
+    <string name="icon_colors_traffic">Network traffic</string>
+    <string name="icon_colors_note">Կիրառվում է անմիջապես, առանց System UI-ի վերամեկնարկի։ Ազդանշանը և Wi-Fi-ն պահպանում են Ազդանշանի և Wi-Fi պատկերակների համար ընտրված ոճը։</string>
+</resources>

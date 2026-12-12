@@ -65,4 +65,8 @@
         <item>Drugačiji izgled pri svakom otključavanju</item>
         <item>Drugačiji izgled svakog dana</item>
     </string-array>
+    <string name="looks_rename">"Promijeni naziv"</string>
+    <string name="looks_part_shortcuts">Prečice na zaključanom ekranu</string>
+    <string name="looks_shortcuts_swipe">Prevucite prema gore ili dodirnite i držite za korištenje</string>
+    <string name="looks_shortcuts_hold">Dodirnite i držite za korištenje</string>
 </resources>

@@ -107,4 +107,11 @@
     <string name="now_bar_show_page_summary">Müzik ve video, zamanlayıcılar, aramalar ve daha fazlası</string>
     <string name="now_bar_where">Başka nerede</string>
     <string name="now_bar_pin_change">"Değiştir"</string>
+    <string name="now_bar_modes">Rahatsız Etmeyin ve modlar</string>
+    <string name="now_bar_modes_summary">Etkin olan mod ve bitiş zamanı</string>
+    <string name="now_bar_above_fingerprint">Parmak izi sensörünün üstünde</string>
+    <string name="now_bar_above_fingerprint_summary">Çubuğu parmak izi simgesinden uzak tutar</string>
+    <string name="now_bar_show_activities">Etkinlikler</string>
+    <string name="now_bar_show_live">Canlı</string>
+    <string name="now_bar_show_device">"Cihaz"</string>
 </resources>

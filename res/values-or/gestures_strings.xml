@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">ଉପକରଣ ସାରି</string>
     <string name="sidebar_tools_summary">ଆପ୍ ତଳେ ସ୍କ୍ରିନସଟ ଓ ଫ୍ଲାସଲାଇଟ୍</string>
     <string name="sidebar_footer">ହ୍ୟାଣ୍ଡଲ ଆପଣଙ୍କ ଆକ୍ସେଣ୍ଟ ରଙ୍ଗର ପତଳା ରେଖା; ଏହାକୁ ଟାଣି ଧାର ଦେଇ ସରାନ୍ତୁ। ଅଙ୍ଗଭଙ୍ଗୀ ନାଭିଗେସନ୍ ସହିତ ଏହା କେବଳ ନିଜ ଅଂଶ ଢାଙ୍କେ, ଏବଂ ଅନ୍ୟ ସ୍ଥାନରେ ପଛକୁ ଯିବା କାମ କରେ।</string>
+    <string name="pie_category_where">ଏହା କେଉଁଠି ଖୋଲେ</string>
+    <string name="pie_category_look">ଲୁକ</string>
+    <string name="three_finger_swipe_title">ତିନି ଆଙ୍ଗୁଳି ତଳକୁ ସ୍ୱାଇପ କରନ୍ତୁ</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>କୌଣସି କାର୍ଯ୍ୟ ନାହିଁ</item>
+        <item>"ସ୍କ୍ରିନସଟ"</item>
+        <item>ଆଂଶିକ ସ୍କ୍ରିନସଟ</item>
+        <item>"ବର୍ତ୍ତମାନର ଆପ୍‌"</item>
+        <item>ଶେଷ ଆପ</item>
+        <item>"ସ୍ପ୍ଲିଟ ସ୍କ୍ରିନ"</item>
+        <item>"କେମେରା ଖୋଲନ୍ତୁ"</item>
+        <item>ସଂଗୀତ ଚଲାନ୍ତୁ କିମ୍ବା ବନ୍ଦ କରନ୍ତୁ</item>
+        <item>ରିଙ୍ଗର ମୋଡ ବଦଳାନ୍ତୁ</item>
+        <item>"ସ୍କ୍ରିନ୍‍ ବନ୍ଦ କରନ୍ତୁ"</item>
+        <item>ଆସିଷ୍ଟାଣ୍ଟ</item>
+    </string-array>
 </resources>

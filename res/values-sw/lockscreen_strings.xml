@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Kihisi cha ukaribu kikiwa kimefunikwa, skrini haiwaki na miguso inapuuzwa</string>
     <string name="screen_on_time_title">Muda wa skrini kuwaka</string>
     <string name="screen_on_time_summary">Onyesha muda wa skrini kuwaka tangu chaji kamili ya mwisho kwenye skrini iliyofungwa wakati wa kuchaji na kwenye kigae cha Battery Saver</string>
+    <string name="lockscreen_shortcut_swipe_title">Telezesha juu kwenye njia za mkato</string>
+    <string name="lockscreen_shortcut_swipe_summary">Buruta njia ya mkato ya skrini iliyofungwa juu ili kuitumia</string>
+    <string name="lockscreen_tap_ambient_title">Gusa ili kuonyesha hali tulivu</string>
+    <string name="lockscreen_tap_ambient_summary">Kugusa wakati skrini imezimwa huonyesha onyesho tulivu badala ya kuamsha simu</string>
+    <string name="lock_category_unlock">Kufungua</string>
+    <string name="unlock_to_home_title">Baada ya kufungua</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Rudi kwenye programu ya mwisho</item>
+        <item>Nenda nyumbani baada ya PIN, mchoro au nenosiri</item>
+        <item>Nenda nyumbani kila wakati</item>
+    </string-array>
 </resources>

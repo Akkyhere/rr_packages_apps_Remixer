@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">בזמן שחיישן הקרבה מכוסה, המסך לא נדלק ומתעלם ממגע</string>
     <string name="screen_on_time_title">זמן הדלקת מסך</string>
     <string name="screen_on_time_summary">הצגת זמן הדלקת המסך מאז הטעינה המלאה האחרונה במסך הנעילה בזמן טעינה ובכפתור Battery Saver</string>
+    <string name="lockscreen_shortcut_swipe_title">החלק למעלה על הקיצורים</string>
+    <string name="lockscreen_shortcut_swipe_summary">גרור קיצור במסך הנעילה למעלה כדי להשתמש בו</string>
+    <string name="lockscreen_tap_ambient_title">הקש להצגת מצב תצוגה</string>
+    <string name="lockscreen_tap_ambient_summary">הקשה בזמן שהמסך כבוי מציגה את תצוגת המצב במקום להעיר את הטלפון</string>
+    <string name="lock_category_unlock">ביטול נעילה</string>
+    <string name="unlock_to_home_title">אחרי ביטול הנעילה</string>
+    <string-array name="unlock_to_home_entries">
+        <item>חזור לאפליקציה האחרונה</item>
+        <item>חזור למסך הבית אחרי PIN, תבנית או סיסמה</item>
+        <item>תמיד חזור למסך הבית</item>
+    </string-array>
 </resources>

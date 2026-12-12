@@ -65,4 +65,8 @@
         <item>هر بار قفل‌گشایی، ظاهری متفاوت</item>
         <item>یک ظاهر متفاوت هر روز</item>
     </string-array>
+    <string name="looks_rename">"تغییر نام"</string>
+    <string name="looks_part_shortcuts">میان‌برهای صفحه قفل</string>
+    <string name="looks_shortcuts_swipe">برای استفاده، به بالا بکش یا لمس طولانی کن</string>
+    <string name="looks_shortcuts_hold">برای استفاده، لمس طولانی کن</string>
 </resources>

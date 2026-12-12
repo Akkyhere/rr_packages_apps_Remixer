@@ -183,4 +183,9 @@
     <string name="hide_developer_status_none">"未選取任何應用程式"</string>
     <string name="hide_developer_status_empty">選擇在開發者選項或 USB 除錯開啟時無法正常執行的應用程式</string>
     <string name="hide_developer_status_clear">清除</string>
+    <string name="ts_import_keybox_summary">匯入 keybox XML 檔案，或從抓取內容中提取</string>
+    <string name="ts_keybox_extract_failed">無法從該檔案讀取 keybox：%s</string>
+    <string name="ts_auto_target">自動新增應用程式</string>
+    <string name="ts_auto_target_summary">自動將新安裝的應用程式加入目標清單。商店、root 與系統工具及代理伺服器用戶端一律跳過。</string>
+    <string name="ts_mode_leaf">葉片</string>
 </resources>

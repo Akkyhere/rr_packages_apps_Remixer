@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Лаўнчар</string>
+    <string name="quick_switch_title">Хуткае пераключэнне</string>
+    <string name="quick_switch_intro">Галоўны экран і нядаўнія прыкладанні паходзяць з аднаго лаўнчара адначасова.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Выкарыстоўваецца"</string>
+    <string name="quick_switch_selected">"Выбрана"</string>
+    <string name="quick_switch_double_tap_title">Двайны націск для сну</string>
+    <string name="quick_switch_double_tap_summary">На пустым месцы галоўнага экрана</string>
+    <string name="quick_switch_hide_pill_title">Схаваць панэль жэстаў</string>
+    <string name="quick_switch_foot">Кожны лаўнчар захоўвае свой галоўны экран. Неонавыя значкі, Slim і Spin для нядаўніх застаюцца з RR Launcher.</string>
+    <string name="quick_switch_restart_into">Перазапусціць і выкарыстаць <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Перайсці на <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Тэлефон перазапусціць сістэму для пераключэння. Адкрытыя прыкладанні зачыняцца. Ваш галоўны экран <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> захаваецца, калі вернецеся.</string>
+    <string name="quick_switch_confirm_restart">"Перазапусціць"</string>
+</resources>

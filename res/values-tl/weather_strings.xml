@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Ipakita ang panahon sa loob ng mga clock face na may espasyo para dito</string>
     <string name="remixer_weather_service">Serbisyo ng panahon</string>
     <string name="remixer_weather_page_summary">Panahon sa lock screen at kung ano ang ipinapakita nito</string>
+    <string name="weather_category_source">Pinagmulan</string>
 </resources>

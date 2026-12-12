@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Kiinteä virransäästötilassa</string>
     <string name="liquid_glass_battery_saver_summary">Sammuttaa lasin, kun virransäästö on päällä</string>
     <string name="liquid_glass_footer">Lasi sammuu myös, kun puhelin on erittäin kuuma.</string>
+    <string name="liquid_glass_island_title">RR-saareke</string>
+    <string name="liquid_glass_island_summary">Pilleri ja sen kortit, kun saarekkeen ulkoasu on Lasi</string>
+    <string name="liquid_glass_folders_title">Aloitusnäytön kansiot</string>
+    <string name="liquid_glass_folders_summary">Kansiot niiden ollessa auki</string>
+    <string name="liquid_glass_folder_cards_title">Aloitusnäytön kansiokortit</string>
+    <string name="liquid_glass_folder_cards_summary">Suljetut kansiot aloitusnäytöllä ja telakassa</string>
+    <string name="liquid_glass_folder_cards_category">Kansiokortit</string>
+    <string name="liquid_glass_folder_card_opacity_title">Läpinäkyvyys</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Kuinka paljon kortit peittävät taustakuvaa, lasilla tai ilman</string>
 </resources>

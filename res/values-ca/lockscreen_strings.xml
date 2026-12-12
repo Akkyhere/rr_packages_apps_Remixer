@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Mentre el sensor de proximitat estigui tapat, la pantalla no s\'encén i ignora els tocs</string>
     <string name="screen_on_time_title">Temps amb la pantalla encesa</string>
     <string name="screen_on_time_summary">Mostra el temps amb la pantalla encesa des de la darrera càrrega completa a la pantalla de bloqueig mentre carrega i al mosaic d\'Estalvi de bateria</string>
+    <string name="lockscreen_shortcut_swipe_title">Llisca amunt sobre les dreceres</string>
+    <string name="lockscreen_shortcut_swipe_summary">Arrossega una drecera de la pantalla de bloqueig amunt per utilitzar-la</string>
+    <string name="lockscreen_tap_ambient_title">Toca per mostrar la pantalla ambient</string>
+    <string name="lockscreen_tap_ambient_summary">Un toc amb la pantalla apagada mostra la pantalla ambient en lloc d\'activar el telèfon</string>
+    <string name="lock_category_unlock">Desbloquejant</string>
+    <string name="unlock_to_home_title">Després de desbloquejar</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Torna a l\'última aplicació</item>
+        <item>Ves a l\'inici després d\'un PIN, patró o contrasenya</item>
+        <item>Vés sempre a l\'inici</item>
+    </string-array>
 </resources>

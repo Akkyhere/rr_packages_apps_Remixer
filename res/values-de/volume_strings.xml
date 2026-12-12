@@ -3,4 +3,23 @@
     <string name="volume_page_title">Lautstärkeregler</string>
     <string name="volume_page_summary">Neon, Glas, Leiste oder Klassisches RR</string>
     <string name="volume_timeout_title">Ausblenden nach</string>
+    <string name="volume_previous">Vorheriger Look</string>
+    <string name="volume_next">Nächster Look</string>
+    <string name="volume_try">Ausprobieren</string>
+    <string name="volume_chip_left">"Links"</string>
+    <string name="volume_chip_ringer">Klingelton</string>
+    <string name="volume_chip_ticks">Striche</string>
+    <string name="volume_chip_percent">Prozent</string>
+    <string-array name="volume_style_descriptions">
+        <item>Das Standardfeld</item>
+        <item>Dunkel, mit leuchtendem Akzentrand</item>
+        <item>Matt und durchsichtig</item>
+        <item>Eine breite Pille zum Ziehen, ohne Griff</item>
+        <item>Oben, mit einer Akzentleiste</item>
+        <item>Passend zu den Bento-Schnelleinstellungen</item>
+        <item>Passend zu den Shapes-Schnelleinstellungen</item>
+        <item>Dünne Umrisse und Linien-Symbole</item>
+        <item>Klingelton und Regler in zwei Farbtönen</item>
+        <item>Voll, mit weichen Umrissen</item>
+    </string-array>
 </resources>

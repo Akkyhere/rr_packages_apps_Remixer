@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">ពណ៌រូបតំណាង</string>
+    <string name="icon_colors_default">"លំនាំដើម"</string>
+    <string name="icon_colors_accent">ពណ៌សំខាន់</string>
+    <string name="icon_colors_custom">ផ្ទាល់ខ្លួន</string>
+    <string name="icon_colors_wallpaper">"ផ្ទាំង​រូបភាព"</string>
+    <string name="icon_colors_app">កម្មវិធីស</string>
+    <string name="icon_colors_lock">"អេក្រង់ចាក់សោ"</string>
+    <string name="icon_colors_lock_summary">រូបតំណាង ឈ្មោះបណ្តាញ និងថ្មនៅអេក្រង់ចាក់សោ</string>
+    <string name="icon_colors_shade">ក្បាលផ្ទាំង</string>
+    <string name="icon_colors_shade_summary">នាឡិកា រូបតំណាង និងថ្មនៅពីលើការកំណត់រហ័ស</string>
+    <string name="icon_colors_warnings">ការព្រមានថ្ម</string>
+    <string name="icon_colors_warnings_summary">បៃតងពេលសាក ក្រហមពេលថ្មទាប ទឹកក្រូចពេលសន្សំ</string>
+    <string name="icon_colors_hue">"ពណ៌​លាំៗ"</string>
+    <string name="icon_colors_pick">ជ្រើសពណ៌ណាមួយ</string>
+    <string name="icon_colors_pick_summary">ពណ៌ណាក៏បាន។ របារងងឹត និងស្រាលនីមួយៗនឹងទទួលបានពណ៌ដែលងាយមើល។</string>
+    <string name="icon_colors_parts">ដាក់ពណ៌ទាំងនេះ</string>
+    <string name="icon_colors_clock">"នាឡិកា"</string>
+    <string name="icon_colors_notifications">"ការ​ជូនដំណឹង"</string>
+    <string name="icon_colors_signal">សញ្ញាទូរស័ព្ទ</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"ថ្ម"</string>
+    <string name="icon_colors_other">រូបតំណាងផ្សេងៗ</string>
+    <string name="icon_colors_traffic">ចរាចរណ៍បណ្តាញ</string>
+    <string name="icon_colors_note">អនុវត្តភ្លាមៗ មិនចាំបាច់ចាប់ផ្តើម System UI ឡើងវិញ។ សញ្ញា និង Wi-Fi រក្សាតាមរចនាប័ទ្មដែលបានជ្រើសក្រោម រូបតំណាងសញ្ញា &amp; Wi-Fi។</string>
+</resources>

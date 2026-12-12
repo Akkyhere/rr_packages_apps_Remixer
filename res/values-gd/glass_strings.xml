@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_color_frosted">Geal</string>
+    <string name="glass_color_theme">Ùrlar</string>
+    <string name="glass_smoke_none">Chan eil gin</string>
+    <string name="glass_smoke_color_black">Dubh</string>
+    <string name="glass_rim_light_none">Chan eil gin</string>
+    <string name="glass_rainbow_none">Chan eil gin</string>
+    <string name="glass_shadow_none">Chan eil gin</string>
+    <string name="glass_tilt_amount_more">Barrachd</string>
+    <string name="glass_touch_glow_color_white">Geal</string>
+    <string name="glass_touch_glow_size_small">Beag</string>
+    <string name="glass_touch_glow_size_large">Mòr</string>
+    <string name="glass_squish_off">Dheth</string>
+    <string name="glass_tap_buzz_off">Dheth</string>
+    <string name="glass_tap_buzz_light">Soilleir</string>
+    <string name="glass_tap_buzz_medium">Meadhanach</string>
+    <string name="glass_selector_magnify_off">Dheth</string>
+    <string name="glass_morph_style_title">Stoidhle</string>
+    <string name="glass_morph_speed_title">Luaths</string>
+    <string name="glass_morph_speed_slow">Slaodach</string>
+    <string name="glass_morph_speed_fast">Luath</string>
+    <string name="glass_morph_power_menu_title">Clàr-taice na cumhachd</string>
+    <string name="glass_morph_notifications_title">Brathan</string>
+    <string name="glass_morph_heads_up_title">An aire</string>
+    <string name="glass_section_notifications">Brathan</string>
+    <string name="glass_clock_weight_heavy">Trom</string>
+    <string name="glass_clock_weight_black">Dubh</string>
+    <string name="glass_clock_roundness_crisp">Geur</string>
+    <string name="glass_clock_layout_title">Co-dhealbhachd</string>
+    <string name="liquid_glass_edges_title">Oirean</string>
+    <string name="glass_tab_places">Ionadan</string>
+    <string name="glass_stage_ok">Ceart ma-thà</string>
+    <string name="glass_style_title">Stoidhle</string>
+    <string name="glass_section_color">Dath</string>
+    <string name="glass_clock_section_numbers">Àireamhan</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">Cloc</string>
+    <string name="depth_clock">Cloc</string>
+    <string name="depth_adjust_done">Iawn</string>
+    <string name="depth_adjust_size">Maint</string>
+    <string name="depth_tilt_off">I ffwrdd</string>
+    <string name="depth_retry">Ceisio eto</string>
+    <string name="depth_reset">Ailosod</string>
+    <string name="depth_tool_erase">Dileu</string>
+    <string name="depth_tool_move">Symud</string>
+    <string name="depth_tool_undo">Dad-wneud</string>
+    <string name="depth_smaller">Llai</string>
+    <string name="depth_import_image">Delwedd</string>
+    <string name="depth_pick">Caib</string>
+    <string name="depth_replace">Disodli</string>
+    <string name="depth_apply">Gosod</string>
+</resources>

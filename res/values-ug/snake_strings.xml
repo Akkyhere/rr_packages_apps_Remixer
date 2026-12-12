@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_screen">ئېكران</string>
+    <string name="snake_screen_blue">كۆك</string>
+    <string name="snake_screen_night">كېچە</string>
+    <string name="snake_paused">ۋاقىتلىق توختىدى</string>
+    <string name="snake_continue">داۋاملاشتۇر</string>
+    <string name="snake_menu">تىزىملىك</string>
+    <string name="snake_key_left">سول</string>
+    <string name="snake_key_right">ئوڭ</string>
+    <string name="snake_key_ok">جەزملە</string>
+</resources>

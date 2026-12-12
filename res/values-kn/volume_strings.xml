@@ -3,4 +3,23 @@
     <string name="volume_page_title">ವಾಲ್ಯೂಮ್ ಪ್ಯಾನಲ್</string>
     <string name="volume_page_summary">ನಿಯಾನ್, ಗ್ಲಾಸ್, ಪಿಲ್ ಅಥವಾ ಕ್ಲಾಸಿಕ್ RR</string>
     <string name="volume_timeout_title">ಇದರ ನಂತರ ಮರೆಮಾಡಿ</string>
+    <string name="volume_previous">ಹಿಂದಿನ ಲುಕ್</string>
+    <string name="volume_next">ಮುಂದಿನ ಲುಕ್</string>
+    <string name="volume_try">ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="volume_chip_left">"ಎಡ"</string>
+    <string name="volume_chip_ringer">ರಿಂಗರ್</string>
+    <string name="volume_chip_ticks">ಟಿಕ್‌ಗಳು</string>
+    <string name="volume_chip_percent">ಶೇಕಡಾ</string>
+    <string-array name="volume_style_descriptions">
+        <item>ಸ್ಟಾಕ್ ಪ್ಯಾನೆಲ್</item>
+        <item>ಗಾಢ, ಹೊಳೆಯುವ ಆಕ್ಸೆಂಟ್ ಬಾಹ್ಯರೇಖೆಯೊಂದಿಗೆ</item>
+        <item>ಫ್ರಾಸ್ಟೆಡ್ ಮತ್ತು ಪಾರದರ್ಶಕ</item>
+        <item>ಹಿಡಿಯಲು ಹ್ಯಾಂಡಲ್ ಇಲ್ಲದ ಒಂದು ಅಗಲ ಪಿಲ್</item>
+        <item>ಮೇಲ್ಭಾಗದಲ್ಲಿ, ಆಕ್ಸೆಂಟ್ ಬಾರ್‌ನೊಂದಿಗೆ</item>
+        <item>ಬೆಂಟೋ ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಹೊಂದಿಕೆ</item>
+        <item>ಶೇಪ್ಸ್ ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಹೊಂದಿಕೆ</item>
+        <item>ತೆಳುವಾದ ಬಾಹ್ಯರೇಖೆಗಳು ಮತ್ತು ಲೈನ್ ಐಕಾನ್‌ಗಳು</item>
+        <item>ರಿಂಗರ್ ಮತ್ತು ಸ್ಲೈಡರ್‌ಗಳು ಎರಡು ಛಾಯೆಗಳಲ್ಲಿ</item>
+        <item>ಘನ, ಮೃದು ಬಾಹ್ಯರೇಖೆಗಳೊಂದಿಗೆ</item>
+    </string-array>
 </resources>

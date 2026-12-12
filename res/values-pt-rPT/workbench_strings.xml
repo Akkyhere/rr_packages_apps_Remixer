@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Bancada</string>
+    <string name="workbench_settings_summary">Até cinco apps recentes em uma ecrã</string>
+    <string name="workbench_feature">Bancada</string>
+    <string name="workbench_feature_summary">Use apps recentes juntos em uma ecrã</string>
+    <string name="workbench_stage_off">A Bancada está desativada</string>
+    <string name="workbench_stage_left">Faixa à esquerda</string>
+    <string name="workbench_stage_top">Faixa no topo</string>
+    <string name="workbench_stage_flat">Janelas pequenas planas</string>
+    <string name="workbench_stage_clipped">Janelas pequenas recortadas</string>
+    <string name="workbench_stage_tilted">Janelas pequenas inclinadas</string>
+    <string name="workbench_layout">Layout padrão</string>
+    <string name="workbench_layout_left">À esquerda</string>
+    <string name="workbench_layout_left_summary">Janelas pequenas em coluna</string>
+    <string name="workbench_layout_top">No topo</string>
+    <string name="workbench_layout_top_summary">Janelas pequenas em linha</string>
+    <string name="workbench_windows">Janelas pequenas</string>
+    <string name="workbench_windows_flat">Plano</string>
+    <string name="workbench_windows_clipped">Recortadas</string>
+    <string name="workbench_windows_tilted">Inclinadas</string>
+    <string name="workbench_ways_in">Formas de entrada</string>
+    <string name="workbench_recents_menu">Menu de recentes</string>
+    <string name="workbench_recents_menu_summary">Enviar para a Bancada no menu de um app</string>
+    <string name="workbench_tile_title">Mosaico de Definições Rápidas</string>
+    <string name="workbench_tile_summary">Um mosaico da Bancada em Definições Rápidas</string>
+    <string name="workbench_shortcut_title">Atalho no ecrã inicial</string>
+    <string name="workbench_shortcut_summary">Um ícone da Bancada no ecrã inicial</string>
+    <string name="workbench_shortcut_unavailable">Este launcher não pode fixar atalhos</string>
+    <string name="workbench_add">Adicionar</string>
+    <string name="workbench_added">Adicionado</string>
+    <string name="workbench_tile_adding">A adicionar a Bancada às Definições Rápidas</string>
+    <string name="workbench_shortcut_off">A Bancada está desativada</string>
+    <string name="workbench_shortcut_request">Escolha onde colocar o atalho da Bancada</string>
+    <string name="workbench_add_failed">Não foi possível adicionar por esta forma</string>
+    <string name="workbench_save_failed">Não foi possível guardar essa definição da Bancada</string>
+</resources>

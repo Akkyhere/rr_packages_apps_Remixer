@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Προσθήκη ειδοποιήσεων εφαρμογής</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · Πατήστε για αλλαγή, κρατήστε πατημένο για το χρώμα άκρων</string>
     <string name="haptic_remix_no_contacts">Δεν επέστρεψε αριθμός από τις Επαφές</string>
+    <string name="haptic_remix_app_edge_color">Φωτισμός άκρων για <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

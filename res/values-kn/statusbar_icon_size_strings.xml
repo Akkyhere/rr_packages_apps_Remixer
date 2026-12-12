@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_signal_size_title">ಸಿಗ್ನಲ್ ಐಕಾನ್ ಗಾತ್ರ</string>
+    <string name="sb_wifi_size_title">ವೈ-ಫೈ ಐಕಾನ್ ಗಾತ್ರ</string>
+    <string name="sb_battery_size_title">ಬ್ಯಾಟರಿ ಗಾತ್ರ</string>
+</resources>

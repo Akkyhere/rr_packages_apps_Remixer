@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Globinsko ozadje</string>
+    <string name="depth_summary">Postavi predmet s fotografije pred uro</string>
+    <string name="depth_use">Uporabi globinsko ozadje</string>
+    <string name="depth_stage_description">Predogled zaklenjenega zaslona. Tapni za ponovitev prebujanja</string>
+    <string name="depth_remix">Predelaj po svoje</string>
+    <string name="depth_wake">Prebuditev</string>
+    <string name="depth_tilt_stepper">Nagib <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Manj nagiba</string>
+    <string name="depth_tilt_more">Več nagiba</string>
+    <string name="depth_live">V živo</string>
+    <string name="depth_legend_clock">Ura</string>
+    <string name="depth_legend_subject">Predmet</string>
+    <string name="depth_legend_wall">Ozadje</string>
+    <string name="depth_legend_unit">dp pri polnem nagibu</string>
+    <string name="depth_clock">Ura</string>
+    <string name="depth_clock_summary">Katera koli ura na zaklenjenem zaslonu, prilagojena predmetu</string>
+    <string name="depth_clock_behind">Za predmetom</string>
+    <string name="depth_tag_depth">Globina</string>
+    <string name="depth_tag_yours">Tvoje</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · pred</string>
+    <string name="depth_adjust">Prilagodi uro</string>
+    <string name="depth_adjust_none">Kjer običajno stoji ura</string>
+    <string name="depth_adjust_down">navzdol <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">navzgor <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">desno <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">levo <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Končano"</string>
+    <string name="depth_adjust_size">"Velikost"</string>
+    <string name="depth_adjust_fit">Prilagodi predmetu</string>
+    <string name="depth_adjust_canvas">Ura na zaklenjenem zaslonu. Povleci jo za premik ali povleci njen vogalni gumb za spremembo velikosti</string>
+    <string name="depth_adjust_move_up">Premakni uro navzgor</string>
+    <string name="depth_adjust_move_down">Premakni uro navzdol</string>
+    <string name="depth_adjust_move_left">Premakni uro levo</string>
+    <string name="depth_adjust_move_right">Premakni uro desno</string>
+    <string name="depth_framing_stacked">Zloženo</string>
+    <string name="depth_framing_framed">Z okvirjem</string>
+    <string name="depth_framing_in_front">Pred</string>
+    <string name="depth_depth">Globina</string>
+    <string name="depth_tilt">3D nagib</string>
+    <string name="depth_tilt_summary">Žiroskop premakne uro za predmet</string>
+    <string name="depth_tilt_value">ura ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Izklopljeno"</string>
+    <string name="depth_tilt_subtle">Subtilno</string>
+    <string name="depth_tilt_strong">Močno</string>
+    <string name="depth_fade">Spodnji prehod</string>
+    <string name="depth_fade_summary">Predmet se zlije z območjem pripomočkov · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Izključeno · predmet sega do dna</string>
+    <string name="depth_opacity">Neprozornost predmeta</string>
+    <string name="depth_opacity_summary">Zmanjšaj, da ura prosevа skozi · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Gibanje</string>
+    <string name="depth_aod_reveal">Razkritje AOD</string>
+    <string name="depth_aod_reveal_summary">Predmet ostane kot zatemnjen obris z naglasno črto; prebujanje razkrije fotografijo okoli njega</string>
+    <string name="depth_unlock_lift">Dvig ob odklepanju</string>
+    <string name="depth_unlock_lift_summary">Izrezani del se ob odklepanju dvigne in izgine</string>
+    <string name="depth_subject">Predmet</string>
+    <string name="depth_subject_ready">Izrez za to ozadje</string>
+    <string name="depth_subject_stale">Izrez za starejše ozadje</string>
+    <string name="depth_subject_none">Izberi sliko izreza</string>
+    <string name="depth_remove">Odstrani predmet</string>
+    <string name="depth_remove_summary">Zaklenjeni zaslon se vrne na navadno fotografijo</string>
+    <string name="depth_remove_title">Odstranim predmet?</string>
+    <string name="depth_remove_message">Globinsko ozadje se izklopi, dokler znova ne izrežeš predmeta.</string>
+    <string name="depth_footer">Pripomočki, Now Bar in obvestila so vedno nad predmetom. Predmet izgine, ko povlečeš senčnik.</string>
+    <string name="depth_notice_none_title">Najprej izberi predmet</string>
+    <string name="depth_notice_none">Izreži predmet s fotografije zaklenjenega zaslona, da ga postaviš pred uro.</string>
+    <string name="depth_notice_stale_title">Ozadje se je spremenilo.</string>
+    <string name="depth_notice_stale">Znova izreži predmet.</string>
+    <string name="depth_notice_unsupported_title">Globina ni na voljo</string>
+    <string name="depth_notice_service_title">Zaklenjenega zaslona ni bilo mogoče naložiti</string>
+    <string name="depth_retry">"Poskusi znova"</string>
+    <string name="depth_studio_title">Uredi predmet</string>
+    <string name="depth_share_label">Nastavi kot globinski predmet</string>
+    <string name="depth_studio_canvas">Urejevalnik predmeta. Povleci ročaj za primerjavo pred in po</string>
+    <string name="depth_close">Zapri</string>
+    <string name="depth_reset">"Ponastavi"</string>
+    <string name="depth_before">Pred</string>
+    <string name="depth_after">Po</string>
+    <string name="depth_tool_auto">Samodejni izrez</string>
+    <string name="depth_tool_add">Dodaj</string>
+    <string name="depth_tool_erase">"Izbriši"</string>
+    <string name="depth_tool_soft">Mehkost</string>
+    <string name="depth_tool_move">"Premakni"</string>
+    <string name="depth_tool_undo">"Razveljavi"</string>
+    <string name="depth_move_hint">Povleci za poravnavo</string>
+    <string name="depth_lined_up">Poravnano s fotografijo</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · se prilagodi</string>
+    <string name="depth_move_empty">Izberi izrez spodaj za postavitev</string>
+    <string name="depth_smaller">"Manjša"</string>
+    <string name="depth_bigger">Večje</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Čopič za dodajanje</string>
+    <string name="depth_erase_brush">Čopič za brisanje</string>
+    <string name="depth_softness">Mehkost robov</string>
+    <string name="depth_import">Uporabi sliko izreza</string>
+    <string name="depth_import_none">PNG s prozornim ozadjem</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · najdena prosojnost</string>
+    <string name="depth_import_current">Trenutni predmet</string>
+    <string name="depth_import_image">"Slika"</string>
+    <string name="depth_pick">Izberi</string>
+    <string name="depth_replace">"Zamenjaj"</string>
+    <string name="depth_apply">"Uporabi"</string>
+    <string name="depth_saving">Shranjevanje…</string>
+    <string name="depth_saved">Predmet shranjen</string>
+    <string name="depth_loading">Nalaganje ozadja…</string>
+    <string name="depth_canvas_empty">Izberi sliko izreza spodaj ali predmet označi z Dodaj</string>
+    <string name="depth_canvas_empty_auto">Tapni Samodejni izrez ali izberi sliko izreza spodaj</string>
+    <string name="depth_auto_working">Iskanje predmeta…</string>
+    <string name="depth_auto_none">Predmet ni najden. Poskusi s sliko izreza.</string>
+    <string name="depth_auto_failed">Samodejni izrez ni uspel. Poskusi s sliko izreza.</string>
+    <string name="depth_no_alpha">Ta slika nima prozornega ozadja. Uporabi izrez: kopiraj predmet v Fotografijah ali Galeriji ali odstrani ozadje v poljubnem urejevalniku</string>
+    <string name="depth_bad_image">Te slike ni bilo mogoče odpreti</string>
+    <string name="depth_empty_image">Slika je popolnoma prozorna</string>
+    <string name="depth_error_invalid">Predmeta ni bilo mogoče shraniti. Poskusi znova</string>
+    <string name="depth_error_empty">Nič ni izbrano. Najprej dodaj nekaj fotografije</string>
+    <string name="depth_error_stale">Ozadje se je med urejanjem spremenilo. Ponovno odpri Uredi predmet</string>
+    <string name="depth_error_unsupported">Globina potrebuje fotografijo kot ozadje zaklenjenega zaslona</string>
+    <string name="depth_error_service">SystemUI ni odgovoril. Poskusi znova</string>
+</resources>

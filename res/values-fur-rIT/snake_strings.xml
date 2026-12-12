@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">Sarpint</string>
+    <string name="snake_screen">Schermi</string>
+    <string name="snake_screen_blue">Blu</string>
+    <string name="snake_screen_night">Gnot</string>
+    <string name="snake_paused">In pause</string>
+    <string name="snake_menu">Menù</string>
+    <string name="snake_key_left">Çampe</string>
+    <string name="snake_key_right">Diestre</string>
+    <string name="snake_key_ok">Va ben</string>
+</resources>

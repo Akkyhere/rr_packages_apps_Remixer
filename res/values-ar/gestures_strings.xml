@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">صف الأدوات</string>
     <string name="sidebar_tools_summary">لقطة الشاشة وضوء الفلاش أسفل تطبيقاتك</string>
     <string name="sidebar_footer">المقبض خط رفيع بلون التمييز؛ اسحبه لتحريكه على طول الحافة. مع إيماءات التنقل يغطي جزءه من الحافة فقط، ويعمل الرجوع في بقية المواضع.</string>
+    <string name="pie_category_where">مكان الفتح</string>
+    <string name="pie_category_look">نمط</string>
+    <string name="three_finger_swipe_title">التمرير بثلاثة أصابع للأسفل</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>لا إجراء</item>
+        <item>"لقطة شاشة"</item>
+        <item>لقطة شاشة جزئية</item>
+        <item>"التطبيقات المستخدَمة مؤخرًا"</item>
+        <item>التطبيق الأخير</item>
+        <item>"تقسيم الشاشة"</item>
+        <item>"فتح الكاميرا"</item>
+        <item>تشغيل الموسيقى أو إيقافها مؤقتًا</item>
+        <item>تغيير وضع الرنين</item>
+        <item>"إيقاف الشاشة"</item>
+        <item>"‏مساعد Google"</item>
+    </string-array>
 </resources>

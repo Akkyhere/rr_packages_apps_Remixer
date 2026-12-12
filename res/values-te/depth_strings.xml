@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">డెప్త్ వాల్‌పేపర్</string>
+    <string name="depth_summary">మీ ఫోటోలోని సబ్జెక్ట్‌ను గడియారం ముందు ఉంచండి</string>
+    <string name="depth_use">డెప్త్ వాల్‌పేపర్ ఉపయోగించు</string>
+    <string name="depth_stage_description">లాక్ స్క్రీన్ ప్రివ్యూ. వేక్‌ను మళ్లీ చూడటానికి ట్యాప్ చేయండి</string>
+    <string name="depth_remix">రీమిక్స్ చేయండి</string>
+    <string name="depth_wake">వేక్</string>
+    <string name="depth_tilt_stepper">టిల్ట్ <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">తక్కువ టిల్ట్</string>
+    <string name="depth_tilt_more">ఎక్కువ టిల్ట్</string>
+    <string name="depth_live">లైవ్</string>
+    <string name="depth_legend_clock">"గడియారం"</string>
+    <string name="depth_legend_subject">సబ్జెక్ట్</string>
+    <string name="depth_legend_wall">గోడ</string>
+    <string name="depth_legend_unit">పూర్తి టిల్ట్ వద్ద dp</string>
+    <string name="depth_clock">"గడియారం"</string>
+    <string name="depth_clock_summary">ఏ లాక్ స్క్రీన్ గడియారమైనా, మీ సబ్జెక్ట్‌కు సరిపోయేలా</string>
+    <string name="depth_clock_behind">సబ్జెక్ట్ వెనుక</string>
+    <string name="depth_tag_depth">లోతు</string>
+    <string name="depth_tag_yours">మీది</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · ముందు</string>
+    <string name="depth_adjust">గడియారాన్ని సర్దుబాటు చేయండి</string>
+    <string name="depth_adjust_none">ముఖం సాధారణంగా ఉండే చోటు</string>
+    <string name="depth_adjust_down">కిందికి <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">పైకి <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">కుడికి <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ఎడమకు <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"పూర్తయింది"</string>
+    <string name="depth_adjust_size">"సైజ్‌"</string>
+    <string name="depth_adjust_fit">సబ్జెక్ట్‌కు సరిపోల్చు</string>
+    <string name="depth_adjust_canvas">లాక్ స్క్రీన్ గడియారం. కదపడానికి లాగండి, లేదా పరిమాణం మార్చడానికి మూలలోని నాబ్‌ను లాగండి</string>
+    <string name="depth_adjust_move_up">గడియారాన్ని పైకి జరపండి</string>
+    <string name="depth_adjust_move_down">గడియారాన్ని కిందికి జరపండి</string>
+    <string name="depth_adjust_move_left">గడియారాన్ని ఎడమకు జరపండి</string>
+    <string name="depth_adjust_move_right">గడియారాన్ని కుడికి జరపండి</string>
+    <string name="depth_framing_stacked">పేర్చు</string>
+    <string name="depth_framing_framed">ఫ్రేమ్ చేయబడింది</string>
+    <string name="depth_framing_in_front">ముందు</string>
+    <string name="depth_depth">లోతు</string>
+    <string name="depth_tilt">3D టిల్ట్</string>
+    <string name="depth_tilt_summary">గైరో గడియారాన్ని సబ్జెక్ట్ వెనుకకు జరుపుతుంది</string>
+    <string name="depth_tilt_value">గడియారం ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"ఆఫ్‌లో ఉంది"</string>
+    <string name="depth_tilt_subtle">సూక్ష్మంగా</string>
+    <string name="depth_tilt_strong">బలంగా</string>
+    <string name="depth_fade">కింది భాగం మసకబారడం</string>
+    <string name="depth_fade_summary">సబ్జెక్ట్‌ను విడ్జెట్‌ల ప్రాంతంతో కలుపుతుంది · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">ఆఫ్ · సబ్జెక్ట్ కిందికి చేరుతుంది</string>
+    <string name="depth_opacity">సబ్జెక్ట్ అస్పష్టత</string>
+    <string name="depth_opacity_summary">గడియారం కనిపించేలా తగ్గించండి · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">కదలిక</string>
+    <string name="depth_aod_reveal">AOD వెల్లడి</string>
+    <string name="depth_aod_reveal_summary">సబ్జెక్ట్ ఉచ్ఛారణ అంచుతో మసక సిరాగా ఉంటుంది; మేల్కొన్నప్పుడు చుట్టూ ఫోటో కనిపిస్తుంది</string>
+    <string name="depth_unlock_lift">అన్‌లాక్ లిఫ్ట్</string>
+    <string name="depth_unlock_lift_summary">అన్‌లాక్ చేసేటప్పుడు కట్-అవుట్ పైకి లేచి మసకబారుతుంది</string>
+    <string name="depth_subject">సబ్జెక్ట్</string>
+    <string name="depth_subject_ready">ఈ వాల్‌పేపర్ కోసం కట్ అవుట్</string>
+    <string name="depth_subject_stale">పాత వాల్‌పేపర్ కోసం కట్ చేయబడింది</string>
+    <string name="depth_subject_none">కట్-అవుట్ చిత్రాన్ని ఎంచుకోండి</string>
+    <string name="depth_remove">సబ్జెక్ట్‌ను తీసివేయి</string>
+    <string name="depth_remove_summary">లాక్ స్క్రీన్ సాదా ఫోటోకు తిరిగి వెళ్తుంది</string>
+    <string name="depth_remove_title">సబ్జెక్ట్‌ను తీసివేయాలా?</string>
+    <string name="depth_remove_message">మీరు మళ్లీ సబ్జెక్ట్‌ను కట్ చేసే వరకు డెప్త్ వాల్‌పేపర్ ఆఫ్ అవుతుంది.</string>
+    <string name="depth_footer">విడ్జెట్‌లు, Now Bar మరియు నోటిఫికేషన్‌లు ఎల్లప్పుడూ సబ్జెక్ట్ పైనే ఉంటాయి. మీరు షేడ్‌ను కిందకు లాగినప్పుడు సబ్జెక్ట్ మసకబారుతుంది.</string>
+    <string name="depth_notice_none_title">ముందుగా సబ్జెక్ట్‌ను ఎంచుకోండి</string>
+    <string name="depth_notice_none">గడియారం ముందు ఉంచడానికి మీ లాక్ స్క్రీన్ ఫోటో నుండి సబ్జెక్ట్‌ను కట్ చేయండి.</string>
+    <string name="depth_notice_stale_title">వాల్‌పేపర్ మారింది.</string>
+    <string name="depth_notice_stale">సబ్జెక్ట్‌ను మళ్లీ కట్ చేయండి.</string>
+    <string name="depth_notice_unsupported_title">డెప్త్ అందుబాటులో లేదు</string>
+    <string name="depth_notice_service_title">లాక్ స్క్రీన్‌ను లోడ్ చేయలేకపోయింది</string>
+    <string name="depth_retry">"మళ్లీ ట్రై చేయండి"</string>
+    <string name="depth_studio_title">సబ్జెక్ట్‌ను సవరించు</string>
+    <string name="depth_share_label">డెప్త్ సబ్జెక్ట్‌గా సెట్ చేయి</string>
+    <string name="depth_studio_canvas">సబ్జెక్ట్ ఎడిటర్. ముందు మరియు తర్వాత పోల్చడానికి హ్యాండిల్‌ను లాగండి</string>
+    <string name="depth_close">మూసివేయి</string>
+    <string name="depth_reset">"రీసెట్ చేయండి"</string>
+    <string name="depth_before">ముందు</string>
+    <string name="depth_after">తర్వాత</string>
+    <string name="depth_tool_auto">ఆటో కట్</string>
+    <string name="depth_tool_add">జోడించు</string>
+    <string name="depth_tool_erase">"తొలగించండి"</string>
+    <string name="depth_tool_soft">మృదుత్వం</string>
+    <string name="depth_tool_move">"తరలించండి"</string>
+    <string name="depth_tool_undo">"చర్య రద్దు చేయండి"</string>
+    <string name="depth_move_hint">సరిచూసుకోవడానికి లాగండి</string>
+    <string name="depth_lined_up">ఫోటోతో సరిపోయింది</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · సరిపోయేలా అతుక్కుంటుంది</string>
+    <string name="depth_move_empty">ఉంచడానికి క్రింద ఒక కట్-అవుట్ ఎంచుకోండి</string>
+    <string name="depth_smaller">"చాలా చిన్నది"</string>
+    <string name="depth_bigger">పెద్దది</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">యాడ్ బ్రష్</string>
+    <string name="depth_erase_brush">ఎరేజ్ బ్రష్</string>
+    <string name="depth_softness">అంచు మృదుత్వం</string>
+    <string name="depth_import">కట్-అవుట్ చిత్రాన్ని ఉపయోగించు</string>
+    <string name="depth_import_none">పారదర్శక నేపథ్యం ఉన్న PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · ఆల్ఫా కనుగొనబడింది</string>
+    <string name="depth_import_current">ప్రస్తుత సబ్జెక్ట్</string>
+    <string name="depth_import_image">"చిత్రం"</string>
+    <string name="depth_pick">ఎంచుకో</string>
+    <string name="depth_replace">"భర్తీ చేయి"</string>
+    <string name="depth_apply">"వర్తింపజేయండి"</string>
+    <string name="depth_saving">సేవ్ అవుతోంది…</string>
+    <string name="depth_saved">సబ్జెక్ట్ సేవ్ అయింది</string>
+    <string name="depth_loading">వాల్‌పేపర్ లోడ్ అవుతోంది…</string>
+    <string name="depth_canvas_empty">క్రింద ఒక కట్-అవుట్ చిత్రాన్ని ఎంచుకోండి, లేదా యాడ్‌తో సబ్జెక్ట్‌ను పెయింట్ చేయండి</string>
+    <string name="depth_canvas_empty_auto">ఆటో కట్ నొక్కండి, లేదా క్రింద ఒక కట్-అవుట్ చిత్రాన్ని ఎంచుకోండి</string>
+    <string name="depth_auto_working">సబ్జెక్ట్‌ను కనుగొంటోంది…</string>
+    <string name="depth_auto_none">సబ్జెక్ట్ కనబడలేదు. కట్-అవుట్ చిత్రాన్ని ప్రయత్నించండి.</string>
+    <string name="depth_auto_failed">ఆటో కట్ పని చేయలేదు. కట్-అవుట్ చిత్రాన్ని ప్రయత్నించండి.</string>
+    <string name="depth_no_alpha">ఈ చిత్రానికి పారదర్శక నేపథ్యం లేదు. కట్-అవుట్ ఉపయోగించండి: ఫోటోస్ లేదా గ్యాలరీలో సబ్జెక్ట్‌ను కాపీ చేయండి, లేదా ఏ ఎడిటర్‌లోనైనా నేపథ్యాన్ని తీసివేయండి</string>
+    <string name="depth_bad_image">ఆ చిత్రాన్ని తెరవలేకపోయింది</string>
+    <string name="depth_empty_image">ఆ చిత్రం పూర్తిగా పారదర్శకంగా ఉంది</string>
+    <string name="depth_error_invalid">సబ్జెక్ట్‌ను సేవ్ చేయలేకపోయింది. మళ్లీ ప్రయత్నించండి</string>
+    <string name="depth_error_empty">ఏదీ ఎంచుకోలేదు. ముందుగా ఫోటోలో కొంత భాగాన్ని జోడించండి</string>
+    <string name="depth_error_stale">మీరు సవరిస్తున్నప్పుడు వాల్‌పేపర్ మారింది. సబ్జెక్ట్‌ను సవరించు మళ్లీ తెరవండి</string>
+    <string name="depth_error_unsupported">డెప్త్ కోసం లాక్ స్క్రీన్ వాల్‌పేపర్‌గా ఫోటో అవసరం</string>
+    <string name="depth_error_service">సిస్టమ్ UI స్పందించలేదు. మళ్లీ ప్రయత్నించండి</string>
+</resources>

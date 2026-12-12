@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Atelier</string>
+    <string name="workbench_settings_summary">Până la cinci aplicații recente pe un singur ecran</string>
+    <string name="workbench_feature">Atelier</string>
+    <string name="workbench_feature_summary">Folosește aplicațiile recente împreună pe un singur ecran</string>
+    <string name="workbench_stage_off">Spațiul de lucru este dezactivat</string>
+    <string name="workbench_stage_left">Bandă în stânga</string>
+    <string name="workbench_stage_top">Bandă sus</string>
+    <string name="workbench_stage_flat">Ferestre mici plate</string>
+    <string name="workbench_stage_clipped">Ferestre mici decupate</string>
+    <string name="workbench_stage_tilted">Ferestre mici înclinate</string>
+    <string name="workbench_layout">Aspect implicit</string>
+    <string name="workbench_layout_left">În stânga</string>
+    <string name="workbench_layout_left_summary">Ferestre mici în coloană</string>
+    <string name="workbench_layout_top">Sus</string>
+    <string name="workbench_layout_top_summary">Ferestre mici pe un rând</string>
+    <string name="workbench_windows">Ferestre mici</string>
+    <string name="workbench_windows_flat">Plat</string>
+    <string name="workbench_windows_clipped">Decupat</string>
+    <string name="workbench_windows_tilted">Înclinat</string>
+    <string name="workbench_ways_in">Puncte de acces</string>
+    <string name="workbench_recents_menu">Meniul Recente</string>
+    <string name="workbench_recents_menu_summary">Trimite în spațiul de lucru din meniul unei aplicații</string>
+    <string name="workbench_tile_title">Card din Setările rapide</string>
+    <string name="workbench_tile_summary">Un card Spațiu de lucru în Setările rapide</string>
+    <string name="workbench_shortcut_title">Scurtătură pe ecranul de pornire</string>
+    <string name="workbench_shortcut_summary">O pictogramă Spațiu de lucru pe ecranul de pornire</string>
+    <string name="workbench_shortcut_unavailable">Acest launcher nu poate fixa scurtături</string>
+    <string name="workbench_add">Adaugă</string>
+    <string name="workbench_added">Adăugat</string>
+    <string name="workbench_tile_adding">Se adaugă Spațiul de lucru în Setările rapide</string>
+    <string name="workbench_shortcut_off">Spațiul de lucru este dezactivat</string>
+    <string name="workbench_shortcut_request">Alege unde să pui scurtătura Spațiului de lucru</string>
+    <string name="workbench_add_failed">Nu s-a putut adăuga acest punct de acces</string>
+    <string name="workbench_save_failed">Nu s-a putut salva această setare a Spațiului de lucru</string>
+</resources>

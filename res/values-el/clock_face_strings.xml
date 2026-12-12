@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Επανεκκίνηση της οθόνης κλειδώματος;</string>
     <string name="clock_faces_restart_message">Η εναλλαγή μεταξύ του ρολογιού συστήματος και των προσαρμοσμένων όψεων επανεκκινεί το SystemUI. Η οθόνη σβήνει για ένα δευτερόλεπτο.</string>
     <string name="clock_faces_note">Οι προεπισκοπήσεις σχεδιάζονται από το SystemUI πάνω στην ταπετσαρία της οθόνης κλειδώματος. Το χρώμα, το μέγεθος και η θέση αλλάζουν αμέσως την οθόνη κλειδώματος.</string>
+    <string name="clock_faces_grid">Ρολόγια πλέγματος</string>
+    <string name="clock_faces_grid_tower">Η ημερομηνία πάνω από μία ψηλή γραμμή.</string>
+    <string name="clock_faces_grid_pillar">Ώρα πάνω από λεπτά. Τα λεπτά παίρνουν το δεύτερο χρώμα.</string>
+    <string name="clock_faces_grid_stagger">Τέσσερα ψηφία, το δεξί ζεύγος ανεβασμένο κατά 46 dp.</string>
+    <string name="clock_faces_grid_block">Όπως το Tower χωρίς άνω τελεία και με τετράγωνες γωνίες.</string>
+    <string name="clock_faces_grid_gala">Ώρες πάνω από λεπτά με πλατιά ψηφία serif.</string>
+    <string name="clock_faces_grid_column">Τέσσερα στοιβαγμένα ψηφία με την ημερομηνία στη μέση.</string>
+    <string name="clock_faces_grid_marquee">Η ημερομηνία πάνω από μια μεγάλη κεντραρισμένη ώρα.</string>
+    <string name="clock_faces_grid_ledger">Ημερομηνία, γραμμή πληροφοριών και ώρα, όλα στο ίδιο άκρο.</string>
+    <string name="clock_faces_grid_stack">Ώρα πάνω από λεπτά στη μία άκρη.</string>
+    <string name="clock_faces_grid_ticker">Μία γραμμή: ώρα, ημέρα και πληροφορίες, μεγάλη ελαφριά ημερομηνία.</string>
+    <string name="clock_faces_grid_card">Ημέρα και πληροφορίες, η ώρα, και μετά μεγάλη ημερομηνία.</string>
+    <string name="clock_faces_color_hue">"Απόχρωση"</string>
+    <string name="clock_faces_brightness">"Φωτεινότητα"</string>
+    <string name="clock_faces_brightness_value">Φωτεινότητα · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Κείμενο</string>
+    <string name="clock_faces_weight">Βάρος</string>
+    <string name="clock_faces_weight_value">Βάρος · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Βάρος · Του ρολογιού</string>
+    <string name="clock_faces_weight_drawn">Το βάρος ορίζει το πάχος της γραμμής των σχεδιασμένων ψηφίων.</string>
+    <string name="clock_faces_typeface">Γραμματοσειρά</string>
+    <string name="clock_faces_grid_size_hint">Στήλες × γραμμές στο πλέγμα της οθόνης κλειδώματος</string>
+    <string name="clock_faces_grid_position">Θέση</string>
+    <string name="clock_faces_grid_left">"Αριστερά"</string>
+    <string name="clock_faces_grid_center">Κέντρο</string>
+    <string name="clock_faces_grid_right">"Δεξιά"</string>
+    <string name="clock_faces_info">Γραμμή πληροφοριών</string>
+    <string name="clock_faces_info_off">"Ανενεργό"</string>
+    <string name="clock_faces_info_own">Το κείμενό σας</string>
+    <string name="clock_faces_info_countdown">Αντίστροφη μέτρηση</string>
+    <string name="clock_faces_info_text">Κείμενο</string>
+    <string name="clock_faces_info_text_empty">Πατήστε για να γράψετε μια γραμμή κάτω από το ρολόι</string>
+    <string name="clock_faces_info_label">Ετικέτα</string>
+    <string name="clock_faces_info_label_empty">"Κανένα"</string>
+    <string name="clock_faces_info_date">"Ημερομηνία"</string>
+    <string name="clock_faces_info_date_empty">Επιλέξτε την ημέρα μέχρι την οποία θα μετράτε</string>
+    <string name="clock_faces_give_way">Δημιουργία χώρου για ειδοποιήσεις</string>
+    <string name="clock_faces_give_way_summary">Μικραίνει όταν εμφανίζονται ειδοποιήσεις ή το media player και γλιστρά στην οθόνη always-on</string>
+    <string name="clock_faces_give_way_size">Μέγεθος με ειδοποιήσεις</string>
+    <string name="clock_faces_give_way_size_value">Μέγεθος με ειδοποιήσεις · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Τα ρολόγια πλέγματος μειώνονται στο επόμενο μικρότερο μέγεθος, όταν υπάρχει.</string>
+    <string name="clock_faces_aod_title">Πρόσωπο ambient</string>
+    <string name="clock_faces_aod_same">Ίδιο με την οθόνη κλειδώματος</string>
+    <string name="clock_faces_aod_same_desc">Το πρόσωπο της οθόνης κλειδώματος, όπως το σχεδιάζει η οθόνη ambient</string>
+    <string name="clock_faces_aod_system">Το ρολόι του συστήματος διατηρεί τη δική του εμφάνιση ambient. Επιλέξτε ένα προσαρμοσμένο πρόσωπο στα Πρόσωπα ρολογιού για να το χρησιμοποιήσετε εδώ.</string>
+    <string name="clock_faces_aod_note">Κάθε πρόσωπο σχεδιάζεται όπως το εμφανίζει η οθόνη ambient: λευκό και ελαφρώς αμυδρό. Το μέγεθος, η θέση, το βάρος και η γραμμή πληροφοριών προέρχονται από τα Πρόσωπα ρολογιού. Το πρόσωπο αλλάζει καθώς η οθόνη μπαίνει στην ambient λειτουργία και ξανά όταν ξυπνά.</string>
 </resources>

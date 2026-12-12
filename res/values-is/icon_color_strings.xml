@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Táknlitir</string>
+    <string name="icon_colors_default">"Sjálfgefið"</string>
+    <string name="icon_colors_accent">Áherslulitur</string>
+    <string name="icon_colors_custom">Sérsniðið</string>
+    <string name="icon_colors_wallpaper">"Veggfóður"</string>
+    <string name="icon_colors_app">Hvítt forrit</string>
+    <string name="icon_colors_lock">"Lásskjár"</string>
+    <string name="icon_colors_lock_summary">Tákn, símafyrirtæki og rafhlaða á lásskjá</string>
+    <string name="icon_colors_shade">Haus stöðustikunnar</string>
+    <string name="icon_colors_shade_summary">Klukka, tákn og rafhlaða fyrir ofan Flýtistillingar</string>
+    <string name="icon_colors_warnings">Rafhlöðuviðvaranir</string>
+    <string name="icon_colors_warnings_summary">Grænt við hleðslu, rautt þegar lágt, gult við sparnað</string>
+    <string name="icon_colors_hue">"Litblær"</string>
+    <string name="icon_colors_pick">Veldu hvaða lit sem er</string>
+    <string name="icon_colors_pick_summary">Hvaða litur sem er virkar. Dökkar og ljósar stikur fá hvor sinn tón af honum sem er auðlesinn.</string>
+    <string name="icon_colors_parts">Lita þessi</string>
+    <string name="icon_colors_clock">Klukka</string>
+    <string name="icon_colors_notifications">"Tilkynningar"</string>
+    <string name="icon_colors_signal">Farsímasamband</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Rafhlaða"</string>
+    <string name="icon_colors_other">Önnur tákn</string>
+    <string name="icon_colors_traffic">Netumferð</string>
+    <string name="icon_colors_note">Breytist strax, án þess að endurræsa System UI. Merki og Wi-Fi halda stílnum sem valinn var undir Tákn fyrir merki og Wi-Fi.</string>
+</resources>

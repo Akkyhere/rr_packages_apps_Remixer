@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">လော့ခ်စခရင်ကို ပြန်စမလား?</string>
     <string name="clock_faces_restart_message">စနစ်နာရီနှင့် စိတ်ကြိုက်ပုံစံများကြား ပြောင်းသောအခါ SystemUI ကို ပြန်စတင်ပါမည်။ ဖန်သားပြင် တစ်စက္ကန့်ခန့် မှောင်သွားပါမည်။</string>
     <string name="clock_faces_note">အစမ်းကြည့်ရှုမှုများကို သင့်လော့ခ်စခရင်နောက်ခံပေါ်တွင် SystemUI က ဆွဲပါသည်။ အရောင်၊ အရွယ်အစားနှင့် နေရာများသည် လော့ခ်စခရင်ကို ချက်ချင်း ပြောင်းလဲစေပါသည်။</string>
+    <string name="clock_faces_grid">ဂရစ် နာရီများ</string>
+    <string name="clock_faces_grid_tower">ရက်စွဲကို ရှည်သော မျဉ်းတစ်ကြောင်းအပေါ်တွင် ပြသည်။</string>
+    <string name="clock_faces_grid_pillar">နာရီ အပေါ်တွင် မိနစ်။ မိနစ်သည် ဒုတိယအရောင်ကို ယူသည်။</string>
+    <string name="clock_faces_grid_stagger">ဂဏန်းလေးလုံး၊ ညာဘက်အတွဲကို 46 dp မြှင့်ထားသည်။</string>
+    <string name="clock_faces_grid_block">Tower ကဲ့သို့ ကော်လံမပါဘဲ ထောင့်စတုရန်းများ။</string>
+    <string name="clock_faces_grid_gala">နာရီများအပေါ်တွင် မိနစ်များ၊ ကျယ်ပြန့်သော serif ဂဏန်းများဖြင့်။</string>
+    <string name="clock_faces_grid_column">ရက်စွဲအလယ်တွင် ဂဏန်းလေးလုံး ထပ်ထားသည်။</string>
+    <string name="clock_faces_grid_marquee">ကြီးမားစွာ အလယ်တွင်ထားသော အချိန်အပေါ်တွင် ရက်စွဲ။</string>
+    <string name="clock_faces_grid_ledger">ရက်စွဲ၊ အချက်အလက်လိုင်းနှင့် အချိန်၊ အစွန်းတစ်ခုတည်းတွင်။</string>
+    <string name="clock_faces_grid_stack">အစွန်းတစ်ခုတည်းတွင် နာရီအပေါ်မိနစ်။</string>
+    <string name="clock_faces_grid_ticker">တစ်တန်း- အချိန်၊ နေ့နှင့် အချက်အလက်၊ ကြီးမားသော ပေါ့ပါးသော ရက်စွဲ။</string>
+    <string name="clock_faces_grid_card">နေ့နှင့် အချက်အလက်၊ အချိန်၊ ထို့နောက် ကြီးမားသော ရက်စွဲ။</string>
+    <string name="clock_faces_color_hue">"အရောင်ဆင်း"</string>
+    <string name="clock_faces_brightness">"အလင်းတောက်ပမှု"</string>
+    <string name="clock_faces_brightness_value">တောက်ပမှု · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"စာပို့ရန်"</string>
+    <string name="clock_faces_weight">အလေးချိန်</string>
+    <string name="clock_faces_weight_value">အလေးချိန် · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">အလေးချိန် · ဖေ့စ်၏ ကိုယ်ပိုင်</string>
+    <string name="clock_faces_weight_drawn">အလေးချိန်သည် ဆွဲထားသော ဂဏန်းများ၏ မျဉ်းအကျယ်ကို သတ်မှတ်သည်။</string>
+    <string name="clock_faces_typeface">စာလုံးပုံစံ</string>
+    <string name="clock_faces_grid_size_hint">Lock screen ဂရစ်ပေါ်တွင် ကော်လံ × အတန်း</string>
+    <string name="clock_faces_grid_position">နေရာ</string>
+    <string name="clock_faces_grid_left">"ဘယ်"</string>
+    <string name="clock_faces_grid_center">အလယ်</string>
+    <string name="clock_faces_grid_right">"ညာ"</string>
+    <string name="clock_faces_info">အချက်အလက်လိုင်း</string>
+    <string name="clock_faces_info_off">"ပိတ်"</string>
+    <string name="clock_faces_info_own">သင့်စာသား</string>
+    <string name="clock_faces_info_countdown">နောက်ဆုတ်ရေတွက်</string>
+    <string name="clock_faces_info_text">"စာပို့ရန်"</string>
+    <string name="clock_faces_info_text_empty">နာရီအောက်တွင် စာကြောင်းတစ်ကြောင်း ရေးရန် ထိပါ</string>
+    <string name="clock_faces_info_label">အမည်</string>
+    <string name="clock_faces_info_label_empty">"မရှိ"</string>
+    <string name="clock_faces_info_date">"ရက်စွဲ"</string>
+    <string name="clock_faces_info_date_empty">ရေတွက်မည့် နေ့ကို ရွေးပါ</string>
+    <string name="clock_faces_give_way">အကြောင်းကြားချက်များအတွက် နေရာပေးပါ</string>
+    <string name="clock_faces_give_way_summary">အကြောင်းကြားချက် သို့မဟုတ် မီဒီယာပလေယာ ပြနေစဉ် ကျုံ့ပြီး always-on ဖန်သားပြင်သို့ ချောမွေ့စွာ ရွေ့သွားသည်</string>
+    <string name="clock_faces_give_way_size">အကြောင်းကြားချက်များနှင့်အတူ အရွယ်အစား</string>
+    <string name="clock_faces_give_way_size_value">အကြောင်းကြားချက်များနှင့်အတူ အရွယ်အစား · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ဂရစ် နာရီများသည် ပိုတိုသော အရွယ်အစားရှိပါက နောက်တစ်ဆင့် ငယ်သော အရွယ်အစားသို့ ဆင်းသည်။</string>
+    <string name="clock_faces_aod_title">အမြဲဖွင့်ထားသော ပုံစံ</string>
+    <string name="clock_faces_aod_same">Lock screen နှင့် တူသည်</string>
+    <string name="clock_faces_aod_same_desc">always-on ဖန်သားပြင်က ဆွဲသည့်အတိုင်း သင့် lock screen ပုံစံ</string>
+    <string name="clock_faces_aod_system">စနစ်နာရီသည် ကိုယ်ပိုင် always-on ပုံစံကို ထားရှိသည်။ ဤနေရာတွင် အသုံးပြုရန် နာရီပုံစံများတွင် စိတ်ကြိုက်ပုံစံတစ်ခု ရွေးပါ။</string>
+    <string name="clock_faces_aod_note">ပုံစံတိုင်းကို always-on ဖန်သားပြင်က ပြသသည့်အတိုင်း ဆွဲသည်- အဖြူရောင်နှင့် အနည်းငယ် မှိန်ထားသည်။ အရွယ်အစား၊ နေရာ၊ အလေးချိန်နှင့် အချက်အလက်လိုင်းများသည် နာရီပုံစံများမှ ရယူသည်။ ဖန်သားပြင် ဖြတ်သွားသည့်အခါ ပုံစံ အစားထိုးပြီး နိုးလာသည့်အခါ ပြန်ပြောင်းသည်။</string>
 </resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"ઇનકમિંગ કૉલ"</string>
+    <string name="flashlight_on_call_title">આવતા કૉલ પર ફ્લેશલાઇટ ઝબકાવો</string>
+    <string name="flashlight_on_call_ignore_dnd_title">ખલેલ પાડશો નહીં અવગણો</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">ખલેલ પાડશો નહીં સક્રિય હોય ત્યારે પણ ઝબકાવો</string>
+    <string name="flashlight_on_call_rate_title">ઝબકવાનો દર</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"બંધ છે"</item>
+        <item>રિંગ વાગતી હોય ત્યારે</item>
+        <item>રિંગર શાંત હોય ત્યારે</item>
+        <item>સંપૂર્ણ શાંત હોય ત્યારે (કોઈ રિંગર કે વાઇબ્રેશન નહીં)</item>
+        <item>"હંમેશાં"</item>
+    </string-array>
+</resources>

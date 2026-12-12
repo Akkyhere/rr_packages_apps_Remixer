@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Лаунчер</string>
+    <string name="quick_switch_title">Швидке перемикання</string>
+    <string name="quick_switch_intro">Головний екран і нещодавні програми працюють лише з одним лаунчером за раз.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Використовується"</string>
+    <string name="quick_switch_selected">"Вибрано"</string>
+    <string name="quick_switch_double_tap_title">Подвійне торкання для сну</string>
+    <string name="quick_switch_double_tap_summary">На порожньому місці головного екрана</string>
+    <string name="quick_switch_hide_pill_title">Приховати панель жестів</string>
+    <string name="quick_switch_foot">Кожен лаунчер зберігає власний головний екран. Неонові значки, Slim і Spin для нещодавніх залишаються з RR Launcher.</string>
+    <string name="quick_switch_restart_into">Перезапустити та використати <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Перейти на <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Телефон перезапуститься, щоб перемкнути систему. Відкриті програми буде закрито. Ваш головний екран <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> збережеться для повернення.</string>
+    <string name="quick_switch_confirm_restart">"Перезапустити"</string>
+</resources>

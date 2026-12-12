@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">工具行</string>
     <string name="sidebar_tools_summary">应用下方的屏幕截图和手电筒</string>
     <string name="sidebar_footer">手柄是一条强调色细线；拖动可沿边缘移动。使用手势导航时，它只占据自己所在的边缘部分，其他位置仍可返回。</string>
+    <string name="pie_category_where">打开位置</string>
+    <string name="pie_category_look">外观</string>
+    <string name="three_finger_swipe_title">三指下滑</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>无动作</item>
+        <item>"屏幕截图"</item>
+        <item>局部截图</item>
+        <item>"最近用过的应用"</item>
+        <item>上次运行应用</item>
+        <item>"分屏"</item>
+        <item>"打开相机"</item>
+        <item>播放或暂停音乐</item>
+        <item>更改铃声模式</item>
+        <item>关闭屏幕</item>
+        <item>"Google 助理"</item>
+    </string-array>
 </resources>

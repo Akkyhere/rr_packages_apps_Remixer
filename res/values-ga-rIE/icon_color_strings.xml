@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_default">Réamhshocrú</string>
+    <string name="icon_colors_wallpaper">Páipéar balla</string>
+    <string name="icon_colors_lock">Scáileán glasála</string>
+    <string name="icon_colors_hue">Lí</string>
+    <string name="icon_colors_clock">Clog</string>
+    <string name="icon_colors_notifications">Fógraí</string>
+    <string name="icon_colors_wifi">Wi-Fi</string>
+    <string name="icon_colors_battery">Ceallraí</string>
+</resources>

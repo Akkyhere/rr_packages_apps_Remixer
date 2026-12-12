@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Mostrar o tempo dentro das esferas que teñen espazo para el</string>
     <string name="remixer_weather_service">Servizo do tempo</string>
     <string name="remixer_weather_page_summary">Tempo da pantalla de bloqueo e o que mostra</string>
+    <string name="weather_category_source">Orixe</string>
 </resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"သင်္ကေတ"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel ရိုးရာ</string>
+    <string name="remixer_now_playing_classic_tag">အဟောင်း Pixel များ</string>
+    <string name="remixer_now_playing_art">အယ်လ်ဘမ်ပုံ</string>
+    <string name="remixer_now_playing_art_tag">သီချင်း၏ ဖုံး</string>
+    <string name="remixer_now_playing_island">ကျွန်းသည်လည်း သုံးသည်</string>
+    <string name="remixer_now_playing_island_summary">ပစ်ဆယ်၏ ဦးဆောင်အိုင်ကွန်နှင့် ကဒ်၏ ပုံ</string>
+    <string name="remixer_now_playing_note">တူညီသည့်အခါတိုင်း အယ်လ်ဘမ်ပုံ ခဏအကြာတွင် ပေါ်လာသည်။ ရောက်မလာမချင်း သို့မဟုတ် သီချင်းတွင် ဖုံးမရှိပါက Pixel 2026 အိုင်ကွန် အစားထိုးပြသည်။</string>
+</resources>

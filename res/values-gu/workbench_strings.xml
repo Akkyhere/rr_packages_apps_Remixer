@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">વર્કબેન્ચ</string>
+    <string name="workbench_settings_summary">એક સ્ક્રીન પર પાંચ તાજેતરની ઍપ સુધી</string>
+    <string name="workbench_feature">વર્કબેન્ચ</string>
+    <string name="workbench_feature_summary">એક સ્ક્રીન પર તાજેતરની ઍપ એકસાથે વાપરો</string>
+    <string name="workbench_stage_off">Workbench બંધ છે</string>
+    <string name="workbench_stage_left">ડાબી બાજુ પટ્ટી</string>
+    <string name="workbench_stage_top">ઉપર પટ્ટી</string>
+    <string name="workbench_stage_flat">સપાટ નાની વિન્ડો</string>
+    <string name="workbench_stage_clipped">કાપેલી નાની વિન્ડો</string>
+    <string name="workbench_stage_tilted">ત્રાંસી નાની વિન્ડો</string>
+    <string name="workbench_layout">ડિફોલ્ટ લેઆઉટ</string>
+    <string name="workbench_layout_left">ડાબી બાજુ</string>
+    <string name="workbench_layout_left_summary">કૉલમમાં નાની વિન્ડો</string>
+    <string name="workbench_layout_top">ઉપર</string>
+    <string name="workbench_layout_top_summary">હરોળમાં નાની વિન્ડો</string>
+    <string name="workbench_windows">નાની વિન્ડો</string>
+    <string name="workbench_windows_flat">ફ્લેટ</string>
+    <string name="workbench_windows_clipped">કાપેલી</string>
+    <string name="workbench_windows_tilted">ત્રાંસી</string>
+    <string name="workbench_ways_in">પ્રવેશના માર્ગો</string>
+    <string name="workbench_recents_menu">તાજેતરના મેનૂ</string>
+    <string name="workbench_recents_menu_summary">ઍપના મેનૂમાં workbench પર મોકલો</string>
+    <string name="workbench_tile_title">ઝડપી સેટિંગ ટાઇલ</string>
+    <string name="workbench_tile_summary">ઝડપી સેટિંગમાં Workbench ટાઇલ</string>
+    <string name="workbench_shortcut_title">હોમ સ્ક્રીન શૉર્ટકટ</string>
+    <string name="workbench_shortcut_summary">હોમ સ્ક્રીન પર Workbench આઇકન</string>
+    <string name="workbench_shortcut_unavailable">આ લૉન્ચર શૉર્ટકટ પિન કરી શકતું નથી</string>
+    <string name="workbench_add">ઉમેરો</string>
+    <string name="workbench_added">ઉમેરાયેલ</string>
+    <string name="workbench_tile_adding">ઝડપી સેટિંગમાં Workbench ઉમેરાઈ રહ્યું છે</string>
+    <string name="workbench_shortcut_off">Workbench બંધ છે</string>
+    <string name="workbench_shortcut_request">Workbench શૉર્ટકટ ક્યાં મૂકવો તે પસંદ કરો</string>
+    <string name="workbench_add_failed">તે રીતે ઉમેરી શકાયું નથી</string>
+    <string name="workbench_save_failed">તે Workbench સેટિંગ સાચવી શકાઈ નહીં</string>
+</resources>

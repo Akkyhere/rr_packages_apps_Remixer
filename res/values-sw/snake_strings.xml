@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Nyoka"</string>
+    <string name="snake_new_game">Mchezo mpya</string>
+    <string name="snake_level">Kiwango</string>
+    <string name="snake_maze">Mtego</string>
+    <string name="snake_screen">"Skrini"</string>
+    <string name="snake_top_score">Alama ya juu</string>
+    <string name="snake_maze_none">Hakuna mtego</string>
+    <string name="snake_maze_box">Kisanduku</string>
+    <string name="snake_maze_tunnel">Handaki</string>
+    <string name="snake_screen_classic">Classic</string>
+    <string name="snake_screen_blue">"Samawati"</string>
+    <string name="snake_screen_night">"Usiku"</string>
+    <string name="snake_paused">"Umesitishwa"</string>
+    <string name="snake_continue">"Endelea"</string>
+    <string name="snake_game_over">Mchezo umekwisha!</string>
+    <string name="snake_your_score">Alama yako</string>
+    <string name="snake_new_top">Alama mpya ya juu</string>
+    <string name="snake_top">Juu <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Cheza tena</string>
+    <string name="snake_menu">"Menyu"</string>
+    <string name="snake_info">Kiwango <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Telezesha kwenye skrini kuongoza, au tumia 2 4 6 8</string>
+    <string name="snake_back">Rudi kwa Ring sync</string>
+    <string name="snake_key_up">Juu</string>
+    <string name="snake_key_down">Chini</string>
+    <string name="snake_key_left">"Kushoto"</string>
+    <string name="snake_key_right">"Kulia"</string>
+    <string name="snake_key_ok">"Sawa"</string>
+</resources>

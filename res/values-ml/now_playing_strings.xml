@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"ഐക്കൺ"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel ക്ലാസിക്</string>
+    <string name="remixer_now_playing_classic_tag">പഴയ Pixel-കൾ</string>
+    <string name="remixer_now_playing_art">ആൽബം ആർട്ട്</string>
+    <string name="remixer_now_playing_art_tag">ഗാനത്തിന്റെ കവർ</string>
+    <string name="remixer_now_playing_island">ഐലൻഡും ഇത് ഉപയോഗിക്കുന്നു</string>
+    <string name="remixer_now_playing_island_summary">പില്ലിന്റെ തുടക്കവും കാർഡിലെ ചിത്രവും</string>
+    <string name="remixer_now_playing_note">ഓരോ മാച്ചിനും ശേഷം ആൽബം ആർട്ട് അല്പസമയത്തിനകം കാണിക്കും. അത് എത്തുന്നതുവരെ, അല്ലെങ്കിൽ ഗാനത്തിന് കവർ ഇല്ലെങ്കിൽ, Pixel 2026 ഐക്കൺ പകരം നിൽക്കും.</string>
+</resources>

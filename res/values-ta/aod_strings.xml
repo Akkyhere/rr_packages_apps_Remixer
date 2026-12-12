@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"திரையை எப்போதும் ஆனில் வை"</string>
+    <string name="aod_mode">எப்போது காட்டும்</string>
+    <string name="aod_mode_settings">அமைப்புகளில் உள்ளபடி</string>
+    <string name="aod_mode_all_day">நாள் முழுவதும்</string>
+    <string name="aod_mode_scheduled">"திட்டமிடப்பட்டது"</string>
+    <string name="aod_mode_tap_lift">தட்டு அல்லது தூக்கு</string>
+    <string name="aod_mode_notifications">புதிய அறிவிப்புகள் மட்டும்</string>
+    <string name="aod_mode_scheduled_window">திட்டமிடப்பட்டது · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">தொடக்கம்</string>
+    <string name="aod_to">முடிவு</string>
+    <string name="aod_face">"முகம்"</string>
+    <string name="aod_minmode_title">குறைந்தபட்ச எப்போதும்-காட்சி பயன்முறை</string>
+    <string name="aod_minmode_summary">Google Maps போன்ற ஆதரவு பயன்பாடுகள் எப்போதும்-காட்சிக்கு பதிலாக குறைந்த ஆற்றல் திரையைக் காட்ட அனுமதி</string>
+    <string name="aod_footer">நாள் முழுவதும், தொட்டோ தூக்கியோ, புதிய அறிவிப்புகள் மட்டும்: ஆல்வேஸ்-ஆன் டிஸ்ப்ளே அமைப்புகளை ஒருமுறை மட்டுமே மாற்றும்; பின்னர் அமைப்புகளில் மாற்றிக்கொள்ளலாம். திட்டமிட்டது: திரை அணைந்த அடுத்த முறையிலிருந்து தொடக்கத்தில் ஆல்வேஸ்-ஆன் டிஸ்ப்ளே இயக்கப்பட்டு, முடிவில் அணைக்கப்படும். நைட்ஸ்டாண்ட் இயங்கும்போதோ அல்லது பேட்டரி சேமிப்பான் ஆல்வேஸ்-ஆன் டிஸ்ப்ளேவை இடைநிறுத்தும்போதோ இது காத்திருக்கும்.</string>
+</resources>

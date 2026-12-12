@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Sein- &amp; Wi-Fi-ikone</string>
+    <string name="remixer_signal_icon">Mobiele sein</string>
+    <string name="remixer_wifi_icon">"Wi-fi"</string>
+    <string name="remixer_icon_deck_signal">Sein</string>
+    <string name="remixer_icon_style_stock">Standaard</string>
+    <string name="remixer_icon_style_signal_deck">Seindek</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi-dek</string>
+    <string name="remixer_icon_style_deck_description">%1$s-dek: %2$s</string>
+    <string name="remixer_icon_style_previous">Vorige styl</string>
+    <string name="remixer_icon_style_next">Volgende styl</string>
+    <string name="remixer_icon_style_matched">Gepaarde pasmaat</string>
+    <string name="remixer_icon_style_mixed">Meng &amp; pas</string>
+    <string name="remixer_icon_style_link">Hou sein en Wi-Fi gepas</string>
+    <string name="remixer_icon_style_unlink">Meng sein- en Wi-Fi-stylte</string>
+    <string name="remixer_icon_style_level">Sterkte %1$d</string>
+    <string name="remixer_icon_style_weaker">Swakker sein</string>
+    <string name="remixer_icon_style_stronger">Sterker sein</string>
+    <string name="remixer_icon_style_no_internet">Wys geen internet nie</string>
+    <string name="remixer_icon_style_apply">"Pas toe"</string>
+    <string name="remixer_icon_style_applied">Toegepas</string>
+    <string name="remixer_icon_style_restart_title">Herbegin Stelselgebruikerkoppelvlak?</string>
+    <string name="remixer_icon_style_restart_message">Die statusbalk herbegin om die nuwe ikone te laai.</string>
+    <string name="remixer_icon_style_sims_title">Afsonderlike SIM-ikone</string>
+    <string name="remixer_icon_style_sims_summary">Elke SIM kry sy eie ikoon in jou styl, in plaas van Android se gestapelde een</string>
+    <string name="remixer_icon_style_restart">"Herbegin"</string>
+    <string name="remixer_icon_style_failed">Kon nie die ikone verander nie</string>
+</resources>

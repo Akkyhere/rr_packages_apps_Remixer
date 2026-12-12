@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Докато сензорът за близост е закрит, екранът не се включва и докосванията се игнорират</string>
     <string name="screen_on_time_title">Време с включен екран</string>
     <string name="screen_on_time_summary">Показване на времето с включен екран от последното пълно зареждане на заключения екран при зареждане и на панела за Battery Saver</string>
+    <string name="lockscreen_shortcut_swipe_title">Плъзгане нагоре при преки пътища</string>
+    <string name="lockscreen_shortcut_swipe_summary">Плъзнете преки пътища от заключен екран нагоре, за да ги използвате</string>
+    <string name="lockscreen_tap_ambient_title">Докоснете, за да покажете постоянния дисплей</string>
+    <string name="lockscreen_tap_ambient_summary">Докосване, докато екранът е изключен, показва постоянния дисплей вместо събуждане на телефона</string>
+    <string name="lock_category_unlock">Отключване</string>
+    <string name="unlock_to_home_title">След отключване</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Връщане към последното приложение</item>
+        <item>Към началния екран след PIN, шаблон или парола</item>
+        <item>Винаги към началния екран</item>
+    </string-array>
 </resources>

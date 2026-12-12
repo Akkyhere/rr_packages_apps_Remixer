@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Umugca we-Flatline eduze kwesikhathi</string>
     <string name="sb_clock_flatline_summary">Umugca wenhliziyo ye-RR ngaphakathi kwechip: uyashaya ngomculo, uphakama lapho isaziso sifika</string>
+    <string name="sb_privacy_indicators_category">Izikhombisi zobumfihlo</string>
+    <string name="sb_mic_camera_indicator_title">Isikhombisi somakrofoni nekhamera</string>
+    <string name="sb_mic_camera_indicator_summary">Bonisa isikhombisi uma uhlelo lokusebenza lusebenzisa imakrofoni noma ikhamera</string>
+    <string name="sb_location_indicator_title">Isikhombisi sendawo</string>
+    <string name="sb_location_indicator_summary">Bonisa isikhombisi uma uhlelo lokusebenza lusebenzisa indawo</string>
+    <string name="sb_projection_indicator_title">Isikhombisi sokwabelana ngesikrini</string>
+    <string name="sb_projection_indicator_summary">Bonisa isikhombisi uma isikrini sabelwana ngaso noma sirekhodiwe</string>
 </resources>

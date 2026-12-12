@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">የመሳሪያዎች ረድፍ</string>
     <string name="sidebar_tools_summary">ቅጽበታዊ ገፅ ዕይታና የባትሪ ብርሃን ከመተግበሪያዎችዎ በታች</string>
     <string name="sidebar_footer">መያዣው በአክሰንት ቀለምዎ የቀጭን መስመር ነው፤ በጠርዙ ላይ ለማንቀሳቀስ ይጎትቱት። በእጅ ምልክት የአሰሳ ሁነታ መያዣው የራሱን ክፍል ብቻ ይሸፍናል፤ ወደ ኋላ መመለስ በሌላው ጠርዝ ላይ ይሰራል።</string>
+    <string name="pie_category_where">የሚከፈትበት ቦታ</string>
+    <string name="pie_category_look">ቅንብር</string>
+    <string name="three_finger_swipe_title">በሶስት ጣቶች ወደ ታች ማንሸራተት</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>ምንም እርምጃ የለም</item>
+        <item>"ቅጽበታዊ ገፅ ዕይታ"</item>
+        <item>ከፊል ቅጽበታዊ ገፅ ዕይታ</item>
+        <item>"የቅርብ ጊዜ መተግበሪያዎች"</item>
+        <item>የመጨረሻ መተግበሪያ</item>
+        <item>"የተከፈለ ማያ ገጽ"</item>
+        <item>"ካሜራ ክፈት"</item>
+        <item>ሙዚቃ አጫውት ወይም አቁም</item>
+        <item>የድምፅ ሁነታን ቀይር</item>
+        <item>"ማያ ገጽን አጥፋ"</item>
+        <item>"ረዳት"</item>
+    </string-array>
 </resources>

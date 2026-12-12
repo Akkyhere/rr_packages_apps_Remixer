@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">પ્રોક્સિમિટી સેન્સર ઢંકાયેલું હોય ત્યારે સ્ક્રીન ચાલુ થતી નથી અને ટચ અવગણાય છે</string>
     <string name="screen_on_time_title">સ્ક્રીન ચાલુ રહેવાનો સમય</string>
     <string name="screen_on_time_summary">ચાર્જિંગ દરમિયાન અને બૅટરી સેવર ટાઇલ પર, છેલ્લી પૂરી ચાર્જિંગ પછીનો સ્ક્રીન ચાલુ રહેવાનો સમય લૉક સ્ક્રીન પર બતાવો</string>
+    <string name="lockscreen_shortcut_swipe_title">શૉર્ટકટ પર ઉપર સ્વાઇપ કરો</string>
+    <string name="lockscreen_shortcut_swipe_summary">લૉક સ્ક્રીન શૉર્ટકટને ઉપયોગ કરવા ઉપર ખેંચો</string>
+    <string name="lockscreen_tap_ambient_title">એમ્બિયન્ટ બતાવવા ટૅપ કરો</string>
+    <string name="lockscreen_tap_ambient_summary">સ્ક્રીન બંધ હોય ત્યારે ટૅપ કરવાથી ફોન જાગવાને બદલે એમ્બિયન્ટ ડિસ્પ્લે બતાવે છે</string>
+    <string name="lock_category_unlock">અનલૉક થઈ રહ્યું છે</string>
+    <string name="unlock_to_home_title">અનલૉક કર્યા પછી</string>
+    <string-array name="unlock_to_home_entries">
+        <item>છેલ્લી ઍપ પર પાછા જાઓ</item>
+        <item>PIN, પૅટર્ન અથવા પાસવર્ડ પછી હોમ પર જાઓ</item>
+        <item>હંમેશાં હોમ પર જાઓ</item>
+    </string-array>
 </resources>

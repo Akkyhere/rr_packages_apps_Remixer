@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Ndërsa sensori i afërsisë është i mbuluar, ekrani nuk ndizet dhe injoron prekjet</string>
     <string name="screen_on_time_title">Koha me ekranin e ndezur</string>
     <string name="screen_on_time_summary">Shfaq kohën e ekranit të ndezur që nga ngarkimi i plotë i fundit në ekranin e kyçjes gjatë ngarkimit dhe te pllakëza e Battery Saver</string>
+    <string name="lockscreen_shortcut_swipe_title">Rrëshqit lart te shkurtoret</string>
+    <string name="lockscreen_shortcut_swipe_summary">Tërhiq një shkurtore të ekranit të kyçjes lart për ta përdorur</string>
+    <string name="lockscreen_tap_ambient_title">Prek për të shfaqur ambientin</string>
+    <string name="lockscreen_tap_ambient_summary">Një prekje kur ekrani është i fikur shfaq ekranin ambient në vend që të zgjojë telefonin</string>
+    <string name="lock_category_unlock">Zhbllokimi</string>
+    <string name="unlock_to_home_title">Pas zhbllokimit</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Kthehu te aplikacioni i fundit</item>
+        <item>Shko në ekranin bazë pas një PIN-i, modeli ose fjalëkalimi</item>
+        <item>Shko gjithmonë në ekranin bazë</item>
+    </string-array>
 </resources>

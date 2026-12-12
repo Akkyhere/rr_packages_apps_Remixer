@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Työpöytä</string>
+    <string name="workbench_settings_summary">Enintään viisi viimeaikaista sovellusta yhdellä näytöllä</string>
+    <string name="workbench_feature">Työpöytä</string>
+    <string name="workbench_feature_summary">Käytä viimeaikaisia sovelluksia yhdessä näytöllä</string>
+    <string name="workbench_stage_off">Workbench on pois käytöstä</string>
+    <string name="workbench_stage_left">Kaista vasemmalla</string>
+    <string name="workbench_stage_top">Kaista ylhäällä</string>
+    <string name="workbench_stage_flat">Litteät pienet ikkunat</string>
+    <string name="workbench_stage_clipped">Leikatut pienet ikkunat</string>
+    <string name="workbench_stage_tilted">Kallistetut pienet ikkunat</string>
+    <string name="workbench_layout">Oletusasettelu</string>
+    <string name="workbench_layout_left">Vasemmalla</string>
+    <string name="workbench_layout_left_summary">Pienet ikkunat pystyrivissä</string>
+    <string name="workbench_layout_top">Ylhäällä</string>
+    <string name="workbench_layout_top_summary">Pienet ikkunat vaakarivissä</string>
+    <string name="workbench_windows">Pienet ikkunat</string>
+    <string name="workbench_windows_flat">Tasainen</string>
+    <string name="workbench_windows_clipped">Leikattu</string>
+    <string name="workbench_windows_tilted">Kallistettu</string>
+    <string name="workbench_ways_in">Tavat avata</string>
+    <string name="workbench_recents_menu">Viimeaikaisten valikko</string>
+    <string name="workbench_recents_menu_summary">Lähetä Workbenchiin sovelluksen valikosta</string>
+    <string name="workbench_tile_title">Pikaasetusten laatta</string>
+    <string name="workbench_tile_summary">Workbench-laatta pikaasetuksissa</string>
+    <string name="workbench_shortcut_title">Aloitusnäytön pikakuvake</string>
+    <string name="workbench_shortcut_summary">Työpöytä-kuvake aloitusnäytöllä</string>
+    <string name="workbench_shortcut_unavailable">Tämä käynnistin ei voi kiinnittää pikakuvakkeita</string>
+    <string name="workbench_add">Lisää</string>
+    <string name="workbench_added">Lisätty</string>
+    <string name="workbench_tile_adding">Työpöydän lisääminen pika-asetuksiin</string>
+    <string name="workbench_shortcut_off">Työpöytä on pois päältä</string>
+    <string name="workbench_shortcut_request">Valitse, mihin Työpöydän pikakuvake lisätään</string>
+    <string name="workbench_add_failed">Tällä tavalla lisääminen ei onnistunut</string>
+    <string name="workbench_save_failed">Työpöydän asetusta ei voitu tallentaa</string>
+</resources>

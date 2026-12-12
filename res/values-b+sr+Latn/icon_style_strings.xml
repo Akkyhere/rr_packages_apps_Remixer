@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Ikone signala &amp; Wi-Fi</string>
+    <string name="remixer_signal_icon">Mobilni signal</string>
+    <string name="remixer_wifi_icon">"WiFi"</string>
+    <string name="remixer_icon_deck_signal">Signal</string>
+    <string name="remixer_icon_style_stock">Podrazumevano</string>
+    <string name="remixer_icon_style_signal_deck">Set signala</string>
+    <string name="remixer_icon_style_wifi_deck">Set za Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">%1$s set: %2$s</string>
+    <string name="remixer_icon_style_previous">Prethodni stil</string>
+    <string name="remixer_icon_style_next">Sledeći stil</string>
+    <string name="remixer_icon_style_matched">Upareni par</string>
+    <string name="remixer_icon_style_mixed">Mešaj &amp; uparivaj</string>
+    <string name="remixer_icon_style_link">Zadrži signal i Wi-Fi uparene</string>
+    <string name="remixer_icon_style_unlink">Mešaj stilove signala i Wi-Fi-ja</string>
+    <string name="remixer_icon_style_level">Jačina %1$d</string>
+    <string name="remixer_icon_style_weaker">Slabiji signal</string>
+    <string name="remixer_icon_style_stronger">Jači signal</string>
+    <string name="remixer_icon_style_no_internet">Prikaži bez interneta</string>
+    <string name="remixer_icon_style_apply">"Primeni"</string>
+    <string name="remixer_icon_style_applied">Primenjeno</string>
+    <string name="remixer_icon_style_restart_title">Ponovo pokrenuti SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Statusna traka se ponovo pokreće da učita nove ikone.</string>
+    <string name="remixer_icon_style_sims_title">Odvojene ikone SIM-a</string>
+    <string name="remixer_icon_style_sims_summary">Svaka SIM kartica dobija svoju ikonu u vašem stilu, umesto Android-ove zbirne</string>
+    <string name="remixer_icon_style_restart">"Restartuj"</string>
+    <string name="remixer_icon_style_failed">Ikone nisu mogle biti promenjene</string>
+</resources>

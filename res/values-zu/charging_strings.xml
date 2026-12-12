@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Isithombe sokushaja</string>
+    <string name="charging_animation_summary">Idlala kanye lapho uxhuma</string>
+    <string name="charging_animation_switch">Yenza ibe namaqhaza uma uxhunyiwe</string>
+    <string name="charging_previous">Isitayela sangaphambili</string>
+    <string name="charging_next">Isitayela esilandelayo</string>
+    <string name="charging_try">Zama esikrinini sokukhiya</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Abenzi</string>
+    <string name="charging_tab_roms">ROM zabanye</string>
+    <string name="charging_apply">"Faka"</string>
+    <string name="charging_applied">Kusetshenzisiwe</string>
+    <string name="charging_off">"Valiwe"</string>
+    <string name="charging_off_source">Akukho okudlalayo uma uxhuma</string>
+    <string name="charging_style_rr_neon">Ukuvuselelwa kwe-neon</string>
+    <string name="charging_style_rr_defib">Idefibrillator</string>
+    <string name="charging_style_rr_pulse">Indandatho ye-Pulse</string>
+    <string name="charging_style_pixel">Ukuqhaqhazela kwe-Pixel</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">Ikhaphsuli ye-One UI</string>
+    <string name="charging_style_hyperos">Amabhamuza we-HyperOS</string>
+    <string name="charging_style_originos">Ibhola le-OriginOS</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Ukuqhaqhazela kwe-Glyph</string>
+    <string name="charging_style_bliss_flash">"Ifuleshi"</string>
+    <string name="charging_style_bliss_glow">Umunyu wokukhanya</string>
+    <string name="charging_style_bliss_battery">Ukugcwaliswa kwebhethri</string>
+    <string name="charging_source_rr">I-RR yokuqala</string>
+    <string name="charging_source_oneplus">OnePlus · isiteji sibonisa umdwebo</string>
+    <string name="charging_source_samsung">Isitayela se-Samsung</string>
+    <string name="charging_source_xiaomi">Isitayela se-Xiaomi</string>
+    <string name="charging_source_vivo">Isitayela se-vivo</string>
+    <string name="charging_source_huawei">Isitayela se-Huawei</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"Lutho"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Ejwayelekile</string>
+    <string name="charging_speed_fast">"Sheshayo"</string>
+    <string name="charging_speed_super">Kushesha kakhulu</string>
+    <string name="charging_label_normal">"Iyashaja"</string>
+    <string name="charging_label_fast">"Ishaja ngokushesha"</string>
+    <string name="charging_label_super">Ukushaja okusheshayo kakhulu</string>
+    <string name="charging_effects_title">Imiphumela yesikrini sokukhiya</string>
+    <string name="charging_effects_switch">Imiphumela uma useshaja</string>
+    <string name="charging_effects_off">"Valiwe"</string>
+    <string name="charging_effects_on">Kuvulekile · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Imiphumela ye-Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> kwe-<xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Ukushaja · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Khiya isikrini"</string>
+    <string name="charging_effects_aod">Kuvulekile njalo</string>
+    <string name="charging_effects_color">Umbala</string>
+    <string name="charging_effects_green">"Okuluhlaza okotshani"</string>
+    <string name="charging_effects_accent">Umbala oyinhloko</string>
+    <string name="charging_effects_rainbow">Rainbow</string>
+    <string name="charging_effects_opacity">Ukungaqondakali</string>
+    <string name="charging_effects_glow">Ukukhanya</string>
+    <string name="charging_effects_image_opacity">Ukungaboni kwesithombe</string>
+    <string name="charging_effects_image_strength">Ukugeleza kwesithombe</string>
+    <string name="charging_effects_image_n">Isithombe <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Umsinga wamabhamuza</string>
+    <string name="charging_effect_neon">Ukufafaza kwe-neon</string>
+    <string name="charging_effect_beams">Imisebe</string>
+    <string name="charging_effect_plasma">"I-Plasma"</string>
+    <string name="charging_effect_sparks">Izikhwezi ze-Quantum</string>
+    <string name="charging_effect_nebula">I-Nebula</string>
+    <string name="charging_effect_matrix">Imatrikisi yedijithali</string>
+    <string name="charging_effect_geoflow">I-Geoflow</string>
+    <string name="charging_effect_image_flow">Ukugeleza kwesithombe</string>
+    <string name="charging_effect_image_lines">Imigqa yesithombe</string>
+</resources>

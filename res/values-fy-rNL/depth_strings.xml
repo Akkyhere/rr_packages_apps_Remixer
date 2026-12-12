@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">Klok</string>
+    <string name="depth_clock">Klok</string>
+    <string name="depth_adjust_done">Foltôge</string>
+    <string name="depth_tilt_off">Ut</string>
+    <string name="depth_reset">Opnij ynstelle</string>
+    <string name="depth_tool_undo">Ungedien meitsje</string>
+    <string name="depth_smaller">Lytser</string>
+    <string name="depth_replace">Ferfange</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Икона"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel classic</string>
+    <string name="remixer_now_playing_classic_tag">По-стари Pixel</string>
+    <string name="remixer_now_playing_art">Обложка на албума</string>
+    <string name="remixer_now_playing_art_tag">Обложката на песента</string>
+    <string name="remixer_now_playing_island">Използва се и от Island</string>
+    <string name="remixer_now_playing_island_summary">Началото на pill и снимката на картата</string>
+    <string name="remixer_now_playing_note">Обложката на албума се показва след всяко съвпадение. Докато пристигне или когато песента няма обложка, вместо нея се показва иконата Pixel 2026.</string>
+</resources>

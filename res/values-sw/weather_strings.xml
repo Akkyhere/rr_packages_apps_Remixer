@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Onyesha hali ya hewa ndani ya nyuso za saa zenye nafasi ya kutosha</string>
     <string name="remixer_weather_service">Huduma ya hali ya hewa</string>
     <string name="remixer_weather_page_summary">Hali ya hewa ya skrini iliyofungwa na inachoonyesha</string>
+    <string name="weather_category_source">Chanzo</string>
 </resources>

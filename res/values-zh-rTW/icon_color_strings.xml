@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">圖示顏色</string>
+    <string name="icon_colors_default">"預設"</string>
+    <string name="icon_colors_accent">強調色</string>
+    <string name="icon_colors_custom">自定義</string>
+    <string name="icon_colors_wallpaper">"桌布"</string>
+    <string name="icon_colors_app">白色應用程式</string>
+    <string name="icon_colors_lock">"螢幕鎖定"</string>
+    <string name="icon_colors_lock_summary">鎖定螢幕上的圖示、運營商名稱和電池</string>
+    <string name="icon_colors_shade">通知欄頂部</string>
+    <string name="icon_colors_shade_summary">時鐘、圖示和電池位於快速設定上方</string>
+    <string name="icon_colors_warnings">電池提醒</string>
+    <string name="icon_colors_warnings_summary">綠色表示充電中，紅色表示電量低，琥珀色表示省電模式</string>
+    <string name="icon_colors_hue">"色調"</string>
+    <string name="icon_colors_pick">選擇任意顏色</string>
+    <string name="icon_colors_pick_summary">可使用任意顏色。深色和淺色條形會分別使用該顏色的一個色調，並保持易讀。</string>
+    <string name="icon_colors_parts">為這些著色</string>
+    <string name="icon_colors_clock">時鐘</string>
+    <string name="icon_colors_notifications">"通知"</string>
+    <string name="icon_colors_signal">移動訊號</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"電池"</string>
+    <string name="icon_colors_other">其他圖示</string>
+    <string name="icon_colors_traffic">網路流量</string>
+    <string name="icon_colors_note">即時生效，無需重啟 SystemUI。訊號和 Wi-Fi 沿用“訊號與 Wi-Fi 圖示”下選擇的樣式。</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Ibhentshi lokusebenza</string>
+    <string name="workbench_settings_summary">Izinhlelo zokusebenza zakamuva ezimbalwa ngesikrini esisodwa</string>
+    <string name="workbench_feature">Ibhentshi lokusebenza</string>
+    <string name="workbench_feature_summary">Sebenzisa izinhlelo zokusebenza zakamuva ndawonye ngesikrini esisodwa</string>
+    <string name="workbench_stage_off">I-Workbench icishiwe</string>
+    <string name="workbench_stage_left">Ibhande ngakwesobunxele</string>
+    <string name="workbench_stage_top">Ibhande phezulu</string>
+    <string name="workbench_stage_flat">Izigaxa ezincane ezingenamaphethelo</string>
+    <string name="workbench_stage_clipped">Izigaxa ezincane ezinqunyiwe</string>
+    <string name="workbench_stage_tilted">Izigaxa ezincane ezithambekile</string>
+    <string name="workbench_layout">Isakhiwo esizenzakalelayo</string>
+    <string name="workbench_layout_left">Ngakwesobunxele</string>
+    <string name="workbench_layout_left_summary">Izigaxa ezincane ngekholomu</string>
+    <string name="workbench_layout_top">Phezulu</string>
+    <string name="workbench_layout_top_summary">Izigaxa ezincane ngomugqa</string>
+    <string name="workbench_windows">Izigaxa ezincane</string>
+    <string name="workbench_windows_flat">Okulinganayo</string>
+    <string name="workbench_windows_clipped">Inqunyiwe</string>
+    <string name="workbench_windows_tilted">Ithambekile</string>
+    <string name="workbench_ways_in">Izindlela zokungena</string>
+    <string name="workbench_recents_menu">Imenyu yezinhlelo zakamuva</string>
+    <string name="workbench_recents_menu_summary">Thumela ku-workbench kumenyu ye-app</string>
+    <string name="workbench_tile_title">Ithayela lezilungiselelo ezisheshayo</string>
+    <string name="workbench_tile_summary">Ithayela le-Workbench ku-quick settings</string>
+    <string name="workbench_shortcut_title">Isinqamuleli sesikrini sasekhaya</string>
+    <string name="workbench_shortcut_summary">Isithonjana se-Workbench esikrinini sasekhaya</string>
+    <string name="workbench_shortcut_unavailable">Lo mshayeli awukwazi ukuphina izinqamuleli</string>
+    <string name="workbench_add">Engeza</string>
+    <string name="workbench_added">Okungezelelwe</string>
+    <string name="workbench_tile_adding">Ukungeza i-Workbench emasethingeni asheshayo</string>
+    <string name="workbench_shortcut_off">I-Workbench icimile</string>
+    <string name="workbench_shortcut_request">Khetha lapho ofuna ukubeka khona inqamuleli ye-Workbench</string>
+    <string name="workbench_add_failed">Akukwazanga ukungeza ngale ndlela</string>
+    <string name="workbench_save_failed">Akukwazanga ukugcina leso socansi se-Workbench</string>
+</resources>

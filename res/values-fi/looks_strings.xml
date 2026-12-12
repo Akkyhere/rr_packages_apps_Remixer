@@ -73,4 +73,8 @@
         <item>Eri tila jokaisella lukituksen avauksella</item>
         <item>Eri tila joka päivä</item>
     </string-array>
+    <string name="looks_rename">"Nimeä uudelleen"</string>
+    <string name="looks_part_shortcuts">Lukitusnäytön pikavalinnat</string>
+    <string name="looks_shortcuts_swipe">Pyyhkäise ylös tai paina pitkään käyttääksesi</string>
+    <string name="looks_shortcuts_hold">Käytä painamalla pitkään</string>
 </resources>

@@ -65,4 +65,8 @@
         <item>Ар бир кулпуну ачканда башка Look</item>
         <item>Ар бир күнү башка Look</item>
     </string-array>
+    <string name="looks_rename">"Аталышын өзгөртүү"</string>
+    <string name="looks_part_shortcuts">Кулпуланган экрандын ыкчам баскычтары</string>
+    <string name="looks_shortcuts_swipe">Жогору сыпыруу же узак басуу менен колдонуу</string>
+    <string name="looks_shortcuts_hold">Узак басып колдонуу</string>
 </resources>

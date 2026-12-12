@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Прикажи време во лицата на часовникот каде има место за тоа</string>
     <string name="remixer_weather_service">Услуга за време</string>
     <string name="remixer_weather_page_summary">Времето на заклучен екран и што прикажува</string>
+    <string name="weather_category_source">Извор</string>
 </resources>

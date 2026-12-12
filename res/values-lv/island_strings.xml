@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Island</string>
+    <string name="island_summary">Aktīvās darbības ap kameru</string>
+    <string name="island_show">Rādīt salu</string>
+    <string name="island_preview">Priekšskatījums: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Visi"</string>
+    <string name="island_size">"Lielums"</string>
+    <string name="island_pill">Kapsula</string>
+    <string name="island_pill_summary">Cik plats ir Island. 100 ir standarta</string>
+    <string name="island_thickness">Biezums</string>
+    <string name="island_thickness_summary">Cik augsts ir Island. Zemāka vērtība padara to plānāku</string>
+    <string name="island_lens">Kameras izgriezums</string>
+    <string name="island_lens_summary">Aplis ap kameras izgriezumu. 100 atbilst izgriezumam, un tas paliek pārklāts</string>
+    <string name="island_look">Izskats</string>
+    <string name="island_rim">Malas krāsa</string>
+    <string name="island_apply">"Lietot"</string>
+    <string name="island_applied">Piemērots</string>
+    <string name="island_sweep">Slaucīt</string>
+    <string name="island_surface">Virsma</string>
+    <string name="island_rim_strength">Malas spīduma stiprums</string>
+    <string name="island_rim_strength_summary">Kontūras intensitāte ap Pill un atvērto kartīti</string>
+    <string name="island_card_density">Kartīšu blīvums</string>
+    <string name="island_motion">Kustības un žesti</string>
+    <string name="island_motion_summary">Kad dodaties sākumā no tās lietotnes</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Otra aktivitāte atdalās kā burbulis</string>
+    <string name="island_card_swipe">Kartītes horizontālais pavilkums</string>
+    <string name="island_bubble_swipe">Burbuļa horizontālais pavilkums</string>
+    <string name="island_tap_action">Darbība pieskaroties</string>
+    <string name="island_hold_action">Darbība ilgi turot</string>
+    <string name="island_card_timeout">Kartītes automātiska sakļaušana</string>
+    <string name="island_sweep_category">Malas slaucīšana</string>
+    <string name="island_sweep_glow">Statusa slaucīšanas spīdums</string>
+    <string name="island_sweep_glow_summary">Īss malas gaismas loks noteiktos Island notikumos</string>
+    <string name="island_sweep_color">Pārklājuma krāsa</string>
+    <string name="island_sweep_style">Slaucīšanas stils</string>
+    <string name="island_sweep_events">Slaucīšanas aktivizētāji</string>
+    <string name="island_shows">Ko rādīt</string>
+    <string name="island_shows_ringer">Zvana signāls</string>
+    <string name="island_calls_messages">Zvani un ziņas</string>
+    <string name="island_photo_first">Vispirms fotogrāfija</string>
+    <string name="island_photo_first_summary">Zvanītāja vai sūtītāja fotoattēls 3 s, pēc tam lietotnes ikona</string>
+    <string name="island_messages_popup">Ziņas uzmanības paziņojumu vietā</string>
+    <string name="island_messages_popup_summary">Sarunas tiek rādītas Island, nevis kā heads-up paziņojumi</string>
+    <string name="island_message_preview">Ziņas priekšskatījums</string>
+    <string name="island_message_preview_summary">Rādīt ziņas saturu, nevis tikai sūtītāju</string>
+    <string name="island_all_popups">Visi uznirstošie paziņojumi</string>
+    <string name="island_all_popups_summary">Novirzīt steidzamos brīdinājumus uz salu, izmantojot drošo filtru</string>
+    <string name="island_extras">Papildu kartītes</string>
+    <string name="island_music_art_blur">Izplūdis albuma fons</string>
+    <string name="island_music_art_blur_summary">Maigs vāka krāsojums aiz mūzikas kartītes</string>
+    <string name="island_charging_persistent">Turēt uzlādes laikā</string>
+    <string name="island_charging_persistent_summary">Palikt statusa joslā, līdz atvienots no lādētāja</string>
+    <string name="island_buds_persistent">Turēt austiņas Island</string>
+    <string name="island_buds_persistent_summary">Izslēgts rāda īsu savienojuma ziņojumu; ieslēgts paliek, kamēr ir savienots</string>
+    <string name="island_battery">"Akumulators"</string>
+    <string name="island_calm_bars">Klusie stabiņi</string>
+    <string name="island_calm_bars_summary">Mūzikas stabiņi paliek nekustīgi albuma krāsā</string>
+    <string name="island_hide_fullscreen">Slēpt pilnekrāna lietotnēs</string>
+    <string name="island_hide_fullscreen_summary">Spēlēs un videoklipos paliek viss ekrāns</string>
+    <string name="island_fullscreen_mode">Pilnekrāna uzvedība</string>
+    <string name="island_hide_landscape">Paslēpt ainavas režīmā</string>
+    <string name="island_footer">Nekas nezīmējas, ja nekas nemainās. Taimeri atjaunojas reizi sekundē, un tikai tad, kad tos varat redzēt.</string>
+    <string-array name="island_looks">
+        <item>Ap</item>
+        <item>Stikls</item>
+        <item>Neona</item>
+        <item>Spoks</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Darbības"</item>
+        <item>Akcents</item>
+        <item>"Pelēka"</item>
+        <item>"Izslēgts"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dinamiska Monet nokrāsa</item>
+        <item>Pilnīgi melns AMOLED</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Kompakts</item>
+        <item>Standarta</item>
+        <item>Plašs</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Ielidošana</item>
+        <item>Pacelšana</item>
+        <item>Absorbēšana</item>
+        <item>"Izslēgts"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Viedi (noraidīt vienu, lapot vairākus)</item>
+        <item>Vienmēr noraidīt</item>
+        <item>Pārslēgt tikai kartītes</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Nerādīt"</item>
+        <item>Apmainīt ar galveno Pill</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Atvērt kartīti</item>
+        <item>"Atvērt lietotni"</item>
+        <item>Galvenā darbība (atskaņot/pauzēt)</item>
+        <item>Samazināt līdz lokam</item>
+        <item>"Nerādīt"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Izslēgts"</item>
+        <item>"5 sekundes"</item>
+        <item>8 sekundes</item>
+        <item>"15 sekundes"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Aktivitātes / albuma krāsa</item>
+        <item>Akcentkrāsa</item>
+        <item>Prizmas spektrs</item>
+        <item>Tīri balta</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Ass (0,9 s)</item>
+        <item>Līdzsvarota (1,2 s)</item>
+        <item>Maiga (1,8 s)</item>
+        <item>Dubultā orbīta</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Jauni brīdinājumi"</item>
+        <item>Celiņa maiņa</item>
+        <item>"Notiek uzlāde"</item>
+        <item>Kartītes atvēršana</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Slēpt visu</item>
+        <item>Tikai zvani un kritiski brīdinājumi</item>
+        <item>Tikai spoka kameras gredzens</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Mūzika"</item>
+        <item>"Ziņojums"</item>
+        <item>Taimeris</item>
+        <item>Zvans</item>
+        <item>"Notiek uzlāde"</item>
+        <item>Rezultāts</item>
+        <item>"Atbloķēt"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Mūzika"</item>
+        <item>"Ziņojumi"</item>
+        <item>"Zvani"</item>
+        <item>Taimeri</item>
+        <item>Hronometrs</item>
+        <item>"Ekrāna ierakstīšana"</item>
+        <item>"Notiek uzlāde"</item>
+        <item>Tiešraides rezultāti</item>
+        <item>Navigācija</item>
+        <item>Tiešraides atjauninājumi</item>
+        <item>Balss ierakstīšana</item>
+        <item>"Atbloķēt"</item>
+        <item>Brīdinājumu slīdnis</item>
+        <item>"Lukturītis"</item>
+        <item>"Lejupielādes"</item>
+        <item>Austiņas</item>
+        <item>"Tīklājs"</item>
+        <item>VPN</item>
+        <item>"Tagad atskaņo"</item>
+        <item>"Apraide"</item>
+        <item>"Zems akumulatora uzlādes līmenis"</item>
+        <item>"Netraucēt"</item>
+        <item>"Starpliktuve"</item>
+    </string-array>
+</resources>

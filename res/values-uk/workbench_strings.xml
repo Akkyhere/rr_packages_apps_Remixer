@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Робоча зона</string>
+    <string name="workbench_settings_summary">До п\'яти нещодавніх програм на одному екрані</string>
+    <string name="workbench_feature">Робоча зона</string>
+    <string name="workbench_feature_summary">Використовуйте нещодавні програми разом на одному екрані</string>
+    <string name="workbench_stage_off">Робочу область вимкнено</string>
+    <string name="workbench_stage_left">Смужка зліва</string>
+    <string name="workbench_stage_top">Смужка згори</string>
+    <string name="workbench_stage_flat">Плоскі маленькі вікна</string>
+    <string name="workbench_stage_clipped">Обрізані маленькі вікна</string>
+    <string name="workbench_stage_tilted">Нахилені маленькі вікна</string>
+    <string name="workbench_layout">Типове розташування</string>
+    <string name="workbench_layout_left">Зліва</string>
+    <string name="workbench_layout_left_summary">Маленькі вікна стовпцем</string>
+    <string name="workbench_layout_top">Згори</string>
+    <string name="workbench_layout_top_summary">Маленькі вікна рядком</string>
+    <string name="workbench_windows">Маленькі вікна</string>
+    <string name="workbench_windows_flat">Плоский</string>
+    <string name="workbench_windows_clipped">Обрізані</string>
+    <string name="workbench_windows_tilted">Нахилені</string>
+    <string name="workbench_ways_in">Способи відкриття</string>
+    <string name="workbench_recents_menu">Меню нещодавніх</string>
+    <string name="workbench_recents_menu_summary">Надіслати в робочу область через меню програми</string>
+    <string name="workbench_tile_title">Плитка швидких налаштувань</string>
+    <string name="workbench_tile_summary">Плитка робочої області у швидких налаштуваннях</string>
+    <string name="workbench_shortcut_title">Ярлик на головному екрані</string>
+    <string name="workbench_shortcut_summary">Значок робочої області на головному екрані</string>
+    <string name="workbench_shortcut_unavailable">Цей лаунчер не може закріпити ярлики</string>
+    <string name="workbench_add">Додати</string>
+    <string name="workbench_added">Додано</string>
+    <string name="workbench_tile_adding">Додавання Робочого простору до швидких налаштувань</string>
+    <string name="workbench_shortcut_off">Робоча область вимкнена</string>
+    <string name="workbench_shortcut_request">Виберіть, куди розмістити ярлик робочої області</string>
+    <string name="workbench_add_failed">Не вдалося додати цей спосіб</string>
+    <string name="workbench_save_failed">Не вдалося зберегти це налаштування Робочого простору</string>
+</resources>

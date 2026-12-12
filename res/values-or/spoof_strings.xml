@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"କୌଣସି ଆପ ଚୟନ କରାଯାଇନାହିଁ"</string>
     <string name="hide_developer_status_empty">ଏମିତି ଆପ୍‌ଗୁଡ଼ିକ ବାଛନ୍ତୁ ଯେଉଁଗୁଡ଼ିକ ଡେଭଲପର ଅପ୍ସନ କିମ୍ବା USB ଡିବଗିଂ ଚାଲୁ ଥିଲେ କାମ କରେ ନାହିଁ</string>
     <string name="hide_developer_status_clear">ସଫା କରନ୍ତୁ</string>
+    <string name="ts_import_keybox_summary">ଏକ keybox XML ଫାଇଲ ଆମଦାନି କରନ୍ତୁ, କିମ୍ବା କ୍ୟାପଚରରୁ ଏକ ବାହାର କରନ୍ତୁ</string>
+    <string name="ts_keybox_extract_failed">ସେହି ଫାଇଲରୁ keybox ପଢ଼ିହେଲା ନାହିଁ: %s</string>
+    <string name="ts_auto_target">ନୂଆ ଆପ ସ୍ୱୟଂ ଯୋଗ କରନ୍ତୁ</string>
+    <string name="ts_auto_target_summary">ନୂଆ ସଂସ୍ଥାପିତ ଆପ ସ୍ୱୟଂ ଟାର୍ଗେଟ ତାଲିକାରେ ଯୋଗ ହେବ। ଷ୍ଟୋର, ରୁଟ ଓ ସିଷ୍ଟମ ଟୁଲ ଏବଂ ପ୍ରକ୍ସି କ୍ଲାଏଣ୍ଟ ସର୍ବଦା ଛାଡ଼ି ଦିଆଯିବ।</string>
 </resources>

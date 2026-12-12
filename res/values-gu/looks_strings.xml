@@ -65,4 +65,8 @@
         <item>દરેક અનલૉક પર અલગ લુક</item>
         <item>દરરોજ અલગ લુક</item>
     </string-array>
+    <string name="looks_rename">"નામ બદલો"</string>
+    <string name="looks_part_shortcuts">લૉક સ્ક્રીન શૉર્ટકટ</string>
+    <string name="looks_shortcuts_swipe">વાપરવા માટે ઉપર સ્વાઇપ કરો અથવા લાંબો ટચ કરો</string>
+    <string name="looks_shortcuts_hold">વાપરવા માટે લાંબો ટચ કરો</string>
 </resources>

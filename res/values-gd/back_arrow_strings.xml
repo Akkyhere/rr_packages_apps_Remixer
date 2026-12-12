@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="back_arrow_left">Oir chlì</string>
+    <string name="back_arrow_right">Oir dheas</string>
+    <string name="back_arrow_slow">Slaodach</string>
+    <string name="back_arrow_style">Stoidhle</string>
+    <string name="back_arrow_size">Meud</string>
+    <string name="back_arrow_none">Chan eil gin</string>
+    <string name="back_arrow_tint_auto">Fèin-obrachail</string>
+    <string name="back_arrow_tint_theme">Pàipear-balla</string>
+</resources>

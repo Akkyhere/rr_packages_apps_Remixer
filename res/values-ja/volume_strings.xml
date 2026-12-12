@@ -3,4 +3,23 @@
     <string name="volume_page_title">音量パネル</string>
     <string name="volume_page_summary">ネオン、ガラス、ピル、またはクラシック RR</string>
     <string name="volume_timeout_title">次の後に非表示</string>
+    <string name="volume_previous">前のルック</string>
+    <string name="volume_next">次のルック</string>
+    <string name="volume_try">試してみる</string>
+    <string name="volume_chip_left">"左"</string>
+    <string name="volume_chip_ringer">着信音</string>
+    <string name="volume_chip_ticks">目盛り</string>
+    <string name="volume_chip_percent">割合</string>
+    <string-array name="volume_style_descriptions">
+        <item>標準のパネル</item>
+        <item>暗い背景に光る アクセントの縁取り</item>
+        <item>すりガラスで透けて見える</item>
+        <item>ハンドルのない、ドラッグできる幅広のピル</item>
+        <item>上部に表示、アクセントのバー付き</item>
+        <item>Bento のクイック設定に合わせる</item>
+        <item>Shapes のクイック設定に合わせる</item>
+        <item>細い線と線画アイコン</item>
+        <item>着信音とスライダーを2色で表示</item>
+        <item>ソリッド、ソフトな縁取り</item>
+    </string-array>
 </resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">ਲਾਂਚਰ</string>
+    <string name="quick_switch_title">ਤੇਜ਼ ਸਵਿੱਚ</string>
+    <string name="quick_switch_intro">ਤੁਹਾਡੀ ਹੋਮ ਸਕ੍ਰੀਨ ਅਤੇ ਹਾਲੀਆ ਇੱਕ ਸਮੇਂ ਇੱਕ ਹੀ ਲਾਂਚਰ ਤੋਂ ਆਉਂਦੇ ਹਨ।</string>
+    <string name="quick_switch_rr_launcher">RR ਲਾਂਚਰ</string>
+    <string name="quick_switch_pixel_launcher">Pixel ਲਾਂਚਰ</string>
+    <string name="quick_switch_in_use">"ਵਰਤੋਂ ਵਿੱਚ"</string>
+    <string name="quick_switch_selected">"ਚੁਣੀ ਗਈ"</string>
+    <string name="quick_switch_double_tap_title">ਡਬਲ ਟੈਪ ਕਰਕੇ ਸਲੀਪ ਕਰੋ</string>
+    <string name="quick_switch_double_tap_summary">ਹੋਮ ਸਕ੍ਰੀਨ ਦੀ ਖਾਲੀ ਥਾਂ \'ਤੇ</string>
+    <string name="quick_switch_hide_pill_title">ਇਸ਼ਾਰੇ ਵਾਲੀ ਪਿੱਲ ਲੁਕਾਓ</string>
+    <string name="quick_switch_foot">ਹਰੇਕ ਲਾਂਚਰ ਆਪਣੀ ਹੋਮ ਸਕ੍ਰੀਨ ਰੱਖਦਾ ਹੈ। Neon ਆਈਕਨ, Slim ਅਤੇ Spin ਹਾਲੀਆ RR ਲਾਂਚਰ ਨਾਲ ਹੀ ਰਹਿੰਦੇ ਹਨ।</string>
+    <string name="quick_switch_restart_into">ਰੀਸਟਾਰਟ ਕਰੋ ਅਤੇ <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ਵਰਤੋ</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> \'ਤੇ ਜਾਣਾ ਹੈ?</string>
+    <string name="quick_switch_confirm_message">ਬਦਲਣ ਲਈ ਫੋਨ ਆਪਣਾ ਸਿਸਟਮ ਰੀਸਟਾਰਟ ਕਰੇਗਾ। ਖੁੱਲ੍ਹੀਆਂ ਐਪਾਂ ਬੰਦ ਹੋ ਜਾਣਗੀਆਂ। ਤੁਹਾਡੀ <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> ਹੋਮ ਸਕ੍ਰੀਨ ਵਾਪਸ ਆਉਣ ਲਈ ਸੰਭਾਲੀ ਰਹੇਗੀ।</string>
+    <string name="quick_switch_confirm_restart">"ਮੁੜ-ਸ਼ੁਰੂ ਕਰੋ"</string>
+</resources>

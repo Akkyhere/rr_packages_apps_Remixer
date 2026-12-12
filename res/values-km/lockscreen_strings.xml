@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">ពេលឧបករណ៍ចាប់ចម្ងាយត្រូវបានគ្រប អេក្រង់នឹងមិនភ្ញាក់ ហើយមិនទទួលការប៉ះទេ</string>
     <string name="screen_on_time_title">ពេលវេលាអេក្រង់បើក</string>
     <string name="screen_on_time_summary">បង្ហាញពេលវេលាអេក្រង់បើកតាំងពីការសាកពេញលើកចុងក្រោយ នៅលើអេក្រង់ចាក់សោពេលកំពុងសាក និងនៅប្រអប់ Battery Saver</string>
+    <string name="lockscreen_shortcut_swipe_title">អូសឡើងលើផ្លូវកាត់</string>
+    <string name="lockscreen_shortcut_swipe_summary">អូសផ្លូវកាត់អេក្រង់ចាក់សោឡើងលើ ដើម្បីប្រើវា</string>
+    <string name="lockscreen_tap_ambient_title">ប៉ះដើម្បីបង្ហាញ ambient</string>
+    <string name="lockscreen_tap_ambient_summary">ការប៉ះពេលអេក្រង់បិទ បង្ហាញផ្ទាំង ambient ជំនួសឱ្យការភ្ញាក់ទូរស័ព្ទ</string>
+    <string name="lock_category_unlock">កំពុងដោះសោ</string>
+    <string name="unlock_to_home_title">បន្ទាប់ពីដោះសោ</string>
+    <string-array name="unlock_to_home_entries">
+        <item>ត្រលប់ទៅកម្មវិធីចុងក្រោយ</item>
+        <item>ត្រឡប់ទៅអេក្រង់ដើម បន្ទាប់ពី PIN លំនាំ ឬពាក្យសម្ងាត់</item>
+        <item>ត្រឡប់ទៅអេក្រង់ដើមជានិច្ច</item>
+    </string-array>
 </resources>

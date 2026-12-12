@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Signal- und WLAN-Symbole</string>
+    <string name="remixer_signal_icon">Mobilfunksignal</string>
+    <string name="remixer_wifi_icon">"WLAN"</string>
+    <string name="remixer_icon_deck_signal">Signal</string>
+    <string name="remixer_icon_style_stock">Standard</string>
+    <string name="remixer_icon_style_signal_deck">Signal-Deck</string>
+    <string name="remixer_icon_style_wifi_deck">WLAN-Deck</string>
+    <string name="remixer_icon_style_deck_description">%1$s-Deck: %2$s</string>
+    <string name="remixer_icon_style_previous">Vorheriger Stil</string>
+    <string name="remixer_icon_style_next">Nächster Stil</string>
+    <string name="remixer_icon_style_matched">Passendes Paar</string>
+    <string name="remixer_icon_style_mixed">Mischen und kombinieren</string>
+    <string name="remixer_icon_style_link">Signal und WLAN passend halten</string>
+    <string name="remixer_icon_style_unlink">Signal- und WLAN-Stile mischen</string>
+    <string name="remixer_icon_style_level">Stärke %1$d</string>
+    <string name="remixer_icon_style_weaker">Schwächeres Signal</string>
+    <string name="remixer_icon_style_stronger">Stärkeres Signal</string>
+    <string name="remixer_icon_style_no_internet">Kein Internet anzeigen</string>
+    <string name="remixer_icon_style_apply">"Anwenden"</string>
+    <string name="remixer_icon_style_applied">Angewendet</string>
+    <string name="remixer_icon_style_restart_title">System-UI neu starten?</string>
+    <string name="remixer_icon_style_restart_message">Die Statusleiste startet neu, um die neuen Symbole zu laden.</string>
+    <string name="remixer_icon_style_sims_title">Separate SIM-Symbole</string>
+    <string name="remixer_icon_style_sims_summary">Jede SIM erhält ein eigenes Symbol in deinem Stil statt Androids gestapeltem Symbol</string>
+    <string name="remixer_icon_style_restart">"Neu starten"</string>
+    <string name="remixer_icon_style_failed">Symbole konnten nicht geändert werden</string>
+</resources>

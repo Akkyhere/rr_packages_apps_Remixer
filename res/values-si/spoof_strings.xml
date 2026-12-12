@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"යෙදුම් කිසිවක් තෝරා නැත"</string>
     <string name="hide_developer_status_empty">සංවර්ධක විකල්ප හෝ USB දෝෂ නිවැරදි කිරීම සක්‍රිය විට ක්‍රියා කිරීමට ප්‍රතික්ෂේප කරන යෙදුම් තෝරන්න</string>
     <string name="hide_developer_status_clear">හිස් කරන්න</string>
+    <string name="ts_import_keybox_summary">XML ගොනුවක් ආයාත කරන්න, හෝ කැප්චරයකින් එකක් උපුටා ගන්න</string>
+    <string name="ts_keybox_extract_failed">එම ගොනුවෙන් keybox කියවිය නොහැක: %s</string>
+    <string name="ts_auto_target">නව යෙදුම් ස්වයංක්‍රීයව එක් කරන්න</string>
+    <string name="ts_auto_target_summary">අලුතින් ස්ථාපනය කළ යෙදුම් ඉලක්ක ලැයිස්තුවට ස්වයංක්‍රීයව එක් කරයි. ගබඩා, root සහ පද්ධති මෙවලම් සහ proxy සේවාලාභීන් සැමවිටම මඟ හැරේ.</string>
 </resources>

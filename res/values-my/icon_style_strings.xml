@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">ဆင်းဂနယ်နှင့် Wi-Fi အိုင်ကွန်များ</string>
+    <string name="remixer_signal_icon">မိုဘိုင်းဆင်းဂနယ်</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">ဆင်းဂနယ်</string>
+    <string name="remixer_icon_style_stock">မူရင်း</string>
+    <string name="remixer_icon_style_signal_deck">ဆင်းဂနယ်ဒက်ခ်</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi ဒက်ခ်</string>
+    <string name="remixer_icon_style_deck_description">%1$s ဒက်ခ်: %2$s</string>
+    <string name="remixer_icon_style_previous">ယခင်ပုံစံ</string>
+    <string name="remixer_icon_style_next">နောက်ပုံစံ</string>
+    <string name="remixer_icon_style_matched">ကိုက်ညီသောတွဲ</string>
+    <string name="remixer_icon_style_mixed">ရောနှော၍ ကိုက်ညီစေခြင်း</string>
+    <string name="remixer_icon_style_link">ဆင်းဂနယ်နှင့် Wi-Fi ကို ကိုက်ညီအောင် ထိန်းထားရန်</string>
+    <string name="remixer_icon_style_unlink">ဆင်းဂနယ်နှင့် Wi-Fi ပုံစံများကို ရောနှောရန်</string>
+    <string name="remixer_icon_style_level">အား %1$d</string>
+    <string name="remixer_icon_style_weaker">ပိုအားနည်းသော ဆင်းဂနယ်</string>
+    <string name="remixer_icon_style_stronger">ပိုအားကောင်းသော ဆင်းဂနယ်</string>
+    <string name="remixer_icon_style_no_internet">အင်တာနက်မရှိဟု ပြရန်</string>
+    <string name="remixer_icon_style_apply">"အသုံးပြုရန်"</string>
+    <string name="remixer_icon_style_applied">သုံးထားသည်</string>
+    <string name="remixer_icon_style_restart_title">System UI ကို ပြန်စတင်မလား?</string>
+    <string name="remixer_icon_style_restart_message">အိုင်ကွန်အသစ်များကို တင်ရန် အခြေအနေပြနေရာ ပြန်စတင်မည်။</string>
+    <string name="remixer_icon_style_sims_title">ဆင်းမ်အိုင်ကွန်များ သီးခြားခွဲရန်</string>
+    <string name="remixer_icon_style_sims_summary">ဆင်းမ်တစ်ခုစီသည် Android ၏ ပေါင်းထားသည့်အိုင်ကွန်အစား သင့်ပုံစံဖြင့် ကိုယ်ပိုင်အိုင်ကွန်ရရှိသည်</string>
+    <string name="remixer_icon_style_restart">"ပြန်စရန်"</string>
+    <string name="remixer_icon_style_failed">အိုင်ကွန်များကို ပြောင်းလဲ၍မရပါ</string>
+</resources>

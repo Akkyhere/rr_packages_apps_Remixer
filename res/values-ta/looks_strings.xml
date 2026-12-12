@@ -65,4 +65,8 @@
         <item>ஒவ்வொரு திறத்தலிலும் வேறு Look</item>
         <item>ஒவ்வொரு நாளும் வேறு Look</item>
     </string-array>
+    <string name="looks_rename">"பெயர் மாற்று"</string>
+    <string name="looks_part_shortcuts">பூட்டுத் திரை குறுக்குவழிகள்</string>
+    <string name="looks_shortcuts_swipe">பயன்படுத்த மேலே ஸ்வைப் செய் அல்லது தொட்டுப் பிடி</string>
+    <string name="looks_shortcuts_hold">பயன்படுத்த தொட்டுப் பிடி</string>
 </resources>

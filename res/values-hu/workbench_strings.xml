@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Munkaasztal</string>
+    <string name="workbench_settings_summary">Legfeljebb öt legutóbbi alkalmazás egy képernyőn</string>
+    <string name="workbench_feature">Munkaasztal</string>
+    <string name="workbench_feature_summary">Legutóbbi alkalmazások használata egyszerre, egy képernyőn</string>
+    <string name="workbench_stage_off">A munkaasztal ki van kapcsolva</string>
+    <string name="workbench_stage_left">Csík a bal oldalon</string>
+    <string name="workbench_stage_top">Csík felül</string>
+    <string name="workbench_stage_flat">Lapos kis ablakok</string>
+    <string name="workbench_stage_clipped">Levágott kis ablakok</string>
+    <string name="workbench_stage_tilted">Dőlt kis ablakok</string>
+    <string name="workbench_layout">Alapértelmezett elrendezés</string>
+    <string name="workbench_layout_left">Bal oldalon</string>
+    <string name="workbench_layout_left_summary">Kis ablakok oszlopban</string>
+    <string name="workbench_layout_top">Felül</string>
+    <string name="workbench_layout_top_summary">Kis ablakok egymás mellett</string>
+    <string name="workbench_windows">Kis ablakok</string>
+    <string name="workbench_windows_flat">Lapos</string>
+    <string name="workbench_windows_clipped">Levágva</string>
+    <string name="workbench_windows_tilted">Megdöntve</string>
+    <string name="workbench_ways_in">Megnyitási módok</string>
+    <string name="workbench_recents_menu">Legutóbbiak menü</string>
+    <string name="workbench_recents_menu_summary">Küldés a munkaasztalra az alkalmazás menüjéből</string>
+    <string name="workbench_tile_title">Gyorsbeállítási csempe</string>
+    <string name="workbench_tile_summary">Munkaasztal csempe a gyorsbeállításokban</string>
+    <string name="workbench_shortcut_title">Kezdőképernyő-parancsikon</string>
+    <string name="workbench_shortcut_summary">Munkaasztal ikon a kezdőképernyőn</string>
+    <string name="workbench_shortcut_unavailable">Ez a kezdőképernyő nem tud parancsikonokat rögzíteni</string>
+    <string name="workbench_add">Hozzáadás</string>
+    <string name="workbench_added">Hozzáadva</string>
+    <string name="workbench_tile_adding">Munkaasztal hozzáadása a gyorsbeállításokhoz</string>
+    <string name="workbench_shortcut_off">A munkaasztal ki van kapcsolva</string>
+    <string name="workbench_shortcut_request">Válaszd ki, hova kerüljön a munkaasztal parancsikonja</string>
+    <string name="workbench_add_failed">Nem sikerült így hozzáadni</string>
+    <string name="workbench_save_failed">Ezt a Munkaasztal-beállítást nem sikerült menteni</string>
+</resources>

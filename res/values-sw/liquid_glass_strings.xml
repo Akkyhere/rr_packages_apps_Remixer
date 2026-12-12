@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Imara katika Kiokoa Betri</string>
     <string name="liquid_glass_battery_saver_summary">Huzima kioo wakati Kiokoa Betri kiko wazi</string>
     <string name="liquid_glass_footer">Kioo pia huzimwa simu ikipata joto kali.</string>
+    <string name="liquid_glass_island_title">Kisiwa cha RR</string>
+    <string name="liquid_glass_island_summary">Kidonge na kadi zake, wakati mwonekano wa kisiwa ni Kioo</string>
+    <string name="liquid_glass_folders_title">Folda za skrini ya kwanza</string>
+    <string name="liquid_glass_folders_summary">Folda zikiwa wazi</string>
+    <string name="liquid_glass_folder_cards_title">Kadi za folda kwenye skrini ya kwanza</string>
+    <string name="liquid_glass_folder_cards_summary">Folda zilizofungwa kwenye skrini ya kwanza na gati</string>
+    <string name="liquid_glass_folder_cards_category">Kadi za folda</string>
+    <string name="liquid_glass_folder_card_opacity_title">Uwazi</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Kadi zinavyofunika mandhari kwa kiasi gani, zikiwa na au bila kioo</string>
 </resources>

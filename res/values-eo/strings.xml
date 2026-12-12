@@ -12,4 +12,6 @@
     <string name="header_images">Bildoj</string>
     <string name="font_default">Defaŭlte</string>
     <string name="wallpaper_apply_title">Apliki ekranfonon</string>
+    <string name="theme_category_style">Stilo</string>
+    <string name="lock_category_clock">Horloĝo</string>
 </resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Ponovno zaženem zaklenjen zaslon?</string>
     <string name="clock_faces_restart_message">Preklop med sistemsko uro in slogi ure ponovno zažene SystemUI. Zaslon se za trenutek zatemni.</string>
     <string name="clock_faces_note">SystemUI nariše predoglede na ozadju vašega zaklenjenega zaslona. Barva, velikost in položaj takoj spremenijo zaklenjen zaslon.</string>
+    <string name="clock_faces_grid">Mrežne ure</string>
+    <string name="clock_faces_grid_tower">Datum nad eno visoko vrstico.</string>
+    <string name="clock_faces_grid_pillar">Ura nad minuto. Minuta dobi drugo barvo.</string>
+    <string name="clock_faces_grid_stagger">Štiri številke, desni par je dvignjen za 46 dp.</string>
+    <string name="clock_faces_grid_block">Kot Tower brez dvopičja in s kvadratnimi robovi.</string>
+    <string name="clock_faces_grid_gala">Ure nad minutami v širokih serifnih številkah.</string>
+    <string name="clock_faces_grid_column">Štiri zložene številke z datumom na sredini.</string>
+    <string name="clock_faces_grid_marquee">Datum nad veliko, na sredini postavljeno uro.</string>
+    <string name="clock_faces_grid_ledger">Datum, informacijska vrstica in ura, vse na enem robu.</string>
+    <string name="clock_faces_grid_stack">Ura nad minuto na enem robu.</string>
+    <string name="clock_faces_grid_ticker">Ena vrstica: ura, dan in podatki ter velik svetel datum.</string>
+    <string name="clock_faces_grid_card">Dan in podatki, nato ura in velik datum.</string>
+    <string name="clock_faces_color_hue">"Odtenek"</string>
+    <string name="clock_faces_brightness">"Svetlost"</string>
+    <string name="clock_faces_brightness_value">Svetlost · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Besedilo</string>
+    <string name="clock_faces_weight">Debelina</string>
+    <string name="clock_faces_weight_value">Debelina · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Debelina · Lastna pisave</string>
+    <string name="clock_faces_weight_drawn">Debelina določa širino poteze narisanih številk.</string>
+    <string name="clock_faces_typeface">Pisava</string>
+    <string name="clock_faces_grid_size_hint">Stolpci × vrstice na mreži zaklenjenega zaslona</string>
+    <string name="clock_faces_grid_position">Položaj</string>
+    <string name="clock_faces_grid_left">"Levo"</string>
+    <string name="clock_faces_grid_center">Sredina</string>
+    <string name="clock_faces_grid_right">"Desno"</string>
+    <string name="clock_faces_info">Informacijska vrstica</string>
+    <string name="clock_faces_info_off">"Izklopljeno"</string>
+    <string name="clock_faces_info_own">Vaše besedilo</string>
+    <string name="clock_faces_info_countdown">Odštevanje</string>
+    <string name="clock_faces_info_text">Besedilo</string>
+    <string name="clock_faces_info_text_empty">Dotaknite se za pisanje vrstice pod uro</string>
+    <string name="clock_faces_info_label">Oznaka</string>
+    <string name="clock_faces_info_label_empty">"Brez"</string>
+    <string name="clock_faces_info_date">"Datum"</string>
+    <string name="clock_faces_info_date_empty">Izberite dan, do katerega odštevate</string>
+    <string name="clock_faces_give_way">Naredi prostor za obvestila</string>
+    <string name="clock_faces_give_way_summary">Skrči se, medtem ko se prikazujejo obvestila ali predvajalnik medijev, in se zdrsne na ambientalni zaslon</string>
+    <string name="clock_faces_give_way_size">Velikost z obvestili</string>
+    <string name="clock_faces_give_way_size_value">Velikost z obvestili · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Mrežne ure se pomaknejo na naslednjo krajšo velikost, če jo imajo.</string>
+    <string name="clock_faces_aod_title">Ambientalni zaslon</string>
+    <string name="clock_faces_aod_same">Enako kot zaklenjen zaslon</string>
+    <string name="clock_faces_aod_same_desc">Vaš zaklenjeni zaslon, tako kot ga riše ambientalni zaslon</string>
+    <string name="clock_faces_aod_system">Sistemska ura ohrani svoj ambientalni videz. Za uporabo tukaj izberite lastni videz pod Videzi ure.</string>
+    <string name="clock_faces_aod_note">Vsak videz je prikazan, kot ga prikazuje ambientalni zaslon: belo in nekoliko zatemnjeno. Velikost, položaj, debelina in informacijska vrstica prihajajo iz Videzov ure. Videz se ob prehodu na ambientalni zaslon zamenja, ob prebujanju pa nazaj.</string>
 </resources>

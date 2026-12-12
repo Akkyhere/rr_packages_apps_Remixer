@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"İkona"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klassik</string>
+    <string name="remixer_now_playing_classic_tag">Köhnə Pixel-lər</string>
+    <string name="remixer_now_playing_art">Albom şəkli</string>
+    <string name="remixer_now_playing_art_tag">Mahnının üz qabığı</string>
+    <string name="remixer_now_playing_island">Island bundan da istifadə edir</string>
+    <string name="remixer_now_playing_island_summary">Pill-in başlanğıcı və kartın şəkli</string>
+    <string name="remixer_now_playing_note">Hər uyğunluqdan sonra albom şəkli bir an sonra görünür. Gələnə qədər və ya mahnının qabığı olmadıqda Pixel 2026 nişanı yerini tutur.</string>
+</resources>

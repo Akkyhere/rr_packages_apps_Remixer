@@ -5,4 +5,14 @@
     <string name="clock_faces_color_default">Rhagosodiad</string>
     <string name="clock_faces_size">Maint</string>
     <string name="clock_faces_restart">Ailgychwyn</string>
+    <string name="clock_faces_color_hue">Gwawr</string>
+    <string name="clock_faces_brightness">Disgleirdeb</string>
+    <string name="clock_faces_text">Testun</string>
+    <string name="clock_faces_grid_position">Safle</string>
+    <string name="clock_faces_grid_left">Chwith</string>
+    <string name="clock_faces_grid_right">De</string>
+    <string name="clock_faces_info_off">I ffwrdd</string>
+    <string name="clock_faces_info_text">Testun</string>
+    <string name="clock_faces_info_label_empty">Dim</string>
+    <string name="clock_faces_info_date">Dyddiad</string>
 </resources>

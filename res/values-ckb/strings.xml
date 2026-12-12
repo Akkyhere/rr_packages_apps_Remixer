@@ -85,4 +85,17 @@
     <string name="wallpaper_apply_lock">قوفڵی ڕوونما</string>
     <string name="remixer_settings_style_original">ڕەسەن</string>
     <string name="remixer_navbar_category">شریتی ڕێدۆزی</string>
+    <string name="sb_category_general">گشتی</string>
+    <string name="notification_category_alerts">ئاگادارکردنەوەکان</string>
+    <string name="notification_category_sounds">دەنگەکان</string>
+    <string name="theme_category_style">شێواز</string>
+    <string name="lock_category_clock">کاتژمێر</string>
+    <string name="lock_category_fingerprint">پەنجەمۆر</string>
+    <string name="lock_category_media">میدیا</string>
+    <string name="lock_category_shortcuts">قەدبڕەکان</string>
+    <string name="lock_category_charging">بارگاوی دەبێتەوە</string>
+    <string name="nav_category_gestures">جوڵەکان</string>
+    <string name="nav_category_multitasking">فرەکارکردن</string>
+    <string name="misc_category_screenshots">وێنەکانی ڕوونما</string>
+    <string name="navbar_category_buttons">دوگمەکان</string>
 </resources>

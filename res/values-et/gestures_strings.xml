@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Tööriistarida</string>
     <string name="sidebar_tools_summary">Ekraanipilt ja taskulamp rakenduste all</string>
     <string name="sidebar_footer">Käepide on õhuke joon sinu aktsenttoonis; lohista seda, et liigutada seda mööda serva. Žestinavigeerimise korral katab see ainult oma osa servast ja tagasi töötab mujal.</string>
+    <string name="pie_category_where">Kuhu avaneb</string>
+    <string name="pie_category_look">Vaade</string>
+    <string name="three_finger_swipe_title">Kolme sõrmega allapoole pühkimine</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Tegevus puudub</item>
+        <item>"Ekraanipilt"</item>
+        <item>Osaline ekraanipilt</item>
+        <item>"Hiljutised rakendused"</item>
+        <item>Viimane rakendus</item>
+        <item>"Jagatud ekraanikuva"</item>
+        <item>"Ava kaamera"</item>
+        <item>Esita või peata muusika</item>
+        <item>Muuda helinarežiimi</item>
+        <item>"Lülita ekraan välja"</item>
+        <item>"Assistent"</item>
+    </string-array>
 </resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Icono"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel clásico</string>
+    <string name="remixer_now_playing_classic_tag">Pixel antiguos</string>
+    <string name="remixer_now_playing_art">Portada del álbum</string>
+    <string name="remixer_now_playing_art_tag">La portada de la canción</string>
+    <string name="remixer_now_playing_island">Island también lo usa</string>
+    <string name="remixer_now_playing_island_summary">La imagen principal de la píldora y de la tarjeta</string>
+    <string name="remixer_now_playing_note">La carátula aparece un momento después de cada coincidencia. Hasta que llegue, o cuando una canción no tenga portada, se muestra el icono de Pixel 2026.</string>
+</resources>

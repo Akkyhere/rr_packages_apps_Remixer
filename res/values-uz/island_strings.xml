@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Orol</string>
+    <string name="island_summary">Kamera atrofidagi jonli faoliyatlar</string>
+    <string name="island_show">Orolni ko‘rsatish</string>
+    <string name="island_preview">Oldindan ko‘rinish: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Hammasi"</string>
+    <string name="island_size">"Hajmi"</string>
+    <string name="island_pill">Kapsula</string>
+    <string name="island_pill_summary">Orol qanchalik uzun. Standart 100</string>
+    <string name="island_thickness">Qalinlik</string>
+    <string name="island_thickness_summary">Orol qanchalik baland. Kamroq qiymat uni ingichkaroq qiladi</string>
+    <string name="island_lens">Kamera teshigi</string>
+    <string name="island_lens_summary">Kamera teshigi atrofidagi doira. 100 teshikka mos keladi va u doim yopiq turadi</string>
+    <string name="island_look">Namuna</string>
+    <string name="island_rim">Chekka rangi</string>
+    <string name="island_apply">"Tatbiq etish"</string>
+    <string name="island_applied">Qo‘llangan</string>
+    <string name="island_sweep">Aylanma</string>
+    <string name="island_surface">Yuza</string>
+    <string name="island_rim_strength">Chekka yorug‘lik kuchi</string>
+    <string name="island_rim_strength_summary">Pill va ochiq kartochka atrofidagi kontur kuchi</string>
+    <string name="island_card_density">Kartochka zichligi</string>
+    <string name="island_motion">Harakat va ishoralar</string>
+    <string name="island_motion_summary">Ilovasidan bosh ekranga qaytganda</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Ikkinchi faoliyat pufakcha sifatida ajraladi</string>
+    <string name="island_card_swipe">Kartochkani yonga surish</string>
+    <string name="island_bubble_swipe">Pufakchani yonga surish</string>
+    <string name="island_tap_action">Bosish harakati</string>
+    <string name="island_hold_action">Uzoq bosish harakati</string>
+    <string name="island_card_timeout">Kartochkani avtomatik yig‘ish</string>
+    <string name="island_sweep_category">Chekka aylanishi</string>
+    <string name="island_sweep_glow">Holat yorug‘ligi porlashi</string>
+    <string name="island_sweep_glow_summary">Tanlangan orol hodisalarida chekka bo‘ylab qisqa yorug‘lik aylanishi</string>
+    <string name="island_sweep_color">Aylanish rangi</string>
+    <string name="island_sweep_style">Aylanish uslubi</string>
+    <string name="island_sweep_events">Aylanishni ishga tushirish</string>
+    <string name="island_shows">Nimalar ko‘rsatiladi</string>
+    <string name="island_shows_ringer">Jiringlatish</string>
+    <string name="island_calls_messages">Qo‘ng‘iroqlar va xabarlar</string>
+    <string name="island_photo_first">Avval rasm</string>
+    <string name="island_photo_first_summary">Qo‘ng‘iroq qiluvchi yoki yuboruvchining rasmi 3 soniya, so‘ng ilova belgisi</string>
+    <string name="island_messages_popup">Xabarlar uchun qalqib chiqish o‘rniga</string>
+    <string name="island_messages_popup_summary">Suhbatlar orolda ko‘rinadi, tepada bildirishnoma sifatida emas</string>
+    <string name="island_message_preview">Xabar ko‘rinishi</string>
+    <string name="island_message_preview_summary">Xabar mazmunini ko‘rsatish, faqat yuboruvchini emas</string>
+    <string name="island_all_popups">Barcha qalqib chiquvchi bildirishnomalar</string>
+    <string name="island_all_popups_summary">Muhim ogohlantirishlarni xavfsiz filtr orqali orolga yo‘naltirish</string>
+    <string name="island_extras">Karta qo‘shimchalari</string>
+    <string name="island_music_art_blur">Xiralashtirilgan albom foni</string>
+    <string name="island_music_art_blur_summary">Musiqa kartasi orqasida yumshoq albom muqovasi rangi</string>
+    <string name="island_charging_persistent">Zaryadlash vaqtida saqlash</string>
+    <string name="island_charging_persistent_summary">Uzilguncha holat qatorida qolsin</string>
+    <string name="island_buds_persistent">Quloqchinni orolda saqlash</string>
+    <string name="island_buds_persistent_summary">O‘chiq bo‘lsa, qisqa ulanish xabari chiqadi; yoqiq bo‘lsa, ulangan vaqtda qoladi</string>
+    <string name="island_battery">"Batareya"</string>
+    <string name="island_calm_bars">Sokin chiziqlar</string>
+    <string name="island_calm_bars_summary">Musiqa chiziqlari albom rangida qotib turadi</string>
+    <string name="island_hide_fullscreen">To‘liq ekranli ilovalarda yashirish</string>
+    <string name="island_hide_fullscreen_summary">O‘yin va videolar butun ekranni egallaydi</string>
+    <string name="island_fullscreen_mode">To‘liq ekran xatti-harakati</string>
+    <string name="island_hide_landscape">Gorizontal rejimda yashirish</string>
+    <string name="island_footer">O‘zgarish bo‘lmasa, hech narsa chizilmaydi. Taymerlar har soniyada, faqat ko‘rinib turganda yangilanadi.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Oynasimon</item>
+        <item>Neon</item>
+        <item>Shabah</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Harakat"</item>
+        <item>Aksent</item>
+        <item>"Kulrang"</item>
+        <item>"Oʻchiq"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dinamik Monet rangi</item>
+        <item>Sof AMOLED qora</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Ixcham</item>
+        <item>Standart</item>
+        <item>Keng</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Uchib kirish</item>
+        <item>Ko‘tarish</item>
+        <item>Yutish</item>
+        <item>"Oʻchiq"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Aqlli (bittasini yopish, ko‘pini sahifalash)</item>
+        <item>Doim yopish</item>
+        <item>Faqat kartalarni almashtirish</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Yopish"</item>
+        <item>Asosiy panel bilan almashtirish</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Kartani ochish</item>
+        <item>"Ilovani ochish"</item>
+        <item>Asosiy amal (ijro/pauza)</item>
+        <item>Halqaga yig‘ish</item>
+        <item>"Yopish"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Oʻchiq"</item>
+        <item>"5 soniya"</item>
+        <item>8 soniya</item>
+        <item>"15 soniya"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Faollik / albom rangi</item>
+        <item>Urg‘u rangi</item>
+        <item>Prizma spektri</item>
+        <item>Sof oq</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Tiniq (0,9 s)</item>
+        <item>Muvozanatli (1,2 s)</item>
+        <item>Yumshoq (1,8 s)</item>
+        <item>Ikki orbita</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Yangi ogohlantirishlar"</item>
+        <item>Trek o‘zgarishi</item>
+        <item>"Quvvat olmoqda"</item>
+        <item>Karta ochilishi</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Hammasini yashirish</item>
+        <item>Faqat qo‘ng‘iroqlar va muhim ogohlantirishlar</item>
+        <item>Faqat orqa kamera halqasi</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Musiqa"</item>
+        <item>"SMS"</item>
+        <item>Taymer</item>
+        <item>Qo‘ng‘iroq</item>
+        <item>"Quvvat olmoqda"</item>
+        <item>Hisob</item>
+        <item>"Qulfdan chiqarish"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Musiqa"</item>
+        <item>"Xabarlar"</item>
+        <item>"Chaqiruvlar"</item>
+        <item>Taymerlar</item>
+        <item>Sekundomer</item>
+        <item>"Ekran yozuvi"</item>
+        <item>"Quvvat olmoqda"</item>
+        <item>Jonli natijalar</item>
+        <item>Navigatsiya</item>
+        <item>Jonli yangilanishlar</item>
+        <item>Ovozli yozuv</item>
+        <item>"Qulfdan chiqarish"</item>
+        <item>Ogohlantirish slayderi</item>
+        <item>"Fonar"</item>
+        <item>"Yuklanmalar"</item>
+        <item>Quloqchinlar</item>
+        <item>"Hotspot"</item>
+        <item>VPN</item>
+        <item>"Hozir ijro etilmoqda"</item>
+        <item>"Translatsiya"</item>
+        <item>"Batareya quvvati kam"</item>
+        <item>"Bezovta qilinmasin"</item>
+        <item>"Vaqtinchalik xotira"</item>
+    </string-array>
+</resources>

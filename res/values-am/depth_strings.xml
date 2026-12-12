@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">ጥልቀት ያለው ልጣፍ</string>
+    <string name="depth_summary">የፎቶዎ ዋና ነገር ከሰዓቱ ፊት ለፊት እንዲሆን ያድርጉ</string>
+    <string name="depth_use">ጥልቀት ያለው ልጣፍ ይጠቀሙ</string>
+    <string name="depth_stage_description">የማያ ገጽ ቁልፍቅድመ-ዕይታ። መታ ያድርጉ ቅድመ-ዕይታውን እንደገና ለማጫወት</string>
+    <string name="depth_remix">ቀይሩት</string>
+    <string name="depth_wake">ንቃ</string>
+    <string name="depth_tilt_stepper">ዘንበል <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">ያነሰ ዘንበል</string>
+    <string name="depth_tilt_more">የበለጠ ዘንበል</string>
+    <string name="depth_live">ቀጥታ</string>
+    <string name="depth_legend_clock">"ሰዓት"</string>
+    <string name="depth_legend_subject">ዋና ነገር</string>
+    <string name="depth_legend_wall">ግድግዳ</string>
+    <string name="depth_legend_unit">dp ሙሉ ዘንበል ላይ</string>
+    <string name="depth_clock">"ሰዓት"</string>
+    <string name="depth_clock_summary">ከዋናው ነገር ጋር የሚስማማ ማንኛውም የማያ ገጽ ቁልፍ ሰዓት</string>
+    <string name="depth_clock_behind">ከዋናው ነገር ጀርባ</string>
+    <string name="depth_tag_depth">ጥልቀት</string>
+    <string name="depth_tag_yours">የርስዎ</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · ከፊት</string>
+    <string name="depth_adjust">ሰዓቱን አስተካክል</string>
+    <string name="depth_adjust_none">የፊት ገጽታ በተለምዶ የሚቀመጥበት ቦታ</string>
+    <string name="depth_adjust_down">ወደ ታች <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ወደ ላይ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">ወደ ቀኝ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ወደ ግራ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"ተከናውኗል"</string>
+    <string name="depth_adjust_size">"መጠን"</string>
+    <string name="depth_adjust_fit">ከዋናው ነገር ጋር አስማማ</string>
+    <string name="depth_adjust_canvas">የማያ ገጽ ቁልፍ ሰዓት። ለማንቀሳቀስ ይጎትቱት፣ ለመቀየር ደግሞ የማዕዘኑን እጀታ ይጎትቱ</string>
+    <string name="depth_adjust_move_up">ሰዓቱን ወደ ላይ ውሰድ</string>
+    <string name="depth_adjust_move_down">ሰዓቱን ወደ ታች ውሰድ</string>
+    <string name="depth_adjust_move_left">ሰዓቱን ወደ ግራ ውሰድ</string>
+    <string name="depth_adjust_move_right">ሰዓቱን ወደ ቀኝ ውሰድ</string>
+    <string name="depth_framing_stacked">ተደራርቦ</string>
+    <string name="depth_framing_framed">በፍሬም የታጠረ</string>
+    <string name="depth_framing_in_front">ከፊት</string>
+    <string name="depth_depth">ጥልቀት</string>
+    <string name="depth_tilt">3D ዘንበል</string>
+    <string name="depth_tilt_summary">ጋይሮው ሰዓቱን ከዋናው ነገር ጀርባ ያንሸራትታል</string>
+    <string name="depth_tilt_value">ሰዓት ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"ጠፍቷል"</string>
+    <string name="depth_tilt_subtle">ስስ</string>
+    <string name="depth_tilt_strong">ጠንካራ</string>
+    <string name="depth_fade">ታች ላይ መደብዘዝ</string>
+    <string name="depth_fade_summary">ዋናውን ነገር ወደ መግብሮች ቦታ ያዋህዳል · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">ጠፍቷል · ዋናው ነገር ወደ ታች ይሄዳል</string>
+    <string name="depth_opacity">የዋና ነገር ግልጽነት</string>
+    <string name="depth_opacity_summary">ሰዓቱ እንዲታይ ዝቅ ያድርጉት · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">እንቅስቃሴ</string>
+    <string name="depth_aod_reveal">AOD መገለጥ</string>
+    <string name="depth_aod_reveal_summary">ዋናው ነገር በቀጭን የአክሰንት መስመር እንደ ደብዛዛ ቀለም ይቆያል፤ መንቃት ፎቶውን በዙሪያው ያሳያል</string>
+    <string name="depth_unlock_lift">ሲከፈት ማንሳት</string>
+    <string name="depth_unlock_lift_summary">ሲከፍቱ የተቆረጠው ክፍል ይነሳና ይደበዝዛል</string>
+    <string name="depth_subject">ዋና ነገር</string>
+    <string name="depth_subject_ready">ለዚህ ልጣፍ የተቆረጠ</string>
+    <string name="depth_subject_stale">ለቀድሞ ልጣፍ የተቆረጠ</string>
+    <string name="depth_subject_none">የተቆረጠ ምስል ይምረጡ</string>
+    <string name="depth_remove">ዋናውን ነገር አስወግድ</string>
+    <string name="depth_remove_summary">የማያ ገጽ ቁልፉ ወደ ተራ ፎቶው ይመለሳል</string>
+    <string name="depth_remove_title">ዋናውን ነገር ማስወገድ?</string>
+    <string name="depth_remove_message">እንደገና ዋናውን ነገር እስኪቆርጡ ድረስ ጥልቀት ያለው ልጣፍ ይጠፋል።</string>
+    <string name="depth_footer">መግብሮች፣ Now Bar እና ማሳወቂያዎች ሁልጊዜ ከዋናው ነገር በላይ ይቆያሉ። ማሳወቂያውን ሲጎትቱ ዋናው ነገር ይደበዝዛል።</string>
+    <string name="depth_notice_none_title">መጀመሪያ ዋናውን ነገር ይምረጡ</string>
+    <string name="depth_notice_none">ከሰዓቱ ፊት ለማድረግ ዋናውን ነገር ከማያ ገጽ ቁልፍ ፎቶዎ ላይ ይቁረጡ።</string>
+    <string name="depth_notice_stale_title">ልጣፉ ተቀይሯል።</string>
+    <string name="depth_notice_stale">ዋናውን ነገር እንደገና ይቁረጡ።</string>
+    <string name="depth_notice_unsupported_title">ጥልቀት አይገኝም</string>
+    <string name="depth_notice_service_title">የማያ ገጽ ቁልፉን መጫን አልተቻለም</string>
+    <string name="depth_retry">"እንደገና ይሞክሩ"</string>
+    <string name="depth_studio_title">ዋናውን ነገር አርትዕ</string>
+    <string name="depth_share_label">እንደ ጥልቀት ዋና ነገር አዘጋጅ</string>
+    <string name="depth_studio_canvas">የዋና ነገር አርታኢ። ከበፊት እና ከኋላ ለማነፃፀር እጀታውን ይጎትቱ</string>
+    <string name="depth_close">ዝጋ</string>
+    <string name="depth_reset">"ዳግም አስጀምር"</string>
+    <string name="depth_before">በፊት</string>
+    <string name="depth_after">በኋላ</string>
+    <string name="depth_tool_auto">በራስ-ሰር ቁረጥ</string>
+    <string name="depth_tool_add">ጨምር</string>
+    <string name="depth_tool_erase">"ደምስስ"</string>
+    <string name="depth_tool_soft">ለስላሳነት</string>
+    <string name="depth_tool_move">"አንቀሳቅስ"</string>
+    <string name="depth_tool_undo">"ቀልብስ"</string>
+    <string name="depth_move_hint">ለማሰለፍ ይጎትቱ</string>
+    <string name="depth_lined_up">ከፎቶው ጋር ተሰልፏል</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · ለመግጠም ይይዛል</string>
+    <string name="depth_move_empty">ለማስቀመጥ ከታች የተቆረጠ ምስል ይምረጡ</string>
+    <string name="depth_smaller">"አነስ ያለ"</string>
+    <string name="depth_bigger">ትልቅ</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">ብሩሽ ጨምር</string>
+    <string name="depth_erase_brush">ብሩሽ ደምስስ</string>
+    <string name="depth_softness">የጠርዝ ለስላሳነት</string>
+    <string name="depth_import">የተቆረጠ ምስል ተጠቀም</string>
+    <string name="depth_import_none">ግልጽ ዳራ ያለው PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alpha ተገኝቷል</string>
+    <string name="depth_import_current">አሁን ያለው ዋና ነገር</string>
+    <string name="depth_import_image">"ምስል"</string>
+    <string name="depth_pick">ምረጥ</string>
+    <string name="depth_replace">"ተካ"</string>
+    <string name="depth_apply">"ተግብር"</string>
+    <string name="depth_saving">በማስቀመጥ ላይ…</string>
+    <string name="depth_saved">ዋናው ነገር ተቀምጧል</string>
+    <string name="depth_loading">ልጣፉን በመጫን ላይ…</string>
+    <string name="depth_canvas_empty">ከታች የተቆረጠ ምስል ይምረጡ ወይም ጨምር የሚለውን በመጠቀም ዋናውን ነገር ይሳሉ</string>
+    <string name="depth_canvas_empty_auto">በራስ-ሰር ቁረጥ ይጫኑ ወይም ከታች የተቆረጠ ምስል ይምረጡ</string>
+    <string name="depth_auto_working">ዋናውን ነገር በመፈለግ ላይ…</string>
+    <string name="depth_auto_none">ዋናው ነገር አልተገኘም። የተቆረጠ ምስል ይሞክሩ።</string>
+    <string name="depth_auto_failed">በራስ-ሰር መቁረጥ አልሰራም። የተቆረጠ ምስል ይሞክሩ።</string>
+    <string name="depth_no_alpha">ይህ ምስል ግልጽ ዳራ የለውም። የተቆረጠ ምስል ይጠቀሙ፦ ዋናውን ነገር በፎቶዎች ወይም በጋለሪ ይቅዱ፣ ወይም ዳራውን በማንኛውም አርታኢ ያስወግዱ</string>
+    <string name="depth_bad_image">ያንን ምስል መክፈት አልተቻለም</string>
+    <string name="depth_empty_image">ያ ምስል ሙሉ በሙሉ ግልጽ ነው</string>
+    <string name="depth_error_invalid">ዋናውን ነገር ማስቀመጥ አልተቻለም። እንደገና ይሞክሩ</string>
+    <string name="depth_error_empty">ምንም ነገር አልተመረጠም። መጀመሪያ ከፎቶው የተወሰነውን ይጨምሩ</string>
+    <string name="depth_error_stale">ዋናውን ነገር በማረም ላይ ሳሉ ልጣፉ ተቀይሯል። ዋናውን ነገር አርትዕ የሚለውን እንደገና ይክፈቱ</string>
+    <string name="depth_error_unsupported">ጥልቀት የማያ ገጽ ቁልፍ ልጣፍ ሆኖ ፎቶ ያስፈልገዋል</string>
+    <string name="depth_error_service">የSystemUI ምላሽ አልሰጠም። እንደገና ይሞክሩ</string>
+</resources>

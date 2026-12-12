@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">Tezkor almashtirish</string>
+    <string name="quick_switch_intro">Bosh ekran va oxirgilar bir vaqtda faqat bitta launcher’dan olinadi.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Foydalanilmoqda"</string>
+    <string name="quick_switch_selected">"Tanlangan"</string>
+    <string name="quick_switch_double_tap_title">Ikki marta bosib uxlatish</string>
+    <string name="quick_switch_double_tap_summary">Bosh ekranning bo‘sh joyida</string>
+    <string name="quick_switch_hide_pill_title">Ishorali navigatsiya panelini yashirish</string>
+    <string name="quick_switch_foot">Har bir launcher o‘z bosh ekranini saqlaydi. Neon belgilar, Slim va Spin oxirgilari RR Launcher’da qoladi.</string>
+    <string name="quick_switch_restart_into">Qayta ishga tushirish va <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ni ishlatish</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ga o‘tilsinmi?</string>
+    <string name="quick_switch_confirm_message">Telefon o‘tish uchun tizimini qayta ishga tushiradi. Ochiq ilovalar yopiladi. <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> bosh ekraningiz qaytib kelganingizda uchun saqlanadi.</string>
+    <string name="quick_switch_confirm_restart">"Qayta yoqish"</string>
+</resources>

@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Kui lähisensor on kaetud, ekraan ei ärka ega reageeri puuteel</string>
     <string name="screen_on_time_title">Ekraani sisselülituse aeg</string>
     <string name="screen_on_time_summary">Kuva laadimise ajal ja akusäästu kiirseadel ekraani sisselülituse aeg alates viimasest täielikust laadimisest</string>
+    <string name="lockscreen_shortcut_swipe_title">Pühi otseteede peal üles</string>
+    <string name="lockscreen_shortcut_swipe_summary">Lohista lukustuskuva otsetee üles, et seda kasutada</string>
+    <string name="lockscreen_tap_ambient_title">Puuduta, et näidata ooterežiimi</string>
+    <string name="lockscreen_tap_ambient_summary">Puudutus ekraani ollesolles näitab ooterežiimi, mitte ei ärata telefoni</string>
+    <string name="lock_category_unlock">Lukustuse avamine</string>
+    <string name="unlock_to_home_title">Pärast lukustuse avamist</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Naase viimase rakenduse juurde</item>
+        <item>Pärast PIN-koodi, mustrit või parooli mine avakuvale</item>
+        <item>Mine alati avakuvale</item>
+    </string-array>
 </resources>

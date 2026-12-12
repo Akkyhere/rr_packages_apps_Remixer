@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Ekran kilidi yenidən başladılsın?</string>
     <string name="clock_faces_restart_message">Sistem saatı ilə fərdi üslublar arasında keçid SystemUI-ni yenidən başladır. Ekran bir saniyəliyinə qaralacaq.</string>
     <string name="clock_faces_note">Önizləmələri SystemUI ekran kilidi divar kağızınızın üzərində çəkir. Rəng, ölçü və yerləşmə dəyişiklikləri dərhal ekran kilidində görünür.</string>
+    <string name="clock_faces_grid">Şəbəkəli saatlar</string>
+    <string name="clock_faces_grid_tower">Tarix bir hündür xəttin üstündə.</string>
+    <string name="clock_faces_grid_pillar">Saat və dəqiqə. Dəqiqə ikinci rəngi alır.</string>
+    <string name="clock_faces_grid_stagger">Dörd rəqəm, sağ cüt 46 dp yuxarıda.</string>
+    <string name="clock_faces_grid_block">Tower kimi, iki nöqtəsiz və kvadrat künclü.</string>
+    <string name="clock_faces_grid_gala">Saat və dəqiqə enli serif rəqəmlərlə.</string>
+    <string name="clock_faces_grid_column">Ortada tarix olan dörd üst-üstə rəqəm.</string>
+    <string name="clock_faces_grid_marquee">Tarix böyük, mərkəzdə yerləşən vaxtın üstündə.</string>
+    <string name="clock_faces_grid_ledger">Tarix, məlumat xətti və vaxt, hamısı bir kənarda.</string>
+    <string name="clock_faces_grid_stack">Saat və dəqiqə bir kənarda.</string>
+    <string name="clock_faces_grid_ticker">Bir sətir: vaxt, gün və məlumat, böyük açıq tarix.</string>
+    <string name="clock_faces_grid_card">Gün və məlumat, vaxt, sonra böyük tarix.</string>
+    <string name="clock_faces_color_hue">"Çalar"</string>
+    <string name="clock_faces_brightness">"Parlaqlıq"</string>
+    <string name="clock_faces_brightness_value">Parlaqlıq · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Mətn</string>
+    <string name="clock_faces_weight">Qalınlıq</string>
+    <string name="clock_faces_weight_value">Qalınlıq · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Qalınlıq · Üzün öz qalınlığı</string>
+    <string name="clock_faces_weight_drawn">Qalınlıq çəkilmiş rəqəmlərin kontur enini təyin edir.</string>
+    <string name="clock_faces_typeface">Şrift</string>
+    <string name="clock_faces_grid_size_hint">Ekran kilidi şəbəkəsində sütun × sətir</string>
+    <string name="clock_faces_grid_position">Mövqeyi</string>
+    <string name="clock_faces_grid_left">"Sol"</string>
+    <string name="clock_faces_grid_center">Mərkəz</string>
+    <string name="clock_faces_grid_right">"Sağ"</string>
+    <string name="clock_faces_info">Məlumat xətti</string>
+    <string name="clock_faces_info_off">"Deaktiv"</string>
+    <string name="clock_faces_info_own">Mətniniz</string>
+    <string name="clock_faces_info_countdown">Geri sayım</string>
+    <string name="clock_faces_info_text">Mətn</string>
+    <string name="clock_faces_info_text_empty">Saatın altına bir sətir yazmaq üçün toxunun</string>
+    <string name="clock_faces_info_label">Etiket</string>
+    <string name="clock_faces_info_label_empty">"Heç biri"</string>
+    <string name="clock_faces_info_date">"Tarix"</string>
+    <string name="clock_faces_info_date_empty">Sayılacaq günü seçin</string>
+    <string name="clock_faces_give_way">Bildirişlər üçün yer açın</string>
+    <string name="clock_faces_give_way_summary">Bildirişlər və ya media pleyer göstərilərkən kiçilir və həmişə aktiv ekrana keçir</string>
+    <string name="clock_faces_give_way_size">Bildirişlərlə ölçü</string>
+    <string name="clock_faces_give_way_size_value">Bildirişlərlə ölçü · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Şəbəkəli saatlar növbəti qısa ölçüsü varsa, ona keçir.</string>
+    <string name="clock_faces_aod_title">Həmişə aktiv üz</string>
+    <string name="clock_faces_aod_same">Ekran kilidi ilə eyni</string>
+    <string name="clock_faces_aod_same_desc">Həmişə aktiv ekranın göstərdiyi kimi ekran kilidi üzünüz</string>
+    <string name="clock_faces_aod_system">Sistem saatı öz həmişə aktiv görünüşünü saxlayır. Burada istifadə etmək üçün Saat üzləri bölməsində fərdi üz seçin.</string>
+    <string name="clock_faces_aod_note">Hər üz həmişə aktiv ekranda göstərildiyi kimi çəkilir: ağ və bir az solğun. Ölçü, yerləşmə, qalınlıq və məlumat xətti Saat üzləri bölməsindən gəlir. Ekran həmişə aktiv rejimə keçərkən üz dəyişir, oyananda geri qayıdır.</string>
 </resources>

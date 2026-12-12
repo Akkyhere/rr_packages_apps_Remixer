@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Paparan sentiasa hidup"</string>
+    <string name="aod_mode">Bila ia dipaparkan</string>
+    <string name="aod_mode_settings">Seperti ditetapkan dalam Tetapan</string>
+    <string name="aod_mode_all_day">"Sepanjang hari"</string>
+    <string name="aod_mode_scheduled">"Dijadualkan"</string>
+    <string name="aod_mode_tap_lift">Ketik atau angkat</string>
+    <string name="aod_mode_notifications">Pemberitahuan baharu sahaja</string>
+    <string name="aod_mode_scheduled_window">Dijadualkan · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Mula</string>
+    <string name="aod_to">Tamat</string>
+    <string name="aod_face">"Wajah"</string>
+    <string name="aod_minmode_title">Mod sentiasa hidup minimum</string>
+    <string name="aod_minmode_summary">Benarkan apl yang disokong seperti Google Maps memaparkan skrin kuasa rendah dan bukannya paparan sentiasa hidup</string>
+    <string name="aod_footer">Sepanjang hari, Ketik atau angkat dan Pemberitahuan baharu sahaja hanya menukar tetapan paparan sentiasa hidup sekali; anda boleh mengubahnya dalam Tetapan kemudian. Dijadualkan menghidupkan paparan sentiasa hidup pada permulaan, dari kali seterusnya skrin dimatikan, dan mematikannya pada penghujung. Ia menunggu semasa Nightstand berjalan atau Mod penjimatan bateri menjeda paparan sentiasa hidup.</string>
+</resources>

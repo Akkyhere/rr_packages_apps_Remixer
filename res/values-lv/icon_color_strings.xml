@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Ikonu krāsas</string>
+    <string name="icon_colors_default">"Noklusējums"</string>
+    <string name="icon_colors_accent">Akcents</string>
+    <string name="icon_colors_custom">Pielāgots</string>
+    <string name="icon_colors_wallpaper">"Fona tapete"</string>
+    <string name="icon_colors_app">Balta lietotne</string>
+    <string name="icon_colors_lock">"Bloķēšanas ekrāns"</string>
+    <string name="icon_colors_lock_summary">Ikonas, operatora nosaukums un akumulators bloķēšanas ekrānā</string>
+    <string name="icon_colors_shade">Paneļa galvene</string>
+    <string name="icon_colors_shade_summary">Pulkstenis, ikonas un akumulators virs Ātrajiem iestatījumiem</string>
+    <string name="icon_colors_warnings">Akumulatora brīdinājumi</string>
+    <string name="icon_colors_warnings_summary">Zaļa uzlādes laikā, sarkana zema, dzintara taupīšanas laikā</string>
+    <string name="icon_colors_hue">"Nokrāsa"</string>
+    <string name="icon_colors_pick">Izvēlieties jebkuru krāsu</string>
+    <string name="icon_colors_pick_summary">Darbojas jebkura krāsa. Tumšajām un gaišajām joslām katrai tiek piešķirts tās toni, kas paliek viegli salasāms.</string>
+    <string name="icon_colors_parts">Krāsot šos</string>
+    <string name="icon_colors_clock">"Pulkstenis"</string>
+    <string name="icon_colors_notifications">"Paziņojumi"</string>
+    <string name="icon_colors_signal">Mobilais signāls</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Akumulators"</string>
+    <string name="icon_colors_other">Citas ikonas</string>
+    <string name="icon_colors_traffic">Tīkla trafiks</string>
+    <string name="icon_colors_note">Piemēro uzreiz, bez sistēmas UI restartēšanas. Signāls un Wi-Fi saglabā stilu, kas izvēlēts sadaļā Signāla un Wi-Fi ikonas.</string>
+</resources>

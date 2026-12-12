@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Φίδι"</string>
+    <string name="snake_new_game">Νέο παιχνίδι</string>
+    <string name="snake_level">Επίπεδο</string>
+    <string name="snake_maze">Λαβύρινθος</string>
+    <string name="snake_screen">"Οθόνη"</string>
+    <string name="snake_top_score">Υψηλότερο σκορ</string>
+    <string name="snake_maze_none">Χωρίς λαβύρινθο</string>
+    <string name="snake_maze_box">Κουτί</string>
+    <string name="snake_maze_tunnel">Τούνελ</string>
+    <string name="snake_screen_classic">Κλασικό</string>
+    <string name="snake_screen_blue">"Μπλε"</string>
+    <string name="snake_screen_night">Νύχτα</string>
+    <string name="snake_paused">Σε παύση</string>
+    <string name="snake_continue">"Συνέχεια"</string>
+    <string name="snake_game_over">Τέλος παιχνιδιού!</string>
+    <string name="snake_your_score">Το σκορ σας</string>
+    <string name="snake_new_top">Νέο υψηλότερο σκορ</string>
+    <string name="snake_top">Κορυφαίο <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Παίξτε ξανά</string>
+    <string name="snake_menu">"Μενού"</string>
+    <string name="snake_info">Επίπεδο <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Σύρετε στην οθόνη για κατεύθυνση ή χρησιμοποιήστε τα 2 4 6 8</string>
+    <string name="snake_back">Πίσω στο Ring sync</string>
+    <string name="snake_key_up">Πάνω</string>
+    <string name="snake_key_down">Κάτω</string>
+    <string name="snake_key_left">"Αριστερά"</string>
+    <string name="snake_key_right">"Δεξιά"</string>
+    <string name="snake_key_ok">"ΟΚ"</string>
+</resources>

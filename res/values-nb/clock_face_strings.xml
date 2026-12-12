@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Starte låseskjermen på nytt?</string>
     <string name="clock_faces_restart_message">Bytte mellom systemklokken og egne stiler starter SystemUI på nytt. Skjermen blir mørk i et sekund.</string>
     <string name="clock_faces_note">Forhåndsvisningene tegnes av SystemUI på bakgrunnen din for låseskjermen. Farge, størrelse og posisjon endrer låseskjermen med en gang.</string>
+    <string name="clock_faces_grid">Rutenettklokker</string>
+    <string name="clock_faces_grid_tower">Datoen over én høy linje.</string>
+    <string name="clock_faces_grid_pillar">Time over minutt. Minuttet får den andre fargen.</string>
+    <string name="clock_faces_grid_stagger">Fire sifre, det riktige paret 46 dp høyere.</string>
+    <string name="clock_faces_grid_block">Som Tower, uten kolon og med kantete hjørner.</string>
+    <string name="clock_faces_grid_gala">Timer over minutter i brede serif-sifre.</string>
+    <string name="clock_faces_grid_column">Fire sifre stablet, med datoen i midten.</string>
+    <string name="clock_faces_grid_marquee">Datoen over en stor, sentrert klokkeslett.</string>
+    <string name="clock_faces_grid_ledger">Dato, infolinje og klokkeslett, alt på samme kant.</string>
+    <string name="clock_faces_grid_stack">Time over minutt på én kant.</string>
+    <string name="clock_faces_grid_ticker">Én rad: klokkeslett, dag og info, en stor lett dato.</string>
+    <string name="clock_faces_grid_card">Dag og info, klokkeslettet, deretter en stor dato.</string>
+    <string name="clock_faces_color_hue">"Nyanse"</string>
+    <string name="clock_faces_brightness">"Lysstyrke"</string>
+    <string name="clock_faces_brightness_value">Lysstyrke · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Send tekstmelding"</string>
+    <string name="clock_faces_weight">Tykkelse</string>
+    <string name="clock_faces_weight_value">Tykkelse · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Tykkelse · Fra selve ansiktet</string>
+    <string name="clock_faces_weight_drawn">Tykkelse angir streken i de tegnede sifrene.</string>
+    <string name="clock_faces_typeface">Skrifttype</string>
+    <string name="clock_faces_grid_size_hint">Kolonner × rader på rutenettet for låseskjermen</string>
+    <string name="clock_faces_grid_position">Posisjon</string>
+    <string name="clock_faces_grid_left">"Venstre"</string>
+    <string name="clock_faces_grid_center">Midtstilt</string>
+    <string name="clock_faces_grid_right">"Høyre"</string>
+    <string name="clock_faces_info">Infolinje</string>
+    <string name="clock_faces_info_off">"Av"</string>
+    <string name="clock_faces_info_own">Din tekst</string>
+    <string name="clock_faces_info_countdown">Nedtelling</string>
+    <string name="clock_faces_info_text">"Send tekstmelding"</string>
+    <string name="clock_faces_info_text_empty">Trykk for å skrive en linje under klokken</string>
+    <string name="clock_faces_info_label">Etikett</string>
+    <string name="clock_faces_info_label_empty">"Ingen"</string>
+    <string name="clock_faces_info_date">"Dato"</string>
+    <string name="clock_faces_info_date_empty">Velg dagen å telle ned til</string>
+    <string name="clock_faces_give_way">Gi plass til varsler</string>
+    <string name="clock_faces_give_way_summary">Krymper når varsler eller mediespilleren vises, og glir inn i alltid-på-skjermen</string>
+    <string name="clock_faces_give_way_size">Størrelse med varsler</string>
+    <string name="clock_faces_give_way_size_value">Størrelse med varsler · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Rutenettklokker går ned til sin neste kortere størrelse, når de har en.</string>
+    <string name="clock_faces_aod_title">Alltid-på-ansikt</string>
+    <string name="clock_faces_aod_same">Samme som låseskjerm</string>
+    <string name="clock_faces_aod_same_desc">Ditt låseskjermansikt, slik alltid-på-skjermen tegner det</string>
+    <string name="clock_faces_aod_system">Systemklokken beholder sitt eget alltid-på-utseende. Velg et egendefinert ansikt under Klokkeansikt for å bruke et her.</string>
+    <string name="clock_faces_aod_note">Hvert ansikt tegnes slik alltid-på-skjermen viser det: hvitt og litt dempet. Størrelse, plassering, tykkelse og infolinje hentes fra Klokkeansikt. Ansiktet byttes inn når skjermen går til alltid på, og tilbake når den vekkes.</string>
 </resources>

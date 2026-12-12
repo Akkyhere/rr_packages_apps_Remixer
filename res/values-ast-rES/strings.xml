@@ -68,4 +68,17 @@
     <string name="wallpaper_apply_home">Pantalla d\'aniciu</string>
     <string name="wallpaper_apply_lock">Pantalla de bloquéu</string>
     <string name="remixer_navbar_category">Barra de navegación</string>
+    <string name="sb_category_general">Xeneral</string>
+    <string name="notification_category_alerts">Alertes</string>
+    <string name="notification_category_sounds">Soníos</string>
+    <string name="theme_category_style">Estilu</string>
+    <string name="lock_category_clock">Reló</string>
+    <string name="lock_category_fingerprint">Buelga</string>
+    <string name="lock_category_media">Multimedia</string>
+    <string name="lock_category_shortcuts">Atayos</string>
+    <string name="lock_category_charging">En carga</string>
+    <string name="nav_category_gestures">Xestos</string>
+    <string name="nav_category_multitasking">Multixera</string>
+    <string name="misc_category_screenshots">Captures de pantalla</string>
+    <string name="navbar_category_buttons">Botones</string>
 </resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Workbench</string>
+    <string name="workbench_settings_summary">최근 앱 최대 5개를 한 화면에 표시</string>
+    <string name="workbench_feature">Workbench</string>
+    <string name="workbench_feature_summary">최근 앱을 한 화면에서 함께 사용</string>
+    <string name="workbench_stage_off">워크벤치가 꺼져 있습니다</string>
+    <string name="workbench_stage_left">왼쪽 띠</string>
+    <string name="workbench_stage_top">위쪽 띠</string>
+    <string name="workbench_stage_flat">평평한 작은 창</string>
+    <string name="workbench_stage_clipped">잘린 작은 창</string>
+    <string name="workbench_stage_tilted">기울어진 작은 창</string>
+    <string name="workbench_layout">기본 레이아웃</string>
+    <string name="workbench_layout_left">왼쪽에</string>
+    <string name="workbench_layout_left_summary">세로로 배열된 작은 창</string>
+    <string name="workbench_layout_top">위쪽에</string>
+    <string name="workbench_layout_top_summary">가로로 배열된 작은 창</string>
+    <string name="workbench_windows">작은 창</string>
+    <string name="workbench_windows_flat">평면</string>
+    <string name="workbench_windows_clipped">잘림</string>
+    <string name="workbench_windows_tilted">기울임</string>
+    <string name="workbench_ways_in">진입 방법</string>
+    <string name="workbench_recents_menu">최근 메뉴</string>
+    <string name="workbench_recents_menu_summary">앱 메뉴에서 Workbench로 보내기</string>
+    <string name="workbench_tile_title">빠른 설정 타일</string>
+    <string name="workbench_tile_summary">빠른 설정의 워크벤치 타일</string>
+    <string name="workbench_shortcut_title">홈 화면 바로가기</string>
+    <string name="workbench_shortcut_summary">홈 화면의 워크벤치 아이콘</string>
+    <string name="workbench_shortcut_unavailable">이 런처는 바로가기를 고정할 수 없습니다</string>
+    <string name="workbench_add">추가</string>
+    <string name="workbench_added">추가됨</string>
+    <string name="workbench_tile_adding">빠른 설정에 Workbench 추가 중</string>
+    <string name="workbench_shortcut_off">워크벤치가 꺼져 있습니다</string>
+    <string name="workbench_shortcut_request">워크벤치 바로가기를 둘 위치를 선택하세요</string>
+    <string name="workbench_add_failed">해당 방식으로 추가할 수 없습니다</string>
+    <string name="workbench_save_failed">워크벤치 설정을 저장할 수 없습니다</string>
+</resources>

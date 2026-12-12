@@ -65,4 +65,8 @@
         <item>प्रत्येक अनलॉकवर वेगळा लूक</item>
         <item>दररोज वेगळा लूक</item>
     </string-array>
+    <string name="looks_rename">"नाव बदला"</string>
+    <string name="looks_part_shortcuts">लॉक स्क्रीन शॉर्टकट</string>
+    <string name="looks_shortcuts_swipe">वापरण्यासाठी वर स्वाइप करा किंवा दाबून धरा</string>
+    <string name="looks_shortcuts_hold">वापरण्यासाठी धरून ठेवा</string>
 </resources>

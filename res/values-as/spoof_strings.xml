@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"কোনো এপ্‌ বাছনি কৰা হোৱা নাই"</string>
     <string name="hide_developer_status_empty">ডেভেলপাৰ বিকল্প বা USB ডিবাগিং অন থাকিলে কাম নকৰা এপ্‌সমূহ বাছনি কৰক</string>
     <string name="hide_developer_status_clear">পৰিষ্কাৰ কৰক</string>
+    <string name="ts_import_keybox_summary">এটা keybox XML ফাইল আমদানি কৰক, অথবা এটা কেপচাৰৰ পৰা উলিয়াওক</string>
+    <string name="ts_keybox_extract_failed">সেই ফাইলৰ পৰা keybox পঢ়িব নোৱাৰি: %s</string>
+    <string name="ts_auto_target">নতুন এপ স্বয়ংক্ৰিয়ভাৱে যোগ কৰক</string>
+    <string name="ts_auto_target_summary">নতুনভাৱে ইনষ্টল কৰা এপসমূহ স্বয়ংক্ৰিয়ভাৱে লক্ষ্য তালিকাত যোগ হ\'ব। ষ্ট\'ৰ, ৰুট আৰু ছিষ্টেম সঁজুলি আৰু প্ৰক্সি ক্লায়েণ্ট সদায় বাদ পৰিব।</string>
 </resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Работна маса</string>
+    <string name="workbench_settings_summary">До пет скорошни приложения на един екран</string>
+    <string name="workbench_feature">Работна маса</string>
+    <string name="workbench_feature_summary">Използвай скорошните приложения заедно на един екран</string>
+    <string name="workbench_stage_off">Работният плот е изключен</string>
+    <string name="workbench_stage_left">Лента отляво</string>
+    <string name="workbench_stage_top">Лента отгоре</string>
+    <string name="workbench_stage_flat">Плоски малки прозорци</string>
+    <string name="workbench_stage_clipped">Изрязани малки прозорци</string>
+    <string name="workbench_stage_tilted">Наклонени малки прозорци</string>
+    <string name="workbench_layout">Стандартно разположение</string>
+    <string name="workbench_layout_left">Отляво</string>
+    <string name="workbench_layout_left_summary">Малки прозорци в колона</string>
+    <string name="workbench_layout_top">Отгоре</string>
+    <string name="workbench_layout_top_summary">Малки прозорци в ред</string>
+    <string name="workbench_windows">Малки прозорци</string>
+    <string name="workbench_windows_flat">Плосък</string>
+    <string name="workbench_windows_clipped">Изрязани</string>
+    <string name="workbench_windows_tilted">Наклонени</string>
+    <string name="workbench_ways_in">Начини за достъп</string>
+    <string name="workbench_recents_menu">Меню Скорошни</string>
+    <string name="workbench_recents_menu_summary">Изпрати към работния плот от менюто на приложение</string>
+    <string name="workbench_tile_title">Плочка в бързите настройки</string>
+    <string name="workbench_tile_summary">Плочка за работния плот в бързите настройки</string>
+    <string name="workbench_shortcut_title">Пряк път на началния екран</string>
+    <string name="workbench_shortcut_summary">Икона за работния плот на началния екран</string>
+    <string name="workbench_shortcut_unavailable">Това стартиране не поддържа закачане на преки пътища</string>
+    <string name="workbench_add">Добавяне</string>
+    <string name="workbench_added">Добавено</string>
+    <string name="workbench_tile_adding">Добавяне на работния плот към бързите настройки</string>
+    <string name="workbench_shortcut_off">Работният плот е изключен</string>
+    <string name="workbench_shortcut_request">Избери къде да се постави прекия път за работния плот</string>
+    <string name="workbench_add_failed">Не можа да се добави този начин за достъп</string>
+    <string name="workbench_save_failed">Тази настройка на работния плот не можа да се запази</string>
+</resources>

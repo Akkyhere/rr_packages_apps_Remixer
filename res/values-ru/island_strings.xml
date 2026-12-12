@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Остров</string>
+    <string name="island_summary">Активности возле камеры</string>
+    <string name="island_show">Показывать остров</string>
+    <string name="island_preview">Предпросмотр: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Все"</string>
+    <string name="island_size">"Размер"</string>
+    <string name="island_pill">Полоска</string>
+    <string name="island_pill_summary">Длина острова. 100 — стандарт</string>
+    <string name="island_thickness">Толщина</string>
+    <string name="island_thickness_summary">Высота острова. Меньшее значение делает его тоньше</string>
+    <string name="island_lens">Вырез камеры</string>
+    <string name="island_lens_summary">Круг вокруг выреза камеры. 100 совпадает с вырезом и остаётся закрытым</string>
+    <string name="island_look">Вид</string>
+    <string name="island_rim">Цвет обводки</string>
+    <string name="island_apply">"Применить"</string>
+    <string name="island_applied">Применён</string>
+    <string name="island_sweep">Развёртка</string>
+    <string name="island_surface">Поверхность</string>
+    <string name="island_rim_strength">Сила свечения обводки</string>
+    <string name="island_rim_strength_summary">Интенсивность обводки вокруг таблетки и открытой карточки</string>
+    <string name="island_card_density">Плотность карточки</string>
+    <string name="island_motion">Движения и жесты</string>
+    <string name="island_motion_summary">Когда вы возвращаетесь на главный экран из её приложения</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Вторая активность выделяется в пузырь</string>
+    <string name="island_card_swipe">Свайп карточки в сторону</string>
+    <string name="island_bubble_swipe">Свайп пузыря в сторону</string>
+    <string name="island_tap_action">Действие при нажатии</string>
+    <string name="island_hold_action">Действие при долгом нажатии</string>
+    <string name="island_card_timeout">Автосворачивание карточки</string>
+    <string name="island_sweep_category">Развёртка по краю</string>
+    <string name="island_sweep_glow">Свечение развёртки строки состояния</string>
+    <string name="island_sweep_glow_summary">Краткая орбита света по краю при выбранных событиях острова</string>
+    <string name="island_sweep_color">Цвет развёртки</string>
+    <string name="island_sweep_style">Стиль развёртки</string>
+    <string name="island_sweep_events">События для развёртки</string>
+    <string name="island_shows">Что показывать</string>
+    <string name="island_shows_ringer">Звонок</string>
+    <string name="island_calls_messages">Звонки и сообщения</string>
+    <string name="island_photo_first">Сначала фото</string>
+    <string name="island_photo_first_summary">Фото звонящего или отправителя на 3 с, затем значок приложения</string>
+    <string name="island_messages_popup">Сообщения вместо всплывающих окон</string>
+    <string name="island_messages_popup_summary">Диалоги показываются в острове, а не как уведомления поверх экрана</string>
+    <string name="island_message_preview">Предпросмотр сообщений</string>
+    <string name="island_message_preview_summary">Показывать текст сообщения, а не только отправителя</string>
+    <string name="island_all_popups">Все всплывающие уведомления</string>
+    <string name="island_all_popups_summary">Направлять уведомления поверх экрана в остров через безопасный фильтр</string>
+    <string name="island_extras">Дополнительно для карточек</string>
+    <string name="island_music_art_blur">Размытый фон из альбома</string>
+    <string name="island_music_art_blur_summary">Мягкий оттенок обложки за карточкой «Музыка»</string>
+    <string name="island_charging_persistent">Не убирать при зарядке</string>
+    <string name="island_charging_persistent_summary">Оставаться в строке состояния, пока не отключено от зарядки</string>
+    <string name="island_buds_persistent">Держать наушники в острове</string>
+    <string name="island_buds_persistent_summary">Выкл.: короткое уведомление о подключении; вкл.: остаётся, пока подключено</string>
+    <string name="island_battery">"Батарея"</string>
+    <string name="island_calm_bars">Спокойные полоски</string>
+    <string name="island_calm_bars_summary">Полоски музыки не двигаются и окрашены в цвет альбома</string>
+    <string name="island_hide_fullscreen">Скрывать в полноэкранных приложениях</string>
+    <string name="island_hide_fullscreen_summary">Игры и видео занимают весь экран</string>
+    <string name="island_fullscreen_mode">Поведение в полноэкранном режиме</string>
+    <string name="island_hide_landscape">Скрывать в альбомной ориентации</string>
+    <string name="island_footer">Ничего не рисуется, когда ничего не меняется. Таймеры тикают раз в секунду и только когда их видно.</string>
+    <string-array name="island_looks">
+        <item>Ореол</item>
+        <item>Стекло</item>
+        <item>Неон</item>
+        <item>Призрак</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Действия."</item>
+        <item>Акцент</item>
+        <item>"Серый"</item>
+        <item>"Отключено"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Динамический оттенок Monet</item>
+        <item>Чистый чёрный AMOLED</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Компактный</item>
+        <item>Стандартная</item>
+        <item>Просторно</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Влёт</item>
+        <item>Подъём</item>
+        <item>Поглощение</item>
+        <item>"Отключено"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Умно (одну — смахнуть, несколько — листать)</item>
+        <item>Всегда смахивать</item>
+        <item>Только переключать карточки</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Закрыть"</item>
+        <item>Поменять местами с основной таблеткой</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Открытая карточка</item>
+        <item>"Открыть приложение"</item>
+        <item>Основное действие (воспроизведение/пауза)</item>
+        <item>Свернуть в кольцо</item>
+        <item>"Закрыть"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Отключено"</item>
+        <item>"5 секунд"</item>
+        <item>8 секунд</item>
+        <item>"15 сек."</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Цвет активности / альбома</item>
+        <item>Цветовой акцент</item>
+        <item>Призматический спектр</item>
+        <item>Чисто белый</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Чёткая (0,9 с)</item>
+        <item>Сбалансированная (1,2 с)</item>
+        <item>Плавная (1,8 с)</item>
+        <item>Двойная орбита</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Новые оповещения"</item>
+        <item>Смена трека</item>
+        <item>"Зарядка"</item>
+        <item>Открытие карточки</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Скрыть все</item>
+        <item>Только звонки и критические оповещения</item>
+        <item>Только кольцо вокруг камеры-призрака</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Музыка"</item>
+        <item>"Написать"</item>
+        <item>Таймер</item>
+        <item>Вызов</item>
+        <item>"Зарядка"</item>
+        <item>Счёт</item>
+        <item>"Разблокировать"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Музыка"</item>
+        <item>"Сообщения"</item>
+        <item>"Звонки"</item>
+        <item>Таймеры</item>
+        <item>Секундомер</item>
+        <item>"Запись видео с экрана"</item>
+        <item>"Зарядка"</item>
+        <item>Счёт матчей</item>
+        <item>Навигация</item>
+        <item>Обновления в реальном времени</item>
+        <item>Голосовая запись</item>
+        <item>"Разблокировать"</item>
+        <item>Переключатель оповещений </item>
+        <item>Фонарик</item>
+        <item>"Скачанные"</item>
+        <item>Наушники</item>
+        <item>"Точка доступа"</item>
+        <item>VPN</item>
+        <item>"Что сейчас играет?"</item>
+        <item>"Трансляция"</item>
+        <item>"Низкий заряд батареи"</item>
+        <item>"Не беспокоить"</item>
+        <item>"Буфер обмена"</item>
+    </string-array>
+</resources>

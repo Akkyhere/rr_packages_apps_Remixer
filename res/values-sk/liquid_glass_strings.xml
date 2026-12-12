@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Plné v režime šetrenia batérie</string>
     <string name="liquid_glass_battery_saver_summary">Vypne sklo, keď je zapnutý režim šetrenia batérie</string>
     <string name="liquid_glass_footer">Sklo sa vypne aj vtedy, keď je telefón veľmi horúci.</string>
+    <string name="liquid_glass_island_title">RR Ostrov</string>
+    <string name="liquid_glass_island_summary">Pilulka a jej karty, ak je vzhľad ostrova Sklo</string>
+    <string name="liquid_glass_folders_title">Priečinky na ploche</string>
+    <string name="liquid_glass_folders_summary">Priečinky, keď sú otvorené</string>
+    <string name="liquid_glass_folder_cards_title">Karty priečinkov na ploche</string>
+    <string name="liquid_glass_folder_cards_summary">Zatvorené priečinky na ploche a v doku</string>
+    <string name="liquid_glass_folder_cards_category">Karty priečinkov</string>
+    <string name="liquid_glass_folder_card_opacity_title">Krytie</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Aká veľká časť tapety je zakrytá kartami, s alebo bez skla</string>
 </resources>

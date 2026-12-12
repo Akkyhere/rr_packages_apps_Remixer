@@ -83,4 +83,17 @@
     <string name="wallpaper_apply_home">Startskjerm</string>
     <string name="wallpaper_apply_lock">Låseskjerm</string>
     <string name="remixer_navbar_category">Navigasjonsrad</string>
+    <string name="sb_category_general">Generelt</string>
+    <string name="notification_category_alerts">Varsel</string>
+    <string name="notification_category_sounds">Lydar</string>
+    <string name="theme_category_style">Stil</string>
+    <string name="lock_category_clock">Klokke</string>
+    <string name="lock_category_fingerprint">Fingeravtrykk</string>
+    <string name="lock_category_shortcuts">Snarvegar</string>
+    <string name="lock_category_charging">Lading</string>
+    <string name="nav_category_gestures">Rørsler</string>
+    <string name="nav_category_multitasking">Fleiroppgåvekøyring</string>
+    <string name="misc_category_screenshots">Skjermbilete</string>
+    <string name="remixer_settings_style_original">Opphavleg</string>
+    <string name="navbar_category_buttons">Knappar</string>
 </resources>

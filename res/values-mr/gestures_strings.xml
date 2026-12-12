@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">टूल्स रांग</string>
     <string name="sidebar_tools_summary">तुमच्या ॲप्सखाली स्क्रीनशॉट आणि फ्लॅशलाइट</string>
     <string name="sidebar_footer">हॅंडल तुमच्या ॲक्सेंट रंगाची पातळ रेषा आहे; ती कडेवर हलवण्यासाठी ओढा. गेश्चर नेव्हिगेशनसह ते फक्त स्वतःच्या भागावर असते, आणि मागे जाण्याचे काम बाकी सर्व ठिकाणी चालते.</string>
+    <string name="pie_category_where">कुठे उघडते</string>
+    <string name="pie_category_look">लूक</string>
+    <string name="three_finger_swipe_title">तीन बोटांनी खाली स्वाइप</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>कोणतीही क्रिया नाही</item>
+        <item>"स्क्रीनशॉट"</item>
+        <item>आंशिक स्क्रीनशॉट</item>
+        <item>"अलीकडील ॲप्स"</item>
+        <item>शेवटचे ॲप</item>
+        <item>"स्प्लिट स्क्रीन"</item>
+        <item>"कॅमेरा उघडा"</item>
+        <item>संगीत प्ले किंवा पॉज करा</item>
+        <item>रिंगर मोड बदला</item>
+        <item>"स्क्रीन बंद करा"</item>
+        <item>असिस्टंट</item>
+    </string-array>
 </resources>

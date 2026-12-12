@@ -65,4 +65,8 @@
         <item>Ný stemming við hvern opnun</item>
         <item>Ný stemming á hverjum degi</item>
     </string-array>
+    <string name="looks_rename">"Endurnefna"</string>
+    <string name="looks_part_shortcuts">Flýtileiðir á lásskjá</string>
+    <string name="looks_shortcuts_swipe">Strjúktu upp eða haltu inni til að nota</string>
+    <string name="looks_shortcuts_hold">Snerta og halda inni til að nota</string>
 </resources>

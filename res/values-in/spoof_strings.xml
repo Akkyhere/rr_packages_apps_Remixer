@@ -185,4 +185,8 @@
     <string name="hide_developer_status_none">"Tidak ada aplikasi yang dipilih"</string>
     <string name="hide_developer_status_empty">Pilih aplikasi yang tidak bisa berfungsi saat opsi pengembang atau USB debugging aktif</string>
     <string name="hide_developer_status_clear">Hapus</string>
+    <string name="ts_import_keybox_summary">Impor file XML keybox, atau ekstrak dari hasil capture</string>
+    <string name="ts_keybox_extract_failed">Keybox tidak dapat dibaca dari file tersebut: %s</string>
+    <string name="ts_auto_target">Tambahkan aplikasi baru otomatis</string>
+    <string name="ts_auto_target_summary">Tambahkan aplikasi yang baru dipasang ke daftar target secara otomatis. Toko, alat root dan sistem, serta klien proxy selalu dilewati.</string>
 </resources>

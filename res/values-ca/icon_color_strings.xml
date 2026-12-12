@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Colors de les icones</string>
+    <string name="icon_colors_default">"Predeterminat"</string>
+    <string name="icon_colors_accent">Accent</string>
+    <string name="icon_colors_custom">Personalitzat</string>
+    <string name="icon_colors_wallpaper">"Fons de pantalla"</string>
+    <string name="icon_colors_app">App blanca</string>
+    <string name="icon_colors_lock">"Pantalla de bloqueig"</string>
+    <string name="icon_colors_lock_summary">Icones, nom de l\'operadora i bateria a la pantalla de bloqueig</string>
+    <string name="icon_colors_shade">Capçalera del panell de notificacions</string>
+    <string name="icon_colors_shade_summary">Rellotge, icones i bateria sobre Configuració ràpida</string>
+    <string name="icon_colors_warnings">Avisos de bateria</string>
+    <string name="icon_colors_warnings_summary">Verd en carregar, vermell si és baixa, ambre amb estalvi</string>
+    <string name="icon_colors_hue">"To de color"</string>
+    <string name="icon_colors_pick">Tria qualsevol color</string>
+    <string name="icon_colors_pick_summary">Funciona qualsevol color. Les barres clares i fosques tindran cadascuna una variant del color que es llegeixi bé.</string>
+    <string name="icon_colors_parts">Pinta\'ls</string>
+    <string name="icon_colors_clock">Rellotge</string>
+    <string name="icon_colors_notifications">"Notificacions"</string>
+    <string name="icon_colors_signal">Senyal mòbil</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Bateria"</string>
+    <string name="icon_colors_other">Altres icones</string>
+    <string name="icon_colors_traffic">Trànsit de xarxa</string>
+    <string name="icon_colors_note">S\'aplica en directe, sense reiniciar la IU del sistema. El senyal i el Wi-Fi mantenen l\'estil triat a Icones de senyal i Wi-Fi.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Warna ikon</string>
+    <string name="icon_colors_default">"Lalai"</string>
+    <string name="icon_colors_accent">Aksen</string>
+    <string name="icon_colors_custom">Tersuai</string>
+    <string name="icon_colors_wallpaper">"Hiasan latar"</string>
+    <string name="icon_colors_app">Apl putih</string>
+    <string name="icon_colors_lock">"Skrin kunci"</string>
+    <string name="icon_colors_lock_summary">Ikon, nama pembawa dan bateri pada skrin kunci</string>
+    <string name="icon_colors_shade">Pengepala panel pemberitahuan</string>
+    <string name="icon_colors_shade_summary">Jam, ikon dan bateri di atas Tetapan pantas</string>
+    <string name="icon_colors_warnings">Amaran bateri</string>
+    <string name="icon_colors_warnings_summary">Hijau mengecas, merah rendah, kuning penjimatan</string>
+    <string name="icon_colors_hue">"Rona"</string>
+    <string name="icon_colors_pick">Pilih sebarang warna</string>
+    <string name="icon_colors_pick_summary">Sebarang warna boleh digunakan. Bar gelap dan cerah masing-masing mendapat tona warna itu yang kekal mudah dibaca.</string>
+    <string name="icon_colors_parts">Warnakan ini</string>
+    <string name="icon_colors_clock">"Jam"</string>
+    <string name="icon_colors_notifications">"Pemberitahuan"</string>
+    <string name="icon_colors_signal">Isyarat mudah alih</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Bateri"</string>
+    <string name="icon_colors_other">Ikon lain</string>
+    <string name="icon_colors_traffic">Trafik rangkaian</string>
+    <string name="icon_colors_note">Berkuat kuasa serta-merta, tanpa memulakan semula SystemUI. Isyarat dan Wi-Fi kekal mengikut gaya yang dipilih di bawah Ikon Isyarat &amp; Wi-Fi.</string>
+</resources>

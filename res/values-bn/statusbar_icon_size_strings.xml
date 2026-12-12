@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_signal_size_title">সিগন্যাল আইকনের আকার</string>
+    <string name="sb_wifi_size_title">ওয়াই‑ফাই আইকনের আকার</string>
+    <string name="sb_battery_size_title">ব্যাটারির আকার</string>
+</resources>

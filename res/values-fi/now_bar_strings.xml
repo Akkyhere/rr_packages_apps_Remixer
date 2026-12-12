@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Muuta"</string>
     <string name="now_bar_glance_settings">Google-sovelluksen asetukset</string>
     <string name="now_bar_glance_settings_summary">Paikka, jossa At a Glance ja sen Urheilu asetetaan, kun Google-sovellus tarjoaa niitä tässä laitteessa</string>
+    <string name="now_bar_modes">Älä häiritse ja tilat</string>
+    <string name="now_bar_modes_summary">Käynnissä oleva tila ja sen päättymisaika</string>
+    <string name="now_bar_above_fingerprint">Sormenjälkitunnistimen yläpuolella</string>
+    <string name="now_bar_above_fingerprint_summary">Pitää palkin selkeänä sormenjälkikuvakkeesta</string>
+    <string name="now_bar_show_activities">Toiminnot</string>
+    <string name="now_bar_show_live">Live</string>
+    <string name="now_bar_show_device">"Laite"</string>
 </resources>

@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Ред алатки</string>
     <string name="sidebar_tools_summary">Снимак екрана и лампа испод ваших апликација</string>
     <string name="sidebar_footer">Ручица је танка линија у акцентној боји; превуците је да је померите дуж ивице. Уз навигацију покретима покрива само свој део ивице, а назад ради свуда другде.</string>
+    <string name="pie_category_where">Где се отвара</string>
+    <string name="pie_category_look">Изглед</string>
+    <string name="three_finger_swipe_title">Превлачење надоле са три прста</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Без радње</item>
+        <item>"Снимак екрана"</item>
+        <item>Делимичан снимак екрана</item>
+        <item>"Недавне апликације"</item>
+        <item>Последња апликација</item>
+        <item>"Подељени екран"</item>
+        <item>"Отвори камеру"</item>
+        <item>Пусти или паузирај музику</item>
+        <item>Promeni mod zvuka poziva</item>
+        <item>"Искључен екран"</item>
+        <item>"Помоћник"</item>
+    </string-array>
 </resources>

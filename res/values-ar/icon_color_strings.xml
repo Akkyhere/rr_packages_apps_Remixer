@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">ألوان الأيقونات</string>
+    <string name="icon_colors_default">"تلقائي"</string>
+    <string name="icon_colors_accent">التمييز</string>
+    <string name="icon_colors_custom">مخصص</string>
+    <string name="icon_colors_wallpaper">"الخلفية"</string>
+    <string name="icon_colors_app">تطبيق أبيض</string>
+    <string name="icon_colors_lock">"شاشة القفل"</string>
+    <string name="icon_colors_lock_summary">الأيقونات واسم شركة الاتصال والبطارية على شاشة القفل</string>
+    <string name="icon_colors_shade">ترويسة اللوحة</string>
+    <string name="icon_colors_shade_summary">الساعة والأيقونات والبطارية فوق الإعدادات السريعة</string>
+    <string name="icon_colors_warnings">تحذيرات البطارية</string>
+    <string name="icon_colors_warnings_summary">أخضر عند الشحن، أحمر عند الانخفاض، كهرماني عند التوفير</string>
+    <string name="icon_colors_hue">"تدرج اللون"</string>
+    <string name="icon_colors_pick">اختر أي لون</string>
+    <string name="icon_colors_pick_summary">أي لون مقبول. يحصل الشريطان الداكن والفاتح على درجة منه تبقى سهلة القراءة.</string>
+    <string name="icon_colors_parts">ألوان هذه</string>
+    <string name="icon_colors_clock">الساعة</string>
+    <string name="icon_colors_notifications">"الإشعارات"</string>
+    <string name="icon_colors_signal">إشارة الجوال</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"البطارية"</string>
+    <string name="icon_colors_other">أيقونات أخرى</string>
+    <string name="icon_colors_traffic">حركة مرور الشبكة</string>
+    <string name="icon_colors_note">يُطبَّق مباشرة دون إعادة تشغيل SystemUI. تحتفظ الإشارة وWi-Fi بالنمط المحدد في أيقونات الإشارة وWi-Fi.</string>
+</resources>

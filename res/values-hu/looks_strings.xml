@@ -65,4 +65,8 @@
         <item>Minden feloldáskor más stílus</item>
         <item>Minden nap más stílus</item>
     </string-array>
+    <string name="looks_rename">"Átnevezés"</string>
+    <string name="looks_part_shortcuts">Lezárási képernyő parancsikonjai</string>
+    <string name="looks_shortcuts_swipe">Húzd felfelé vagy tartsd nyomva a használathoz</string>
+    <string name="looks_shortcuts_hold">Tartsd nyomva a használathoz</string>
 </resources>

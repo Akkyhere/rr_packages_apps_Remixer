@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="back_arrow_left">Imeall clé</string>
+    <string name="back_arrow_right">Imeall deas</string>
+    <string name="back_arrow_slow">Mall</string>
+    <string name="back_arrow_style">Stíl</string>
+    <string name="back_arrow_size">Méid</string>
+    <string name="back_arrow_none">Dada</string>
+    <string name="back_arrow_tint_theme">Páipéar balla</string>
+</resources>

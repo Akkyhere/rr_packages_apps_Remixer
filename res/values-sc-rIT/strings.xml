@@ -50,4 +50,14 @@
     <string name="wallpaper_apply_lock">Ischermu de blocu</string>
     <string name="remixer_settings_style_original">Originale</string>
     <string name="remixer_navbar_category">Barra de navigatzione</string>
+    <string name="sb_category_general">Generale</string>
+    <string name="notification_category_alerts">Avisos</string>
+    <string name="theme_category_style">Istile</string>
+    <string name="lock_category_clock">Rellògiu</string>
+    <string name="lock_category_fingerprint">Imprenta de is pòddighes</string>
+    <string name="lock_category_media">Cuntenutos multimediales</string>
+    <string name="lock_category_charging">Carrighende</string>
+    <string name="nav_category_gestures">Gestos</string>
+    <string name="nav_category_multitasking">Multitarea</string>
+    <string name="navbar_category_buttons">Butones</string>
 </resources>

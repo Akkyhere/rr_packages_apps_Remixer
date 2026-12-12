@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Суцэльнае ў рэжыме эканоміі</string>
     <string name="liquid_glass_battery_saver_summary">Выключае шкло, пакуль уключаны рэжым эканоміі батарэі</string>
     <string name="liquid_glass_footer">Шкло таксама выключаецца, калі тэлефон вельмі нагрэты.</string>
+    <string name="liquid_glass_island_title">RR Выспа</string>
+    <string name="liquid_glass_island_summary">Пілюля і яе карткі, калі выгляд выспы — Glass</string>
+    <string name="liquid_glass_folders_title">Папкі галоўнага экрана</string>
+    <string name="liquid_glass_folders_summary">Папкі, пакуль яны адкрытыя</string>
+    <string name="liquid_glass_folder_cards_title">Карткі папак на галоўным экране</string>
+    <string name="liquid_glass_folder_cards_summary">Закрытыя папкі на галоўным экране і ў доку</string>
+    <string name="liquid_glass_folder_cards_category">Карткі папак</string>
+    <string name="liquid_glass_folder_card_opacity_title">Непразрыстасць</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Колькі карткі закрываюць шпалеры, з шклом або без</string>
 </resources>

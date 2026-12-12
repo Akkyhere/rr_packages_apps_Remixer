@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"பாம்பு"</string>
+    <string name="snake_new_game">புதிய விளையாட்டு</string>
+    <string name="snake_level">நிலை</string>
+    <string name="snake_maze">பிரமைப் பாதை</string>
+    <string name="snake_screen">"திரை"</string>
+    <string name="snake_top_score">அதிகபட்ச மதிப்பெண்</string>
+    <string name="snake_maze_none">பிரமை இல்லை</string>
+    <string name="snake_maze_box">பெட்டி</string>
+    <string name="snake_maze_tunnel">சுரங்கப்பாதை</string>
+    <string name="snake_screen_classic">கிளாசிக்</string>
+    <string name="snake_screen_blue">"நீலம்"</string>
+    <string name="snake_screen_night">இரவு</string>
+    <string name="snake_paused">"இடைநிறுத்தப்பட்டது"</string>
+    <string name="snake_continue">"தொடர்க"</string>
+    <string name="snake_game_over">விளையாட்டு முடிந்தது!</string>
+    <string name="snake_your_score">உங்கள் மதிப்பெண்</string>
+    <string name="snake_new_top">புதிய அதிகபட்ச மதிப்பெண்</string>
+    <string name="snake_top">அதிகபட்சம் <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">மீண்டும் விளையாடு</string>
+    <string name="snake_menu">"மெனு"</string>
+    <string name="snake_info">நிலை <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">திரையில் ஸ்வைப் செய்து திசையைக் கட்டுப்படுத்து, அல்லது 2 4 6 8 பயன்படுத்து</string>
+    <string name="snake_back">Ring sync-க்குத் திரும்பு</string>
+    <string name="snake_key_up">மேலே</string>
+    <string name="snake_key_down">கீழே</string>
+    <string name="snake_key_left">"இடது"</string>
+    <string name="snake_key_right">"வலது"</string>
+    <string name="snake_key_ok">"சரி"</string>
+</resources>

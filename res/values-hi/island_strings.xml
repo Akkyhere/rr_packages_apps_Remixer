@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">आइलैंड</string>
+    <string name="island_summary">कैमरा के आसपास लाइव गतिविधियां</string>
+    <string name="island_show">आइलैंड दिखाएं</string>
+    <string name="island_preview">पूर्वावलोकन: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"सभी"</string>
+    <string name="island_size">"साइज़"</string>
+    <string name="island_pill">पिल</string>
+    <string name="island_pill_summary">आइलैंड कितना लंबा है। 100 मानक है</string>
+    <string name="island_thickness">मोटाई</string>
+    <string name="island_thickness_summary">आइलैंड कितना ऊंचा है। कम करने पर पतला होगा</string>
+    <string name="island_lens">कैमरा कटआउट</string>
+    <string name="island_lens_summary">कैमरा कटआउट के चारों ओर का घेरा। 100 कटआउट के बराबर है, और वह हमेशा ढका रहता है</string>
+    <string name="island_look">लुक</string>
+    <string name="island_rim">किनारे का रंग</string>
+    <string name="island_apply">"लागू करें"</string>
+    <string name="island_applied">लागू किया गया</string>
+    <string name="island_sweep">स्वीप</string>
+    <string name="island_surface">सरफ़ेस</string>
+    <string name="island_rim_strength">किनारे की चमक की तीव्रता</string>
+    <string name="island_rim_strength_summary">पिल और खुले कार्ड के आसपास बाहरी रेखा की तीव्रता</string>
+    <string name="island_card_density">कार्ड का घनत्व</string>
+    <string name="island_motion">गति और जेस्चर</string>
+    <string name="island_motion_summary">जब उसके ऐप से होम पर जाएं</string>
+    <string name="island_duo">ड्यूओ</string>
+    <string name="island_duo_summary">दूसरी गतिविधि बबल के रूप में अलग हो जाती है</string>
+    <string name="island_card_swipe">कार्ड पर बाएं-दाएं स्वाइप</string>
+    <string name="island_bubble_swipe">बबल पर बाएं-दाएं स्वाइप</string>
+    <string name="island_tap_action">टैप क्रिया</string>
+    <string name="island_hold_action">लंबे दबाव की क्रिया</string>
+    <string name="island_card_timeout">कार्ड अपने आप सिकुड़े</string>
+    <string name="island_sweep_category">किनारे पर स्वीप</string>
+    <string name="island_sweep_glow">स्टेटस स्वीप चमक</string>
+    <string name="island_sweep_glow_summary">चुनी हुई आइलैंड घटनाओं पर किनारे की संक्षिप्त रोशनी घूमे</string>
+    <string name="island_sweep_color">स्वीप का रंग</string>
+    <string name="island_sweep_style">स्वीप शैली</string>
+    <string name="island_sweep_events">स्वीप ट्रिगर</string>
+    <string name="island_shows">क्या दिखे</string>
+    <string name="island_shows_ringer">रिंगर</string>
+    <string name="island_calls_messages">कॉल और संदेश</string>
+    <string name="island_photo_first">पहले फ़ोटो</string>
+    <string name="island_photo_first_summary">कॉल करने वाले या भेजने वाले की फ़ोटो 3 सेकंड तक, फिर ऐप आइकन</string>
+    <string name="island_messages_popup">पॉप-अप की जगह संदेश</string>
+    <string name="island_messages_popup_summary">बातचीत आइलैंड में दिखेंगी, हेड्स-अप के रूप में नहीं</string>
+    <string name="island_message_preview">संदेश का पूर्वावलोकन</string>
+    <string name="island_message_preview_summary">सिर्फ़ भेजने वाले का नाम नहीं, बल्कि संदेश में क्या लिखा है वह भी दिखाएं</string>
+    <string name="island_all_popups">सभी पॉप-अप सूचनाएं</string>
+    <string name="island_all_popups_summary">सुरक्षित फ़िल्टर का उपयोग करके हेड्स-अप अलर्ट आइलैंड में भेजें</string>
+    <string name="island_extras">कार्ड के अतिरिक्त विकल्प</string>
+    <string name="island_music_art_blur">धुंधला एल्बम बैकड्रॉप</string>
+    <string name="island_music_art_blur_summary">म्यूज़िक कार्ड के पीछे हल्का कवर आर्ट टिंट</string>
+    <string name="island_charging_persistent">चार्ज होते समय रखें</string>
+    <string name="island_charging_persistent_summary">अनप्लग होने तक स्टेटस बार में रहे</string>
+    <string name="island_buds_persistent">आइलैंड में ईयरबड रखें</string>
+    <string name="island_buds_persistent_summary">बंद होने पर एक छोटा कनेक्ट संदेश दिखेगा; चालू होने पर कनेक्ट रहने तक दिखेगा</string>
+    <string name="island_battery">"बैटरी"</string>
+    <string name="island_calm_bars">शांत बार</string>
+    <string name="island_calm_bars_summary">म्यूज़िक बार एल्बम के रंग में स्थिर रहते हैं</string>
+    <string name="island_hide_fullscreen">फ़ुलस्क्रीन ऐप्स में छिपाएं</string>
+    <string name="island_hide_fullscreen_summary">गेम और वीडियो पूरी स्क्रीन लेते हैं</string>
+    <string name="island_fullscreen_mode">फ़ुलस्क्रीन व्यवहार</string>
+    <string name="island_hide_landscape">लैंडस्केप में छिपाएं</string>
+    <string name="island_footer">जब कुछ नहीं बदलता, तब कुछ नहीं बनता। टाइमर हर सेकंड अपडेट होते हैं, और केवल तब जब वे दिख रहे हों।</string>
+    <string-array name="island_looks">
+        <item>हेलो</item>
+        <item>ग्लास</item>
+        <item>नियॉन</item>
+        <item>घोस्ट</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"गतिविधि"</item>
+        <item>एक्सेंट</item>
+        <item>"स्लेटी"</item>
+        <item>"बंद है"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>डायनामिक Monet टिंट</item>
+        <item>पिच AMOLED ब्लैक</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>कॉम्पैक्ट</item>
+        <item>सामान्य</item>
+        <item>खुला</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>फ़्लाई-इन</item>
+        <item>लिफ़्ट</item>
+        <item>अवशोषित</item>
+        <item>"बंद है"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>स्मार्ट (एक हटाएं, कई पेज पर)</item>
+        <item>हमेशा खारिज करें</item>
+        <item>केवल कार्ड बदलें</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"खारिज करें"</item>
+        <item>मुख्य पिल से बदलें</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>कार्ड खोलें</item>
+        <item>"ऐप्लिकेशन खोलें"</item>
+        <item>मुख्य कार्रवाई (चलाएं/रोकें)</item>
+        <item>रिंग में छोटा करें</item>
+        <item>"खारिज करें"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"बंद है"</item>
+        <item>"5 सेकंड"</item>
+        <item>8 सेकंड</item>
+        <item>"15 सेकंड"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>एक्टिविटी / एल्बम रंग</item>
+        <item>एक्सेंट रंग</item>
+        <item>प्रिज़्म स्पेक्ट्रम</item>
+        <item>शुद्ध सफ़ेद</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>क्रिस्प (0.9 सेकंड)</item>
+        <item>संतुलित (1.2 सेकंड)</item>
+        <item>सिल्की (1.8 सेकंड)</item>
+        <item>डबल ऑर्बिट</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"नए अलर्ट"</item>
+        <item>ट्रैक बदलना</item>
+        <item>"चार्ज हो रहा है"</item>
+        <item>कार्ड खुलना</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>सब छिपाएं</item>
+        <item>केवल कॉल और गंभीर अलर्ट</item>
+        <item>केवल घोस्ट कैमरा रिंग</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"संगीत"</item>
+        <item>"मैसेज"</item>
+        <item>टाइमर</item>
+        <item>कॉल</item>
+        <item>"चार्ज हो रहा है"</item>
+        <item>स्कोर</item>
+        <item>"अनलॉक करें"</item>
+        <item>ड्यूओ</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"संगीत"</item>
+        <item>"मैसेज"</item>
+        <item>"कॉल"</item>
+        <item>टाइमर</item>
+        <item>स्टॉपवॉच</item>
+        <item>"स्क्रीन रिकॉर्डर"</item>
+        <item>"चार्ज हो रहा है"</item>
+        <item>लाइव स्कोर</item>
+        <item>नेविगेशन</item>
+        <item>लाइव अपडेट</item>
+        <item>वॉइस रिकॉर्डर</item>
+        <item>"अनलॉक करें"</item>
+        <item>Alert slider</item>
+        <item>"फ़्लैशलाइट"</item>
+        <item>"डाउनलोड"</item>
+        <item>ईयरबड</item>
+        <item>"हॉटस्पॉट"</item>
+        <item>"वीपीएन"</item>
+        <item>"आस-पास चल रहे संगीत का पता लगाने की सुविधा"</item>
+        <item>"कास्ट करें"</item>
+        <item>"बैटरी कम है"</item>
+        <item>"परेशान न करें"</item>
+        <item>"क्लिपबोर्ड"</item>
+    </string-array>
+</resources>

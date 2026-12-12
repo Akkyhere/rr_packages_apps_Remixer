@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">工作臺</string>
+    <string name="workbench_settings_summary">一屏最多顯示五個最近應用程式</string>
+    <string name="workbench_feature">工作臺</string>
+    <string name="workbench_feature_summary">在同一螢幕上同時使用最近應用程式</string>
+    <string name="workbench_stage_off">工作臺已關閉</string>
+    <string name="workbench_stage_left">左側條</string>
+    <string name="workbench_stage_top">頂部條</string>
+    <string name="workbench_stage_flat">平鋪小視窗</string>
+    <string name="workbench_stage_clipped">裁切小視窗</string>
+    <string name="workbench_stage_tilted">傾斜小視窗</string>
+    <string name="workbench_layout">預設佈局</string>
+    <string name="workbench_layout_left">左側</string>
+    <string name="workbench_layout_left_summary">縱向排列的小視窗</string>
+    <string name="workbench_layout_top">頂部</string>
+    <string name="workbench_layout_top_summary">橫向排列的小視窗</string>
+    <string name="workbench_windows">小視窗</string>
+    <string name="workbench_windows_flat">扁平</string>
+    <string name="workbench_windows_clipped">裁切</string>
+    <string name="workbench_windows_tilted">傾斜</string>
+    <string name="workbench_ways_in">入口</string>
+    <string name="workbench_recents_menu">最近選單</string>
+    <string name="workbench_recents_menu_summary">應用程式選單中的“傳送到工作臺”</string>
+    <string name="workbench_tile_title">快速設定設定方塊</string>
+    <string name="workbench_tile_summary">快速設定中的工作臺設定方塊</string>
+    <string name="workbench_shortcut_title">主螢幕快捷方式</string>
+    <string name="workbench_shortcut_summary">主螢幕上的工作臺圖示</string>
+    <string name="workbench_shortcut_unavailable">此桌面不支援固定快捷方式</string>
+    <string name="workbench_add">新增</string>
+    <string name="workbench_added">充入</string>
+    <string name="workbench_tile_adding">正在將工作臺新增到快速設定</string>
+    <string name="workbench_shortcut_off">工作臺已關閉</string>
+    <string name="workbench_shortcut_request">選擇工作臺快捷方式的放置位置</string>
+    <string name="workbench_add_failed">無法新增該入口</string>
+    <string name="workbench_save_failed">無法儲存該工作臺設定</string>
+</resources>

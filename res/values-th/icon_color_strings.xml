@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">สีไอคอน</string>
+    <string name="icon_colors_default">"ค่าเริ่มต้น"</string>
+    <string name="icon_colors_accent">สีเน้น</string>
+    <string name="icon_colors_custom">กำหนดเอง</string>
+    <string name="icon_colors_wallpaper">"วอลเปเปอร์"</string>
+    <string name="icon_colors_app">แอปสีขาว</string>
+    <string name="icon_colors_lock">"หน้าจอล็อก"</string>
+    <string name="icon_colors_lock_summary">ไอคอน ชื่อผู้ให้บริการ และแบตเตอรี่บนหน้าจอล็อก</string>
+    <string name="icon_colors_shade">ส่วนหัวของแถบแจ้งเตือน</string>
+    <string name="icon_colors_shade_summary">นาฬิกา ไอคอน และแบตเตอรี่เหนือการตั้งค่าด่วน</string>
+    <string name="icon_colors_warnings">คำเตือนแบตเตอรี่</string>
+    <string name="icon_colors_warnings_summary">เขียวเมื่อกำลังชาร์จ แดงเมื่อใกล้หมด เหลืองเมื่อใช้โหมดประหยัด</string>
+    <string name="icon_colors_hue">"สี"</string>
+    <string name="icon_colors_pick">เลือกสีใดก็ได้</string>
+    <string name="icon_colors_pick_summary">ใช้สีใดก็ได้ แถบมืดและแถบสว่างจะได้เฉดสีที่ยังอ่านง่าย</string>
+    <string name="icon_colors_parts">ใช้สีเหล่านี้</string>
+    <string name="icon_colors_clock">"นาฬิกา"</string>
+    <string name="icon_colors_notifications">"การแจ้งเตือน"</string>
+    <string name="icon_colors_signal">สัญญาณมือถือ</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"แบตเตอรี่"</string>
+    <string name="icon_colors_other">ไอคอนอื่น ๆ</string>
+    <string name="icon_colors_traffic">ความเร็วเครือข่าย</string>
+    <string name="icon_colors_note">มีผลทันทีโดยไม่ต้องรีสตาร์ต System UI สัญญาณและ Wi-Fi จะใช้รูปแบบที่เลือกไว้ภายใต้ไอคอนสัญญาณและ Wi-Fi</string>
+</resources>

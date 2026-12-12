@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Arbetsbänk</string>
+    <string name="workbench_settings_summary">Upp till fem senaste appar på en skärm</string>
+    <string name="workbench_feature">Arbetsbänk</string>
+    <string name="workbench_feature_summary">Använd senaste appar tillsammans på en skärm</string>
+    <string name="workbench_stage_off">Workbench är av</string>
+    <string name="workbench_stage_left">List till vänster</string>
+    <string name="workbench_stage_top">List överst</string>
+    <string name="workbench_stage_flat">Platta små fönster</string>
+    <string name="workbench_stage_clipped">Beskurna små fönster</string>
+    <string name="workbench_stage_tilted">Lutande små fönster</string>
+    <string name="workbench_layout">Standardlayout</string>
+    <string name="workbench_layout_left">Till vänster</string>
+    <string name="workbench_layout_left_summary">Små fönster i en kolumn</string>
+    <string name="workbench_layout_top">Överst</string>
+    <string name="workbench_layout_top_summary">Små fönster i en rad</string>
+    <string name="workbench_windows">Små fönster</string>
+    <string name="workbench_windows_flat">Platt</string>
+    <string name="workbench_windows_clipped">Beskurna</string>
+    <string name="workbench_windows_tilted">Lutande</string>
+    <string name="workbench_ways_in">Öppningssätt</string>
+    <string name="workbench_recents_menu">Menyn Senaste</string>
+    <string name="workbench_recents_menu_summary">Skicka till Workbench i en apps meny</string>
+    <string name="workbench_tile_title">Snabbinställningsruta</string>
+    <string name="workbench_tile_summary">En Workbench-ruta i snabbinställningarna</string>
+    <string name="workbench_shortcut_title">Genväg på startskärmen</string>
+    <string name="workbench_shortcut_summary">En Workbench-ikon på startskärmen</string>
+    <string name="workbench_shortcut_unavailable">Den här startprogrammet kan inte fästa genvägar</string>
+    <string name="workbench_add">Lägg till</string>
+    <string name="workbench_added">Tillagt</string>
+    <string name="workbench_tile_adding">Lägger till Workbench i snabbinställningarna</string>
+    <string name="workbench_shortcut_off">Workbench är av</string>
+    <string name="workbench_shortcut_request">Välj var Workbench-genvägen ska placeras</string>
+    <string name="workbench_add_failed">Kunde inte lägga till på det sättet</string>
+    <string name="workbench_save_failed">Kunde inte spara den inställningen för Workbench</string>
+</resources>

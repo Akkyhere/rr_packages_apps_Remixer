@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Պաստառ"</string>
+    <string name="glass_preview_background_light">"Բաց"</string>
+    <string name="glass_preview_background_lines">Գծեր</string>
+    <string name="glass_preview_buttons">"Կոճակներ"</string>
+    <string name="glass_preview_panels">"Վահանակներ"</string>
+    <string name="glass_preview_now_playing">Հիմա նվագարկվում է</string>
+    <string name="glass_preview_tile_internet">"Ինտերնետ"</string>
+    <string name="glass_preview_channel">Liquid Glass-ի նախադիտում</string>
+    <string name="glass_preview_sample_text">Սա ծանուցման օրինակ է</string>
+    <string name="glass_melt_try_title">Փորձեք հալումը</string>
+    <string name="glass_melt_try_hint">Քաշեք կաթիլները մեկը մյուսի մեջ։ Ավարտելուց հետո հպեք Հետ</string>
+</resources>

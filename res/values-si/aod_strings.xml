@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"සෑම විට ක්‍රියාත්මක සංදර්ශකය"</string>
+    <string name="aod_mode">එය පෙන්වන විට</string>
+    <string name="aod_mode_settings">සැකසුම්වල ඇති පරිදි</string>
+    <string name="aod_mode_all_day">දවස පුරා</string>
+    <string name="aod_mode_scheduled">"කාලසටහන්ගත"</string>
+    <string name="aod_mode_tap_lift">තට්ටු කරන්න හෝ ඔසවන්න</string>
+    <string name="aod_mode_notifications">නව දැනුම්දීම් පමණයි</string>
+    <string name="aod_mode_scheduled_window">කාලසටහන් · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">ආරම්භය</string>
+    <string name="aod_to">අවසානය</string>
+    <string name="aod_face">"මුහුණ"</string>
+    <string name="aod_minmode_title">අවම නිත්‍ය-ක්‍රියාකාරී ප්‍රකාරය</string>
+    <string name="aod_minmode_summary">Google Maps වැනි සහාය දක්වන යෙදුම්වලට ඉවත් නොවන තිරය වෙනුවට අඩු බලැති තිරයක් පෙන්විය හැක</string>
+    <string name="aod_footer">දවස පුරා, තට්ටු කරන්න හෝ ඔසවන්න සහ නව දැනුම්දීම් පමණයි; නිත්‍ය-ක්‍රියාකාරී තිර සැකසුම් එක් වරක් පමණක් වෙනස් වේ; පසුව සැකසීම් තුළ වෙනස් කළ හැක. කාලසටහන්ගතව ආරම්භයේදී නිත්‍ය-ක්‍රියාකාරී තිරය ක්‍රියාත්මක කර, ඊළඟ වරට තිරය නිවෙන විට සිට, අවසානයේ අක්‍රිය කරයි. නයිට්ස්ටෑන්ඩ් ක්‍රියාත්මක වන විට හෝ බැටරි සුරැකුම නිත්‍ය-ක්‍රියාකාරී තිරය විරාම කරන විට එය බලා සිටියි.</string>
+</resources>

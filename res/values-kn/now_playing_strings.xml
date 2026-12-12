@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"ಐಕಾನ್"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel ಕ್ಲಾಸಿಕ್</string>
+    <string name="remixer_now_playing_classic_tag">ಹಳೆಯ Pixel ಗಳು</string>
+    <string name="remixer_now_playing_art">ಆಲ್ಬಂ ಆರ್ಟ್</string>
+    <string name="remixer_now_playing_art_tag">ಹಾಡಿನ ಕವರ್</string>
+    <string name="remixer_now_playing_island">ಐಲ್ಯಾಂಡ್ ಕೂಡ ಇದನ್ನು ಬಳಸುತ್ತದೆ</string>
+    <string name="remixer_now_playing_island_summary">ಪಿಲ್‌ನ ಆರಂಭ ಮತ್ತು ಕಾರ್ಡ್‌ನ ಚಿತ್ರ</string>
+    <string name="remixer_now_playing_note">ಪ್ರತಿ ಹೊಂದಾಣಿಕೆಯ ನಂತರ ಆಲ್ಬಂ ಕಲೆ ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ತೋರಿಸುತ್ತದೆ. ಅದು ಬರುವವರೆಗೆ, ಅಥವಾ ಹಾಡಿಗೆ ಕವರ್ ಇಲ್ಲದಿದ್ದರೆ, Pixel 2026 ಐಕಾನ್ ಬದಲಿಯಾಗಿ ಕಾಣಿಸುತ್ತದೆ.</string>
+</resources>

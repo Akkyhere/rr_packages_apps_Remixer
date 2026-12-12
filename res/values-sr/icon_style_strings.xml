@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Иконе сигнала &amp; Wi-Fi</string>
+    <string name="remixer_signal_icon">Мобилни сигнал</string>
+    <string name="remixer_wifi_icon">"WiFi"</string>
+    <string name="remixer_icon_deck_signal">Сигнал</string>
+    <string name="remixer_icon_style_stock">Подразумевано</string>
+    <string name="remixer_icon_style_signal_deck">Сет сигнала</string>
+    <string name="remixer_icon_style_wifi_deck">Сет за Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">%1$s сет: %2$s</string>
+    <string name="remixer_icon_style_previous">Претходни стил</string>
+    <string name="remixer_icon_style_next">Следећи стил</string>
+    <string name="remixer_icon_style_matched">Упарени пар</string>
+    <string name="remixer_icon_style_mixed">Мешај &amp; упаривај</string>
+    <string name="remixer_icon_style_link">Задржи сигнал и Wi-Fi упарене</string>
+    <string name="remixer_icon_style_unlink">Мешај стилове сигнала и Wi-Fi-ја</string>
+    <string name="remixer_icon_style_level">Јачина %1$d</string>
+    <string name="remixer_icon_style_weaker">Слабији сигнал</string>
+    <string name="remixer_icon_style_stronger">Јачи сигнал</string>
+    <string name="remixer_icon_style_no_internet">Прикажи без интернета</string>
+    <string name="remixer_icon_style_apply">"Примени"</string>
+    <string name="remixer_icon_style_applied">Примењено</string>
+    <string name="remixer_icon_style_restart_title">Поново покренути SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Статусна трака се поново покреће да учита нове иконе.</string>
+    <string name="remixer_icon_style_sims_title">Одвојене иконе SIM-а</string>
+    <string name="remixer_icon_style_sims_summary">Свака SIM картица добија своју икону у вашем стилу, уместо Android-ове збирне</string>
+    <string name="remixer_icon_style_restart">"Рестартуј"</string>
+    <string name="remixer_icon_style_failed">Иконе нису могле бити промењене</string>
+</resources>

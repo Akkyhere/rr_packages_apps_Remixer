@@ -3,4 +3,23 @@
     <string name="volume_page_title">Painel de volume</string>
     <string name="volume_page_summary">Neon, Vidro, Pílula ou RR clássico</string>
     <string name="volume_timeout_title">Ocultar após</string>
+    <string name="volume_previous">Look anterior</string>
+    <string name="volume_next">Próximo look</string>
+    <string name="volume_try">Experimentar</string>
+    <string name="volume_chip_left">"Esquerda"</string>
+    <string name="volume_chip_ringer">Toque</string>
+    <string name="volume_chip_ticks">Marcações</string>
+    <string name="volume_chip_percent">Porcentagem</string>
+    <string-array name="volume_style_descriptions">
+        <item>O painel padrão</item>
+        <item>Escuro, com contorno de destaque brilhante</item>
+        <item>Fosco e translúcido</item>
+        <item>Uma pílula larga que você arrasta, sem alça</item>
+        <item>No topo, com uma barra de destaque</item>
+        <item>Igual às Definições Rápidas Bento</item>
+        <item>Igual às Definições Rápidas Shapes</item>
+        <item>Contornos finos e ícones de linha</item>
+        <item>Toque e controles deslizantes em dois tons</item>
+        <item>Sólido, com contornos suaves</item>
+    </string-array>
 </resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Ngjyrat e ikonave</string>
+    <string name="icon_colors_default">"E parazgjedhur"</string>
+    <string name="icon_colors_accent">Theksi</string>
+    <string name="icon_colors_custom">Të personalizuar</string>
+    <string name="icon_colors_wallpaper">"Imazhi i sfondit"</string>
+    <string name="icon_colors_app">Aplikacion i bardhë</string>
+    <string name="icon_colors_lock">"Ekrani i kyçjes"</string>
+    <string name="icon_colors_lock_summary">Ikonat, emri i operatorit dhe bateria në ekranin e kyçjes</string>
+    <string name="icon_colors_shade">Titulli i paneleve</string>
+    <string name="icon_colors_shade_summary">Ora, ikonat dhe bateria mbi Cilësimet e shpejta</string>
+    <string name="icon_colors_warnings">Njoftimet e baterisë</string>
+    <string name="icon_colors_warnings_summary">Jeshile kur ngarkohet, e kuqe kur është e ulët, e verdhë kur kursyesi është aktiv</string>
+    <string name="icon_colors_hue">"Nuanca"</string>
+    <string name="icon_colors_pick">Zgjidh çdo ngjyrë</string>
+    <string name="icon_colors_pick_summary">Çdo ngjyrë funksionon. Shiritat e errët dhe të çelët marrin një nuancë të saj që mbetet e lexueshme.</string>
+    <string name="icon_colors_parts">Ngjyros këto</string>
+    <string name="icon_colors_clock">Ora</string>
+    <string name="icon_colors_notifications">"Njoftimet"</string>
+    <string name="icon_colors_signal">Sinjali celular</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Bateria"</string>
+    <string name="icon_colors_other">Ikona të tjera</string>
+    <string name="icon_colors_traffic">Trafiku i rrjetit</string>
+    <string name="icon_colors_note">Aplikohet menjëherë, pa rinisur SystemUI. Sinjali dhe Wi-Fi mbajnë stilin e zgjedhur te Ikonat e sinjalit &amp; Wi-Fi.</string>
+</resources>

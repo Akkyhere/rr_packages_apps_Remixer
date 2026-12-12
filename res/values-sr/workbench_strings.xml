@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Радни сто</string>
+    <string name="workbench_settings_summary">До пет недавних апликација на једном екрану</string>
+    <string name="workbench_feature">Радни сто</string>
+    <string name="workbench_feature_summary">Користите недавне апликације заједно на једном екрану</string>
+    <string name="workbench_stage_off">Радни простор је искључен</string>
+    <string name="workbench_stage_left">Трака с леве стране</string>
+    <string name="workbench_stage_top">Трака при врху</string>
+    <string name="workbench_stage_flat">Равни мали прозори</string>
+    <string name="workbench_stage_clipped">Исечени мали прозори</string>
+    <string name="workbench_stage_tilted">Нагнути мали прозори</string>
+    <string name="workbench_layout">Подразумевани распоред</string>
+    <string name="workbench_layout_left">С леве стране</string>
+    <string name="workbench_layout_left_summary">Мали прозори у колони</string>
+    <string name="workbench_layout_top">При врху</string>
+    <string name="workbench_layout_top_summary">Мали прозори у реду</string>
+    <string name="workbench_windows">Мали прозори</string>
+    <string name="workbench_windows_flat">Равно</string>
+    <string name="workbench_windows_clipped">Исечено</string>
+    <string name="workbench_windows_tilted">Нагнуто</string>
+    <string name="workbench_ways_in">Начини уласка</string>
+    <string name="workbench_recents_menu">Мени недавних</string>
+    <string name="workbench_recents_menu_summary">Пошаљи у радни простор из менија апликације</string>
+    <string name="workbench_tile_title">Плочица брзих подешавања</string>
+    <string name="workbench_tile_summary">Плочица радног простора у брзим подешавањима</string>
+    <string name="workbench_shortcut_title">Пречица на почетном екрану</string>
+    <string name="workbench_shortcut_summary">Икона радног простора на почетном екрану</string>
+    <string name="workbench_shortcut_unavailable">Овај покretач не може да закачи пречице</string>
+    <string name="workbench_add">Додај</string>
+    <string name="workbench_added">Dodato</string>
+    <string name="workbench_tile_adding">Додавање радног простора у брза подешавања</string>
+    <string name="workbench_shortcut_off">Радни простор је искључен</string>
+    <string name="workbench_shortcut_request">Изаберите где да ставите пречицу радног простора</string>
+    <string name="workbench_add_failed">Није могуће додати тај начин уласка</string>
+    <string name="workbench_save_failed">Није могуће сачувати ово подешавање радног простора</string>
+</resources>

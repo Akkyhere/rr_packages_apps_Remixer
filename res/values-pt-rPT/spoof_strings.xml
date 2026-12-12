@@ -131,4 +131,5 @@
     <string name="hide_developer_status_none">"Nenhuma app selecionada"</string>
     <string name="hide_developer_status_empty">Escolha os apps que não funcionam enquanto as opções do desenvolvedor ou a depuração USB estão ativadas</string>
     <string name="hide_developer_status_clear">Limpar</string>
+    <string name="ts_import_keybox_summary">Importe um ficheiro XML de keybox ou extraia um de uma captura</string>
 </resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Jel- és Wi-Fi-ikonok</string>
+    <string name="remixer_signal_icon">Mobilhálózat jele</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Jel</string>
+    <string name="remixer_icon_style_stock">Alapértelmezett</string>
+    <string name="remixer_icon_style_signal_deck">Jelsáv</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi-sáv</string>
+    <string name="remixer_icon_style_deck_description">%1$s sáv: %2$s</string>
+    <string name="remixer_icon_style_previous">Előző stílus</string>
+    <string name="remixer_icon_style_next">Következő stílus</string>
+    <string name="remixer_icon_style_matched">Egyező pár</string>
+    <string name="remixer_icon_style_mixed">Keverés és párosítás</string>
+    <string name="remixer_icon_style_link">Jel és Wi-Fi egyezőn tartása</string>
+    <string name="remixer_icon_style_unlink">Jel- és Wi-Fi-stílusok keverése</string>
+    <string name="remixer_icon_style_level">Erősség: %1$d</string>
+    <string name="remixer_icon_style_weaker">Gyengébb jel</string>
+    <string name="remixer_icon_style_stronger">Erősebb jel</string>
+    <string name="remixer_icon_style_no_internet">Internet nélkül is megjelenítése</string>
+    <string name="remixer_icon_style_apply">"Alkalmaz"</string>
+    <string name="remixer_icon_style_applied">Alkalmazva</string>
+    <string name="remixer_icon_style_restart_title">Újraindítja a SystemUI-t?</string>
+    <string name="remixer_icon_style_restart_message">Az állapotsor újraindul, hogy betöltse az új ikonokat.</string>
+    <string name="remixer_icon_style_sims_title">Külön SIM-ikonok</string>
+    <string name="remixer_icon_style_sims_summary">Minden SIM a saját ikonját kapja az Ön stílusában, az Android egymásra helyezett ikonja helyett</string>
+    <string name="remixer_icon_style_restart">"Újraindítás"</string>
+    <string name="remixer_icon_style_failed">Nem sikerült módosítani az ikonokat</string>
+</resources>

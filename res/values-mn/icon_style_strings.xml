@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Дохио ба Wi-Fi дүрс</string>
+    <string name="remixer_signal_icon">Мобайл дохио</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Дохио</string>
+    <string name="remixer_icon_style_stock">Анхдагч</string>
+    <string name="remixer_icon_style_signal_deck">Дохионы багц</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi багц</string>
+    <string name="remixer_icon_style_deck_description">%1$s багц: %2$s</string>
+    <string name="remixer_icon_style_previous">Өмнөх хэв маяг</string>
+    <string name="remixer_icon_style_next">Дараагийн хэв маяг</string>
+    <string name="remixer_icon_style_matched">Таарсан хос</string>
+    <string name="remixer_icon_style_mixed">Холих ба тохируулах</string>
+    <string name="remixer_icon_style_link">Дохио ба Wi-Fi-г таарсан байлгана</string>
+    <string name="remixer_icon_style_unlink">Дохио ба Wi-Fi хэв маягийг холино</string>
+    <string name="remixer_icon_style_level">Хүч %1$d</string>
+    <string name="remixer_icon_style_weaker">Сул дохио</string>
+    <string name="remixer_icon_style_stronger">Хүчтэй дохио</string>
+    <string name="remixer_icon_style_no_internet">Интернэтгүйг харуулах</string>
+    <string name="remixer_icon_style_apply">"Ашиглах"</string>
+    <string name="remixer_icon_style_applied">Хэрэглэгдсэн</string>
+    <string name="remixer_icon_style_restart_title">SystemUI-г дахин эхлүүлэх үү?</string>
+    <string name="remixer_icon_style_restart_message">Шинэ дүрс ачаалахын тулд статус самбар дахин эхэлнэ.</string>
+    <string name="remixer_icon_style_sims_title">SIM дүрсийг тусад нь харуулах</string>
+    <string name="remixer_icon_style_sims_summary">SIM бүр таны хэв маягийн дүрсээр харагдана, Android-ийн нэгтгэсэн дүрсний оронд</string>
+    <string name="remixer_icon_style_restart">"Дахин эхлүүлэх"</string>
+    <string name="remixer_icon_style_failed">Дүрсийг өөрчилж чадсангүй</string>
+</resources>

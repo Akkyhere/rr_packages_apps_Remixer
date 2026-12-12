@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Tapeta z efektem głębi</string>
+    <string name="depth_summary">Umieść temat zdjęcia przed zegarem</string>
+    <string name="depth_use">Użyj tapety z głębią</string>
+    <string name="depth_stage_description">Podgląd ekranu blokady. Stuknij, aby odtworzyć wybudzenie</string>
+    <string name="depth_remix">Przerób to</string>
+    <string name="depth_wake">Wybudzenie</string>
+    <string name="depth_tilt_stepper">Przechylenie <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Mniejsze przechylenie</string>
+    <string name="depth_tilt_more">Większe przechylenie</string>
+    <string name="depth_live">Na żywo</string>
+    <string name="depth_legend_clock">Zegar</string>
+    <string name="depth_legend_subject">Temat</string>
+    <string name="depth_legend_wall">Tło</string>
+    <string name="depth_legend_unit">dp przy pełnym przechyleniu</string>
+    <string name="depth_clock">Zegar</string>
+    <string name="depth_clock_summary">Dowolny zegar ekranu blokady, dopasowany do tematu</string>
+    <string name="depth_clock_behind">Za tematem</string>
+    <string name="depth_tag_depth">Głębia</string>
+    <string name="depth_tag_yours">Twój</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · przed tematem</string>
+    <string name="depth_adjust">Dostosuj zegar</string>
+    <string name="depth_adjust_none">Miejsce, w którym zwykle znajduje się zegar</string>
+    <string name="depth_adjust_down">w dół o <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">w górę o <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">w prawo o <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">w lewo o <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Gotowe"</string>
+    <string name="depth_adjust_size">"Rozmiar"</string>
+    <string name="depth_adjust_fit">Dopasuj do tematu</string>
+    <string name="depth_adjust_canvas">Zegar ekranu blokady. Przeciągnij, aby go przesunąć, albo przeciągnij uchwyt w rogu, aby zmienić rozmiar</string>
+    <string name="depth_adjust_move_up">Przesuń zegar w górę</string>
+    <string name="depth_adjust_move_down">Przesuń zegar w dół</string>
+    <string name="depth_adjust_move_left">Przesuń zegar w lewo</string>
+    <string name="depth_adjust_move_right">Przesuń zegar w prawo</string>
+    <string name="depth_framing_stacked">Ułożony</string>
+    <string name="depth_framing_framed">W ramce</string>
+    <string name="depth_framing_in_front">Przed tematem</string>
+    <string name="depth_depth">Głębia</string>
+    <string name="depth_tilt">Pochylenie 3D</string>
+    <string name="depth_tilt_summary">Żyroskop przesuwa zegar za temat</string>
+    <string name="depth_tilt_value">zegar ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Wyłączono"</string>
+    <string name="depth_tilt_subtle">Subtelne</string>
+    <string name="depth_tilt_strong">Mocny</string>
+    <string name="depth_fade">Zanikanie u dołu</string>
+    <string name="depth_fade_summary">Stapia temat z obszarem widżetów · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Wyłączone · temat sięga do dołu</string>
+    <string name="depth_opacity">Krycie tematu</string>
+    <string name="depth_opacity_summary">Obniż, aby zegar był widoczny · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Ruch</string>
+    <string name="depth_aod_reveal">Odsłonięcie AOD</string>
+    <string name="depth_aod_reveal_summary">Temat pozostaje jako przygaszony kontur z akcentowaną linią; wybudzenie odsłania wokół niego zdjęcie</string>
+    <string name="depth_unlock_lift">Uniesienie przy odblokowaniu</string>
+    <string name="depth_unlock_lift_summary">Wycięty temat unosi się i zanika podczas odblokowywania</string>
+    <string name="depth_subject">Temat</string>
+    <string name="depth_subject_ready">Wytnij dla tej tapety</string>
+    <string name="depth_subject_stale">Wytnij dla starszej tapety</string>
+    <string name="depth_subject_none">Wybierz obraz wycięcia</string>
+    <string name="depth_remove">Usuń temat</string>
+    <string name="depth_remove_summary">Ekran blokady wraca do zwykłego zdjęcia</string>
+    <string name="depth_remove_title">Usunąć temat?</string>
+    <string name="depth_remove_message">Tapeta z głębią zostanie wyłączona, dopóki ponownie nie wytniesz tematu.</string>
+    <string name="depth_footer">Widżety, Now Bar i powiadomienia zawsze pozostają nad tematem. Temat zanika, gdy przeciągniesz panel powiadomień.</string>
+    <string name="depth_notice_none_title">Najpierw wybierz temat</string>
+    <string name="depth_notice_none">Wytnij temat ze zdjęcia ekranu blokady, aby umieścić go przed zegarem.</string>
+    <string name="depth_notice_stale_title">Tapeta została zmieniona.</string>
+    <string name="depth_notice_stale">Wytnij temat ponownie.</string>
+    <string name="depth_notice_unsupported_title">Głębia jest niedostępna</string>
+    <string name="depth_notice_service_title">Nie udało się wczytać ekranu blokady</string>
+    <string name="depth_retry">"Spróbuj ponownie"</string>
+    <string name="depth_studio_title">Edytuj temat</string>
+    <string name="depth_share_label">Ustaw jako temat głębi</string>
+    <string name="depth_studio_canvas">Edytor tematu. Przeciągnij uchwyt, aby porównać przed i po</string>
+    <string name="depth_close">Zamknij</string>
+    <string name="depth_reset">"Resetuj"</string>
+    <string name="depth_before">Przed</string>
+    <string name="depth_after">Po</string>
+    <string name="depth_tool_auto">Automatyczne wycięcie</string>
+    <string name="depth_tool_add">Dodaj</string>
+    <string name="depth_tool_erase">"Wykasuj"</string>
+    <string name="depth_tool_soft">Miękkość</string>
+    <string name="depth_tool_move">"Przenieś"</string>
+    <string name="depth_tool_undo">"Cofnij"</string>
+    <string name="depth_move_hint">Przeciągnij, aby wyrównać</string>
+    <string name="depth_lined_up">Wyrównano do zdjęcia</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · dopasowuje się</string>
+    <string name="depth_move_empty">Wybierz wycięcie poniżej, aby je umieścić</string>
+    <string name="depth_smaller">"Mniejsze"</string>
+    <string name="depth_bigger">Większy</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Pędzel dodawania</string>
+    <string name="depth_erase_brush">Pędzel usuwania</string>
+    <string name="depth_softness">Miękkość krawędzi</string>
+    <string name="depth_import">Użyj obrazu wycięcia</string>
+    <string name="depth_import_none">Plik PNG z przezroczystym tłem</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · wykryto kanał alfa</string>
+    <string name="depth_import_current">Bieżący temat</string>
+    <string name="depth_import_image">"Obraz"</string>
+    <string name="depth_pick">Wybierz</string>
+    <string name="depth_replace">"Zastąp"</string>
+    <string name="depth_apply">"Zastosuj"</string>
+    <string name="depth_saving">Zapisywanie…</string>
+    <string name="depth_saved">Temat zapisany</string>
+    <string name="depth_loading">Wczytywanie tapety…</string>
+    <string name="depth_canvas_empty">Wybierz obraz wycięcia poniżej lub zaznacz temat przyciskiem Dodaj</string>
+    <string name="depth_canvas_empty_auto">Stuknij Automatyczne wycięcie lub wybierz obraz wycięcia poniżej</string>
+    <string name="depth_auto_working">Wyszukiwanie tematu…</string>
+    <string name="depth_auto_none">Nie znaleziono tematu. Spróbuj z obrazem wycięcia.</string>
+    <string name="depth_auto_failed">Automatyczne wycięcie nie zadziałało. Spróbuj z obrazem wycięcia.</string>
+    <string name="depth_no_alpha">Ten obraz nie ma przezroczystego tła. Użyj wycięcia: skopiuj temat w Zdjęciach lub Galerii albo usuń tło w dowolnym edytorze</string>
+    <string name="depth_bad_image">Nie udało się otworzyć tego obrazu</string>
+    <string name="depth_empty_image">Ten obraz jest całkowicie przezroczysty</string>
+    <string name="depth_error_invalid">Nie udało się zapisać tematu. Spróbuj ponownie</string>
+    <string name="depth_error_empty">Nic nie zostało zaznaczone. Najpierw zaznacz fragment zdjęcia</string>
+    <string name="depth_error_stale">Tapeta zmieniła się podczas edycji. Otwórz ponownie Edytuj temat</string>
+    <string name="depth_error_unsupported">Głębia wymaga zdjęcia jako tapety ekranu blokady</string>
+    <string name="depth_error_service">System UI nie odpowiedział. Spróbuj ponownie</string>
+</resources>

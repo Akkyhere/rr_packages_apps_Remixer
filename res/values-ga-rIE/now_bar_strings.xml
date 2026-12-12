@@ -12,4 +12,5 @@
     <string name="now_bar_text">Téacs</string>
     <string name="now_bar_text_size">Méid an téacs</string>
     <string name="now_bar_pin_change">Athraigh</string>
+    <string name="now_bar_show_device">Gléas</string>
 </resources>

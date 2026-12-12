@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">အိုင်ကွန်အရောင်များ</string>
+    <string name="icon_colors_default">"မူရင်း"</string>
+    <string name="icon_colors_accent">အဓိကအရောင်</string>
+    <string name="icon_colors_custom">စိတ်ကြိုက်</string>
+    <string name="icon_colors_wallpaper">"နောက်ခံ"</string>
+    <string name="icon_colors_app">အဖြူရောင်အက်ပ်</string>
+    <string name="icon_colors_lock">"လော့ခ်စခရင်"</string>
+    <string name="icon_colors_lock_summary">လော့ခ်စခရင်ပေါ်ရှိ အိုင်ကွန်များ၊ ဝန်ဆောင်မှုအမည်နှင့် ဘက်ထရီ</string>
+    <string name="icon_colors_shade">ခေါင်းစီးဘား</string>
+    <string name="icon_colors_shade_summary">အမြန်ဆက်တင်များအပေါ်ရှိ နာရီ၊ အိုင်ကွန်များနှင့် ဘက်ထရီ</string>
+    <string name="icon_colors_warnings">ဘက်ထရီသတိပေးချက်များ</string>
+    <string name="icon_colors_warnings_summary">အားသွင်းနေစဉ် အစိမ်း၊ နည်းနေစဉ် အနီ၊ အားထိန်းစနစ်တွင် ခရမ်းရောင်အဝါ</string>
+    <string name="icon_colors_hue">"အရောင်ဆင်း"</string>
+    <string name="icon_colors_pick">အရောင်မည်သည့်အရောင်ကိုမဆို ရွေးပါ</string>
+    <string name="icon_colors_pick_summary">မည်သည့်အရောင်မဆို အသုံးပြုနိုင်သည်။ အမှောင်နှင့် အလင်းဘားတို့အတွက် ဖတ်ရလွယ်ကူသော အရိပ်အရောင်တစ်မျိုးစီ ရရှိမည်။</string>
+    <string name="icon_colors_parts">ဤအရာများကို အရောင်ခြယ်ရန်</string>
+    <string name="icon_colors_clock">"နာရီ"</string>
+    <string name="icon_colors_notifications">"အကြောင်းကြားချက်များ"</string>
+    <string name="icon_colors_signal">မိုဘိုင်းဆင်းဂနယ်</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"ဘက်ထရီ"</string>
+    <string name="icon_colors_other">အခြားအိုင်ကွန်များ</string>
+    <string name="icon_colors_traffic">ကွန်ရက်အသွားအလာ</string>
+    <string name="icon_colors_note">စနစ် UI ကို ပြန်လည်မစတင်ဘဲ ချက်ချင်းအကျိုးသက်ရောက်သည်။ Signal နှင့် Wi-Fi သည် Signal &amp; Wi-Fi အိုင်ကွန်များအောက်တွင် ရွေးထားသည့်ပုံစံကို ဆက်သုံးမည်။</string>
+</resources>

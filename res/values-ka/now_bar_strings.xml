@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"შეცვლა"</string>
     <string name="now_bar_glance_settings">Google აპის პარამეტრები</string>
     <string name="now_bar_glance_settings_summary">სადაც იგება At a Glance და მისი Sports, როცა Google აპი ამ მოწყობილობაზე მათ სთავაზობს</string>
+    <string name="now_bar_modes">არ შემაწუხოთ და რეჟიმები</string>
+    <string name="now_bar_modes_summary">ჩართული რეჟიმი და როდის მთავრდება</string>
+    <string name="now_bar_above_fingerprint">თითის ანაბეჭდის სენსორის ზემოთ</string>
+    <string name="now_bar_above_fingerprint_summary">ზოლს თითის ანაბეჭდის ხატულისგან თავისუფალს ტოვებს</string>
+    <string name="now_bar_show_activities">აქტივობები</string>
+    <string name="now_bar_show_live">პირდაპირი</string>
+    <string name="now_bar_show_device">"მოწყობილობა"</string>
 </resources>

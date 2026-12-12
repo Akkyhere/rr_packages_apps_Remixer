@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_off">Ut</string>
+    <string name="charging_source_nothing">Neat</string>
+    <string name="charging_speed_fast">Fluch</string>
+    <string name="charging_label_normal">Dwaande mei opladen</string>
+    <string name="charging_effects_off">Ut</string>
+    <string name="charging_effects_green">Grien</string>
+</resources>

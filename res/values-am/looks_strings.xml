@@ -65,4 +65,8 @@
         <item>በእያንዳንዱ መክፈቻ የተለየ ገጽታ</item>
         <item>በእያንዳንዱ ቀን የተለየ ገጽታ</item>
     </string-array>
+    <string name="looks_rename">"እንደገና ሰይም"</string>
+    <string name="looks_part_shortcuts">የማያ ገጽ ቁልፍ አቋራጮች</string>
+    <string name="looks_shortcuts_swipe">ለመጠቀም ወደ ላይ ያንሸራትቱ ወይም ነክተው ይያዙ</string>
+    <string name="looks_shortcuts_hold">ለመጠቀም ነክተው ይያዙ</string>
 </resources>

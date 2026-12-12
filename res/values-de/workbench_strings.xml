@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Arbeitsfläche</string>
+    <string name="workbench_settings_summary">Bis zu fünf letzte Apps auf einem Bildschirm</string>
+    <string name="workbench_feature">Arbeitsfläche</string>
+    <string name="workbench_feature_summary">Letzte Apps gemeinsam auf einem Bildschirm nutzen</string>
+    <string name="workbench_stage_off">Workbench ist aus</string>
+    <string name="workbench_stage_left">Leiste links</string>
+    <string name="workbench_stage_top">Leiste oben</string>
+    <string name="workbench_stage_flat">Flache kleine Fenster</string>
+    <string name="workbench_stage_clipped">Abgeschnittene kleine Fenster</string>
+    <string name="workbench_stage_tilted">Geneigte kleine Fenster</string>
+    <string name="workbench_layout">Standardlayout</string>
+    <string name="workbench_layout_left">Links</string>
+    <string name="workbench_layout_left_summary">Kleine Fenster in einer Spalte</string>
+    <string name="workbench_layout_top">Oben</string>
+    <string name="workbench_layout_top_summary">Kleine Fenster in einer Reihe</string>
+    <string name="workbench_windows">Kleine Fenster</string>
+    <string name="workbench_windows_flat">Flach</string>
+    <string name="workbench_windows_clipped">Abgeschnitten</string>
+    <string name="workbench_windows_tilted">Geneigt</string>
+    <string name="workbench_ways_in">Zugänge</string>
+    <string name="workbench_recents_menu">Menü „Letzte“</string>
+    <string name="workbench_recents_menu_summary">An die Workbench senden im Menü einer App</string>
+    <string name="workbench_tile_title">Schnelleinstellungs-Kachel</string>
+    <string name="workbench_tile_summary">Eine Workbench-Kachel in den Schnelleinstellungen</string>
+    <string name="workbench_shortcut_title">Startbildschirm-Verknüpfung</string>
+    <string name="workbench_shortcut_summary">Ein Workbench-Symbol auf dem Startbildschirm</string>
+    <string name="workbench_shortcut_unavailable">Dieser Launcher kann keine Verknüpfungen anheften</string>
+    <string name="workbench_add">Hinzufügen</string>
+    <string name="workbench_added">Hinzugefügt</string>
+    <string name="workbench_tile_adding">Workbench wird zu den Schnelleinstellungen hinzugefügt</string>
+    <string name="workbench_shortcut_off">Die Workbench ist aus</string>
+    <string name="workbench_shortcut_request">Wähle, wo die Workbench-Verknüpfung platziert werden soll</string>
+    <string name="workbench_add_failed">Dieser Zugang konnte nicht hinzugefügt werden</string>
+    <string name="workbench_save_failed">Diese Workbench-Einstellung konnte nicht gespeichert werden</string>
+</resources>

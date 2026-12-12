@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Když je senzor přiblížení zakrytý, obrazovka se nezapne a dotyky ignoruje</string>
     <string name="screen_on_time_title">Doba zapnutí displeje</string>
     <string name="screen_on_time_summary">Při nabíjení na obrazovce uzamčení a na dlaždici Úsporný režim zobrazit dobu zapnutí displeje od posledního úplného nabití</string>
+    <string name="lockscreen_shortcut_swipe_title">Přejetí nahoru u zkratek</string>
+    <string name="lockscreen_shortcut_swipe_summary">Pro použití přetáhněte zkratku z obrazovky uzamčení nahoru</string>
+    <string name="lockscreen_tap_ambient_title">Klepnutím zobrazit ambient</string>
+    <string name="lockscreen_tap_ambient_summary">Klepnutí při vypnuté obrazovce zobrazí ambient místo probuzení telefonu</string>
+    <string name="lock_category_unlock">Odemykání</string>
+    <string name="unlock_to_home_title">Po odemknutí</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Návrat k poslední aplikaci</item>
+        <item>Po PIN, gestu nebo heslu přejít na plochu</item>
+        <item>Vždy přejít na plochu</item>
+    </string-array>
 </resources>

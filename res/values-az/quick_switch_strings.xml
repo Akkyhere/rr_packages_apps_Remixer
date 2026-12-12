@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">Sürətli keçid</string>
+    <string name="quick_switch_intro">Əsas ekran və sonuncular eyni anda yalnız bir launcher-dən gəlir.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"İstifadə olunur"</string>
+    <string name="quick_switch_selected">"Seçilib"</string>
+    <string name="quick_switch_double_tap_title">Yuxulatmaq üçün cüt toxun</string>
+    <string name="quick_switch_double_tap_summary">Əsas ekranın boş yerində</string>
+    <string name="quick_switch_hide_pill_title">Jest panelini gizlət</string>
+    <string name="quick_switch_foot">Hər launcher öz əsas ekranını saxlayır. Neon işarələri, Slim və Spin sonuncuları RR Launcher-də qalır.</string>
+    <string name="quick_switch_restart_into">Yenidən başladın və <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> istifadə edin</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> seçilsin?</string>
+    <string name="quick_switch_confirm_message">Telefon keçid üçün sistemini yenidən başladacaq. Açıq tətbiqlər bağlanacaq. <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> əsas ekranınız geri qayıdanda üçün saxlanılacaq.</string>
+    <string name="quick_switch_confirm_restart">"Yenidən başladın"</string>
+</resources>

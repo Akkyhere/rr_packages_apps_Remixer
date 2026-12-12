@@ -3,4 +3,23 @@
     <string name="volume_page_title">Panou de volum</string>
     <string name="volume_page_summary">Neon, Sticlă, Bară sau RR clasic</string>
     <string name="volume_timeout_title">Ascunde după</string>
+    <string name="volume_previous">Aspectul anterior</string>
+    <string name="volume_next">Look-ul următor</string>
+    <string name="volume_try">Încearcă</string>
+    <string name="volume_chip_left">"Stânga"</string>
+    <string name="volume_chip_ringer">Sonerie</string>
+    <string name="volume_chip_ticks">Gradații</string>
+    <string name="volume_chip_percent">Procent</string>
+    <string-array name="volume_style_descriptions">
+        <item>Panoul standard</item>
+        <item>Întunecat, cu contur de accent luminos</item>
+        <item>Înghețat și transparent</item>
+        <item>O pastilă lată pe care o trage, fără ghidaj</item>
+        <item>Pe partea de sus, cu o bară de accent</item>
+        <item>Se potrivește cu setările rapide Bento</item>
+        <item>Se potrivește cu setările rapide Shapes</item>
+        <item>Contururi subțiri și pictograme cu linii</item>
+        <item>Sonerie și glisoare în două nuanțe</item>
+        <item>Plin, cu contururi moi</item>
+    </string-array>
 </resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">Culiebra</string>
+    <string name="snake_screen">Pantalla</string>
+    <string name="snake_screen_blue">Azul</string>
+    <string name="snake_screen_night">Nueche</string>
+    <string name="snake_paused">En posa</string>
+    <string name="snake_continue">Siguir</string>
+    <string name="snake_menu">Menú</string>
+    <string name="snake_key_left">Esquierda</string>
+    <string name="snake_key_right">Derecha</string>
+    <string name="snake_key_ok">D\'acuerdu</string>
+</resources>

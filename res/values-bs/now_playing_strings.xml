@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Ikona"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klasični</string>
+    <string name="remixer_now_playing_classic_tag">Stariji Pixeli</string>
+    <string name="remixer_now_playing_art">Naslovna slika albuma</string>
+    <string name="remixer_now_playing_art_tag">Omot pjesme</string>
+    <string name="remixer_now_playing_island">Koristi ga i Island</string>
+    <string name="remixer_now_playing_island_summary">Početna slika pilule i slika kartice</string>
+    <string name="remixer_now_playing_note">Slika albuma se pojavi nakon svakog podudaranja. Dok ne stigne, ili kada pjesma nema omot, prikazuje se ikona Pixel 2026.</string>
+</resources>

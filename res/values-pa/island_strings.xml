@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">ਆਈਲੈਂਡ</string>
+    <string name="island_summary">ਕੈਮਰੇ ਦੁਆਲੇ ਲਾਈਵ ਗਤੀਵਿਧੀਆਂ</string>
+    <string name="island_show">ਆਈਲੈਂਡ ਦਿਖਾਓ</string>
+    <string name="island_preview">ਝਲਕ: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"ਸਭ"</string>
+    <string name="island_size">"ਆਕਾਰ"</string>
+    <string name="island_pill">ਪਿੱਲ</string>
+    <string name="island_pill_summary">ਆਈਲੈਂਡ ਕਿੰਨਾ ਲੰਮਾ ਹੈ। 100 ਮਿਆਰੀ ਹੈ</string>
+    <string name="island_thickness">ਮੋਟਾਈ</string>
+    <string name="island_thickness_summary">ਆਈਲੈਂਡ ਕਿੰਨਾ ਉੱਚਾ ਹੈ। ਘੱਟ ਕਰਨ ʼਤੇ ਇਹ ਪਤਲਾ ਹੋਵੇਗਾ</string>
+    <string name="island_lens">ਕੈਮਰਾ ਕੱਟਆਉਟ</string>
+    <string name="island_lens_summary">ਕੈਮਰਾ ਕੱਟਆਉਟ ਦੁਆਲੇ ਦਾ ਚੱਕਰ। 100 ਕੱਟਆਉਟ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ ਅਤੇ ਇਹ ਢਕਿਆ ਰਹਿੰਦਾ ਹੈ</string>
+    <string name="island_look">ਲੁੱਕ</string>
+    <string name="island_rim">ਕਿਨਾਰੇ ਦਾ ਰੰਗ</string>
+    <string name="island_apply">"ਲਾਗੂ ਕਰੋ"</string>
+    <string name="island_applied">ਲਾਗੂ ਕੀਤਾ ਗਿਆ</string>
+    <string name="island_sweep">ਸਵੀਪ</string>
+    <string name="island_surface">ਸਰਫੇਸ</string>
+    <string name="island_rim_strength">ਕਿਨਾਰੇ ਦੀ ਚਮਕ ਦੀ ਤਾਕਤ</string>
+    <string name="island_rim_strength_summary">ਪਿਲ ਅਤੇ ਖੁੱਲ੍ਹੇ ਕਾਰਡ ਦੁਆਲੇ ਰੂਪਰੇਖਾ ਦੀ ਤੀਬਰਤਾ</string>
+    <string name="island_card_density">ਕਾਰਡ ਦੀ ਘਣਤਾ</string>
+    <string name="island_motion">ਗਤੀ ਅਤੇ ਇਸ਼ਾਰੇ</string>
+    <string name="island_motion_summary">ਜਦੋਂ ਇਸ ਦੀ ਐਪ ਤੋਂ ਹੋਮ ʼਤੇ ਜਾਓ</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">ਦੂਜੀ ਗਤੀਵਿਧੀ ਬੁਲਬੁਲੇ ਵਜੋਂ ਵੱਖ ਹੋ ਜਾਂਦੀ ਹੈ</string>
+    <string name="island_card_swipe">ਕਾਰਡ ਨੂੰ ਪਾਸੇ ਸਵਾਈਪ ਕਰਨਾ</string>
+    <string name="island_bubble_swipe">ਬੁਲਬੁਲੇ ਨੂੰ ਪਾਸੇ ਸਵਾਈਪ ਕਰਨਾ</string>
+    <string name="island_tap_action">ਟੈਪ ਕਿਰਿਆ</string>
+    <string name="island_hold_action">ਲੰਮਾ ਦਬਾਓ ਕਿਰਿਆ</string>
+    <string name="island_card_timeout">ਕਾਰਡ ਆਪਣੇ ਆਪ ਸਮੇਟਣਾ</string>
+    <string name="island_sweep_category">ਕਿਨਾਰੇ ਦੀ ਸਵੀਪ</string>
+    <string name="island_sweep_glow">ਸਥਿਤੀ ਸਵੀਪ ਚਮਕ</string>
+    <string name="island_sweep_glow_summary">ਚੁਣੀਆਂ ਆਈਲੈਂਡ ਘਟਨਾਵਾਂ ʼਤੇ ਕਿਨਾਰੇ ਦੀ ਛੋਟੀ ਰੌਸ਼ਨੀ ਦੀ ਗਤੀ</string>
+    <string name="island_sweep_color">ਸਵੀਪ ਦਾ ਰੰਗ</string>
+    <string name="island_sweep_style">ਸਵੀਪ ਸ਼ੈਲੀ</string>
+    <string name="island_sweep_events">ਸਵੀਪ ਟਰਿੱਗਰ</string>
+    <string name="island_shows">ਕੀ ਦਿਖਦਾ ਹੈ</string>
+    <string name="island_shows_ringer">ਰਿੰਗਰ</string>
+    <string name="island_calls_messages">ਕਾਲਾਂ ਅਤੇ ਸੁਨੇਹੇ</string>
+    <string name="island_photo_first">ਪਹਿਲਾਂ ਫੋਟੋ</string>
+    <string name="island_photo_first_summary">ਕਾਲਰ ਜਾਂ ਭੇਜਣ ਵਾਲੇ ਦੀ ਫੋਟੋ 3 ਸਕਿੰਟ, ਫਿਰ ਐਪ ਆਈਕਨ</string>
+    <string name="island_messages_popup">ਪੌਪ-ਅੱਪ ਦੀ ਥਾਂ ਸੁਨੇਹੇ</string>
+    <string name="island_messages_popup_summary">ਗੱਲਬਾਤਾਂ ਆਈਲੈਂਡ ਵਿੱਚ ਦਿਖਦੀਆਂ ਹਨ, ਹੈੱਡਜ਼-ਅੱਪ ਵਜੋਂ ਨਹੀਂ</string>
+    <string name="island_message_preview">ਸੁਨੇਹੇ ਦੀ ਝਲਕ</string>
+    <string name="island_message_preview_summary">ਸਿਰਫ਼ ਭੇਜਣ ਵਾਲਾ ਹੀ ਨਹੀਂ, ਸੁਨੇਹੇ ਵਿੱਚ ਕੀ ਲਿਖਿਆ ਹੈ, ਇਹ ਵੀ ਦਿਖਾਓ</string>
+    <string name="island_all_popups">ਸਾਰੀਆਂ ਪੌਪ-ਅੱਪ ਸੂਚਨਾਵਾਂ</string>
+    <string name="island_all_popups_summary">ਸੁਰੱਖਿਅਤ ਫਿਲਟਰ ਵਰਤ ਕੇ ਹੈੱਡਜ਼-ਅੱਪ ਅਲਰਟ ਆਈਲੈਂਡ ਵਿੱਚ ਭੇਜੋ</string>
+    <string name="island_extras">ਕਾਰਡ ਵਾਧੂ</string>
+    <string name="island_music_art_blur">ਧੁੰਦਲਾ ਐਲਬਮ ਪਿਛੋਕੜ</string>
+    <string name="island_music_art_blur_summary">ਸੰਗੀਤ ਕਾਰਡ ਪਿੱਛੇ ਨਰਮ ਕਵਰ ਰੰਗਤ</string>
+    <string name="island_charging_persistent">ਚਾਰਜ ਹੁੰਦੇ ਸਮੇਂ ਰੱਖੋ</string>
+    <string name="island_charging_persistent_summary">ਅਨਪਲੱਗ ਹੋਣ ਤੱਕ ਸਥਿਤੀ ਪੱਟੀ ਵਿੱਚ ਰਹੇ</string>
+    <string name="island_buds_persistent">ਈਅਰਬਡ ਆਈਲੈਂਡ ਵਿੱਚ ਰੱਖੋ</string>
+    <string name="island_buds_persistent_summary">ਬੰਦ ਹੋਣ ʼਤੇ ਛੋਟਾ ਕਨੈਕਟ ਸੁਨੇਹਾ ਦਿਖਦਾ ਹੈ; ਚਾਲੂ ਹੋਣ ʼਤੇ ਜੁੜੇ ਰਹਿੰਦੇ ਹੋਏ ਦਿਖਦਾ ਰਹਿੰਦਾ ਹੈ</string>
+    <string name="island_battery">"ਬੈਟਰੀ"</string>
+    <string name="island_calm_bars">ਸ਼ਾਂਤ ਬਾਰ</string>
+    <string name="island_calm_bars_summary">ਸੰਗੀਤ ਬਾਰ ਐਲਬਮ ਰੰਗ ਵਿੱਚ ਸਥਿਰ ਰਹਿੰਦੇ ਹਨ</string>
+    <string name="island_hide_fullscreen">ਫੁੱਲਸਕ੍ਰੀਨ ਐਪਾਂ ਵਿੱਚ ਲੁਕਾਓ</string>
+    <string name="island_hide_fullscreen_summary">ਗੇਮਾਂ ਅਤੇ ਵੀਡੀਓ ਪੂਰੀ ਸਕ੍ਰੀਨ ਰੱਖਦੇ ਹਨ</string>
+    <string name="island_fullscreen_mode">ਫੁੱਲਸਕ੍ਰੀਨ ਵਿਹਾਰ</string>
+    <string name="island_hide_landscape">ਲੈਂਡਸਕੇਪ ਵਿੱਚ ਲੁਕਾਓ</string>
+    <string name="island_footer">ਜਦੋਂ ਕੁਝ ਬਦਲਦਾ ਨਹੀਂ, ਕੁਝ ਵੀ ਨਹੀਂ ਖਿੱਚਿਆ ਜਾਂਦਾ। ਟਾਈਮਰ ਹਰ ਸਕਿੰਟ ਚੱਲਦੇ ਹਨ, ਅਤੇ ਸਿਰਫ਼ ਉਦੋਂ ਜਦੋਂ ਤੁਸੀਂ ਉਹ ਦੇਖ ਸਕਦੇ ਹੋ।</string>
+    <string-array name="island_looks">
+        <item>ਹਾਲੋ</item>
+        <item>ਗਲਾਸ</item>
+        <item>ਨਿਓਨ</item>
+        <item>ਘੋਸਟ</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"ਸਰਗਰਮੀ"</item>
+        <item>ਐਕਸੈਂਟ</item>
+        <item>"ਸਲੇਟੀ"</item>
+        <item>"ਬੰਦ"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>ਡਾਇਨਾਮਿਕ Monet ਰੰਗਤ</item>
+        <item>ਪਿਚ AMOLED ਕਾਲਾ</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>ਸੰਖੇਪ</item>
+        <item>ਮਿਆਰੀ</item>
+        <item>ਖੁੱਲ੍ਹਾ</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>ਫਲਾਈ-ਇਨ</item>
+        <item>ਲਿਫਟ</item>
+        <item>ਸੋਖ ਲਓ</item>
+        <item>"ਬੰਦ"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>ਸਮਾਰਟ (ਇੱਕ ਨੂੰ ਖਾਰਜ, ਕਈਆਂ ਨੂੰ ਪੰਨਾ)</item>
+        <item>ਹਮੇਸ਼ਾ ਖਾਰਜ ਕਰੋ</item>
+        <item>ਸਿਰਫ਼ ਕਾਰਡ ਬਦਲੋ</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"ਖਾਰਜ ਕਰੋ"</item>
+        <item>ਮੁੱਖ ਪਿਲ ਨਾਲ ਬਦਲੋ</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>ਕਾਰਡ ਖੋਲ੍ਹੋ</item>
+        <item>"ਐਪ ਖੋਲ੍ਹੋ"</item>
+        <item>ਮੁੱਖ ਕਾਰਵਾਈ (ਚਲਾਓ/ਰੋਕੋ)</item>
+        <item>ਰਿੰਗ ਵਿੱਚ ਛੋਟਾ ਕਰੋ</item>
+        <item>"ਖਾਰਜ ਕਰੋ"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"ਬੰਦ"</item>
+        <item>"5 ਸਕਿੰਟ"</item>
+        <item>8 ਸਕਿੰਟ</item>
+        <item>"15 ਸਕਿੰਟ"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>ਐਕਟੀਵਿਟੀ / ਐਲਬਮ ਰੰਗ</item>
+        <item>ਐਕਸੈਂਟ ਰੰਗ</item>
+        <item>ਪ੍ਰਿਜ਼ਮ ਸਪੈਕਟ੍ਰਮ</item>
+        <item>ਸ਼ੁੱਧ ਚਿੱਟਾ</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>ਕ੍ਰਿਸਪ (0.9 ਸਕਿੰਟ)</item>
+        <item>ਸੰਤੁਲਿਤ (1.2 ਸਕਿੰਟ)</item>
+        <item>ਸਿਲਕੀ (1.8 ਸਕਿੰਟ)</item>
+        <item>ਡਬਲ ਔਰਬਿਟ</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"ਨਵੀਆਂ ਚਿਤਾਵਨੀਆਂ"</item>
+        <item>ਟਰੈਕ ਬਦਲਣਾ</item>
+        <item>"ਚਾਰਜ ਹੋ ਰਹੀ ਹੈ"</item>
+        <item>ਕਾਰਡ ਖੁੱਲ੍ਹਾ</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>ਸਭ ਲੁਕਾਓ</item>
+        <item>ਸਿਰਫ਼ ਕਾਲਾਂ ਅਤੇ ਜ਼ਰੂਰੀ ਚੇਤਾਵਨੀਆਂ</item>
+        <item>ਸਿਰਫ਼ ਗੋਸਟ ਕੈਮਰਾ ਰਿੰਗ</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"ਸੰਗੀਤ"</item>
+        <item>"ਸੁਨੇਹਾ"</item>
+        <item>ਟਾਈਮਰ</item>
+        <item>ਕਾਲ</item>
+        <item>"ਚਾਰਜ ਹੋ ਰਹੀ ਹੈ"</item>
+        <item>ਸਕੋਰ</item>
+        <item>"ਅਣਲਾਕ ਕਰੋ"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"ਸੰਗੀਤ"</item>
+        <item>"ਸੁਨੇਹੇ"</item>
+        <item>"ਕਾਲਾਂ"</item>
+        <item>ਟਾਈਮਰ</item>
+        <item>ਸਟੌਪਵੌਚ</item>
+        <item>"ਸਕ੍ਰੀਨ ਰਿਕਾਰਡ"</item>
+        <item>"ਚਾਰਜ ਹੋ ਰਹੀ ਹੈ"</item>
+        <item>ਲਾਈਵ ਸਕੋਰ</item>
+        <item>ਨੈਵੀਗੇਸ਼ਨ</item>
+        <item>ਲਾਈਵ ਅੱਪਡੇਟ</item>
+        <item>ਵੌਇਸ ਰਿਕਾਰਡ</item>
+        <item>"ਅਣਲਾਕ ਕਰੋ"</item>
+        <item>ਅਲਰਟ ਸਲਾਈਡਰ</item>
+        <item>"ਫਲੈਸ਼ਲਾਈਟ"</item>
+        <item>"ਡਾਊਨਲੋਡ"</item>
+        <item>ਈਅਰਬੱਡ</item>
+        <item>"ਹੌਟਸਪੌਟ"</item>
+        <item>VPN</item>
+        <item>ਹੁਣ ਚੱਲ ਰਿਹਾ ਹੈ</item>
+        <item>"ਕਾਸਟ ਕਰੋ"</item>
+        <item>"ਬੈਟਰੀ ਘੱਟ ਹੈ"</item>
+        <item>"ਪਰੇਸ਼ਾਨ ਨਾ ਕਰੋ"</item>
+        <item>"ਕਲਿੱਪਬੋਰਡ"</item>
+    </string-array>
+</resources>

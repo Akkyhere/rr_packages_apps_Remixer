@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Hàng công cụ</string>
     <string name="sidebar_tools_summary">Ảnh chụp màn hình và đèn pin nằm dưới ứng dụng của bạn</string>
     <string name="sidebar_footer">Tay nắm là một vạch mảnh cùng màu nhấn; kéo để di chuyển dọc theo cạnh. Khi dùng cử chỉ điều hướng, tay nắm chỉ chiếm phần cạnh của riêng nó, còn nút quay lại hoạt động ở mọi nơi khác.</string>
+    <string name="pie_category_where">Mở ở đâu</string>
+    <string name="pie_category_look">Xem trước</string>
+    <string name="three_finger_swipe_title">Vuốt xuống bằng ba ngón</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Không có thao tác</item>
+        <item>"Ảnh chụp màn hình"</item>
+        <item>Ảnh chụp một phần màn hình</item>
+        <item>"Ứng dụng gần đây"</item>
+        <item>Ứng dụng cuối</item>
+        <item>"Chia đôi màn hình"</item>
+        <item>"Mở camera"</item>
+        <item>Phát hoặc tạm dừng nhạc</item>
+        <item>Đổi chế độ chuông</item>
+        <item>Tắt màn hình</item>
+        <item>"Trợ lý"</item>
+    </string-array>
 </resources>

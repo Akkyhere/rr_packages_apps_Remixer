@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Arbeidsbenk</string>
+    <string name="workbench_settings_summary">Opptil fem nylige apper på én skjerm</string>
+    <string name="workbench_feature">Arbeidsbenk</string>
+    <string name="workbench_feature_summary">Bruk nylige apper sammen på én skjerm</string>
+    <string name="workbench_stage_off">Arbeidsbenk er av</string>
+    <string name="workbench_stage_left">Stripe til venstre</string>
+    <string name="workbench_stage_top">Stripe på toppen</string>
+    <string name="workbench_stage_flat">Flate små vinduer</string>
+    <string name="workbench_stage_clipped">Beskårne små vinduer</string>
+    <string name="workbench_stage_tilted">Vippede små vinduer</string>
+    <string name="workbench_layout">Standardoppsett</string>
+    <string name="workbench_layout_left">Til venstre</string>
+    <string name="workbench_layout_left_summary">Små vinduer i en kolonne</string>
+    <string name="workbench_layout_top">På toppen</string>
+    <string name="workbench_layout_top_summary">Små vinduer i en rad</string>
+    <string name="workbench_windows">Små vinduer</string>
+    <string name="workbench_windows_flat">Flat</string>
+    <string name="workbench_windows_clipped">Beskåret</string>
+    <string name="workbench_windows_tilted">Vippet</string>
+    <string name="workbench_ways_in">Innganger</string>
+    <string name="workbench_recents_menu">Nylige-meny</string>
+    <string name="workbench_recents_menu_summary">Send til arbeidsbenk i en apps meny</string>
+    <string name="workbench_tile_title">Hurtiginnstillingsbrikke</string>
+    <string name="workbench_tile_summary">En arbeidsbenk-brikke i hurtiginnstillinger</string>
+    <string name="workbench_shortcut_title">Snarvei på startskjermen</string>
+    <string name="workbench_shortcut_summary">Et Workbench-ikon på startskjermen</string>
+    <string name="workbench_shortcut_unavailable">Denne starteren kan ikke feste snarveier</string>
+    <string name="workbench_add">Legg til</string>
+    <string name="workbench_added">Lagt til</string>
+    <string name="workbench_tile_adding">Legger til Workbench i hurtiginnstillinger</string>
+    <string name="workbench_shortcut_off">Workbench er av</string>
+    <string name="workbench_shortcut_request">Velg hvor Workbench-snarveien skal plasseres</string>
+    <string name="workbench_add_failed">Kunne ikke legge til på den måten</string>
+    <string name="workbench_save_failed">Kunne ikke lagre denne Workbench-innstillingen</string>
+</resources>

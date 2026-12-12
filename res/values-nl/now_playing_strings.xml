@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Icoon"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klassiek</string>
+    <string name="remixer_now_playing_classic_tag">Oudere Pixels</string>
+    <string name="remixer_now_playing_art">Albumhoes</string>
+    <string name="remixer_now_playing_art_tag">De hoes van het nummer</string>
+    <string name="remixer_now_playing_island">Het eiland gebruikt het ook</string>
+    <string name="remixer_now_playing_island_summary">Het begin van de pil en de afbeelding van de kaart</string>
+    <string name="remixer_now_playing_note">Albumhoes verschijnt even na elke match. Tot die er is, of wanneer een nummer geen hoes heeft, staat het Pixel 2026-pictogram er tijdelijk.</string>
+</resources>

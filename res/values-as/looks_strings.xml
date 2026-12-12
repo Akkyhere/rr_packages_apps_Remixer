@@ -73,4 +73,8 @@
         <item>প্ৰতিবাৰ আনলক কৰোঁতে ভিন্ন ৰূপ</item>
         <item>প্ৰতিদিনে ভিন্ন ৰূপ</item>
     </string-array>
+    <string name="looks_rename">"নতুন নাম দিয়ক"</string>
+    <string name="looks_part_shortcuts">লক স্ক্ৰীনৰ শ্বৰ্টকাট</string>
+    <string name="looks_shortcuts_swipe">ব্যৱহাৰ কৰিবলৈ ওপৰলৈ শ্বাইপ কৰক অথবা টিপি ধৰি ৰাখক</string>
+    <string name="looks_shortcuts_hold">ব্যৱহাৰ কৰিবলৈ টিপি ধৰি ৰাখক</string>
 </resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Inkommande samtal"</string>
+    <string name="flashlight_on_call_title">Blinka med ficklampan vid inkommande samtal</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ignorera Stör ej</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Blinka även när Stör ej är aktivt</string>
+    <string name="flashlight_on_call_rate_title">Blinkandets frekvens</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Inaktiverad"</item>
+        <item>När det ringer</item>
+        <item>Vid ljudlös ringsignal</item>
+        <item>När helt tyst (ingen ringsignal eller vibration)</item>
+        <item>"Alltid"</item>
+    </string-array>
+</resources>

@@ -65,4 +65,8 @@
         <item>Διαφορετικό Look σε κάθε ξεκλείδωμα</item>
         <item>Διαφορετικό Look κάθε μέρα</item>
     </string-array>
+    <string name="looks_rename">"Μετονομασία"</string>
+    <string name="looks_part_shortcuts">Συντομεύσεις οθόνης κλειδώματος</string>
+    <string name="looks_shortcuts_swipe">Σύρετε προς τα πάνω ή πατήστε παρατεταμένα για χρήση</string>
+    <string name="looks_shortcuts_hold">Πατήστε παρατεταμένα για χρήση</string>
 </resources>

@@ -18,4 +18,10 @@
     <string name="remixer_weather">Waar</string>
     <string name="font_default">Standert</string>
     <string name="remixer_navbar_category">Navigaasjebalke</string>
+    <string name="sb_category_general">Algemien</string>
+    <string name="lock_category_clock">Klok</string>
+    <string name="lock_category_fingerprint">Fingerôfdruk</string>
+    <string name="lock_category_charging">Dwaande mei opladen</string>
+    <string name="nav_category_gestures">Gebearen</string>
+    <string name="navbar_category_buttons">Knoppen</string>
 </resources>

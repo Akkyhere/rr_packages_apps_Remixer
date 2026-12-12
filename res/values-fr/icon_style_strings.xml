@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Icônes signal et Wi-Fi</string>
+    <string name="remixer_signal_icon">Signal mobile</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Signal</string>
+    <string name="remixer_icon_style_stock">D\'origine</string>
+    <string name="remixer_icon_style_signal_deck">Jeu de signal</string>
+    <string name="remixer_icon_style_wifi_deck">Jeu de Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Jeu %1$s : %2$s</string>
+    <string name="remixer_icon_style_previous">Style précédent</string>
+    <string name="remixer_icon_style_next">Style suivant</string>
+    <string name="remixer_icon_style_matched">Paire assortie</string>
+    <string name="remixer_icon_style_mixed">Mélange</string>
+    <string name="remixer_icon_style_link">Garder signal et Wi-Fi assortis</string>
+    <string name="remixer_icon_style_unlink">Mélanger les styles signal et Wi-Fi</string>
+    <string name="remixer_icon_style_level">Force %1$d</string>
+    <string name="remixer_icon_style_weaker">Signal plus faible</string>
+    <string name="remixer_icon_style_stronger">Signal plus fort</string>
+    <string name="remixer_icon_style_no_internet">Afficher l\'absence d\'Internet</string>
+    <string name="remixer_icon_style_apply">"Appliquer"</string>
+    <string name="remixer_icon_style_applied">Appliquée</string>
+    <string name="remixer_icon_style_restart_title">Redémarrer l\'interface système ?</string>
+    <string name="remixer_icon_style_restart_message">La barre d\'état redémarre pour charger les nouvelles icônes.</string>
+    <string name="remixer_icon_style_sims_title">Icônes SIM séparées</string>
+    <string name="remixer_icon_style_sims_summary">Chaque SIM a sa propre icône dans votre style, au lieu de celle empilée d\'Android</string>
+    <string name="remixer_icon_style_restart">"Redémarrer"</string>
+    <string name="remixer_icon_style_failed">Impossible de modifier les icônes</string>
+</resources>

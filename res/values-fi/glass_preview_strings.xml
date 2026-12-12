@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Taustakuva"</string>
+    <string name="glass_preview_background_light">Vaalea</string>
+    <string name="glass_preview_background_lines">Viivat</string>
+    <string name="glass_preview_buttons">Painikkeet</string>
+    <string name="glass_preview_panels">"Paneelit"</string>
+    <string name="glass_preview_now_playing">"Musiikintunnistus"</string>
+    <string name="glass_preview_tile_internet">"Internet"</string>
+    <string name="glass_preview_channel">Liquid Glass -esikatselu</string>
+    <string name="glass_preview_sample_text">Tämä on esimerkkiilmoitus</string>
+    <string name="glass_melt_try_title">Kokeile sulattamista</string>
+    <string name="glass_melt_try_hint">Vedä pisarat toisiinsa. Palaa takaisin, kun olet valmis</string>
+</resources>

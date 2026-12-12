@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">ຕົວເປີດແອັບ</string>
+    <string name="quick_switch_title">ສະຫຼັບດ່ວນ</string>
+    <string name="quick_switch_intro">ໂຮມສະກຣີນ ແລະ ຫຼ້າສຸດ ມາຈາກຕົວເປີດແອັບຕົວດຽວໃນເວລາໜຶ່ງ.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"ກຳລັງໃຊ້ຢູ່"</string>
+    <string name="quick_switch_selected">"ເລືອກແລ້ວ"</string>
+    <string name="quick_switch_double_tap_title">ແຕະສອງເທື່ອເພື່ອພັກ</string>
+    <string name="quick_switch_double_tap_summary">ເທິງພື້ນທີ່ວ່າງຂອງໂຮມສະກຣີນ</string>
+    <string name="quick_switch_hide_pill_title">ເຊື່ອງແຖບທ່າທາງ</string>
+    <string name="quick_switch_foot">ແຕ່ລະຕົວເປີດແອັບຮັກສາໂຮມສະກຣີນຂອງຕົນເອງ. ໄອຄອນນີອອນ, ຫຼ້າສຸດແບບ Slim ແລະ Spin ຢູ່ກັບ RR Launcher.</string>
+    <string name="quick_switch_restart_into">ເລີ່ມໃໝ່ ແລະ ໃຊ້ <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">ສະຫຼັບໄປ <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ບໍ?</string>
+    <string name="quick_switch_confirm_message">ໂທລະສັບຈະເລີ່ມລະບົບໃໝ່ເພື່ອສະຫຼັບ. ແອັບທີ່ເປີດຢູ່ຈະປິດ. ໂຮມສະກຣີນ <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> ຂອງທ່ານຈະຖືກບັນທຶກໄວ້ເມື່ອທ່ານກັບມາ.</string>
+    <string name="quick_switch_confirm_restart">"ຣີສະຕາດ"</string>
+</resources>

@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline поруч із часом</string>
     <string name="sb_clock_flatline_summary">Лінія серцебиття RR всередині значка: б’ється в такт музиці, стрибає, коли надходить сповіщення</string>
+    <string name="sb_privacy_indicators_category">Індикатори приватності</string>
+    <string name="sb_mic_camera_indicator_title">Індикатор мікрофона і камери</string>
+    <string name="sb_mic_camera_indicator_summary">Показувати індикатор, коли застосунок використовує мікрофон або камеру</string>
+    <string name="sb_location_indicator_title">Індикатор геопозиції</string>
+    <string name="sb_location_indicator_summary">Показувати індикатор, коли застосунок використовує геопозицію</string>
+    <string name="sb_projection_indicator_title">Індикатор демонстрації екрана</string>
+    <string name="sb_projection_indicator_summary">Показувати індикатор, коли екран демонструється або записується</string>
 </resources>

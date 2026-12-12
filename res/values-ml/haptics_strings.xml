@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">ഒരു ആപ്പിന്റെ അറിയിപ്പുകൾ ചേർക്കുക</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · മാറ്റാൻ ടാപ്പ് ചെയ്യുക, എഡ്ജ് നിറത്തിന് ദീർഘനേരം അമർത്തുക</string>
     <string name="haptic_remix_no_contacts">കോൺടാക്റ്റ്സിൽ നിന്ന് നമ്പർ ലഭിച്ചില്ല</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g>-നുള്ള എഡ്ജ് ലൈറ്റ്</string>
 </resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Ταπετσαρία"</string>
+    <string name="glass_preview_background_light">Ανοιχτόχρωμο</string>
+    <string name="glass_preview_background_lines">Γραμμές</string>
+    <string name="glass_preview_buttons">Πλήκτρα</string>
+    <string name="glass_preview_panels">"Πλαίσια"</string>
+    <string name="glass_preview_now_playing">"Αναπαραγωγή σε εξέλιξη"</string>
+    <string name="glass_preview_tile_internet">"Διαδίκτυο"</string>
+    <string name="glass_preview_channel">Προεπισκόπηση Liquid Glass</string>
+    <string name="glass_preview_sample_text">Αυτή είναι μια δοκιμαστική ειδοποίηση</string>
+    <string name="glass_melt_try_title">Δοκιμάστε το λιώσιμο</string>
+    <string name="glass_melt_try_hint">Σύρετε τις σταγόνες η μία πάνω στην άλλη. Επιστροφή όταν τελειώσετε</string>
+</resources>

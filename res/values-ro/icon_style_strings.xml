@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Pictograme de semnal și Wi-Fi</string>
+    <string name="remixer_signal_icon">Semnal mobil</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Semnal</string>
+    <string name="remixer_icon_style_stock">Implicit</string>
+    <string name="remixer_icon_style_signal_deck">Pachet de semnal</string>
+    <string name="remixer_icon_style_wifi_deck">Pachet Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Pachet %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">Stilul anterior</string>
+    <string name="remixer_icon_style_next">Stilul următor</string>
+    <string name="remixer_icon_style_matched">Pereche potrivită</string>
+    <string name="remixer_icon_style_mixed">Amestecă și potrivește</string>
+    <string name="remixer_icon_style_link">Păstrează semnalul și Wi-Fi potrivite</string>
+    <string name="remixer_icon_style_unlink">Amestecă stilurile pentru semnal și Wi-Fi</string>
+    <string name="remixer_icon_style_level">Intensitate %1$d</string>
+    <string name="remixer_icon_style_weaker">Semnal mai slab</string>
+    <string name="remixer_icon_style_stronger">Semnal mai puternic</string>
+    <string name="remixer_icon_style_no_internet">Afișează fără internet</string>
+    <string name="remixer_icon_style_apply">"Aplică"</string>
+    <string name="remixer_icon_style_applied">Aplicat</string>
+    <string name="remixer_icon_style_restart_title">Repornești SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Bara de stare se repornește pentru a încărca noile pictograme.</string>
+    <string name="remixer_icon_style_sims_title">Pictograme SIM separate</string>
+    <string name="remixer_icon_style_sims_summary">Fiecare SIM primește propria pictogramă în stilul tău, în loc de cea suprapusă a Android</string>
+    <string name="remixer_icon_style_restart">"Repornește"</string>
+    <string name="remixer_icon_style_failed">Nu am putut schimba pictogramele</string>
+</resources>

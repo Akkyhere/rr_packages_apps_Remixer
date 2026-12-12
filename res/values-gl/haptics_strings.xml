@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Engadir as notificacións dunha aplicación</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · toca para cambiar, mantén premido para a cor do bordo</string>
     <string name="haptic_remix_no_contacts">Contactos non devolveu ningún número</string>
+    <string name="haptic_remix_app_edge_color">Luz de bordo para <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

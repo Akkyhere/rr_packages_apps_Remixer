@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Eiland</string>
+    <string name="island_summary">Lewendige aktiwiteite rondom die kamera</string>
+    <string name="island_show">Wys die eiland</string>
+    <string name="island_preview">Voorskou: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Alles"</string>
+    <string name="island_size">"Grootte"</string>
+    <string name="island_pill">Pil</string>
+    <string name="island_pill_summary">Hoe lank die eiland is. 100 is standaard.</string>
+    <string name="island_thickness">Dikte</string>
+    <string name="island_thickness_summary">Hoe hoog die eiland is. Laer maak dit dunner.</string>
+    <string name="island_lens">Kamera-uitsnit</string>
+    <string name="island_lens_summary">Die sirkel rondom die kameraweergawe. 100 pas by die uitsnede, en dit bly bedek.</string>
+    <string name="island_look">Voorkoms</string>
+    <string name="island_rim">Randkleur</string>
+    <string name="island_apply">"Pas toe"</string>
+    <string name="island_applied">Toegepas</string>
+    <string name="island_sweep">Veeg</string>
+    <string name="island_surface">Oppervlak</string>
+    <string name="island_rim_strength">Randgloeisterkte</string>
+    <string name="island_rim_strength_summary">Omlynintensiteit rondom die pil en oop kaart</string>
+    <string name="island_card_density">Kaartdigtheid</string>
+    <string name="island_motion">Beweging en gebare</string>
+    <string name="island_motion_summary">Wanneer jy van sy program na die tuisskerm gaan</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">\'n Tweede aktiwiteit skei af as \'n borrel</string>
+    <string name="island_card_swipe">Kaart se sywaartse veeg</string>
+    <string name="island_bubble_swipe">Borrel se sywaartse veeg</string>
+    <string name="island_tap_action">Tikaksie</string>
+    <string name="island_hold_action">Langdruk-aksie</string>
+    <string name="island_card_timeout">Kaart outomaties invou</string>
+    <string name="island_sweep_category">Randveeg</string>
+    <string name="island_sweep_glow">Statusveeggloed</string>
+    <string name="island_sweep_glow_summary">Kort randligbaan by gekose eilandgebeurtenisse</string>
+    <string name="island_sweep_color">Veegkleur</string>
+    <string name="island_sweep_style">Veegstyl</string>
+    <string name="island_sweep_events">Veegaktiveerders</string>
+    <string name="island_shows">Wat wys</string>
+    <string name="island_shows_ringer">Lui</string>
+    <string name="island_calls_messages">Oproepe en boodskappe</string>
+    <string name="island_photo_first">Foto eerste</string>
+    <string name="island_photo_first_summary">\'n Oproeper of sender se foto vir 3 s, dan die programikoon</string>
+    <string name="island_messages_popup">Boodskappe in plaas van opspringers</string>
+    <string name="island_messages_popup_summary">Gesprekke wys in die eiland, nie as \'n kopwaarskuwing nie</string>
+    <string name="island_message_preview">Boodskapvoorskou</string>
+    <string name="island_message_preview_summary">Wys wat die boodskap sê, nie net wie dit gestuur het nie</string>
+    <string name="island_all_popups">Alle opspringkennisgewings</string>
+    <string name="island_all_popups_summary">Stuur kopwaarskuwings na die eiland deur die veilige filter</string>
+    <string name="island_extras">Kaartbykomstighede</string>
+    <string name="island_music_art_blur">Vervaagde albumagtergrond</string>
+    <string name="island_music_art_blur_summary">Sagte omslagkuns-tint agter die Musiekkaart</string>
+    <string name="island_charging_persistent">Hou terwyl dit laai</string>
+    <string name="island_charging_persistent_summary">Bly in die statusbalk totdat dit ontkoppel word</string>
+    <string name="island_buds_persistent">Hou oortjies in die eiland</string>
+    <string name="island_buds_persistent_summary">Af wys \'n kort koppelingskennisgewing; aan bly solank dit gekoppel is</string>
+    <string name="island_battery">Battery</string>
+    <string name="island_calm_bars">Rustige balke</string>
+    <string name="island_calm_bars_summary">Musiekbalke bly stil in die albumkleur</string>
+    <string name="island_hide_fullscreen">Versteek in volskermprogramme</string>
+    <string name="island_hide_fullscreen_summary">Speletjies en video hou die hele skerm</string>
+    <string name="island_fullscreen_mode">Volskermgedrag</string>
+    <string name="island_hide_landscape">Versteek in landskapmodus</string>
+    <string name="island_footer">Niks teken terwyl niks verander nie. Tydnemers tik een keer per sekonde, en net terwyl jy hulle kan sien.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Glas</item>
+        <item>Neon</item>
+        <item>Spook</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Aktiwiteit"</item>
+        <item>Aksent</item>
+        <item>"Grys"</item>
+        <item>"Af"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dinamiese Monet-tint</item>
+        <item>Pikswart AMOLED</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Kompak</item>
+        <item>Standaard</item>
+        <item>Ruim</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Invlieg</item>
+        <item>Lig</item>
+        <item>Absorbeer</item>
+        <item>"Af"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Slim (verwyder enkele, blaai meervoudige)</item>
+        <item>Verwyder altyd</item>
+        <item>Wissel slegs kaarte</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Maak toe"</item>
+        <item>Ruil met hoofpil</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Oop kaart</item>
+        <item>"Maak app oop"</item>
+        <item>Primêre aksie (speel/pouse)</item>
+        <item>Minimeer tot ring</item>
+        <item>"Maak toe"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Af"</item>
+        <item>"5 sekondes"</item>
+        <item>8 sekondes</item>
+        <item>"15 sekondes"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Aktiwiteit / albumkleur</item>
+        <item>Aksentkleur</item>
+        <item>Prismaspektrum</item>
+        <item>Suiwer wit</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Skerp (0.9 s)</item>
+        <item>Gebalanseerd (1.2 s)</item>
+        <item>Sydag (1.8 s)</item>
+        <item>Dubbele baan</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Nuwe berigte"</item>
+        <item>Snitverandering</item>
+        <item>"Laai tans"</item>
+        <item>Kaart oop</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Versteek alles</item>
+        <item>Slegs oproepe en kritieke waarskuwings</item>
+        <item>Slegs spookkameraring</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Musiek"</item>
+        <item>"Boodskap"</item>
+        <item>Afteller</item>
+        <item>Oproep</item>
+        <item>"Laai tans"</item>
+        <item>Telling</item>
+        <item>"Ontsluit"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Musiek"</item>
+        <item>"Boodskappe"</item>
+        <item>"Oproepe"</item>
+        <item>Aftellers</item>
+        <item>Stophorlosie</item>
+        <item>"Skermopname"</item>
+        <item>"Laai tans"</item>
+        <item>Lewendige tellings</item>
+        <item>Navigasie</item>
+        <item>Lewendige opdaterings</item>
+        <item>Stemopname</item>
+        <item>"Ontsluit"</item>
+        <item>Waarskuwingskuiwer</item>
+        <item>"Flitslig"</item>
+        <item>"Aflaaie"</item>
+        <item>Oorfone</item>
+        <item>"Warmkol"</item>
+        <item>VPN</item>
+        <item>"Wat Speel"</item>
+        <item>"Saai uit"</item>
+        <item>"Lae battery"</item>
+        <item>"Moenie Steur Nie"</item>
+        <item>"Knipbord"</item>
+    </string-array>
+</resources>

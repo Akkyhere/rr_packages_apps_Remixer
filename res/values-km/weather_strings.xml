@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">បង្ហាញអាកាសធាតុក្នុងទម្រង់នាឡិកាដែលមានកន្លែង</string>
     <string name="remixer_weather_service">សេវាអាកាសធាតុ</string>
     <string name="remixer_weather_page_summary">អាកាសធាតុនៅអេក្រង់ចាក់សោ និងអ្វីដែលវាបង្ហាញ</string>
+    <string name="weather_category_source">ប្រភព</string>
 </resources>

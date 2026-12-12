@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Island</string>
+    <string name="island_summary">Aktivnosti uživo oko kamere</string>
+    <string name="island_show">Prikaži island</string>
+    <string name="island_preview">Pregled: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Sve"</string>
+    <string name="island_size">"Veličina"</string>
+    <string name="island_pill">Pilula</string>
+    <string name="island_pill_summary">Koliko je island širok. 100 je standardno</string>
+    <string name="island_thickness">Debljina</string>
+    <string name="island_thickness_summary">Koliko je island visok. Manja vrijednost ga čini tanjim</string>
+    <string name="island_lens">Izrez kamere</string>
+    <string name="island_lens_summary">Krug oko izreza kamere. 100 odgovara izrezu i ostaje prekriven</string>
+    <string name="island_look">Izgled</string>
+    <string name="island_rim">Boja oboda</string>
+    <string name="island_apply">"Primijeni"</string>
+    <string name="island_applied">Primijenjeno</string>
+    <string name="island_sweep">Pomicanje</string>
+    <string name="island_surface">Površina</string>
+    <string name="island_rim_strength">Jačina sjaja oboda</string>
+    <string name="island_rim_strength_summary">Intenzitet obrisa oko pilule i otvorene kartice</string>
+    <string name="island_card_density">Gustoća kartice</string>
+    <string name="island_motion">Pokreti i geste</string>
+    <string name="island_motion_summary">Kada se vratite na početni ekran iz njene aplikacije</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Druga aktivnost se odvaja kao balončić</string>
+    <string name="island_card_swipe">Bočno prevlačenje kartice</string>
+    <string name="island_bubble_swipe">Bočno prevlačenje balončića</string>
+    <string name="island_tap_action">Radnja pri dodiru</string>
+    <string name="island_hold_action">Radnja pri dugom pritisku</string>
+    <string name="island_card_timeout">Automatsko sažimanje kartice</string>
+    <string name="island_sweep_category">Pomicanje ivice</string>
+    <string name="island_sweep_glow">Sjaj statusne trake pri pomicanju</string>
+    <string name="island_sweep_glow_summary">Kratko svjetlo koje kruži po ivici pri odabranim događajima na islandu</string>
+    <string name="island_sweep_color">Boja pomicanja</string>
+    <string name="island_sweep_style">Stil pomicanja</string>
+    <string name="island_sweep_events">Okidači pomicanja</string>
+    <string name="island_shows">Šta se prikazuje</string>
+    <string name="island_shows_ringer">Zvono</string>
+    <string name="island_calls_messages">Pozivi i poruke</string>
+    <string name="island_photo_first">Prvo fotografija</string>
+    <string name="island_photo_first_summary">Fotografija pozivatelja ili pošiljaoca 3 s, zatim ikona aplikacije</string>
+    <string name="island_messages_popup">Poruke umjesto iskočnih prozora</string>
+    <string name="island_messages_popup_summary">Razgovori se prikazuju na islandu, a ne kao obavještenje na vrhu</string>
+    <string name="island_message_preview">Pregled poruke</string>
+    <string name="island_message_preview_summary">Prikaži šta poruka kaže, a ne samo ko je poslao</string>
+    <string name="island_all_popups">Sva iskačuća obavještenja</string>
+    <string name="island_all_popups_summary">Preusmjeri obavještenja na island koristeći sigurni filter</string>
+    <string name="island_extras">Dodatni sadržaj kartice</string>
+    <string name="island_music_art_blur">Zamućena pozadina albuma</string>
+    <string name="island_music_art_blur_summary">Blagi obojeni omot iza kartice Muzika</string>
+    <string name="island_charging_persistent">Zadrži dok se puni</string>
+    <string name="island_charging_persistent_summary">Ostaje na statusnoj traci dok se ne isključi</string>
+    <string name="island_buds_persistent">Zadrži slušalice na islandu</string>
+    <string name="island_buds_persistent_summary">Isključeno prikazuje kratku poruku o povezivanju; uključeno ostaje dok je povezano</string>
+    <string name="island_battery">"Baterija"</string>
+    <string name="island_calm_bars">Mirne trake</string>
+    <string name="island_calm_bars_summary">Muzičke trake miruju u boji albuma</string>
+    <string name="island_hide_fullscreen">Sakrij u aplikacijama preko cijelog ekrana</string>
+    <string name="island_hide_fullscreen_summary">Igre i video zadržavaju cijeli ekran</string>
+    <string name="island_fullscreen_mode">Ponašanje preko cijelog ekrana</string>
+    <string name="island_hide_landscape">Sakrij u horizontalnom režimu</string>
+    <string name="island_footer">Ništa se ne crta dok se ništa ne mijenja. Tajmeri otkucavaju jednom u sekundi, i to samo dok ih možete vidjeti.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Staklo</item>
+        <item>Neon</item>
+        <item>Duh</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Aktivnost"</item>
+        <item>Naglasak</item>
+        <item>"Siva"</item>
+        <item>"Isključeno"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dinamička Monet nijansa</item>
+        <item>Čista AMOLED crna</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Kompaktno</item>
+        <item>Standardna</item>
+        <item>Prostrano</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Ulet</item>
+        <item>Podizanje</item>
+        <item>Upijanje</item>
+        <item>"Isključeno"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Pametno (odbaci pojedinačno, stranice za više)</item>
+        <item>Uvijek odbaci</item>
+        <item>Samo mijenjaj kartice</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Odbaci"</item>
+        <item>Zamijeni s glavnom pilulom</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Otvorena kartica</item>
+        <item>"Otvori aplikaciju"</item>
+        <item>Glavna radnja (reprodukcija/pauza)</item>
+        <item>Smanji na zvono</item>
+        <item>"Odbaci"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Isključeno"</item>
+        <item>"5 sekundi"</item>
+        <item>8 sekundi</item>
+        <item>"15 sekundi"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Boja aktivnosti / albuma</item>
+        <item>Boja akcenta</item>
+        <item>Prizmatični spektar</item>
+        <item>Čisto bijela</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Oštro (0,9 s)</item>
+        <item>Uravnoteženo (1,2 s)</item>
+        <item>Mekano (1,8 s)</item>
+        <item>Dvostruka orbita</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Nova upozorenja"</item>
+        <item>Promjena pjesme</item>
+        <item>"Punjenje"</item>
+        <item>Otvorena kartica</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Sakrij sve</item>
+        <item>Samo pozivi i kritična upozorenja</item>
+        <item>Samo duh prstena kamere</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Muzika"</item>
+        <item>Poruka</item>
+        <item>Tajmer</item>
+        <item>Poziv</item>
+        <item>"Punjenje"</item>
+        <item>Rezultat</item>
+        <item>"Otključaj"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Muzika"</item>
+        <item>"Poruke"</item>
+        <item>"Pozivi"</item>
+        <item>Tajmeri</item>
+        <item>Štoperica</item>
+        <item>"Snimanje ekrana"</item>
+        <item>"Punjenje"</item>
+        <item>Rezultati uživo</item>
+        <item>Navigacija</item>
+        <item>Ažuriranja uživo</item>
+        <item>Glasovni snimak</item>
+        <item>"Otključaj"</item>
+        <item>Klizač upozorenja</item>
+        <item>"Svjetiljka"</item>
+        <item>"Preuzimanja"</item>
+        <item>Slušalice</item>
+        <item>"Pristupna tačka"</item>
+        <item>VPN</item>
+        <item>"Trenutno se reproducira"</item>
+        <item>"Emitiranje"</item>
+        <item>"Baterija je slaba"</item>
+        <item>"Ne ometaj"</item>
+        <item>"Međumemorija"</item>
+    </string-array>
+</resources>

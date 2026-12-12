@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">අගුලු තිරය යළි ආරම්භ කරන්නද?</string>
     <string name="clock_faces_restart_message">පද්ධති ඔරලෝසුව සහ අභිරුචි මුහුණු අතර මාරු වීම SystemUI යළි ආරම්භ කරයි. තිරය තත්පරයක් අඳුරු වේ.</string>
     <string name="clock_faces_note">පෙරදසුන් ඔබේ අගුලු තිර වෝල්පේපරය මත SystemUI විසින් අඳින ලදී. වර්ණය, ප්‍රමාණය සහ පිහිටීම අගුලු තිරය වහාම වෙනස් කරයි.</string>
+    <string name="clock_faces_grid">ජාල ඔරලෝසු</string>
+    <string name="clock_faces_grid_tower">දින ඉහළ එක් උස් රේඛාවක්.</string>
+    <string name="clock_faces_grid_pillar">පැය මිනිත්තුව මත. මිනිත්තුව දෙවන වර්ණය ගනී.</string>
+    <string name="clock_faces_grid_stagger">ඉලක්කම් හතර, දකුණු යුගලය dp 46 ක් ඉහළින්.</string>
+    <string name="clock_faces_grid_block">Tower වැනි, කොලන් නැති සහ හතරැස් කෝණ සහිත.</string>
+    <string name="clock_faces_grid_gala">පැය මිනිත්තු පළල serif ඉලක්කම් වලින්.</string>
+    <string name="clock_faces_grid_column">මැද දිනය සහිත ඉලක්කම් හතර ගොඩගසා ඇත.</string>
+    <string name="clock_faces_grid_marquee">විශාල මධ්‍යගත වේලාව මත දිනය.</string>
+    <string name="clock_faces_grid_ledger">දිනය, තොරතුරු පේළිය සහ වේලාව, සියල්ල එක දාරයක.</string>
+    <string name="clock_faces_grid_stack">එක දාරයක පැය මිනිත්තුව මත.</string>
+    <string name="clock_faces_grid_ticker">එක පේළියක්: වේලාව, දිනය සහ තොරතුරු, විශාල සැහැල්ලු දිනය.</string>
+    <string name="clock_faces_grid_card">දිනය සහ තොරතුරු, වේලාව, ඉන්පසු විශාල දිනය.</string>
+    <string name="clock_faces_color_hue">"පාට"</string>
+    <string name="clock_faces_brightness">"දීප්තිමත් බව"</string>
+    <string name="clock_faces_brightness_value">දීප්තිය · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"පෙළ"</string>
+    <string name="clock_faces_weight">බර</string>
+    <string name="clock_faces_weight_value">බර · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">බර · මුහුණතේම එක</string>
+    <string name="clock_faces_weight_drawn">ගුණකය ඉලක්කම් අඳින රේඛාවේ ඝනකම සකසයි.</string>
+    <string name="clock_faces_typeface">අකුරු මෝස්තරය</string>
+    <string name="clock_faces_grid_size_hint">අගුලු තිර ජාලකයේ තීරු × පේලි</string>
+    <string name="clock_faces_grid_position">පිහිටීම</string>
+    <string name="clock_faces_grid_left">"වම"</string>
+    <string name="clock_faces_grid_center">මැද</string>
+    <string name="clock_faces_grid_right">"දකුණ"</string>
+    <string name="clock_faces_info">තොරතුරු පේළිය</string>
+    <string name="clock_faces_info_off">"ක්‍රියාවිරහිතයි"</string>
+    <string name="clock_faces_info_own">ඔබේ පෙළ</string>
+    <string name="clock_faces_info_countdown">ගණන් බැස්ම</string>
+    <string name="clock_faces_info_text">"පෙළ"</string>
+    <string name="clock_faces_info_text_empty">ඔරලෝසුව යටින් රේඛාවක් ලිවීමට තට්ටු කරන්න</string>
+    <string name="clock_faces_info_label">ලේබලය</string>
+    <string name="clock_faces_info_label_empty">"කිසිවක් නැත"</string>
+    <string name="clock_faces_info_date">"දිනය"</string>
+    <string name="clock_faces_info_date_empty">ගණන් බැලිය යුතු දිනය තෝරන්න</string>
+    <string name="clock_faces_give_way">දැනුම්දීම් සඳහා ඉඩ තබන්න</string>
+    <string name="clock_faces_give_way_summary">දැනුම්දීම් හෝ මාධ්‍ය වාදකය පෙන්වන විට කුඩා වන අතර, සැමවිටම-ක්‍රියාකාරී තිරයට ලිස්සයි</string>
+    <string name="clock_faces_give_way_size">දැනුම්දීම් සමඟ ප්‍රමාණය</string>
+    <string name="clock_faces_give_way_size_value">දැනුම්දීම් සමඟ ප්‍රමාණය · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ජාලක ඔරලෝසු කෙටි ප්‍රමාණයක් ඇත්නම්, ඊළඟ කෙටි ප්‍රමාණයට පියවරෙන් අඩු වේ.</string>
+    <string name="clock_faces_aod_title">සැමවිටම-ක්‍රියාකාරී මුහුණත</string>
+    <string name="clock_faces_aod_same">අගුලු තිරය හා සමාන</string>
+    <string name="clock_faces_aod_same_desc">සැමවිටම-ක්‍රියාකාරී තිරය මගින් ඇඳි ඔබේ අගුලු තිර මුහුණත</string>
+    <string name="clock_faces_aod_system">පද්ධති ඔරලෝසුව එහි සැමවිටම-ක්‍රියාකාරී පෙනුම රඳවා තබයි. මෙහි අභිරුචි මුහුණතක් භාවිතා කිරීමට ඔරලෝසු මුහුණත් තුළ එකක් තෝරන්න.</string>
+    <string name="clock_faces_aod_note">සෑම මුහුණතක්ම සැමවිටම-ක්‍රියාකාරී තිරය පෙන්වන ආකාරයට, සුදු පැහැයෙන් හා තරමක් අඳුරු කර ඇඳේ. ප්‍රමාණය, පිහිටීම, බර සහ තොරතුරු පේළිය ඔරලෝසු මුහුණත් වෙතින් ලැබේ. තිරය සැමවිටම-ක්‍රියාකාරී තත්ත්වයට යන විට මුහුණත මාරු වන අතර, අවදි වන විට නැවත මාරු වේ.</string>
 </resources>

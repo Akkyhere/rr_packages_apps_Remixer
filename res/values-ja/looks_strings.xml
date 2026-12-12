@@ -65,4 +65,8 @@
         <item>ロック解除のたびに別のルック</item>
         <item>毎日別のルック</item>
     </string-array>
+    <string name="looks_rename">"名前を変更"</string>
+    <string name="looks_part_shortcuts">ロック画面のショートカット</string>
+    <string name="looks_shortcuts_swipe">上にスワイプするか長押しして使用</string>
+    <string name="looks_shortcuts_hold">長押しして使用</string>
 </resources>

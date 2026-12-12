@@ -9,4 +9,5 @@
     <string name="pulse_color">"Colour"</string>
     <string name="accent_custom_title">"Customised colour"</string>
     <string name="font_filter_serif">"Serif"</string>
+    <string name="nav_category_multitasking">"Multi-tasking"</string>
 </resources>

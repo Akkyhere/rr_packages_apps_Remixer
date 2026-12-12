@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Cambia"</string>
     <string name="now_bar_glance_settings">Impostazioni dell\'app Google</string>
     <string name="now_bar_glance_settings_summary">Dove configurare At a Glance e i suoi Sport, quando l\'app Google li offre su questo dispositivo</string>
+    <string name="now_bar_modes">Non disturbare e modalità</string>
+    <string name="now_bar_modes_summary">La modalità attiva e quando termina</string>
+    <string name="now_bar_above_fingerprint">Sopra il sensore di impronte</string>
+    <string name="now_bar_above_fingerprint_summary">Mantiene la barra lontana dall\'icona dell\'impronta</string>
+    <string name="now_bar_show_activities">Attività</string>
+    <string name="now_bar_show_live">Live</string>
+    <string name="now_bar_show_device">"Dispositivo"</string>
 </resources>

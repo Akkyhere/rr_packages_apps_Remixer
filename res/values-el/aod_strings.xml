@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Πάντα ενεργή οθόνη"</string>
+    <string name="aod_mode">Πότε εμφανίζεται</string>
+    <string name="aod_mode_settings">Όπως έχει οριστεί στις Ρυθμίσεις</string>
+    <string name="aod_mode_all_day">"Ολοήμερο"</string>
+    <string name="aod_mode_scheduled">"Προγραμματισμένος"</string>
+    <string name="aod_mode_tap_lift">Πάτημα ή ανύψωση</string>
+    <string name="aod_mode_notifications">Μόνο νέες ειδοποιήσεις</string>
+    <string name="aod_mode_scheduled_window">Προγραμματισμένο · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Έναρξη</string>
+    <string name="aod_to">Λήξη</string>
+    <string name="aod_face">"Πρόσωπο"</string>
+    <string name="aod_minmode_title">Ελάχιστη λειτουργία Always-on</string>
+    <string name="aod_minmode_summary">Να επιτρέπεται σε υποστηριζόμενες εφαρμογές, όπως το Google Maps, να εμφανίζουν οθόνη χαμηλής κατανάλωσης αντί για την πάντα ενεργή οθόνη</string>
+    <string name="aod_footer">Το «Όλη μέρα», το «Πάτημα ή ανύψωση» και το «Μόνο νέες ειδοποιήσεις» αλλάζουν τις ρυθμίσεις της πάντα ενεργής οθόνης μία φορά· μπορείτε να τις αλλάξετε αργότερα στις Ρυθμίσεις. Το «Προγραμματισμένο» ενεργοποιεί την πάντα ενεργή οθόνη στην έναρξη, από την επόμενη φορά που θα σβήσει η οθόνη, και την απενεργοποιεί στη λήξη. Περιμένει όσο εκτελείται το Nightstand ή όσο η Εξοικονόμηση μπαταρίας παύει την πάντα ενεργή οθόνη.</string>
+</resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">صفحه قفل راه‌اندازی مجدد شود؟</string>
     <string name="clock_faces_restart_message">جابه‌جایی بین ساعت سیستم و ظاهرهای سفارشی، SystemUI را دوباره راه‌اندازی می‌کند. صفحه برای یک ثانیه تاریک می‌شود.</string>
     <string name="clock_faces_note">پیش‌نمایش‌ها توسط SystemUI روی کاغذدیواری صفحه قفل کشیده می‌شوند. رنگ، اندازه و موقعیت بلافاصله صفحه قفل را تغییر می‌دهند.</string>
+    <string name="clock_faces_grid">ساعت‌های شبکه‌ای</string>
+    <string name="clock_faces_grid_tower">تاریخ روی یک خط بلند.</string>
+    <string name="clock_faces_grid_pillar">ساعت روی دقیقه. دقیقه رنگ ثانیه را می‌گیرد.</string>
+    <string name="clock_faces_grid_stagger">چهار رقم، جفت راست ۴۶ dp بالاتر.</string>
+    <string name="clock_faces_grid_block">مثل Tower بدون دونقطه و با گوشه‌های مربعی.</string>
+    <string name="clock_faces_grid_gala">ساعت‌ها روی دقیقه‌ها با ارقام پهن سریف.</string>
+    <string name="clock_faces_grid_column">چهار رقم روی هم با تاریخ در وسط.</string>
+    <string name="clock_faces_grid_marquee">تاریخ روی یک زمان بزرگ و وسط‌چین.</string>
+    <string name="clock_faces_grid_ledger">تاریخ، خط اطلاعات و زمان، همه در یک لبه.</string>
+    <string name="clock_faces_grid_stack">ساعت روی دقیقه در یک لبه.</string>
+    <string name="clock_faces_grid_ticker">یک ردیف: زمان، روز و اطلاعات، با تاریخ بزرگ و سبک.</string>
+    <string name="clock_faces_grid_card">روز و اطلاعات، زمان، سپس تاریخ بزرگ.</string>
+    <string name="clock_faces_color_hue">"رنگ‌مایه"</string>
+    <string name="clock_faces_brightness">"روشنایی"</string>
+    <string name="clock_faces_brightness_value">روشنایی · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">متن</string>
+    <string name="clock_faces_weight">ضخامت</string>
+    <string name="clock_faces_weight_value">ضخامت · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">ضخامت · مخصوص طرح</string>
+    <string name="clock_faces_weight_drawn">ضخامت، عرض خط ارقام رسم‌شده را تعیین می‌کند.</string>
+    <string name="clock_faces_typeface">قلم</string>
+    <string name="clock_faces_grid_size_hint">ستون × ردیف در شبکه صفحه قفل</string>
+    <string name="clock_faces_grid_position">موقعیت</string>
+    <string name="clock_faces_grid_left">"چپ"</string>
+    <string name="clock_faces_grid_center">وسط</string>
+    <string name="clock_faces_grid_right">"راست"</string>
+    <string name="clock_faces_info">خط اطلاعات</string>
+    <string name="clock_faces_info_off">"خاموش"</string>
+    <string name="clock_faces_info_own">متن تو</string>
+    <string name="clock_faces_info_countdown">شمارش معکوس</string>
+    <string name="clock_faces_info_text">متن</string>
+    <string name="clock_faces_info_text_empty">برای نوشتن یک خط زیر ساعت ضربه بزن</string>
+    <string name="clock_faces_info_label">برچسب</string>
+    <string name="clock_faces_info_label_empty">"خالی"</string>
+    <string name="clock_faces_info_date">"تاریخ"</string>
+    <string name="clock_faces_info_date_empty">روزی را انتخاب کن که تا آن شمارش شود</string>
+    <string name="clock_faces_give_way">جا برای اعلان‌ها باز کن</string>
+    <string name="clock_faces_give_way_summary">وقتی اعلان‌ها یا پخش‌کننده رسانه نشان داده می‌شوند کوچک می‌شود و به نمایش همیشه روشن می‌لغزد</string>
+    <string name="clock_faces_give_way_size">اندازه با اعلان‌ها</string>
+    <string name="clock_faces_give_way_size_value">اندازه با اعلان‌ها · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ساعت‌های شبکه‌ای، در صورت وجود، به اندازه کوتاه‌تر بعدی کوچک می‌شوند.</string>
+    <string name="clock_faces_aod_title">طرح نمایش همیشه روشن</string>
+    <string name="clock_faces_aod_same">مثل صفحه قفل</string>
+    <string name="clock_faces_aod_same_desc">طرح صفحه قفل تو، همان‌طور که نمایش همیشه روشن آن را نشان می‌دهد</string>
+    <string name="clock_faces_aod_system">ساعت سیستم ظاهر همیشه روشن خودش را دارد. برای استفاده از طرح سفارشی، در طرح‌های ساعت یکی را انتخاب کن.</string>
+    <string name="clock_faces_aod_note">هر طرح مثل نمایش همیشه روشن کشیده می‌شود: سفید و کمی کم‌نور. اندازه، موقعیت، ضخامت و خط اطلاعات از طرح‌های ساعت می‌آیند. طرح هنگام رفتن به نمایش همیشه روشن جایگزین می‌شود و هنگام بیدار شدن برمی‌گردد.</string>
 </resources>

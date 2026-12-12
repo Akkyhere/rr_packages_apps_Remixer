@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Divar kağızı"</string>
+    <string name="glass_preview_background_light">İşıqlı</string>
+    <string name="glass_preview_background_lines">Xətlər</string>
+    <string name="glass_preview_buttons">Düymәlәr</string>
+    <string name="glass_preview_panels">"Panellər"</string>
+    <string name="glass_preview_now_playing">İndi oxudulur</string>
+    <string name="glass_preview_tile_internet">"İnternet"</string>
+    <string name="glass_preview_channel">Liquid Glass önizləməsi</string>
+    <string name="glass_preview_sample_text">Bu, nümunə bildirişdir</string>
+    <string name="glass_melt_try_title">Əriməyi sınayın</string>
+    <string name="glass_melt_try_hint">Damcıları bir-birinə sürükləyin. Hazır olduqda geri qayıdın</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">ਵਰਕਬੈਂਚ</string>
+    <string name="workbench_settings_summary">ਇੱਕ ਸਕ੍ਰੀਨ ’ਤੇ ਵੱਧ ਤੋਂ ਵੱਧ ਪੰਜ ਹਾਲੀਆ ਐਪਾਂ</string>
+    <string name="workbench_feature">ਵਰਕਬੈਂਚ</string>
+    <string name="workbench_feature_summary">ਹਾਲੀਆ ਐਪਾਂ ਇੱਕ ਸਕ੍ਰੀਨ ’ਤੇ ਇਕੱਠੀਆਂ ਵਰਤੋ</string>
+    <string name="workbench_stage_off">ਵਰਕਬੈਂਚ ਬੰਦ ਹੈ</string>
+    <string name="workbench_stage_left">ਖੱਬੇ ਪਾਸੇ ਪੱਟੀ</string>
+    <string name="workbench_stage_top">ਉੱਪਰ ਪੱਟੀ</string>
+    <string name="workbench_stage_flat">ਸਮਤਲ ਛੋਟੀਆਂ ਵਿੰਡੋਜ਼</string>
+    <string name="workbench_stage_clipped">ਕੱਟੀਆਂ ਛੋਟੀਆਂ ਵਿੰਡੋਜ਼</string>
+    <string name="workbench_stage_tilted">ਝੁਕੀਆਂ ਛੋਟੀਆਂ ਵਿੰਡੋਜ਼</string>
+    <string name="workbench_layout">ਮੂਲ ਲੇਆਉਟ</string>
+    <string name="workbench_layout_left">ਖੱਬੇ ਪਾਸੇ</string>
+    <string name="workbench_layout_left_summary">ਕਾਲਮ ਵਿੱਚ ਛੋਟੀਆਂ ਵਿੰਡੋਜ਼</string>
+    <string name="workbench_layout_top">ਉੱਪਰ</string>
+    <string name="workbench_layout_top_summary">ਛੋਟੀਆਂ ਵਿੰਡੋਜ਼ ਇੱਕ ਕਤਾਰ ਵਿੱਚ</string>
+    <string name="workbench_windows">ਛੋਟੀਆਂ ਵਿੰਡੋਜ਼</string>
+    <string name="workbench_windows_flat">ਫਲੈਟ</string>
+    <string name="workbench_windows_clipped">ਕੱਟਿਆ ਹੋਇਆ</string>
+    <string name="workbench_windows_tilted">ਤਿਰਛਾ</string>
+    <string name="workbench_ways_in">ਅੰਦਰ ਆਉਣ ਦੇ ਤਰੀਕੇ</string>
+    <string name="workbench_recents_menu">ਹਾਲੀਆ ਮੀਨੂ</string>
+    <string name="workbench_recents_menu_summary">ਕਿਸੇ ਐਪ ਦੇ ਮੀਨੂ ਵਿੱਚ ਵਰਕਬੈਂਚ ਨੂੰ ਭੇਜੋ</string>
+    <string name="workbench_tile_title">ਤਤਕਾਲ ਸੈਟਿੰਗਾਂ ਟਾਇਲ</string>
+    <string name="workbench_tile_summary">ਤਤਕਾਲ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਵਰਕਬੈਂਚ ਟਾਇਲ</string>
+    <string name="workbench_shortcut_title">ਹੋਮ ਸਕ੍ਰੀਨ ਸ਼ਾਰਟਕੱਟ</string>
+    <string name="workbench_shortcut_summary">ਹੋਮ ਸਕ੍ਰੀਨ ਉੱਤੇ ਵਰਕਬੈਂਚ ਆਈਕਨ</string>
+    <string name="workbench_shortcut_unavailable">ਇਹ ਲਾਂਚਰ ਸ਼ਾਰਟਕੱਟ ਪਿੰਨ ਨਹੀਂ ਕਰ ਸਕਦਾ</string>
+    <string name="workbench_add">ਜੋੜੋ</string>
+    <string name="workbench_added">ਜੋੜਿਆ ਗਿਆ</string>
+    <string name="workbench_tile_adding">ਤਤਕਾਲ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਵਰਕਬੈਂਚ ਜੋੜਿਆ ਜਾ ਰਿਹਾ ਹੈ</string>
+    <string name="workbench_shortcut_off">ਵਰਕਬੈਂਚ ਬੰਦ ਹੈ</string>
+    <string name="workbench_shortcut_request">ਵਰਕਬੈਂਚ ਸ਼ਾਰਟਕੱਟ ਕਿੱਥੇ ਰੱਖਣਾ ਹੈ ਚੁਣੋ</string>
+    <string name="workbench_add_failed">ਉਹ ਤਰੀਕਾ ਜੋੜਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
+    <string name="workbench_save_failed">ਉਹ ਵਰਕਬੈਂਚ ਸੈਟਿੰਗ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ</string>
+</resources>

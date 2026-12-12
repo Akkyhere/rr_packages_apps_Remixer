@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Fondo de pantalla con profundidad</string>
+    <string name="depth_summary">Coloca el sujeto de tu foto delante del reloj</string>
+    <string name="depth_use">Usar fondo de profundidad</string>
+    <string name="depth_stage_description">Vista previa de la pantalla de bloqueo. Toca para repetir el despertar</string>
+    <string name="depth_remix">Remézclalo</string>
+    <string name="depth_wake">Despertar</string>
+    <string name="depth_tilt_stepper">Inclinación <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Menos inclinación</string>
+    <string name="depth_tilt_more">Más inclinación</string>
+    <string name="depth_live">En directo</string>
+    <string name="depth_legend_clock">Reloj</string>
+    <string name="depth_legend_subject">Sujeto</string>
+    <string name="depth_legend_wall">Pared</string>
+    <string name="depth_legend_unit">dp con inclinación máxima</string>
+    <string name="depth_clock">Reloj</string>
+    <string name="depth_clock_summary">Cualquier reloj de pantalla de bloqueo, ajustado a tu sujeto</string>
+    <string name="depth_clock_behind">Detrás del sujeto</string>
+    <string name="depth_tag_depth">Profundidad</string>
+    <string name="depth_tag_yours">Tuyo</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · delante</string>
+    <string name="depth_adjust">Ajustar reloj</string>
+    <string name="depth_adjust_none">Donde suele ir la hora</string>
+    <string name="depth_adjust_down">abajo <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">arriba <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">derecha <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">izquierda <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Hecho"</string>
+    <string name="depth_adjust_size">"Tamaño"</string>
+    <string name="depth_adjust_fit">Ajustar al sujeto</string>
+    <string name="depth_adjust_canvas">Reloj de pantalla de bloqueo. Arrástralo para moverlo o arrastra su esquina para cambiar el tamaño</string>
+    <string name="depth_adjust_move_up">Mover el reloj hacia arriba</string>
+    <string name="depth_adjust_move_down">Mover el reloj hacia abajo</string>
+    <string name="depth_adjust_move_left">Mover el reloj hacia la izquierda</string>
+    <string name="depth_adjust_move_right">Mover el reloj hacia la derecha</string>
+    <string name="depth_framing_stacked">Apilado</string>
+    <string name="depth_framing_framed">Con marco</string>
+    <string name="depth_framing_in_front">Delante</string>
+    <string name="depth_depth">Profundidad</string>
+    <string name="depth_tilt">Inclinación 3D</string>
+    <string name="depth_tilt_summary">El giroscopio desliza el reloj detrás del sujeto</string>
+    <string name="depth_tilt_value">reloj ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Desactivado"</string>
+    <string name="depth_tilt_subtle">Sutil</string>
+    <string name="depth_tilt_strong">Fuerte</string>
+    <string name="depth_fade">Desvanecimiento inferior</string>
+    <string name="depth_fade_summary">Funde el sujeto con el área de widgets · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Desactivado · el sujeto llega hasta abajo</string>
+    <string name="depth_opacity">Opacidad del sujeto</string>
+    <string name="depth_opacity_summary">Bájala para que se vea el reloj · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Movimiento</string>
+    <string name="depth_aod_reveal">Revelado en AOD</string>
+    <string name="depth_aod_reveal_summary">El sujeto queda como tinta atenuada con una línea de acento; al despertar, la foto se revela alrededor</string>
+    <string name="depth_unlock_lift">Levantar al desbloquear</string>
+    <string name="depth_unlock_lift_summary">El recorte se levanta y se desvanece al desbloquear</string>
+    <string name="depth_subject">Sujeto</string>
+    <string name="depth_subject_ready">Recorte para este fondo</string>
+    <string name="depth_subject_stale">Recorte para un fondo anterior</string>
+    <string name="depth_subject_none">Elige una imagen recortada</string>
+    <string name="depth_remove">Quitar sujeto</string>
+    <string name="depth_remove_summary">La pantalla de bloqueo vuelve a la foto normal</string>
+    <string name="depth_remove_title">¿Quitar el sujeto?</string>
+    <string name="depth_remove_message">El fondo de profundidad se desactiva hasta que vuelvas a recortar un sujeto.</string>
+    <string name="depth_footer">Widgets, Now Bar y notificaciones siempre quedan por encima del sujeto. El sujeto se desvanece al bajar la sombra.</string>
+    <string name="depth_notice_none_title">Elige primero un sujeto</string>
+    <string name="depth_notice_none">Recorta el sujeto de tu foto de pantalla de bloqueo para ponerlo delante del reloj.</string>
+    <string name="depth_notice_stale_title">El fondo de pantalla ha cambiado.</string>
+    <string name="depth_notice_stale">Vuelve a recortar el sujeto.</string>
+    <string name="depth_notice_unsupported_title">La profundidad no está disponible</string>
+    <string name="depth_notice_service_title">No se pudo cargar la pantalla de bloqueo</string>
+    <string name="depth_retry">"Reintentar"</string>
+    <string name="depth_studio_title">Editar sujeto</string>
+    <string name="depth_share_label">Establecer como sujeto de profundidad</string>
+    <string name="depth_studio_canvas">Editor de sujeto. Arrastra el control para comparar antes y después</string>
+    <string name="depth_close">Cerrar</string>
+    <string name="depth_reset">"Restablecer"</string>
+    <string name="depth_before">Antes</string>
+    <string name="depth_after">Después</string>
+    <string name="depth_tool_auto">Recorte automático</string>
+    <string name="depth_tool_add">Añadir</string>
+    <string name="depth_tool_erase">"Borrar"</string>
+    <string name="depth_tool_soft">Suavidad</string>
+    <string name="depth_tool_move">"Mover"</string>
+    <string name="depth_tool_undo">"Deshacer"</string>
+    <string name="depth_move_hint">Arrastra para alinear</string>
+    <string name="depth_lined_up">Alineado con la foto</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · se ajusta solo</string>
+    <string name="depth_move_empty">Elige un recorte abajo para colocarlo</string>
+    <string name="depth_smaller">"Más pequeño"</string>
+    <string name="depth_bigger">Más grande</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Pincel de añadir</string>
+    <string name="depth_erase_brush">Pincel de borrar</string>
+    <string name="depth_softness">Suavidad de bordes</string>
+    <string name="depth_import">Usar una imagen recortada</string>
+    <string name="depth_import_none">Un PNG con fondo transparente</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa encontrado</string>
+    <string name="depth_import_current">El sujeto actual</string>
+    <string name="depth_import_image">"Imagen"</string>
+    <string name="depth_pick">Elegir</string>
+    <string name="depth_replace">"Reemplazar"</string>
+    <string name="depth_apply">"Aplicar"</string>
+    <string name="depth_saving">Guardando…</string>
+    <string name="depth_saved">Sujeto guardado</string>
+    <string name="depth_loading">Cargando el fondo de pantalla…</string>
+    <string name="depth_canvas_empty">Elige abajo una imagen recortada o pinta el sujeto con Añadir</string>
+    <string name="depth_canvas_empty_auto">Toca Recorte automático o elige abajo una imagen recortada</string>
+    <string name="depth_auto_working">Buscando el sujeto…</string>
+    <string name="depth_auto_none">No se encontró ningún sujeto. Prueba con una imagen recortada.</string>
+    <string name="depth_auto_failed">El recorte automático no funcionó. Prueba con una imagen recortada.</string>
+    <string name="depth_no_alpha">Esta imagen no tiene fondo transparente. Usa un recorte: copia el sujeto en Fotos o Galería, o quita el fondo en cualquier editor</string>
+    <string name="depth_bad_image">No se pudo abrir esa imagen</string>
+    <string name="depth_empty_image">Esa imagen es totalmente transparente</string>
+    <string name="depth_error_invalid">No se pudo guardar el sujeto. Inténtalo de nuevo</string>
+    <string name="depth_error_empty">No hay nada seleccionado. Primero añade parte de la foto</string>
+    <string name="depth_error_stale">El fondo de pantalla cambió mientras editabas. Vuelve a abrir Editar sujeto</string>
+    <string name="depth_error_unsupported">La profundidad necesita una foto como fondo de pantalla de bloqueo</string>
+    <string name="depth_error_service">System UI no respondió. Inténtalo de nuevo</string>
+</resources>

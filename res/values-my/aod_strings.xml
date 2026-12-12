@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"အမြဲပြထားခြင်း"</string>
+    <string name="aod_mode">ပြသချိန်</string>
+    <string name="aod_mode_settings">ဆက်တင်များတွင် သတ်မှတ်ထားသည့်အတိုင်း</string>
+    <string name="aod_mode_all_day">တစ်နေ့လုံး</string>
+    <string name="aod_mode_scheduled">"စီစဉ်ထားသည်"</string>
+    <string name="aod_mode_tap_lift">ထိခြင်း သို့မဟုတ် မ၍ခြင်း</string>
+    <string name="aod_mode_notifications">အကြောင်းကြားချက်အသစ်များသာ</string>
+    <string name="aod_mode_scheduled_window">အချိန်ဇယား · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">စတင်ချိန်</string>
+    <string name="aod_to">ပြီးဆုံးချိန်</string>
+    <string name="aod_face">"မျက်နှာ"</string>
+    <string name="aod_minmode_title">အနည်းဆုံး အမြဲဖွင့်ထားသောမုဒ်</string>
+    <string name="aod_minmode_summary">Google Maps ကဲ့သို့ ထောက်ပံ့သော အက်ပ်များအား အမြဲဖွင့်ထားသည့်ဖန်သားပြင်အစား စွမ်းအင်နည်းသော ဖန်သားပြင်ကို ပြသခွင့်ပေးရန်</string>
+    <string name="aod_footer">တစ်နေ့တာလုံး၊ ထိခြင်း သို့မဟုတ် မ၍ခြင်း နှင့် အကြောင်းကြားချက်အသစ်များသာ ဆိုသည်များသည် အမြဲဖွင့်ထားသောဖန်သားပြင် ဆက်တင်များကို တစ်ကြိမ်သာ ပြောင်းလဲပေးသည်။ နောက်မှ ဆက်တင်များတွင် ပြောင်းလဲနိုင်သည်။ အချိန်ဇယားသည် စတင်ချိန်တွင် အမြဲဖွင့်ထားသောဖန်သားပြင်ကို ဖွင့်ပေးပြီး၊ ဖန်သားပြင်ပိတ်သွားသည့်နောက်တစ်ကြိမ်မှစ၍ ပြီးဆုံးချိန်တွင် ပိတ်ပေးသည်။ Nightstand လည်ပတ်နေချိန် သို့မဟုတ် Battery Saver က အမြဲဖွင့်ထားသောဖန်သားပြင်ကို ခေတ္တရပ်ထားချိန်တွင် ဤအချိန်ဇယားသည် စောင့်ဆိုင်းနေမည်။</string>
+</resources>

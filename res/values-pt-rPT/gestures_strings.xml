@@ -54,4 +54,7 @@
     <string name="sidebar_tools_title">Linha de ferramentas</string>
     <string name="sidebar_tools_summary">Captura de ecrã e lanterna abaixo dos seus apps</string>
     <string name="sidebar_footer">A alça é uma linha fina na sua cor de destaque; arraste-a para movê-la pela borda. Com a navegação por gestos, ela cobre só a própria parte da borda, e voltar funciona em todo o resto.</string>
+    <string name="pie_category_where">Onde abre</string>
+    <string name="pie_category_look">Aparência</string>
+    <string name="three_finger_swipe_title">Deslizar para baixo com três dedos</string>
 </resources>

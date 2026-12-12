@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline ved siden af tiden</string>
     <string name="sb_clock_flatline_summary">RR’s hjerteslag-linje inde i chippen: slår med musikken og topper, når en notifikation kommer</string>
+    <string name="sb_privacy_indicators_category">Privatlivsindikatorer</string>
+    <string name="sb_mic_camera_indicator_title">Indikator for mikrofon og kamera</string>
+    <string name="sb_mic_camera_indicator_summary">Vis en indikator, når en app bruger mikrofonen eller kameraet</string>
+    <string name="sb_location_indicator_title">Lokationsindikator</string>
+    <string name="sb_location_indicator_summary">Vis en indikator, når en app bruger lokation</string>
+    <string name="sb_projection_indicator_title">Indikator for skærmdeling</string>
+    <string name="sb_projection_indicator_summary">Vis en indikator, når skærmen deles eller optages</string>
 </resources>

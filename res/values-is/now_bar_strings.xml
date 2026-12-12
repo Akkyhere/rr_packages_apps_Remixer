@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Breyta"</string>
     <string name="now_bar_glance_settings">Stillingar Google-forritsins</string>
     <string name="now_bar_glance_settings_summary">Hvar At a Glance og Sports eru stillt, þegar Google-forritið býður upp á þau á þessu tæki</string>
+    <string name="now_bar_modes">Ónáðið ekki og stillingar</string>
+    <string name="now_bar_modes_summary">Stillingin sem er í gangi og hvenær hún lýkur</string>
+    <string name="now_bar_above_fingerprint">Fyrir ofan fingrafaraskynjarann</string>
+    <string name="now_bar_above_fingerprint_summary">Heldur stikunni lausri við fingrafaratáknið</string>
+    <string name="now_bar_show_activities">Virkni</string>
+    <string name="now_bar_show_live">Í beinni</string>
+    <string name="now_bar_show_device">"Tæki"</string>
 </resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">გადაიტვირთოს ჩაკეტილი ეკრანი?</string>
     <string name="clock_faces_restart_message">სისტემურ საათსა და საკუთარ ციფერბლატებს შორის გადართვა SystemUI-ს გადატვირთავს. ეკრანი წამით გაქრება.</string>
     <string name="clock_faces_note">გადახედვას SystemUI ხატავს თქვენს ჩაკეტილი ეკრანის ფონზე. ფერი, ზომა და პოზიცია ჩაკეტილ ეკრანზე მაშინვე შეიცვლება.</string>
+    <string name="clock_faces_grid">ბადის საათები</string>
+    <string name="clock_faces_grid_tower">თარიღი ერთ მაღალ ხაზზე.</string>
+    <string name="clock_faces_grid_pillar">საათი წუთის ზემოთ. წუთი მეორე ფერს იღებს.</string>
+    <string name="clock_faces_grid_stagger">ოთხი ციფრი, მარჯვენა წყვილი 46 dp-ით მაღლა.</string>
+    <string name="clock_faces_grid_block">როგორც Tower, მაგრამ ორწერტილის გარეშე და კვადრატული კუთხეებით.</string>
+    <string name="clock_faces_grid_gala">საათები წუთების ზემოთ, ფართო სერიფული ციფრებით.</string>
+    <string name="clock_faces_grid_column">ოთხი ციფრი ერთმანეთზე, თარიღი შუაში.</string>
+    <string name="clock_faces_grid_marquee">თარიღი დიდი, ცენტრში მოთავსებული დროის ზემოთ.</string>
+    <string name="clock_faces_grid_ledger">თარიღი, საინფორმაციო ხაზი და დრო ერთ კიდეზე.</string>
+    <string name="clock_faces_grid_stack">საათი წუთის ზემოთ ერთ კიდეზე.</string>
+    <string name="clock_faces_grid_ticker">ერთ რიგად: დრო, დღე და ინფო, დიდი ღია თარიღი.</string>
+    <string name="clock_faces_grid_card">დღე და ინფო, შემდეგ დრო, შემდეგ დიდი თარიღი.</string>
+    <string name="clock_faces_color_hue">"ტონი"</string>
+    <string name="clock_faces_brightness">"სიკაშკაშე"</string>
+    <string name="clock_faces_brightness_value">სიკაშკაშე · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">ტექსტი</string>
+    <string name="clock_faces_weight">სისქე</string>
+    <string name="clock_faces_weight_value">სისქე · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">სისქე · შრიფტის საკუთარი</string>
+    <string name="clock_faces_weight_drawn">სისქე განსაზღვრავს დახაზული ციფრების ხაზის სისქეს.</string>
+    <string name="clock_faces_typeface">შრიფტის სტილი</string>
+    <string name="clock_faces_grid_size_hint">სვეტები × რიგები ჩაკეტილი ეკრანის ბადეზე</string>
+    <string name="clock_faces_grid_position">მდებარეობა</string>
+    <string name="clock_faces_grid_left">"მარცხენა"</string>
+    <string name="clock_faces_grid_center">ცენტრი</string>
+    <string name="clock_faces_grid_right">"მარჯვენა"</string>
+    <string name="clock_faces_info">საინფორმაციო ხაზი</string>
+    <string name="clock_faces_info_off">"გამორთული"</string>
+    <string name="clock_faces_info_own">თქვენი ტექსტი</string>
+    <string name="clock_faces_info_countdown">დათვლა</string>
+    <string name="clock_faces_info_text">ტექსტი</string>
+    <string name="clock_faces_info_text_empty">შეეხეთ, რომ საათის ქვეშ ტექსტი ჩაწეროთ</string>
+    <string name="clock_faces_info_label">ეტიკეტი</string>
+    <string name="clock_faces_info_label_empty">"არცერთი"</string>
+    <string name="clock_faces_info_date">"თარიღი"</string>
+    <string name="clock_faces_info_date_empty">აირჩიეთ დღე, რომლამდეც დაითვლით</string>
+    <string name="clock_faces_give_way">შეტყობინებებისთვის ადგილის გამოყოფა</string>
+    <string name="clock_faces_give_way_summary">მცირდება, როცა შეტყობინებები ან მედიაპლეერი ჩანს და ფონურ ეკრანზე გადადის</string>
+    <string name="clock_faces_give_way_size">ზომა შეტყობინებებით</string>
+    <string name="clock_faces_give_way_size_value">ზომა შეტყობინებებით · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ბადის საათები იკუმშება შემდეგ უმოკლეს ზომამდე, თუ ასეთი არსებობს.</string>
+    <string name="clock_faces_aod_title">ფონური ეკრანის ციფერბლატი</string>
+    <string name="clock_faces_aod_same">იგივე, რაც ჩაკეტილ ეკრანზე</string>
+    <string name="clock_faces_aod_same_desc">თქვენი ჩაკეტილი ეკრანის ციფერბლატი, ისე როგორც ფონური ეკრანი ხატავს</string>
+    <string name="clock_faces_aod_system">სისტემური საათი ინარჩუნებს საკუთარ ფონურ ეკრანს. აირჩიეთ საკუთარი ციფერბლატი საათის ციფერბლატებში, რომ აქ გამოიყენოთ.</string>
+    <string name="clock_faces_aod_note">თითოეული ციფერბლატი ისე იხატება, როგორც ფონური ეკრანი აჩვენებს: თეთრად და ოდნავ დაბინდული. ზომა, პოზიცია, სისქე და საინფორმაციო ხაზი საათის ციფერბლატებიდან მოდის. ციფერბლატი ეკრანის ფონურ რეჟიმზე გადასვლისას ჩანაცვლდება და გაღვიძებისას უკან გადმოვა.</string>
 </resources>

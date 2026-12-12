@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">ഐക്കൺ നിറങ്ങൾ</string>
+    <string name="icon_colors_default">"ഡിഫോൾട്ട്"</string>
+    <string name="icon_colors_accent">ആക്സന്റ്</string>
+    <string name="icon_colors_custom">ഇഷ്ടാനുസൃതം</string>
+    <string name="icon_colors_wallpaper">"വാൾപേപ്പർ"</string>
+    <string name="icon_colors_app">വെളുത്ത ആപ്പ്</string>
+    <string name="icon_colors_lock">"ലോക്ക് സ്‌ക്രീൻ"</string>
+    <string name="icon_colors_lock_summary">ലോക്ക് സ്‌ക്രീനിലെ ഐക്കണുകൾ, കാരിയർ പേരും ബാറ്ററിയും</string>
+    <string name="icon_colors_shade">ഷേഡ് ഹെഡർ</string>
+    <string name="icon_colors_shade_summary">ദ്രുത ക്രമീകരണങ്ങൾക്ക് മുകളിലെ ക്ലോക്ക്, ഐക്കണുകൾ, ബാറ്ററി</string>
+    <string name="icon_colors_warnings">ബാറ്ററി മുന്നറിയിപ്പുകൾ</string>
+    <string name="icon_colors_warnings_summary">ചാർജിംഗ് പച്ച, കുറവ് ചുവപ്പ്, സേവർ ആമ്പർ</string>
+    <string name="icon_colors_hue">"ഹ്യൂ"</string>
+    <string name="icon_colors_pick">ഏത് നിറവും തിരഞ്ഞെടുക്കുക</string>
+    <string name="icon_colors_pick_summary">ഏത് നിറവും ഉപയോഗിക്കാം. ഇരുണ്ടതും വെളിച്ചമുള്ളതുമായ ബാറുകൾക്ക് വായിക്കാൻ എളുപ്പമുള്ള ഓരോ ഷേഡ് ലഭിക്കും.</string>
+    <string name="icon_colors_parts">ഇവയ്ക്ക് നിറം നൽകുക</string>
+    <string name="icon_colors_clock">"ക്ലോക്ക്"</string>
+    <string name="icon_colors_notifications">"അറിയിപ്പുകൾ"</string>
+    <string name="icon_colors_signal">മൊബൈൽ സിഗ്നൽ</string>
+    <string name="icon_colors_wifi">"വൈഫൈ"</string>
+    <string name="icon_colors_battery">"ബാറ്ററി"</string>
+    <string name="icon_colors_other">മറ്റ് ഐക്കണുകൾ</string>
+    <string name="icon_colors_traffic">നെറ്റ്‌വർക്ക് ട്രാഫിക്</string>
+    <string name="icon_colors_note">തത്സമയം പ്രാബല്യത്തിൽ വരും, System UI പുനരാരംഭിക്കേണ്ടതില്ല. സിഗ്നലും Wi-Fiയും സിഗ്നൽ &amp; Wi-Fi ഐക്കണുകൾക്ക് കീഴിൽ തിരഞ്ഞെടുത്ത ശൈലി തുടരും.</string>
+</resources>

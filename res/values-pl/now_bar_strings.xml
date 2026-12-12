@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Zmień"</string>
     <string name="now_bar_glance_settings">Ustawienia aplikacji Google</string>
     <string name="now_bar_glance_settings_summary">Miejsce konfiguracji funkcji „Na pierwszy rzut oka” i jej Sportów, gdy aplikacja Google oferuje je na tym urządzeniu</string>
+    <string name="now_bar_modes">Nie przeszkadzać i tryby</string>
+    <string name="now_bar_modes_summary">Włączony tryb i czas jego zakończenia</string>
+    <string name="now_bar_above_fingerprint">Nad czytnikiem linii papilarnych</string>
+    <string name="now_bar_above_fingerprint_summary">Utrzymuje pasek z dala od ikony odcisku palca</string>
+    <string name="now_bar_show_activities">Aktywności</string>
+    <string name="now_bar_show_live">Na żywo</string>
+    <string name="now_bar_show_device">"Urządzenie"</string>
 </resources>

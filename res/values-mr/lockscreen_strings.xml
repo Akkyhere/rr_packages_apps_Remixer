@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">प्रॉक्सिमिटी सेन्सर झाकलेला असताना स्क्रीन चालू होत नाही आणि स्पर्श दुर्लक्षित केला जातो</string>
     <string name="screen_on_time_title">स्क्रीन-चालू वेळ</string>
     <string name="screen_on_time_summary">चार्ज होत असताना लॉक स्क्रीनवर आणि बॅटरी सेव्हर टाइलवर शेवटच्या पूर्ण चार्जपासूनचा स्क्रीन-चालू वेळ दाखवा</string>
+    <string name="lockscreen_shortcut_swipe_title">शॉर्टकटवर वर स्वाइप करा</string>
+    <string name="lockscreen_shortcut_swipe_summary">लॉक स्क्रीन शॉर्टकट वापरण्यासाठी तो वर ड्रॅग करा</string>
+    <string name="lockscreen_tap_ambient_title">ॲम्बियंट दाखवण्यासाठी टॅप करा</string>
+    <string name="lockscreen_tap_ambient_summary">स्क्रीन बंद असताना टॅप केल्यास फोन जागा न होता ॲम्बियंट डिस्प्ले दिसेल</string>
+    <string name="lock_category_unlock">अनलॉक करत आहे</string>
+    <string name="unlock_to_home_title">अनलॉक केल्यानंतर</string>
+    <string-array name="unlock_to_home_entries">
+        <item>शेवटच्या ॲपवर परत जा</item>
+        <item>PIN, पॅटर्न किंवा पासवर्डनंतर होम स्क्रीनवर जा</item>
+        <item>नेहमी होम स्क्रीनवर जा</item>
+    </string-array>
 </resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">የማያ ገጽ ቁልፉን እንደገና ይጀምር?</string>
     <string name="clock_faces_restart_message">በስርዓት ሰዓት እና በብጁ ቅርጾች መካከል መቀያየር SystemUIን እንደገና ያስጀምራል። ማያ ገጹ ለአንድ ሰከንድ ይጨልማል።</string>
     <string name="clock_faces_note">ቅድመ እይታዎች የሚሳሉት በSystemUI በማያ ገጽ ቁልፍ ልጣፍዎ ላይ ነው። ቀለም፣ መጠን እና ቦታ ማያ ገጽ ቁልፉን ወዲያውኑ ይቀይራሉ።</string>
+    <string name="clock_faces_grid">የፍርግርግ ሰዓቶች</string>
+    <string name="clock_faces_grid_tower">ቀኑ በአንድ ረጅም መስመር ላይ።</string>
+    <string name="clock_faces_grid_pillar">ሰዓት ከደቂቃ በላይ። ደቂቃው ሁለተኛውን ቀለም ይይዛል።</string>
+    <string name="clock_faces_grid_stagger">አራት አሃዞች፣ ትክክለኛው ጥንድ በ46 dp ከፍ ብሏል።</string>
+    <string name="clock_faces_grid_block">ያለ ኮሎን እና ካሬ ማዕዘኖች ያሉት እንደ Tower።</string>
+    <string name="clock_faces_grid_gala">ሰዓቶች በሰፊ serif አሃዞች ከደቂቃዎች በላይ።</string>
+    <string name="clock_faces_grid_column">በመሃል ላይ ቀኑ ያለበት አራት የተደራረቡ አሃዞች።</string>
+    <string name="clock_faces_grid_marquee">ቀኑ በትልቅ መሃል ላይ ባለ ሰዓት ላይ።</string>
+    <string name="clock_faces_grid_ledger">ቀን፣ የመረጃ መስመር እና ሰዓት፣ ሁሉም በአንድ ጠርዝ ላይ።</string>
+    <string name="clock_faces_grid_stack">ሰዓት ከደቂቃ በላይ በአንድ ጠርዝ ላይ።</string>
+    <string name="clock_faces_grid_ticker">በአንድ ረድፍ፡ ሰዓት፣ ቀን እና መረጃ፣ ትልቅ ቀላል ቀን።</string>
+    <string name="clock_faces_grid_card">ቀን እና መረጃ፣ ከዚያ ሰዓት፣ ከዚያ ትልቅ ቀን።</string>
+    <string name="clock_faces_color_hue">"የቀለም ድባብ"</string>
+    <string name="clock_faces_brightness">"ብሩህነት"</string>
+    <string name="clock_faces_brightness_value">ብሩህነት · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"ጽሁፍ"</string>
+    <string name="clock_faces_weight">ውፍረት</string>
+    <string name="clock_faces_weight_value">ውፍረት · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">ውፍረት · የፊቱ የራሱ</string>
+    <string name="clock_faces_weight_drawn">ውፍረት የተሳሉት አሃዞች የመስመር ስፋት ይወስናል።</string>
+    <string name="clock_faces_typeface">የፊደል ዓይነት</string>
+    <string name="clock_faces_grid_size_hint">በማያ ገጽ ቁልፍ ፍርግርግ ላይ ዓምዶች × ረድፎች</string>
+    <string name="clock_faces_grid_position">ቦታ</string>
+    <string name="clock_faces_grid_left">"ግራ"</string>
+    <string name="clock_faces_grid_center">መሃል</string>
+    <string name="clock_faces_grid_right">"ቀኝ"</string>
+    <string name="clock_faces_info">የመረጃ መስመር</string>
+    <string name="clock_faces_info_off">"ጠፍቷል"</string>
+    <string name="clock_faces_info_own">ጽሑፍህ</string>
+    <string name="clock_faces_info_countdown">ቆጠራ</string>
+    <string name="clock_faces_info_text">"ጽሁፍ"</string>
+    <string name="clock_faces_info_text_empty">በሰዓቱ ስር መስመር ለመጻፍ ነካ አድርግ</string>
+    <string name="clock_faces_info_label">መለያ</string>
+    <string name="clock_faces_info_label_empty">"ምንም"</string>
+    <string name="clock_faces_info_date">"ቀን"</string>
+    <string name="clock_faces_info_date_empty">የሚቆጠርበትን ቀን ምረጥ</string>
+    <string name="clock_faces_give_way">ለማሳወቂያዎች ቦታ ፍጠር</string>
+    <string name="clock_faces_give_way_summary">ማሳወቂያዎች ወይም ሚዲያ ማጫወቻ ሲታዩ ይቀንሳል፣ ወደ ሁልጊዜ በርቶ ማሳያ ይንሸራተታል</string>
+    <string name="clock_faces_give_way_size">ከማሳወቂያዎች ጋር መጠን</string>
+    <string name="clock_faces_give_way_size_value">ከማሳወቂያዎች ጋር መጠን · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">የፍርግርግ ሰዓቶች ቀጣዩ አጭር መጠን ካላቸው ወደዚያ ይቀንሳሉ።</string>
+    <string name="clock_faces_aod_title">ሁልጊዜ በርቶ ፊት</string>
+    <string name="clock_faces_aod_same">ከማያ ገጽ ቁልፍ ጋር ተመሳሳይ</string>
+    <string name="clock_faces_aod_same_desc">የማያ ገጽ ቁልፍ ፊትህ፣ ሁልጊዜ በርቶ ማሳያ እንደሚያሳየው</string>
+    <string name="clock_faces_aod_system">የስርዓቱ ሰዓት የራሱ ሁልጊዜ በርቶ መልክ ይይዛል። እዚህ ለመጠቀም በሰዓት ፊቶች ውስጥ ብጁ ፊት ምረጥ።</string>
+    <string name="clock_faces_aod_note">እያንዳንዱ ፊት ሁልጊዜ በርቶ ማሳያ እንደሚያሳየው ይሳላል፡ ነጭ እና ትንሽ ደብዘዝ ያለ። መጠን፣ ቦታ፣ ውፍረት እና የመረጃ መስመር ከሰዓት ፊቶች ይመጣሉ። ማያ ገጹ ወደ ሁልጊዜ በርቶ ሲሄድ ፊቱ ይገባል፤ ሲነቃ ይመለሳል።</string>
 </resources>

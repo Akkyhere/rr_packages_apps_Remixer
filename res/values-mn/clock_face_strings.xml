@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Түгжээтэй дэлгэцийг дахин эхлүүлэх үү?</string>
     <string name="clock_faces_restart_message">Системийн цаг ба захиалгат загвар хооронд сольж байх үед SystemUI дахин эхэлнэ. Дэлгэц нэг секундын турш харанхуй болно.</string>
     <string name="clock_faces_note">Урьдчилан харалтыг SystemUI түгжээтэй дэлгэцийн зураг дээр зурна. Өнгө, хэмжээ, байрлал нь түгжээтэй дэлгэцийг даруй өөрчилнө.</string>
+    <string name="clock_faces_grid">Сүлжээт цаг</string>
+    <string name="clock_faces_grid_tower">Огноо нь нэг урт мөрийн дээр байна.</string>
+    <string name="clock_faces_grid_pillar">Цаг минутаас дээш, минут хоёрдугаар өнгийг авна.</string>
+    <string name="clock_faces_grid_stagger">Дөрвөн орон, баруун хосыг 46 dp дээш.</string>
+    <string name="clock_faces_grid_block">Tower шиг, хос цэггүй, дөрвөлжин булантай.</string>
+    <string name="clock_faces_grid_gala">Цаг, минут өргөн serif тоонуудаар.</string>
+    <string name="clock_faces_grid_column">Дөрвөн давхарласан орон, огноо дунд нь.</string>
+    <string name="clock_faces_grid_marquee">Огноо том, төвд байрласан цагийн дээр.</string>
+    <string name="clock_faces_grid_ledger">Огноо, мэдээллийн мөр, цаг бүгд нэг ирмэгт.</string>
+    <string name="clock_faces_grid_stack">Цаг минутаас дээш, нэг ирмэг дээр.</string>
+    <string name="clock_faces_grid_ticker">Нэг мөр: цаг, өдөр, мэдээлэл, том нарийн огноо.</string>
+    <string name="clock_faces_grid_card">Өдөр ба мэдээлэл, дараа нь цаг, дараа нь том огноо.</string>
+    <string name="clock_faces_color_hue">"Үндсэн өнгөжүүлэлт"</string>
+    <string name="clock_faces_brightness">"Гэрэлтүүлэг"</string>
+    <string name="clock_faces_brightness_value">Гэрэлтүүлэг · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Мессеж илгээх"</string>
+    <string name="clock_faces_weight">Зузаан</string>
+    <string name="clock_faces_weight_value">Зузаан · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Зузаан · Фэйсийн өөрийнх</string>
+    <string name="clock_faces_weight_drawn">Зузаан нь зурсан тооны зураасны өргөнийг тогтооно.</string>
+    <string name="clock_faces_typeface">Фонт</string>
+    <string name="clock_faces_grid_size_hint">Түгжээтэй дэлгэцийн сүлжээний багана × мөр</string>
+    <string name="clock_faces_grid_position">Байрлал</string>
+    <string name="clock_faces_grid_left">"Зүүн"</string>
+    <string name="clock_faces_grid_center">Төв</string>
+    <string name="clock_faces_grid_right">"Баруун"</string>
+    <string name="clock_faces_info">Мэдээллийн мөр</string>
+    <string name="clock_faces_info_off">"Унтраалттай"</string>
+    <string name="clock_faces_info_own">Таны текст</string>
+    <string name="clock_faces_info_countdown">Урвуу тоолуур</string>
+    <string name="clock_faces_info_text">"Мессеж илгээх"</string>
+    <string name="clock_faces_info_text_empty">Цагийн доор мөр бичихийн тулд товшино уу</string>
+    <string name="clock_faces_info_label">Нэр</string>
+    <string name="clock_faces_info_label_empty">"Байхгүй"</string>
+    <string name="clock_faces_info_date">"Огноо"</string>
+    <string name="clock_faces_info_date_empty">Тоолох өдрөө сонгоно уу</string>
+    <string name="clock_faces_give_way">Мэдэгдэлд зай гаргах</string>
+    <string name="clock_faces_give_way_summary">Мэдэгдэл эсвэл медиа тоглуурын үед багасч, үргэлж асаалттай дэлгэц рүү гулсана</string>
+    <string name="clock_faces_give_way_size">Мэдэгдэлтэй үеийн хэмжээ</string>
+    <string name="clock_faces_give_way_size_value">Мэдэгдэлтэй үеийн хэмжээ · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Сүлжээт цаг нь боломжтой бол дараагийн богино хэмжээ рүү багасна.</string>
+    <string name="clock_faces_aod_title">Үргэлж асаалттай фэйс</string>
+    <string name="clock_faces_aod_same">Түгжээтэй дэлгэцтэй адил</string>
+    <string name="clock_faces_aod_same_desc">Үргэлж асаалттай дэлгэц таны түгжээтэй дэлгэцийн фэйсийг яг ингэж зурна</string>
+    <string name="clock_faces_aod_system">Системийн цаг өөрийн үргэлж асаалттай хэлбэрээ хадгална. Энд ашиглахыг хүсвэл Цагны фэйс хэсгээс захиалгат фэйс сонгоно уу.</string>
+    <string name="clock_faces_aod_note">Фэйс бүр үргэлж асаалттай дэлгэцэд харагдах шигээ, цагаан, бага зэрэг бүдэгэрсэн байдлаар зурагдана. Хэмжээ, байрлал, зузаан, мэдээллийн мөр Цагны фэйс хэсгээс авна. Дэлгэц үргэлж асаалттай горимд орох үед фэйс солигдож, сэрэх үед буцаж солигдоно.</string>
 </resources>

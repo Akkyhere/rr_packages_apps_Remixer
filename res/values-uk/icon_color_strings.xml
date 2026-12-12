@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Кольори піктограм</string>
+    <string name="icon_colors_default">"За умовчанням"</string>
+    <string name="icon_colors_accent">Акцент</string>
+    <string name="icon_colors_custom">Власний</string>
+    <string name="icon_colors_wallpaper">"Фоновий малюнок"</string>
+    <string name="icon_colors_app">Білий для програм</string>
+    <string name="icon_colors_lock">"Заблокований екран"</string>
+    <string name="icon_colors_lock_summary">Піктограми, назва оператора та батарея на заблокованому екрані</string>
+    <string name="icon_colors_shade">Заголовок шторки</string>
+    <string name="icon_colors_shade_summary">Годинник, піктограми та батарея над швидкими налаштуваннями</string>
+    <string name="icon_colors_warnings">Попередження батареї</string>
+    <string name="icon_colors_warnings_summary">Зелений під час зарядки, червоний при низькому рівні, бурштиновий у режимі економії</string>
+    <string name="icon_colors_hue">"Тон"</string>
+    <string name="icon_colors_pick">Оберіть будь-який колір</string>
+    <string name="icon_colors_pick_summary">Підійде будь-який колір. Для темних і світлих смуг створюються відтінки, які легко читати.</string>
+    <string name="icon_colors_parts">Розфарбувати ці</string>
+    <string name="icon_colors_clock">Годинник</string>
+    <string name="icon_colors_notifications">"Сповіщення"</string>
+    <string name="icon_colors_signal">Сигнал мобільної мережі</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Акумулятор"</string>
+    <string name="icon_colors_other">Інші піктограми</string>
+    <string name="icon_colors_traffic">Мережевий трафік</string>
+    <string name="icon_colors_note">Застосовується одразу, перезапуск System UI не потрібен. Сигнал і Wi-Fi зберігають стиль, вибраний у розділі «Значки сигналу та Wi-Fi».</string>
+</resources>

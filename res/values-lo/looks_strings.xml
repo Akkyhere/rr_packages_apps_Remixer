@@ -65,4 +65,8 @@
         <item>Look ທີ່ແຕກຕ່າງກັນທຸກຄັ້ງທີ່ປົດລັອກ</item>
         <item>Look ທີ່ແຕກຕ່າງກັນທຸກວັນ</item>
     </string-array>
+    <string name="looks_rename">"ປ່ຽນຊື່"</string>
+    <string name="looks_part_shortcuts">ທາງລັດໜ້າຈໍລັອກ</string>
+    <string name="looks_shortcuts_swipe">ປັດຂຶ້ນ ຫຼືແຕະຄ້າງໄວ້ເພື່ອໃຊ້</string>
+    <string name="looks_shortcuts_hold">ແຕະຄ້າງໄວ້ເພື່ອໃຊ້</string>
 </resources>

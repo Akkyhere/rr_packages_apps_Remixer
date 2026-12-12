@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Ikoonkleure</string>
+    <string name="icon_colors_default">"Verstek"</string>
+    <string name="icon_colors_accent">Aksent</string>
+    <string name="icon_colors_custom">Pasgemaak</string>
+    <string name="icon_colors_wallpaper">"Muurpapier"</string>
+    <string name="icon_colors_app">Wit program</string>
+    <string name="icon_colors_lock">"Sluitskerm"</string>
+    <string name="icon_colors_lock_summary">Ikone, netwerknaam en battery op die sluitskerm</string>
+    <string name="icon_colors_shade">Skadukop</string>
+    <string name="icon_colors_shade_summary">Horlosie, ikone en battery bo Kitsinstellings</string>
+    <string name="icon_colors_warnings">Batterywaarskuwings</string>
+    <string name="icon_colors_warnings_summary">Groen by laai, rooi laag, amber besparing</string>
+    <string name="icon_colors_hue">"Kleur"</string>
+    <string name="icon_colors_pick">Kies enige kleur</string>
+    <string name="icon_colors_pick_summary">Enige kleur werk. Donker en ligte balke kry elk \'n skakering daarvan wat maklik leesbaar bly.</string>
+    <string name="icon_colors_parts">Kleur hierdie</string>
+    <string name="icon_colors_clock">"Horlosie"</string>
+    <string name="icon_colors_notifications">"Kennisgewings"</string>
+    <string name="icon_colors_signal">Mobiele sein</string>
+    <string name="icon_colors_wifi">"Wi-fi"</string>
+    <string name="icon_colors_battery">Battery</string>
+    <string name="icon_colors_other">Ander ikone</string>
+    <string name="icon_colors_traffic">Netwerkverkeer</string>
+    <string name="icon_colors_note">Pas dadelik toe, geen Stelselgebruikerkoppelvlak-herbegin nodig nie. Sein en Wi-Fi behou die styl wat onder Sein- en Wi-Fi-ikone gekies is.</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"نماد"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel کلاسیک</string>
+    <string name="remixer_now_playing_classic_tag">Pixelهای قدیمی</string>
+    <string name="remixer_now_playing_art">جلد آلبوم</string>
+    <string name="remixer_now_playing_art_tag">جلد آهنگ</string>
+    <string name="remixer_now_playing_island">جزیره هم از آن استفاده می‌کند</string>
+    <string name="remixer_now_playing_island_summary">نشانهٔ نوار و تصویر کارت</string>
+    <string name="remixer_now_playing_note">جلد آلبوم پس از هر تطبیق لحظه‌ای نشان داده می‌شود. تا زمان رسیدن آن، یا وقتی آهنگ جلد ندارد، آیکون Pixel 2026 جایگزین می‌شود.</string>
+</resources>

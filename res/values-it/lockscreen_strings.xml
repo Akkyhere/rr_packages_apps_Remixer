@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Mentre il sensore di prossimità è coperto, lo schermo non si accende e ignora il tocco</string>
     <string name="screen_on_time_title">Tempo di schermo acceso</string>
     <string name="screen_on_time_summary">Mostra il tempo di schermo acceso dall\'ultima ricarica completa nella schermata di blocco durante la ricarica e nel riquadro Risparmio energetico</string>
+    <string name="lockscreen_shortcut_swipe_title">Scorri verso l\'alto sulle scorciatoie</string>
+    <string name="lockscreen_shortcut_swipe_summary">Trascina una scorciatoia della schermata di blocco verso l\'alto per usarla</string>
+    <string name="lockscreen_tap_ambient_title">Tocca per mostrare l\'ambiente</string>
+    <string name="lockscreen_tap_ambient_summary">Un tocco a schermo spento mostra il display sempre attivo invece di accendere il telefono</string>
+    <string name="lock_category_unlock">Sblocco</string>
+    <string name="unlock_to_home_title">Dopo lo sblocco</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Torna all\'ultima app</item>
+        <item>Vai alla Home dopo PIN, sequenza o password</item>
+        <item>Vai sempre alla Home</item>
+    </string-array>
 </resources>

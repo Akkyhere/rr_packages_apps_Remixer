@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Қолданбаның хабарландыруларын қосу</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · өзгерту үшін түртіңіз, жиек түсі үшін ұстаңыз</string>
     <string name="haptic_remix_no_contacts">Контактілерден нөмір алынбады</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g> үшін жиек жарығы</string>
 </resources>

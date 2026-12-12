@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Yaxınlıq sensoru örtüldükdə ekran açılmır və toxunuşlara reaksiya vermir</string>
     <string name="screen_on_time_title">Ekranın açıq qalma müddəti</string>
     <string name="screen_on_time_summary">Şarj olarkən son tam şarjdan bəri ekranın açıq qalma müddətini ekran kilidində və Batareya Qənaəti mozaikasında göstər</string>
+    <string name="lockscreen_shortcut_swipe_title">Qısayollarda yuxarı sürüşdürün</string>
+    <string name="lockscreen_shortcut_swipe_summary">Ekran kilidi qısayolunu istifadə etmək üçün yuxarı çəkin</string>
+    <string name="lockscreen_tap_ambient_title">Toxunub göstərin</string>
+    <string name="lockscreen_tap_ambient_summary">Ekran bağlı olanda toxunuş telefonu oyatmaq əvəzinə həmişə aktiv ekranı göstərir</string>
+    <string name="lock_category_unlock">Kilidin açılması</string>
+    <string name="unlock_to_home_title">Kilidi açdıqdan sonra</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Son tətbiqə qayıdın</item>
+        <item>PIN, model və ya parol daxil etdikdən sonra əsas ekrana keçin</item>
+        <item>Həmişə əsas ekrana keçin</item>
+    </string-array>
 </resources>

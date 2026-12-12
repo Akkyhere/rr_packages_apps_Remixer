@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Kígyó"</string>
+    <string name="snake_new_game">Új játék</string>
+    <string name="snake_level">Szint</string>
+    <string name="snake_maze">Labirintus</string>
+    <string name="snake_screen">"Képernyő"</string>
+    <string name="snake_top_score">Legjobb pontszám</string>
+    <string name="snake_maze_none">Nincs labirintus</string>
+    <string name="snake_maze_box">Doboz</string>
+    <string name="snake_maze_tunnel">Alagút</string>
+    <string name="snake_screen_classic">Klasszikus</string>
+    <string name="snake_screen_blue">"Kék"</string>
+    <string name="snake_screen_night">Éjszaka</string>
+    <string name="snake_paused">Szüneteltetve</string>
+    <string name="snake_continue">"Tovább"</string>
+    <string name="snake_game_over">Játék vége!</string>
+    <string name="snake_your_score">Az Ön pontszáma</string>
+    <string name="snake_new_top">Új legjobb pontszám</string>
+    <string name="snake_top">Legjobb: <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Újra játszom</string>
+    <string name="snake_menu">"Menü"</string>
+    <string name="snake_info"><xliff:g id="level" example="5">%1$d</xliff:g>. szint · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Húzzon a képernyőn az irányításhoz, vagy használja a 2 4 6 8 gombokat</string>
+    <string name="snake_back">Vissza a Ring sync-hez</string>
+    <string name="snake_key_up">Fel</string>
+    <string name="snake_key_down">Le</string>
+    <string name="snake_key_left">"Bal"</string>
+    <string name="snake_key_right">"Jobb"</string>
+    <string name="snake_key_ok">OK</string>
+</resources>

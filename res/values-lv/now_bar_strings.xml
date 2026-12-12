@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Mainīt"</string>
     <string name="now_bar_glance_settings">Google lietotnes iestatījumi</string>
     <string name="now_bar_glance_settings_summary">Kur iestatīt Ataut un tās Sports, kad Google lietotne šajā ierīcē tos piedāvā</string>
+    <string name="now_bar_modes">Netraucēt un režīmi</string>
+    <string name="now_bar_modes_summary">Aktīvais režīms un tā beigu laiks</string>
+    <string name="now_bar_above_fingerprint">Virs pirksta nospieduma sensora</string>
+    <string name="now_bar_above_fingerprint_summary">Atstāj joslu brīvu no pirksta nospieduma ikonas</string>
+    <string name="now_bar_show_activities">Aktivitātes</string>
+    <string name="now_bar_show_live">Tiešraide</string>
+    <string name="now_bar_show_device">"Ierīce"</string>
 </resources>

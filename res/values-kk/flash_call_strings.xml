@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Кіріс қоңыраулары"</string>
+    <string name="flashlight_on_call_title">Кіріс қоңырауда қолшамды жыпылықтату</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Мазаламауды елемеу</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Мазаламау режимі белсенді болса да жыпылықтату</string>
+    <string name="flashlight_on_call_rate_title">Жыпылықтау жиілігі</string>
+    <string name="flashlight_on_call_rate_value">%1$d Гц</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Өшірулі"</item>
+        <item>Шырылдаған кезде</item>
+        <item>Шырылдақ үнсіз болғанда</item>
+        <item>Толық үнсіз болғанда (шырылдақ та, діріл де жоқ)</item>
+        <item>"Әрқашан"</item>
+    </string-array>
+</resources>

@@ -3,4 +3,23 @@
     <string name="volume_page_title">Bolumen panela</string>
     <string name="volume_page_summary">Neon, Kristala, Pilula edo RR klasikoa</string>
     <string name="volume_timeout_title">Ezkutatu ondoren</string>
+    <string name="volume_previous">Aurreko itxura</string>
+    <string name="volume_next">Hurrengo itxura</string>
+    <string name="volume_try">Probatu</string>
+    <string name="volume_chip_left">"Ezkerrekoa"</string>
+    <string name="volume_chip_ringer">Tonua</string>
+    <string name="volume_chip_ticks">Markak</string>
+    <string name="volume_chip_percent">Ehunekoa</string>
+    <string-array name="volume_style_descriptions">
+        <item>Panel lehenetsia</item>
+        <item>Iluna, azentu-ertz distiratsuarekin</item>
+        <item>Izoztua eta gardena</item>
+        <item>Arrastatzeko pilula zabal bat, heldulekurik gabe</item>
+        <item>Goialdean, azentu-barra batekin</item>
+        <item>Bento ezarpen bizkorren antzekoa</item>
+        <item>Shapes ezarpen bizkorren antzekoa</item>
+        <item>Ertz meheak eta lerro-ikonoak</item>
+        <item>Tonua eta graduatzaileak bi tonalitatetan</item>
+        <item>Solidoa, ertz leunekin</item>
+    </string-array>
 </resources>

@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Rreshti Flatline pranë orës</string>
     <string name="sb_clock_flatline_summary">Rreshti i zemrës së RR brenda çipit: rreh me muzikën, bën kulme kur vjen një njoftim</string>
+    <string name="sb_privacy_indicators_category">Treguesit e privatësisë</string>
+    <string name="sb_mic_camera_indicator_title">Tregues i mikrofonit dhe kamerës</string>
+    <string name="sb_mic_camera_indicator_summary">Shfaq një tregues kur një aplikacion përdor mikrofonin ose kamerën</string>
+    <string name="sb_location_indicator_title">Tregues i vendndodhjes</string>
+    <string name="sb_location_indicator_summary">Shfaq një tregues kur një aplikacion përdor vendndodhjen</string>
+    <string name="sb_projection_indicator_title">Tregues i ndarjes së ekranit</string>
+    <string name="sb_projection_indicator_summary">Shfaq një tregues kur ekrani ndahet ose regjistrohet</string>
 </resources>

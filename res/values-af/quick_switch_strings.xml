@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Bekendstelling</string>
+    <string name="quick_switch_title">Vinnige wissel</string>
+    <string name="quick_switch_intro">Jou tuisskerm en onlangse programme kom van een bekendstelling op \'n slag.</string>
+    <string name="quick_switch_rr_launcher">RR-bekendstelling</string>
+    <string name="quick_switch_pixel_launcher">Pixel-bekendstelling</string>
+    <string name="quick_switch_in_use">"In gebruik"</string>
+    <string name="quick_switch_selected">"Gekies"</string>
+    <string name="quick_switch_double_tap_title">Dubbeltik om te slaap</string>
+    <string name="quick_switch_double_tap_summary">Op leë ruimte van die tuisskerm</string>
+    <string name="quick_switch_hide_pill_title">Verberg die gebare-pil</string>
+    <string name="quick_switch_foot">Elke bekendstelling hou sy eie tuisskerm. Neon-ikone en Slim- en Spin-onlangse bly by RR-bekendstelling.</string>
+    <string name="quick_switch_restart_into">Herbegin en gebruik <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Wissel na <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Die foon herbegin sy stelsel om te wissel. Oop programme sluit. Jou <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g>-tuisskerm bly gestoor vir wanneer jy terugkom.</string>
+    <string name="quick_switch_confirm_restart">"Herbegin"</string>
+</resources>

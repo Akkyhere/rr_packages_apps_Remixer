@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Barvy ikon</string>
+    <string name="icon_colors_default">"Výchozí"</string>
+    <string name="icon_colors_accent">Akcent</string>
+    <string name="icon_colors_custom">Vlastní</string>
+    <string name="icon_colors_wallpaper">"Tapeta"</string>
+    <string name="icon_colors_app">Bílá aplikace</string>
+    <string name="icon_colors_lock">"Obrazovka uzamčení"</string>
+    <string name="icon_colors_lock_summary">Ikony, název operátora a baterie na obrazovce uzamčení</string>
+    <string name="icon_colors_shade">Záhlaví stínu</string>
+    <string name="icon_colors_shade_summary">Hodiny, ikony a baterie nad Rychlým nastavením</string>
+    <string name="icon_colors_warnings">Upozornění baterie</string>
+    <string name="icon_colors_warnings_summary">Zelená při nabíjení, červená nízká, žlutá šetřič</string>
+    <string name="icon_colors_hue">"Odstín"</string>
+    <string name="icon_colors_pick">Vyberte libovolnou barvu</string>
+    <string name="icon_colors_pick_summary">Funguje libovolná barva. Tmavé a světlé lišty dostanou její odstín, který zůstane dobře čitelný.</string>
+    <string name="icon_colors_parts">Obarvit tyto</string>
+    <string name="icon_colors_clock">Hodiny</string>
+    <string name="icon_colors_notifications">"Oznámení"</string>
+    <string name="icon_colors_signal">Mobilní signál</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Baterie"</string>
+    <string name="icon_colors_other">Ostatní ikony</string>
+    <string name="icon_colors_traffic">Síťový provoz</string>
+    <string name="icon_colors_note">Použije se okamžitě, bez restartu SystemUI. Signál a Wi-Fi si zachovají styl zvolený v Ikony signálu a Wi-Fi.</string>
+</resources>

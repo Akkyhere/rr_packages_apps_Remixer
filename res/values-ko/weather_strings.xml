@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">공간이 있는 시계 화면에 날씨 표시</string>
     <string name="remixer_weather_service">날씨 서비스</string>
     <string name="remixer_weather_page_summary">잠금 화면 날씨 및 표시 항목</string>
+    <string name="weather_category_source">소스</string>
 </resources>

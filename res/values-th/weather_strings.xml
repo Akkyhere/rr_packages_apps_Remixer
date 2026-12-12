@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">แสดงสภาพอากาศในหน้าปัดนาฬิกาที่มีพื้นที่เพียงพอ</string>
     <string name="remixer_weather_service">บริการสภาพอากาศ</string>
     <string name="remixer_weather_page_summary">สภาพอากาศบนหน้าจอล็อกและสิ่งที่แสดง</string>
+    <string name="weather_category_source">แหล่งที่มา</string>
 </resources>

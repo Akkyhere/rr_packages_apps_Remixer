@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Vis været i klokkeflater som har plass til det</string>
     <string name="remixer_weather_service">Værtjeneste</string>
     <string name="remixer_weather_page_summary">Været på låseskjermen og hva det viser</string>
+    <string name="weather_category_source">Kilde</string>
 </resources>

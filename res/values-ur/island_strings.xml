@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">آئی لینڈ</string>
+    <string name="island_summary">کیمرے کے گرد لائیو سرگرمیاں</string>
+    <string name="island_show">آئی لینڈ دکھائیں</string>
+    <string name="island_preview">پیش نظارہ: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"تمام"</string>
+    <string name="island_size">"سائز"</string>
+    <string name="island_pill">پل</string>
+    <string name="island_pill_summary">آئی لینڈ کتنا لمبا ہو۔ 100 معیاری ہے</string>
+    <string name="island_thickness">موٹائی</string>
+    <string name="island_thickness_summary">آئی لینڈ کتنا اونچا ہو۔ کم کرنے سے یہ پتلا ہو گا</string>
+    <string name="island_lens">کیمرہ کٹ آؤٹ</string>
+    <string name="island_lens_summary">کیمرہ کٹ آؤٹ کے گرد دائرہ۔ 100 کٹ آؤٹ کے برابر ہے اور یہ ڈھکا رہتا ہے</string>
+    <string name="island_look">Look</string>
+    <string name="island_rim">کنارے کا رنگ</string>
+    <string name="island_apply">"لاگو کریں"</string>
+    <string name="island_applied">لاگو شدہ</string>
+    <string name="island_sweep">سوئیپ</string>
+    <string name="island_surface">سطح</string>
+    <string name="island_rim_strength">کنارے کی چمک کی شدت</string>
+    <string name="island_rim_strength_summary">پل اور کھلے کارڈ کے گرد لکیر کی شدت</string>
+    <string name="island_card_density">کارڈ کی کثافت</string>
+    <string name="island_motion">حرکت اور اشارے</string>
+    <string name="island_motion_summary">جب اس کی ایپ سے ہوم جائیں</string>
+    <string name="island_duo">ڈیوو</string>
+    <string name="island_duo_summary">ایک دوسری سرگرمی بلبلے کے طور پر الگ ہو جاتی ہے</string>
+    <string name="island_card_swipe">کارڈ کا افقی سوئیپ</string>
+    <string name="island_bubble_swipe">بلبلے کا افقی سوئیپ</string>
+    <string name="island_tap_action">ٹیپ کا عمل</string>
+    <string name="island_hold_action">لانگ پریس کا عمل</string>
+    <string name="island_card_timeout">کارڈ خودکار سکیڑیں</string>
+    <string name="island_sweep_category">کنارے کی روشنی</string>
+    <string name="island_sweep_glow">اسٹیٹس سوئیپ کی چمک</string>
+    <string name="island_sweep_glow_summary">منتخب آئی لینڈ واقعات پر کنارے کی مختصر روشنی گھومے</string>
+    <string name="island_sweep_color">سوئیپ کا رنگ</string>
+    <string name="island_sweep_style">سوئیپ کا انداز</string>
+    <string name="island_sweep_events">سوئیپ کے محرکات</string>
+    <string name="island_shows">کیا دکھائی دے</string>
+    <string name="island_shows_ringer">رنگر</string>
+    <string name="island_calls_messages">کالیں اور پیغامات</string>
+    <string name="island_photo_first">پہلے تصویر</string>
+    <string name="island_photo_first_summary">کال کرنے یا بھیجنے والے کی تصویر 3 سیکنڈ، پھر ایپ آئیکن</string>
+    <string name="island_messages_popup">پاپ اپ کے بجائے پیغامات</string>
+    <string name="island_messages_popup_summary">گفتگو آئی لینڈ میں دکھائی جائے، ہیڈز اپ میں نہیں</string>
+    <string name="island_message_preview">پیغام کی جھلک</string>
+    <string name="island_message_preview_summary">صرف بھیجنے والا نہیں، پیغام کیا کہتا ہے یہ دکھائیں</string>
+    <string name="island_all_popups">تمام پاپ اپ اطلاعات</string>
+    <string name="island_all_popups_summary">محفوظ فلٹر استعمال کرتے ہوئے ہیڈز اپ الرٹس آئی لینڈ میں بھیجیں</string>
+    <string name="island_extras">کارڈ کی اضافی خصوصیات</string>
+    <string name="island_music_art_blur">دھندلا البم پس منظر</string>
+    <string name="island_music_art_blur_summary">میوزک کارڈ کے پیچھے نرم کور آرٹ کا رنگ</string>
+    <string name="island_charging_persistent">چارج ہوتے وقت برقرار رکھیں</string>
+    <string name="island_charging_persistent_summary">جب تک ان پلگ نہ ہو اسٹیٹس بار میں رہے</string>
+    <string name="island_buds_persistent">ایئربڈز آئی لینڈ میں رکھیں</string>
+    <string name="island_buds_persistent_summary">بند ہو تو مختصر کنیکٹ ٹوسٹ دکھے؛ آن ہو تو منسلک رہنے تک رہے</string>
+    <string name="island_battery">"بیٹری"</string>
+    <string name="island_calm_bars">پرسکون بارز</string>
+    <string name="island_calm_bars_summary">ہم رنگ البم کے رنگ میں ساکن رہتی ہیں</string>
+    <string name="island_hide_fullscreen">فل اسکرین ایپس میں چھپائیں</string>
+    <string name="island_hide_fullscreen_summary">گیمز اور ویڈیو پوری اسکرین استعمال کرتے ہیں</string>
+    <string name="island_fullscreen_mode">فل اسکرین رویہ</string>
+    <string name="island_hide_landscape">لینڈسکیپ میں چھپائیں</string>
+    <string name="island_footer">جب کچھ تبدیل نہیں ہوتا تو کچھ ڈرا نہیں ہوتا۔ ٹائمرز ہر سیکنڈ ایک بار ٹک کرتے ہیں، اور صرف تب جب آپ انہیں دیکھ سکیں۔</string>
+    <string-array name="island_looks">
+        <item>ہالو</item>
+        <item>گلاس</item>
+        <item>نیون</item>
+        <item>گھوسٹ</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"سرگرمی"</item>
+        <item>لہجہ</item>
+        <item>"خاکستری"</item>
+        <item>"آف"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>ڈائنامک مونیٹ ٹنٹ</item>
+        <item>پچ AMOLED سیاہ</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>کمپیکٹ</item>
+        <item>معیاری</item>
+        <item>کھلا</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>فلائی اِن</item>
+        <item>اٹھان</item>
+        <item>جذب</item>
+        <item>"آف"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>ذہین (ایک خارج کریں، کئی صفحہ بندی کریں)</item>
+        <item>ہمیشہ خارج کریں</item>
+        <item>صرف کارڈز بدلیں</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"برخاست کریں"</item>
+        <item>مرکزی پِل سے بدلیں</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>کارڈ کھولیں</item>
+        <item>"ایپ کھولیں"</item>
+        <item>بنیادی عمل (چلائیں/روکیں)</item>
+        <item>رنگ میں چھوٹا کریں</item>
+        <item>"برخاست کریں"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"آف"</item>
+        <item>"5 سیکنڈ"</item>
+        <item>8 سیکنڈ</item>
+        <item>"15 سیکنڈ"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>سرگرمی / البم کا رنگ</item>
+        <item>لہجے کا رنگ</item>
+        <item>پرزم اسپیکٹرم</item>
+        <item>خالص سفید</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>تیز (0.9 سیکنڈ)</item>
+        <item>متوازن (1.2 سیکنڈ)</item>
+        <item>نرم (1.8 سیکنڈ)</item>
+        <item>ڈبل مدار</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"نئے الرٹس"</item>
+        <item>ٹریک تبدیلی</item>
+        <item>"چارج ہو رہی ہے"</item>
+        <item>کارڈ کھولیں</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>سب چھپائیں</item>
+        <item>صرف کالز اور اہم الرٹس</item>
+        <item>صرف گھوسٹ کیمرہ رنگ</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"موسیقی"</item>
+        <item>"پیغام"</item>
+        <item>ٹائمر</item>
+        <item>کال</item>
+        <item>"چارج ہو رہی ہے"</item>
+        <item>اسکور</item>
+        <item>"غیر مقفل کریں"</item>
+        <item>ڈیوو</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"موسیقی"</item>
+        <item>"پیغامات"</item>
+        <item>"کالز"</item>
+        <item>ٹائمرز</item>
+        <item>اسٹاپ واچ</item>
+        <item>"اسکرین ریکارڈ"</item>
+        <item>"چارج ہو رہی ہے"</item>
+        <item>لائیو اسکور</item>
+        <item>سمت شناسی</item>
+        <item>لائیو اپڈیٹس</item>
+        <item>وائس ریک</item>
+        <item>"غیر مقفل کریں"</item>
+        <item>الرٹ سلائیڈر</item>
+        <item>"فلیش لائٹ"</item>
+        <item>"ڈاؤن لوڈز"</item>
+        <item>ایئربڈز</item>
+        <item>"ہاٹ اسپاٹ"</item>
+        <item>VPN</item>
+        <item>اب چل رہا ہے</item>
+        <item>"کاسٹ کریں"</item>
+        <item>"بیٹری کم ہے"</item>
+        <item>"ڈسٹرب نہ کریں"</item>
+        <item>"کلپ بورڈ"</item>
+    </string-array>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Ikonok színei</string>
+    <string name="icon_colors_default">"Alapértelmezett"</string>
+    <string name="icon_colors_accent">Kiemelés</string>
+    <string name="icon_colors_custom">Egyéni</string>
+    <string name="icon_colors_wallpaper">"Háttérkép"</string>
+    <string name="icon_colors_app">Fehér alkalmazás</string>
+    <string name="icon_colors_lock">"Lezárási képernyő"</string>
+    <string name="icon_colors_lock_summary">Ikonok, szolgáltatónév és akkumulátor a lezárási képernyőn</string>
+    <string name="icon_colors_shade">Értesítési sáv fejléce</string>
+    <string name="icon_colors_shade_summary">Óra, ikonok és akkumulátor a Gyorsbeállítások felett</string>
+    <string name="icon_colors_warnings">Akkumulátor-figyelmeztetések</string>
+    <string name="icon_colors_warnings_summary">Zöld töltéskor, piros alacsony töltöttségnél, borostyán a kímélőnél</string>
+    <string name="icon_colors_hue">"Színárnyalat"</string>
+    <string name="icon_colors_pick">Válassz tetszőleges színt</string>
+    <string name="icon_colors_pick_summary">Bármilyen szín használható. A sötét és a világos sáv is kap belőle egy árnyalatot, amely jól olvasható marad.</string>
+    <string name="icon_colors_parts">Ezek színezése</string>
+    <string name="icon_colors_clock">Óra</string>
+    <string name="icon_colors_notifications">"Értesítések"</string>
+    <string name="icon_colors_signal">Mobilhálózat jele</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Akkumulátor"</string>
+    <string name="icon_colors_other">Egyéb ikonok</string>
+    <string name="icon_colors_traffic">Hálózati forgalom</string>
+    <string name="icon_colors_note">Azonnal alkalmazódik, a Rendszer UI újraindítása nélkül. A jel és a Wi-Fi megtartja a Jel és Wi-Fi ikonok alatt kiválasztott stílust.</string>
+</resources>

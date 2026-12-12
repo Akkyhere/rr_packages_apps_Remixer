@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Cât timp senzorul de proximitate este acoperit, ecranul nu se aprinde și ignoră atingerile</string>
     <string name="screen_on_time_title">Timp cu ecranul aprins</string>
     <string name="screen_on_time_summary">Afișează timpul cu ecranul aprins de la ultima încărcare completă pe ecranul de blocare în timpul încărcării și pe cardul Economisire baterie</string>
+    <string name="lockscreen_shortcut_swipe_title">Glisează în sus pe scurtături</string>
+    <string name="lockscreen_shortcut_swipe_summary">Trage o scurtătură de pe ecranul de blocare în sus ca s-o folosești</string>
+    <string name="lockscreen_tap_ambient_title">Atinge ca să afișezi ambientul</string>
+    <string name="lockscreen_tap_ambient_summary">O atingere cu ecranul stins afișează ecranul ambiental în loc să trezească telefonul</string>
+    <string name="lock_category_unlock">Deblocare</string>
+    <string name="unlock_to_home_title">După deblocare</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Revino la ultima aplicație</item>
+        <item>Mergi acasă după un PIN, model sau parolă</item>
+        <item>Mergi mereu acasă</item>
+    </string-array>
 </resources>

@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">近接センサーが覆われている間は、画面は点灯せず、タッチも無視されます</string>
     <string name="screen_on_time_title">画面点灯時間</string>
     <string name="screen_on_time_summary">充電中のロック画面と、バッテリー セーバーのタイルに、前回満充電後の画面点灯時間を表示</string>
+    <string name="lockscreen_shortcut_swipe_title">ショートカットを上にスワイプ</string>
+    <string name="lockscreen_shortcut_swipe_summary">ロック画面のショートカットを上にドラッグして使用</string>
+    <string name="lockscreen_tap_ambient_title">タップして常時表示を表示</string>
+    <string name="lockscreen_tap_ambient_summary">画面オフ時のタップで、端末を起動せず常時表示を表示します</string>
+    <string name="lock_category_unlock">ロック解除</string>
+    <string name="unlock_to_home_title">ロック解除後</string>
+    <string-array name="unlock_to_home_entries">
+        <item>最後に使ったアプリに戻る</item>
+        <item>PIN、パターン、パスワードの後はホーム画面に移動</item>
+        <item>常にホーム画面へ移動</item>
+    </string-array>
 </resources>

@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">ਕਿਸੇ ਐਪ ਦੀਆਂ ਸੂਚਨਾਵਾਂ ਜੋੜੋ</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · ਬਦਲਣ ਲਈ ਟੈਪ ਕਰੋ, ਕਿਨਾਰੇ ਦਾ ਰੰਗ ਲਈ ਦਬਾ ਕੇ ਰੱਖੋ</string>
     <string name="haptic_remix_no_contacts">ਸੰਪਰਕਾਂ ਤੋਂ ਕੋਈ ਨੰਬਰ ਨਹੀਂ ਮਿਲਿਆ</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g> ਲਈ ਕਿਨਾਰੇ ਦੀ ਰੋਸ਼ਨੀ</string>
 </resources>

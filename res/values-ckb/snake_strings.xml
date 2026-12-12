@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">مار</string>
+    <string name="snake_screen">ڕوونما</string>
+    <string name="snake_screen_blue">شین</string>
+    <string name="snake_screen_night">شەو</string>
+    <string name="snake_paused">ڕاگیراوە</string>
+    <string name="snake_continue">بەردەوامبوون</string>
+    <string name="snake_menu">پێڕست</string>
+    <string name="snake_key_left">چەپ</string>
+    <string name="snake_key_right">ڕاست</string>
+    <string name="snake_key_ok">باشە</string>
+</resources>

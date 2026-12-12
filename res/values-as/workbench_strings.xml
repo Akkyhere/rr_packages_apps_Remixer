@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">কৰ্মশালা</string>
+    <string name="workbench_settings_summary">এটা স্ক্ৰীনত পাঁচটালৈকে সাম্প্ৰতিক এপ</string>
+    <string name="workbench_feature">কৰ্মশালা</string>
+    <string name="workbench_feature_summary">এটা স্ক্ৰীনত একেলগে সাম্প্ৰতিক এপ ব্যৱহাৰ কৰক</string>
+    <string name="workbench_stage_off">Workbench বন্ধ আছে</string>
+    <string name="workbench_stage_left">বাওঁফালে ষ্ট্ৰিপ</string>
+    <string name="workbench_stage_top">ওপৰত ষ্ট্ৰিপ</string>
+    <string name="workbench_stage_flat">সমতল সৰু উইণ্ড\'</string>
+    <string name="workbench_stage_clipped">কাটি থোৱা সৰু উইণ্ড\'</string>
+    <string name="workbench_stage_tilted">হেলনীয়া সৰু উইণ্ড\'</string>
+    <string name="workbench_layout">ডিফ\'ল্ট বিন্যাস</string>
+    <string name="workbench_layout_left">বাওঁফালে</string>
+    <string name="workbench_layout_left_summary">এটা স্তম্ভত সৰু উইণ্ড\'</string>
+    <string name="workbench_layout_top">ওপৰত</string>
+    <string name="workbench_layout_top_summary">এটা শাৰীত সৰু উইণ্ড\'</string>
+    <string name="workbench_windows">সৰু উইণ্ড\'</string>
+    <string name="workbench_windows_flat">সমতল</string>
+    <string name="workbench_windows_clipped">কাটি থোৱা</string>
+    <string name="workbench_windows_tilted">হেলনীয়া</string>
+    <string name="workbench_ways_in">প্ৰৱেশৰ উপায়</string>
+    <string name="workbench_recents_menu">শেহতীয়া মেনু</string>
+    <string name="workbench_recents_menu_summary">এপৰ মেনুত Workbench লৈ পঠাওক</string>
+    <string name="workbench_tile_title">ক্ষিপ্ৰ ছেটিঙৰ টাইল</string>
+    <string name="workbench_tile_summary">ক্ষিপ্ৰ ছেটিঙত Workbench টাইল</string>
+    <string name="workbench_shortcut_title">গৃহ স্ক্ৰীনৰ শ্বৰ্টকাট</string>
+    <string name="workbench_shortcut_summary">গৃহ স্ক্ৰীনত Workbench আইকন</string>
+    <string name="workbench_shortcut_unavailable">এই লঞ্চাৰে শ্বৰ্টকাট পিন কৰিব নোৱাৰে</string>
+    <string name="workbench_add">যোগ কৰক</string>
+    <string name="workbench_added">যোগ কৰা হৈছে</string>
+    <string name="workbench_tile_adding">ক্ষিপ্ৰ ছেটিঙত Workbench যোগ কৰা হৈ আছে</string>
+    <string name="workbench_shortcut_off">ৱৰ্কবেঞ্চ বন্ধ হৈ আছে</string>
+    <string name="workbench_shortcut_request">ৱৰ্কবেঞ্চ শ্বৰ্টকাট ক\'ত ৰাখিব বাছনি কৰক</string>
+    <string name="workbench_add_failed">সেই ঠাই যোগ কৰিব নোৱাৰি</string>
+    <string name="workbench_save_failed">ৱৰ্কবেঞ্চৰ এই ছেটিংটো ছেভ কৰিব নোৱাৰি</string>
+</resources>

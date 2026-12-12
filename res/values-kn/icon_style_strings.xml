@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">ಸಿಗ್ನಲ್ &amp; Wi-Fi ಐಕಾನ್‌ಗಳು</string>
+    <string name="remixer_signal_icon">ಮೊಬೈಲ್ ಸಿಗ್ನಲ್</string>
+    <string name="remixer_wifi_icon">"ವೈ-ಫೈ"</string>
+    <string name="remixer_icon_deck_signal">ಸಿಗ್ನಲ್</string>
+    <string name="remixer_icon_style_stock">ಸ್ಟಾಕ್</string>
+    <string name="remixer_icon_style_signal_deck">ಸಿಗ್ನಲ್ ಡೆಕ್</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi ಡೆಕ್</string>
+    <string name="remixer_icon_style_deck_description">%1$s ಡೆಕ್: %2$s</string>
+    <string name="remixer_icon_style_previous">ಹಿಂದಿನ ಶೈಲಿ</string>
+    <string name="remixer_icon_style_next">ಮುಂದಿನ ಶೈಲಿ</string>
+    <string name="remixer_icon_style_matched">ಹೊಂದಾಣಿಕೆಯ ಜೋಡಿ</string>
+    <string name="remixer_icon_style_mixed">ಮಿಕ್ಸ್ &amp; ಮ್ಯಾಚ್</string>
+    <string name="remixer_icon_style_link">ಸಿಗ್ನಲ್ ಮತ್ತು Wi-Fi ಹೊಂದಾಣಿಕೆಯಲ್ಲಿ ಇರಿಸಿ</string>
+    <string name="remixer_icon_style_unlink">ಸಿಗ್ನಲ್ ಮತ್ತು Wi-Fi ಶೈಲಿಗಳನ್ನು ಮಿಶ್ರಣ ಮಾಡಿ</string>
+    <string name="remixer_icon_style_level">ಸಾಮರ್ಥ್ಯ %1$d</string>
+    <string name="remixer_icon_style_weaker">ದುರ್ಬಲ ಸಿಗ್ನಲ್</string>
+    <string name="remixer_icon_style_stronger">ಬಲವಾದ ಸಿಗ್ನಲ್</string>
+    <string name="remixer_icon_style_no_internet">ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದಿರುವುದನ್ನು ತೋರಿಸಿ</string>
+    <string name="remixer_icon_style_apply">"ಅನ್ವಯಿಸಿ"</string>
+    <string name="remixer_icon_style_applied">ಅನ್ವಯಿಸಲಾಗಿದೆ</string>
+    <string name="remixer_icon_style_restart_title">ಸಿಸ್ಟಮ್ UI ಮರುಪ್ರಾರಂಭಿಸಬೇಕೇ?</string>
+    <string name="remixer_icon_style_restart_message">ಹೊಸ ಐಕಾನ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸ್ಥಿತಿ ಪಟ್ಟಿ ಮರುಪ್ರಾರಂಭವಾಗುತ್ತದೆ.</string>
+    <string name="remixer_icon_style_sims_title">ಪ್ರತ್ಯೇಕ SIM ಐಕಾನ್‌ಗಳು</string>
+    <string name="remixer_icon_style_sims_summary">ಆಂಡ್ರಾಯ್ಡ್‌ನ ಒಟ್ಟುಗೂಡಿದ ಐಕಾನ್ ಬದಲಿಗೆ ಪ್ರತಿ SIM ನಿಮ್ಮ ಶೈಲಿಯಲ್ಲಿ ತನ್ನದೇ ಆದ ಐಕಾನ್ ಪಡೆಯುತ್ತದೆ</string>
+    <string name="remixer_icon_style_restart">"ಮರುಪ್ರಾರಂಭಿಸಿ"</string>
+    <string name="remixer_icon_style_failed">ಐಕಾನ್‌ಗಳನ್ನು ಬದಲಾಯಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+</resources>

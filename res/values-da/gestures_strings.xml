@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Værktøjsrække</string>
     <string name="sidebar_tools_summary">Screenshot og lommelygte under dine apps</string>
     <string name="sidebar_footer">Håndtaget er en tynd linje i din accentfarve; træk det for at flytte det langs kanten. Med bevægelsesnavigation dækker det kun sin egen del af kanten, og tilbage virker alle andre steder.</string>
+    <string name="pie_category_where">Hvor den åbnes</string>
+    <string name="pie_category_look">Look</string>
+    <string name="three_finger_swipe_title">Swipe ned med tre fingre</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Ingen handling</item>
+        <item>"Screenshot"</item>
+        <item>Delvis screenshot</item>
+        <item>"Seneste apps"</item>
+        <item>Sidste app</item>
+        <item>"Opdelt skærm"</item>
+        <item>"Åbn kamera"</item>
+        <item>Afspil eller pause musik</item>
+        <item>Skift ringetonetilstand</item>
+        <item>"Sluk skærmen"</item>
+        <item>"Assistent"</item>
+    </string-array>
 </resources>

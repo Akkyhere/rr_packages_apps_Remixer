@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Magdagdag ng notification ng app</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · pindutin para baguhin, pindutin nang matagal para sa kulay ng gilid</string>
     <string name="haptic_remix_no_contacts">Walang numerong nakuha mula sa Contacts</string>
+    <string name="haptic_remix_app_edge_color">Edge light para sa <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

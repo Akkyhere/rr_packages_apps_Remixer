@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Ikoon"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klassiek</string>
+    <string name="remixer_now_playing_classic_tag">Ouer Pixels</string>
+    <string name="remixer_now_playing_art">Albumkuns</string>
+    <string name="remixer_now_playing_art_tag">Die liedjie se omslag</string>
+    <string name="remixer_now_playing_island">Eiland gebruik dit ook</string>
+    <string name="remixer_now_playing_island_summary">Die pil se leier en die kaart se prent</string>
+    <string name="remixer_now_playing_note">Albumkuns verskyn \'n oomblik na elke pasmaak. Totdat dit aankom, of wanneer \'n liedjie geen omslag het nie, verskyn die Pixel 2026-ikoon in sy plek.</string>
+</resources>

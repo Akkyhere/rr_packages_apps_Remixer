@@ -3,4 +3,23 @@
     <string name="volume_page_title">Helitugevuse paneel</string>
     <string name="volume_page_summary">Neoon, klaas, riba või klassikaline RR</string>
     <string name="volume_timeout_title">Peida pärast</string>
+    <string name="volume_previous">Eelmine välimus</string>
+    <string name="volume_next">Järgmine välimus</string>
+    <string name="volume_try">Proovi</string>
+    <string name="volume_chip_left">"Vasak"</string>
+    <string name="volume_chip_ringer">Helinatugevus</string>
+    <string name="volume_chip_ticks">Märgid</string>
+    <string name="volume_chip_percent">Protsent</string>
+    <string-array name="volume_style_descriptions">
+        <item>Standardne paneel</item>
+        <item>Tume, helendava aktsendiääriga</item>
+        <item>Matt ja läbipaistev</item>
+        <item>Üks lai pill, mida lohistad, ilma käepidemeta</item>
+        <item>Ülal üle ekraani, aktsendiribaga</item>
+        <item>Sobib Bento kiirseadetega</item>
+        <item>Sobib Shapes kiirseadetega</item>
+        <item>Õhukesed ääred ja joonikonid</item>
+        <item>Helinasignaal ja liugurid kahes toonis</item>
+        <item>Ühtlane, pehmete äärtega</item>
+    </string-array>
 </resources>

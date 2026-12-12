@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Ցուցադրել եղանակը այն ժամացույցի ոճերում, որտեղ տեղ կա</string>
     <string name="remixer_weather_service">Եղանակի ծառայություն</string>
     <string name="remixer_weather_page_summary">Կողպէկրանի եղանակը և դրա ցուցադրածը</string>
+    <string name="weather_category_source">Աղբյուր</string>
 </resources>

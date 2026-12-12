@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Baris alatan</string>
     <string name="sidebar_tools_summary">Tangkapan skrin dan lampu suluh di bawah aplikasi anda</string>
     <string name="sidebar_footer">Pemegang ialah garis nipis dalam aksen anda; seret untuk mengalihkannya di sepanjang tepi. Dengan gerak isyarat navigasi, ia hanya meliputi bahagiannya sendiri pada tepi, dan kembali berfungsi di tempat lain.</string>
+    <string name="pie_category_where">Tempat ia dibuka</string>
+    <string name="pie_category_look">Gaya</string>
+    <string name="three_finger_swipe_title">Leret ke bawah dengan tiga jari</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Tiada tindakan</item>
+        <item>"Tangkapan skrin"</item>
+        <item>Tangkapan skrin separa</item>
+        <item>"Apl terbaharu"</item>
+        <item>Apl terakhir</item>
+        <item>"Skrin pisah"</item>
+        <item>"Buka kamera"</item>
+        <item>Main atau jeda muzik</item>
+        <item>Tukar mod deringan</item>
+        <item>"Matikan skrin"</item>
+        <item>Pembantu</item>
+    </string-array>
 </resources>

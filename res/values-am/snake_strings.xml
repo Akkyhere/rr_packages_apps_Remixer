@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">እባብ</string>
+    <string name="snake_new_game">አዲስ ጨዋታ</string>
+    <string name="snake_level">ደረጃ</string>
+    <string name="snake_maze">ማዝ</string>
+    <string name="snake_screen">"ማያ"</string>
+    <string name="snake_top_score">ከፍተኛ ውጤት</string>
+    <string name="snake_maze_none">ማዝ የለም</string>
+    <string name="snake_maze_box">ሳጥን</string>
+    <string name="snake_maze_tunnel">ዋሻ</string>
+    <string name="snake_screen_classic">ክላሲክ</string>
+    <string name="snake_screen_blue">"ሰማያዊ"</string>
+    <string name="snake_screen_night">"ማታ"</string>
+    <string name="snake_paused">"ባለበት ቆሟል"</string>
+    <string name="snake_continue">"ቀጥል"</string>
+    <string name="snake_game_over">ጨዋታ ተጠናቋል!</string>
+    <string name="snake_your_score">ውጤትህ</string>
+    <string name="snake_new_top">አዲስ ከፍተኛ ውጤት</string>
+    <string name="snake_top">ከፍተኛ <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">እንደገና ጫወት</string>
+    <string name="snake_menu">"ምናሌ"</string>
+    <string name="snake_info">ደረጃ <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">ለመምራት በማያ ገጹ ላይ ያንሸራትቱ፣ ወይም 2 4 6 8 ይጠቀሙ</string>
+    <string name="snake_back">ወደ Ring sync ተመለስ</string>
+    <string name="snake_key_up">ላይ</string>
+    <string name="snake_key_down">ታች</string>
+    <string name="snake_key_left">"ግራ"</string>
+    <string name="snake_key_right">"ቀኝ"</string>
+    <string name="snake_key_ok">"እሺ"</string>
+</resources>

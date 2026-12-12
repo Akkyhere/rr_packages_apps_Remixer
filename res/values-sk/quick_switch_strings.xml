@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Spúšťač</string>
+    <string name="quick_switch_title">Rýchle prepnutie</string>
+    <string name="quick_switch_intro">Plocha a nedávne aplikácie pochádzajú vždy z jedného spúšťača.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Používa sa"</string>
+    <string name="quick_switch_selected">"Vybrané"</string>
+    <string name="quick_switch_double_tap_title">Dvojklikom uspíte</string>
+    <string name="quick_switch_double_tap_summary">Na prázdnom mieste plochy</string>
+    <string name="quick_switch_hide_pill_title">Skryť navigačnú pilulku</string>
+    <string name="quick_switch_foot">Každý spúšťač má vlastnú plochu. Neónové ikony, Slim a Spin nedávne aplikácie zostanú pri RR Launcher.</string>
+    <string name="quick_switch_restart_into">Reštartovať a použiť <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Prepnúť na <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Telefón reštartuje systém, aby sa prepol. Otvorené aplikácie sa zavrú. Vaša plocha <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> zostane uložená, keď sa vrátite.</string>
+    <string name="quick_switch_confirm_restart">"Reštartovať"</string>
+</resources>

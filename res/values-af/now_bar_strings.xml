@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Verander"</string>
     <string name="now_bar_glance_settings">Google-app-instellings</string>
     <string name="now_bar_glance_settings_summary">Waar At a Glance en sy Sport opgestel word, wanneer die Google-app dit op hierdie toestel aanbied</string>
+    <string name="now_bar_modes">Moenie Steur Nie en modusse</string>
+    <string name="now_bar_modes_summary">Die modus wat aan is en wanneer dit eindig</string>
+    <string name="now_bar_above_fingerprint">Bo die vingerafdruksensor</string>
+    <string name="now_bar_above_fingerprint_summary">Hou die balk skoon van die vingerafdrukikoon</string>
+    <string name="now_bar_show_activities">Aktiwiteite</string>
+    <string name="now_bar_show_live">Lewendig</string>
+    <string name="now_bar_show_device">"Toestel"</string>
 </resources>

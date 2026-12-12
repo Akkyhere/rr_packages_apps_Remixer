@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Рядок інструментів</string>
     <string name="sidebar_tools_summary">Знімок екрана та ліхтарик під вашими застосунками</string>
     <string name="sidebar_footer">Ручка — тонка лінія у колорі акценту; перетягніть її, щоб перемістити вздовж краю. За жестової навігації вона займає лише свою ділянку краю, а «назад» працює в решті місць.</string>
+    <string name="pie_category_where">Де відкривається</string>
+    <string name="pie_category_look">Образ</string>
+    <string name="three_finger_swipe_title">Проведення трьома пальцями вниз</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Немає дії</item>
+        <item>"Знімок екрана"</item>
+        <item>Знімок частини екрана</item>
+        <item>"Нещодавні додатки"</item>
+        <item>Останній додаток</item>
+        <item>"Розділити екран"</item>
+        <item>"Відкрити камеру"</item>
+        <item>Відтворити або призупинити музику</item>
+        <item>Змінити режим дзвінка</item>
+        <item>"Вимкнений екран"</item>
+        <item>"Асистент"</item>
+    </string-array>
 </resources>

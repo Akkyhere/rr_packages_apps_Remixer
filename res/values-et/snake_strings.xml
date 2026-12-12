@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Madu"</string>
+    <string name="snake_new_game">Uus mäng</string>
+    <string name="snake_level">Tase</string>
+    <string name="snake_maze">Labürint</string>
+    <string name="snake_screen">"Ekraan"</string>
+    <string name="snake_top_score">Parim tulemus</string>
+    <string name="snake_maze_none">Ilma labürintita</string>
+    <string name="snake_maze_box">Kast</string>
+    <string name="snake_maze_tunnel">Tunnel</string>
+    <string name="snake_screen_classic">Klassikaline</string>
+    <string name="snake_screen_blue">"Sinine"</string>
+    <string name="snake_screen_night">Öö</string>
+    <string name="snake_paused">"Peatatud"</string>
+    <string name="snake_continue">"Jätka"</string>
+    <string name="snake_game_over">Mäng läbi!</string>
+    <string name="snake_your_score">Sinu tulemus</string>
+    <string name="snake_new_top">Uus parim tulemus</string>
+    <string name="snake_top">Parim <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Mängi uuesti</string>
+    <string name="snake_menu">"Menüü"</string>
+    <string name="snake_info">Tase <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Juhtimiseks pühi ekraanil või kasuta klahve 2 4 6 8</string>
+    <string name="snake_back">Tagasi Ring sync juurde</string>
+    <string name="snake_key_up">Üles</string>
+    <string name="snake_key_down">Alla</string>
+    <string name="snake_key_left">"Vasak"</string>
+    <string name="snake_key_right">"Parem"</string>
+    <string name="snake_key_ok">OK</string>
+</resources>

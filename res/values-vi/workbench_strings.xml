@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Bàn làm việc</string>
+    <string name="workbench_settings_summary">Tối đa năm ứng dụng gần đây trên một màn hình</string>
+    <string name="workbench_feature">Bàn làm việc</string>
+    <string name="workbench_feature_summary">Dùng các ứng dụng gần đây cùng lúc trên một màn hình</string>
+    <string name="workbench_stage_off">Bàn làm việc đang tắt</string>
+    <string name="workbench_stage_left">Dải bên trái</string>
+    <string name="workbench_stage_top">Dải phía trên</string>
+    <string name="workbench_stage_flat">Cửa sổ nhỏ phẳng</string>
+    <string name="workbench_stage_clipped">Cửa sổ nhỏ bị cắt</string>
+    <string name="workbench_stage_tilted">Cửa sổ nhỏ nghiêng</string>
+    <string name="workbench_layout">Bố cục mặc định</string>
+    <string name="workbench_layout_left">Bên trái</string>
+    <string name="workbench_layout_left_summary">Cửa sổ nhỏ xếp thành cột</string>
+    <string name="workbench_layout_top">Phía trên</string>
+    <string name="workbench_layout_top_summary">Cửa sổ nhỏ xếp thành hàng</string>
+    <string name="workbench_windows">Cửa sổ nhỏ</string>
+    <string name="workbench_windows_flat">Phẳng</string>
+    <string name="workbench_windows_clipped">Bị cắt</string>
+    <string name="workbench_windows_tilted">Nghiêng</string>
+    <string name="workbench_ways_in">Cách mở</string>
+    <string name="workbench_recents_menu">Trình đơn Gần đây</string>
+    <string name="workbench_recents_menu_summary">Gửi đến bàn làm việc từ trình đơn của ứng dụng</string>
+    <string name="workbench_tile_title">Ô cài đặt nhanh</string>
+    <string name="workbench_tile_summary">Ô Bàn làm việc trong cài đặt nhanh</string>
+    <string name="workbench_shortcut_title">Phím tắt trên màn hình chính</string>
+    <string name="workbench_shortcut_summary">Biểu tượng Bàn làm việc trên màn hình chính</string>
+    <string name="workbench_shortcut_unavailable">Trình khởi chạy này không ghim được phím tắt</string>
+    <string name="workbench_add">Thêm</string>
+    <string name="workbench_added">Đã thêm</string>
+    <string name="workbench_tile_adding">Đang thêm Bàn làm việc vào cài đặt nhanh</string>
+    <string name="workbench_shortcut_off">Bàn làm việc đang tắt</string>
+    <string name="workbench_shortcut_request">Chọn nơi đặt phím tắt Bàn làm việc</string>
+    <string name="workbench_add_failed">Không thể thêm theo cách đó</string>
+    <string name="workbench_save_failed">Không thể lưu cài đặt Bàn làm việc đó</string>
+</resources>

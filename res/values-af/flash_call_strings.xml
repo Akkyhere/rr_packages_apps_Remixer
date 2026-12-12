@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Inkomende oproepe"</string>
+    <string name="flashlight_on_call_title">Laat flitslig knipper by inkomende oproep</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ignoreer Moenie Steur Nie</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Knipper selfs wanneer Moenie Steur Nie aktief is</string>
+    <string name="flashlight_on_call_rate_title">Knipperspoed</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Gedeaktiveer"</item>
+        <item>Wanneer dit lui</item>
+        <item>Wanneer die luider stil is</item>
+        <item>Wanneer heeltemal stil (geen luider of vibrasie nie)</item>
+        <item>"Altyd"</item>
+    </string-array>
+</resources>

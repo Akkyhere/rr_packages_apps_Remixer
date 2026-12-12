@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">தீவு</string>
+    <string name="island_summary">கேமராவைச் சுற்றியுள்ள நேரடி செயல்பாடுகள்</string>
+    <string name="island_show">Island ஐக் காட்டு</string>
+    <string name="island_preview">முன்னோட்டம்: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"எல்லாம்"</string>
+    <string name="island_size">"அளவு"</string>
+    <string name="island_pill">பில்</string>
+    <string name="island_pill_summary">Island எவ்வளவு நீளம் என்பது. 100 நிலையானது</string>
+    <string name="island_thickness">தடிமன்</string>
+    <string name="island_thickness_summary">Island எவ்வளவு உயரம் என்பது. குறைத்தால் மெல்லியதாகும்</string>
+    <string name="island_lens">கேமரா கட்அவுட்</string>
+    <string name="island_lens_summary">கேமரா கட்அவுட்டைச் சுற்றியுள்ள வட்டம். 100 கட்அவுட்டுடன் பொருந்தும், அது எப்போதும் மறைக்கப்பட்டிருக்கும்</string>
+    <string name="island_look">தோற்றம்</string>
+    <string name="island_rim">விளிம்பு நிறம்</string>
+    <string name="island_apply">"பயன்படுத்து"</string>
+    <string name="island_applied">பயன்படுத்தப்பட்டது</string>
+    <string name="island_sweep">ஸ்வீப்</string>
+    <string name="island_surface">மேற்பரப்பு</string>
+    <string name="island_rim_strength">விளிம்பு ஒளியின் வலிமை</string>
+    <string name="island_rim_strength_summary">pill மற்றும் திறந்த அட்டையைச் சுற்றிய வெளிப்புறக் கோட்டின் தீவிரம்</string>
+    <string name="island_card_density">அட்டை அடர்த்தி</string>
+    <string name="island_motion">இயக்கமும் சைகைகளும்</string>
+    <string name="island_motion_summary">அதன் பயன்பாட்டிலிருந்து முகப்புக்குச் செல்லும்போது</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">இரண்டாவது செயல்பாடு குமிழாகப் பிரியும்</string>
+    <string name="island_card_swipe">அட்டை பக்கவாட்டு ஸ்வைப்</string>
+    <string name="island_bubble_swipe">குமிழ் பக்கவாட்டு ஸ்வைப்</string>
+    <string name="island_tap_action">தட்டல் செயல்</string>
+    <string name="island_hold_action">நீண்ட அழுத்த செயல்</string>
+    <string name="island_card_timeout">அட்டை தானாக மடங்குதல்</string>
+    <string name="island_sweep_category">விளிம்பு ஸ்வீப்</string>
+    <string name="island_sweep_glow">நிலைப் பட்டி ஸ்வீப் ஒளி</string>
+    <string name="island_sweep_glow_summary">தேர்ந்தெடுத்த island நிகழ்வுகளில் சுருக்கமான விளிம்பு ஒளிச் சுழற்சி</string>
+    <string name="island_sweep_color">ஸ்வீப் நிறம்</string>
+    <string name="island_sweep_style">ஸ்வீப் பாணி</string>
+    <string name="island_sweep_events">ஸ்வீப் தூண்டுதல்கள்</string>
+    <string name="island_shows">எவை காட்டப்படும்</string>
+    <string name="island_shows_ringer">ரிங்கர்</string>
+    <string name="island_calls_messages">அழைப்புகளும் செய்திகளும்</string>
+    <string name="island_photo_first">முதலில் புகைப்படம்</string>
+    <string name="island_photo_first_summary">அழைப்பவர் அல்லது அனுப்புநரின் புகைப்படம் 3 விநாடிகளுக்குப் பிறகு பயன்பாட்டு ஐகான்</string>
+    <string name="island_messages_popup">பாப்-அப்களுக்கு பதிலாக செய்திகள்</string>
+    <string name="island_messages_popup_summary">உரையாடல்கள் heads-up ஆக இல்லாமல் island இல் காட்டப்படும்</string>
+    <string name="island_message_preview">செய்தி முன்னோட்டம்</string>
+    <string name="island_message_preview_summary">யார் அனுப்பியவர் மட்டுமல்ல, செய்தி என்ன சொல்கிறது என்பதையும் காட்டு</string>
+    <string name="island_all_popups">அனைத்து பாப்-அப் அறிவிப்புகளும்</string>
+    <string name="island_all_popups_summary">பாதுகாப்பான வடிகட்டியைப் பயன்படுத்தி heads-up எச்சரிக்கைகளை island க்கு அனுப்பு</string>
+    <string name="island_extras">அட்டை கூடுதல்கள்</string>
+    <string name="island_music_art_blur">மங்கலான ஆல்பம் பின்னணி</string>
+    <string name="island_music_art_blur_summary">இசை அட்டைக்குப் பின்னால் மென்மையான அட்டைப்படம் வண்ணச் சாயல்</string>
+    <string name="island_charging_persistent">சார்ஜ் ஆகும்போதும் வைத்திரு</string>
+    <string name="island_charging_persistent_summary">துண்டிக்கும் வரை நிலைப் பட்டியில் இருக்கும்</string>
+    <string name="island_buds_persistent">காதணிகளை island இல் வைத்திரு</string>
+    <string name="island_buds_persistent_summary">முடக்கத்தில் சுருக்கமான இணைப்பு அறிவிப்பு; இயக்கத்தில் இணைந்திருக்கும் வரை இருக்கும்</string>
+    <string name="island_battery">"பேட்டரி"</string>
+    <string name="island_calm_bars">அமைதியான பட்டைகள்</string>
+    <string name="island_calm_bars_summary">இசைப் பட்டைகள் ஆல்பம் நிறத்தில் அசையாமல் இருக்கும்</string>
+    <string name="island_hide_fullscreen">முழுத்திரை பயன்பாடுகளில் மறை</string>
+    <string name="island_hide_fullscreen_summary">விளையாட்டுகளும் வீடியோவும் முழுத் திரையைப் பயன்படுத்தும்</string>
+    <string name="island_fullscreen_mode">முழுத்திரை நடத்தை</string>
+    <string name="island_hide_landscape">நிலப்பரப்பில் மறை</string>
+    <string name="island_footer">எதுவும் மாறாதபோது எதுவும் வரையப்படாது. நேரங்கள் ஒரு விநாடிக்கு ஒருமுறை, நீங்கள் அவற்றைப் பார்க்கும்போது மட்டுமே ஓடும்.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>கண்ணாடி</item>
+        <item>நியான்</item>
+        <item>Ghost</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"செயல்பாடு"</item>
+        <item>உச்சரிப்பு</item>
+        <item>"சாம்பல்"</item>
+        <item>"ஆஃப்"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>டைனமிக் Monet டின்ட்</item>
+        <item>Pitch AMOLED கருப்பு</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>சுருக்கம்</item>
+        <item>நிலையானது</item>
+        <item>விசாலமான</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>பறந்து வரும்</item>
+        <item>உயர்த்து</item>
+        <item>உறிஞ்சு</item>
+        <item>"ஆஃப்"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>ஸ்மார்ட் (ஒன்றை நிராகரி, பலவற்றைப் பக்கமிடு)</item>
+        <item>எப்போதும் நிராகரி</item>
+        <item>அட்டைகளை மட்டும் மாற்று</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"நிராகரி"</item>
+        <item>முதன்மை பில்லுடன் மாற்று</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>அட்டையைத் திற</item>
+        <item>"பயன்பாட்டைத் திற"</item>
+        <item>முதன்மை செயல் (இயக்கு/இடைநிறுத்து)</item>
+        <item>ரிங்கிற்குச் சுருக்கு</item>
+        <item>"நிராகரி"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"ஆஃப்"</item>
+        <item>"5 வினாடிகள்"</item>
+        <item>8 வினாடிகள்</item>
+        <item>"15 வினாடிகள்"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>செயல்பாடு / ஆல்பம் நிறம்</item>
+        <item>உச்சரிப்பு நிறம்</item>
+        <item>பிரிஸம் நிறமாலை</item>
+        <item>முழு வெள்ளை</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>கூர்மையான (0.9 வி)</item>
+        <item>சமநிலையான (1.2 வி)</item>
+        <item>மிருதுவான (1.8 வி)</item>
+        <item>இரட்டை சுழற்சி</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"புதிய விழிப்பூட்டல்கள்"</item>
+        <item>பாடல் மாற்றம்</item>
+        <item>"சார்ஜ் ஆகிறது"</item>
+        <item>அட்டை திறப்பு</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>அனைத்தையும் மறை</item>
+        <item>அழைப்புகள் மற்றும் அவசர எச்சரிக்கைகள் மட்டும்</item>
+        <item>கேமரா வளையம் மட்டும்</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"இசை"</item>
+        <item>செய்தி அனுப்பு</item>
+        <item>டைமர்</item>
+        <item>அழைப்பு</item>
+        <item>"சார்ஜ் ஆகிறது"</item>
+        <item>மதிப்பெண்</item>
+        <item>"அன்லாக்"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"இசை"</item>
+        <item>செய்திகள்</item>
+        <item>"அழைப்புகள்"</item>
+        <item>டைமர்கள்</item>
+        <item>நொடிக்கணக்கி</item>
+        <item>"ஸ்கிரீன் ரெக்கார்டு"</item>
+        <item>"சார்ஜ் ஆகிறது"</item>
+        <item>நேரடி மதிப்பெண்கள்</item>
+        <item>வழிசெலுத்தல்</item>
+        <item>நேரடி புதுப்பிப்புகள்</item>
+        <item>குரல் பதிவு</item>
+        <item>"அன்லாக்"</item>
+        <item>விழிப்பூட்டி நகர்த்தி</item>
+        <item>ஒளிவிளக்கு</item>
+        <item>"பதிவிறக்கங்கள்"</item>
+        <item>இயர்பட்கள்</item>
+        <item>"ஹாட்ஸ்பாட்"</item>
+        <item>VPN</item>
+        <item>"பாடல் விவரம்"</item>
+        <item>"அலைபரப்பு"</item>
+        <item>"பேட்டரி குறைவாக உள்ளது"</item>
+        <item>"தொந்தரவு செய்ய வேண்டாம்"</item>
+        <item>"கிளிப்போர்டு"</item>
+    </string-array>
+</resources>

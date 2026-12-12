@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">ટૂલ્સની હાર</string>
     <string name="sidebar_tools_summary">તમારી ઍપ્સ નીચે સ્ક્રીનશૉટ અને ફ્લેશલાઇટ</string>
     <string name="sidebar_footer">હૅન્ડલ એ તમારા એક્સેન્ટ રંગની પાતળી રેખા છે; તેને કિનારી સાથે ખસેડવા ખેંચો. જેસ્ચર નૅવિગેશનમાં તે કિનારીના પોતાના ભાગમાં જ રહે છે, અને બીજે બધે બૅક કામ કરે છે.</string>
+    <string name="pie_category_where">ક્યાં ખુલે છે</string>
+    <string name="pie_category_look">લૂક</string>
+    <string name="three_finger_swipe_title">ત્રણ આંગળી નીચે સ્વાઇપ</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>કોઈ ક્રિયા નહીં</item>
+        <item>"સ્ક્રીનશૉટ"</item>
+        <item>આંશિક સ્ક્રીનશૉટ</item>
+        <item>"તાજેતરની ઍપ"</item>
+        <item>છેલ્લી ઍપ</item>
+        <item>"સ્ક્રીનને વિભાજિત કરો"</item>
+        <item>"કૅમેરા ખોલો"</item>
+        <item>સંગીત ચલાવો અથવા થોભાવો</item>
+        <item>રિંગર મોડ બદલો</item>
+        <item>"સ્ક્રીન બંધ કરો"</item>
+        <item>સહાયક</item>
+    </string-array>
 </resources>

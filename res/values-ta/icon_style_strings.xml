@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">சிக்னல் &amp; Wi-Fi ஐகான்கள்</string>
+    <string name="remixer_signal_icon">மொபைல் சிக்னல்</string>
+    <string name="remixer_wifi_icon">"வைஃபை"</string>
+    <string name="remixer_icon_deck_signal">சிக்னல்</string>
+    <string name="remixer_icon_style_stock">இயல்பு</string>
+    <string name="remixer_icon_style_signal_deck">சிக்னல் டெக்</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi டெக்</string>
+    <string name="remixer_icon_style_deck_description">%1$s டெக்: %2$s</string>
+    <string name="remixer_icon_style_previous">முந்தைய பாணி</string>
+    <string name="remixer_icon_style_next">அடுத்த பாணி</string>
+    <string name="remixer_icon_style_matched">பொருந்திய இணை</string>
+    <string name="remixer_icon_style_mixed">கலந்து பொருத்து</string>
+    <string name="remixer_icon_style_link">சிக்னலையும் Wi-Fi-ஐயும் பொருத்தமாக வை</string>
+    <string name="remixer_icon_style_unlink">சிக்னல் மற்றும் Wi-Fi பாணிகளைக் கலக்கு</string>
+    <string name="remixer_icon_style_level">வலிமை %1$d</string>
+    <string name="remixer_icon_style_weaker">பலவீனமான சிக்னல்</string>
+    <string name="remixer_icon_style_stronger">வலுவான சிக்னல்</string>
+    <string name="remixer_icon_style_no_internet">இணையம் இல்லை எனக் காட்டு</string>
+    <string name="remixer_icon_style_apply">"பயன்படுத்து"</string>
+    <string name="remixer_icon_style_applied">பயன்படுத்தப்பட்டது</string>
+    <string name="remixer_icon_style_restart_title">System UI-ஐ மறுதொடக்கம் செய்யவா?</string>
+    <string name="remixer_icon_style_restart_message">புதிய ஐகான்களை ஏற்ற நிலைப் பட்டி மறுதொடக்கம் செய்யப்படும்.</string>
+    <string name="remixer_icon_style_sims_title">தனித்தனி SIM ஐகான்கள்</string>
+    <string name="remixer_icon_style_sims_summary">Android-இன் அடுக்கப்பட்ட ஐகானுக்குப் பதிலாக, ஒவ்வொரு SIM-க்கும் உங்கள் பாணியில் தனி ஐகான்</string>
+    <string name="remixer_icon_style_restart">"மீண்டும் தொடங்கு"</string>
+    <string name="remixer_icon_style_failed">ஐகான்களை மாற்ற முடியவில்லை</string>
+</resources>

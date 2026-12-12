@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Her zaman açık ekran"</string>
+    <string name="aod_mode">Ne zaman görünsün</string>
+    <string name="aod_mode_settings">Ayarlarda belirlendiği gibi</string>
+    <string name="aod_mode_all_day">"Tüm gün"</string>
+    <string name="aod_mode_scheduled">"Planlandı"</string>
+    <string name="aod_mode_tap_lift">Dokunma veya kaldırma</string>
+    <string name="aod_mode_notifications">Yalnızca yeni bildirimler</string>
+    <string name="aod_mode_scheduled_window">Zamanlandı · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Başlangıç</string>
+    <string name="aod_to">Bitiş</string>
+    <string name="aod_face">"Yüz"</string>
+    <string name="aod_minmode_title">Minimum sürekli açık ekran modu</string>
+    <string name="aod_minmode_summary">Google Haritalar gibi desteklenen uygulamaların sürekli açık ekran yerine düşük güçlü bir ekran göstermesine izin ver</string>
+    <string name="aod_footer">Tüm gün, Dokununca veya kaldırınca ve Yalnızca yeni bildirimler, sürekli açık ekran ayarlarını yalnızca bir kez değiştirir; bunları daha sonra Ayarlar\'dan değiştirebilirsiniz. Zamanlandı seçeneği, başlangıç saatinde ekran bir sonraki kapanışta sürekli açık ekranı açar ve bitiş saatinde kapatır. Nightstand çalışırken veya Pil tasarrufu sürekli açık ekranı duraklatırken bekler.</string>
+</resources>

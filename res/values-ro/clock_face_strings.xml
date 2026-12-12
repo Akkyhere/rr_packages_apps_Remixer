@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Repornești ecranul de blocare?</string>
     <string name="clock_faces_restart_message">Trecerea între ceasul sistemului și stilurile personalizate repornește SystemUI. Ecranul se stinge o secundă.</string>
     <string name="clock_faces_note">Previzualizările sunt desenate de SystemUI pe imaginea de fundal a ecranului de blocare. Culoarea, dimensiunea și poziția schimbă imediat ecranul de blocare.</string>
+    <string name="clock_faces_grid">Ceasuri în grilă</string>
+    <string name="clock_faces_grid_tower">Data deasupra unei linii înalte.</string>
+    <string name="clock_faces_grid_pillar">Ora deasupra minutului. Minutul ia a doua culoare.</string>
+    <string name="clock_faces_grid_stagger">Patru cifre, perechea din dreapta ridicată cu 46 dp.</string>
+    <string name="clock_faces_grid_block">Ca Tower, fără două puncte și cu colțuri pătrate.</string>
+    <string name="clock_faces_grid_gala">Orele deasupra minutelor, în cifre serif late.</string>
+    <string name="clock_faces_grid_column">Patru cifre așezate una peste alta, cu data la mijloc.</string>
+    <string name="clock_faces_grid_marquee">Data deasupra unei ore mari, centrate.</string>
+    <string name="clock_faces_grid_ledger">Data, linia de informații și ora, toate pe o margine.</string>
+    <string name="clock_faces_grid_stack">Ora deasupra minutului pe o margine.</string>
+    <string name="clock_faces_grid_ticker">Un rând: ora, ziua și informațiile, o dată mare și subțire.</string>
+    <string name="clock_faces_grid_card">Ziua și informațiile, ora, apoi o dată mare.</string>
+    <string name="clock_faces_color_hue">"Tonalitate"</string>
+    <string name="clock_faces_brightness">"Luminozitate"</string>
+    <string name="clock_faces_brightness_value">Luminozitate · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Text</string>
+    <string name="clock_faces_weight">Grosime</string>
+    <string name="clock_faces_weight_value">Grosime · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Grosime · Cea a cadranului</string>
+    <string name="clock_faces_weight_drawn">Grosimea stabilește lățimea liniei cifrelor desenate.</string>
+    <string name="clock_faces_typeface">Font</string>
+    <string name="clock_faces_grid_size_hint">Coloane × rânduri pe grila ecranului de blocare</string>
+    <string name="clock_faces_grid_position">Poziție</string>
+    <string name="clock_faces_grid_left">"Stânga"</string>
+    <string name="clock_faces_grid_center">Centru</string>
+    <string name="clock_faces_grid_right">"Dreapta"</string>
+    <string name="clock_faces_info">Linie de informații</string>
+    <string name="clock_faces_info_off">"Dezactivat"</string>
+    <string name="clock_faces_info_own">Textul tău</string>
+    <string name="clock_faces_info_countdown">Numărătoare inversă</string>
+    <string name="clock_faces_info_text">Text</string>
+    <string name="clock_faces_info_text_empty">Atinge ca să scrii o linie sub ceas</string>
+    <string name="clock_faces_info_label">Etichetă</string>
+    <string name="clock_faces_info_label_empty">"Niciuna"</string>
+    <string name="clock_faces_info_date">"Data"</string>
+    <string name="clock_faces_info_date_empty">Alege ziua până la care numeri</string>
+    <string name="clock_faces_give_way">Lasă loc pentru notificări</string>
+    <string name="clock_faces_give_way_summary">Se micșorează când apar notificările sau playerul media și alunecă în ecranul ambiental</string>
+    <string name="clock_faces_give_way_size">Dimensiune cu notificări</string>
+    <string name="clock_faces_give_way_size_value">Dimensiune cu notificări · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Ceasurile în grilă trec la următoarea dimensiune mai mică, dacă există una.</string>
+    <string name="clock_faces_aod_title">Cadran ambiental</string>
+    <string name="clock_faces_aod_same">La fel ca ecranul de blocare</string>
+    <string name="clock_faces_aod_same_desc">Cadranul ecranului de blocare, așa cum îl desenează ecranul ambiental</string>
+    <string name="clock_faces_aod_system">Ceasul de sistem își păstrează aspectul propriu pentru ecranul ambiental. Alege un cadran personalizat din Cadrane de ceas ca să folosești unul aici.</string>
+    <string name="clock_faces_aod_note">Fiecare cadran este desenat așa cum îl afișează ecranul ambiental: alb și puțin estompat. Dimensiunea, poziția, grosimea și linia de informații vin din Cadrane de ceas. Cadranul apare când ecranul trece în mod ambiental și revine când se trezește.</string>
 </resources>

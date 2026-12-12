@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Signaali &amp; WiFi ikoonid</string>
+    <string name="remixer_signal_icon">Mobiilside signaal</string>
+    <string name="remixer_wifi_icon">"WiFi"</string>
+    <string name="remixer_icon_deck_signal">Signaal</string>
+    <string name="remixer_icon_style_stock">Vaikimisi</string>
+    <string name="remixer_icon_style_signal_deck">Signaali pakk</string>
+    <string name="remixer_icon_style_wifi_deck">WiFi pakk</string>
+    <string name="remixer_icon_style_deck_description">%1$s pakk: %2$s</string>
+    <string name="remixer_icon_style_previous">Eelmine stiil</string>
+    <string name="remixer_icon_style_next">Järgmine stiil</string>
+    <string name="remixer_icon_style_matched">Sobiv paar</string>
+    <string name="remixer_icon_style_mixed">Sega &amp; sobita</string>
+    <string name="remixer_icon_style_link">Hoia signaal ja WiFi sobivana</string>
+    <string name="remixer_icon_style_unlink">Sega signaali ja WiFi stiile</string>
+    <string name="remixer_icon_style_level">Tugevus %1$d</string>
+    <string name="remixer_icon_style_weaker">Nõrgem signaal</string>
+    <string name="remixer_icon_style_stronger">Tugevam signaal</string>
+    <string name="remixer_icon_style_no_internet">Kuva interneti puudumine</string>
+    <string name="remixer_icon_style_apply">"Rakenda"</string>
+    <string name="remixer_icon_style_applied">Rakendatud</string>
+    <string name="remixer_icon_style_restart_title">Kas taaskäivitada süsteemi kasutajaliides?</string>
+    <string name="remixer_icon_style_restart_message">Olekuriba käivitub uuesti, et laadida uued ikoonid.</string>
+    <string name="remixer_icon_style_sims_title">Eraldi SIM-ikoonid</string>
+    <string name="remixer_icon_style_sims_summary">Igal SIM-kaardil on oma ikoon sinu stiilis Androidi virnastatud ikooni asemel</string>
+    <string name="remixer_icon_style_restart">"Taaskäivita"</string>
+    <string name="remixer_icon_style_failed">Ikoonide muutmine ebaõnnestus</string>
+</resources>

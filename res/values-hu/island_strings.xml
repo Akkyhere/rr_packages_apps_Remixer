@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Sziget</string>
+    <string name="island_summary">Aktív tevékenységek a kamera körül</string>
+    <string name="island_show">Sziget megjelenítése</string>
+    <string name="island_preview">Előnézet: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Összes"</string>
+    <string name="island_size">"Méret"</string>
+    <string name="island_pill">Pirula</string>
+    <string name="island_pill_summary">A sziget hossza. A 100 a szokásos</string>
+    <string name="island_thickness">Vastagság</string>
+    <string name="island_thickness_summary">A sziget magassága. Alacsonyabb érték vékonyabbá teszi</string>
+    <string name="island_lens">Kameravágás</string>
+    <string name="island_lens_summary">A kameravágás körüli kör. A 100 a vágással egyezik meg, és mindig takarja azt</string>
+    <string name="island_look">Stílus</string>
+    <string name="island_rim">Keret színe</string>
+    <string name="island_apply">"Alkalmaz"</string>
+    <string name="island_applied">Alkalmazva</string>
+    <string name="island_sweep">Körbefutás</string>
+    <string name="island_surface">Felület</string>
+    <string name="island_rim_strength">Keretfény erőssége</string>
+    <string name="island_rim_strength_summary">A pill és a kinyitott kártya körüli körvonal intenzitása</string>
+    <string name="island_card_density">Kártya sűrűsége</string>
+    <string name="island_motion">Mozgás és kézmozdulatok</string>
+    <string name="island_motion_summary">Ha az appjából visszalép a kezdőképernyőre</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Egy második tevékenység buborékként válik le</string>
+    <string name="island_card_swipe">Kártya oldalirányú húzása</string>
+    <string name="island_bubble_swipe">Buborék oldalirányú húzása</string>
+    <string name="island_tap_action">Koppintás művelete</string>
+    <string name="island_hold_action">Hosszú nyomás művelete</string>
+    <string name="island_card_timeout">Kártya automatikus összecsukása</string>
+    <string name="island_sweep_category">Széli végigfutás</string>
+    <string name="island_sweep_glow">Állapotsori fényfutás</string>
+    <string name="island_sweep_glow_summary">Rövid széli fényköriség a kiválasztott sziget-eseményeknél</string>
+    <string name="island_sweep_color">Futás színe</string>
+    <string name="island_sweep_style">Futás stílusa</string>
+    <string name="island_sweep_events">Futás kiváltói</string>
+    <string name="island_shows">Mit jelenítsen meg</string>
+    <string name="island_shows_ringer">Csengés</string>
+    <string name="island_calls_messages">Hívások és üzenetek</string>
+    <string name="island_photo_first">Először a fotó</string>
+    <string name="island_photo_first_summary">A hívó vagy küldő fotója 3 másodpercig, utána az app ikonja</string>
+    <string name="island_messages_popup">Üzenetek előugró ablak helyett</string>
+    <string name="island_messages_popup_summary">A beszélgetések a szigeten jelennek meg, nem felugró értesítésként</string>
+    <string name="island_message_preview">Üzenet előnézete</string>
+    <string name="island_message_preview_summary">Mutassa, mit ír az üzenet, ne csak a feladót</string>
+    <string name="island_all_popups">Minden előugró értesítés</string>
+    <string name="island_all_popups_summary">A felugró értesítéseket a biztonságos szűrővel a szigetre irányítja</string>
+    <string name="island_extras">Kártya extrák</string>
+    <string name="island_music_art_blur">Elmosott albumháttér</string>
+    <string name="island_music_art_blur_summary">Finom borítószín-árnyalat a Zene kártya mögött</string>
+    <string name="island_charging_persistent">Töltés közben megtartás</string>
+    <string name="island_charging_persistent_summary">Maradjon az állapotsorban, amíg ki nincs húzva</string>
+    <string name="island_buds_persistent">Fülhallgató megtartása a szigeten</string>
+    <string name="island_buds_persistent_summary">Ki: rövid csatlakozási üzenet; Be: csatlakozva marad</string>
+    <string name="island_battery">"Akkumulátor"</string>
+    <string name="island_calm_bars">Nyugodt sávok</string>
+    <string name="island_calm_bars_summary">A zenei sávok mozdulatlanok maradnak az albumszínben</string>
+    <string name="island_hide_fullscreen">Elrejtés teljes képernyős appokban</string>
+    <string name="island_hide_fullscreen_summary">A játékok és videók a teljes képernyőt megtartják</string>
+    <string name="island_fullscreen_mode">Teljes képernyős viselkedés</string>
+    <string name="island_hide_landscape">Elrejtés fekvő módban</string>
+    <string name="island_footer">Nem rajzol semmit, amíg nincs változás. Az időzítők másodpercenként ketyegnek, és csak akkor, ha látható-</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Üveg</item>
+        <item>Neon</item>
+        <item>Szellem</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Tevékenység"</item>
+        <item>Kiemelés</item>
+        <item>"Szürke"</item>
+        <item>"Ki"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dinamikus Monet-árnyalat</item>
+        <item>Tiszta AMOLED fekete</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Kompakt</item>
+        <item>Normál</item>
+        <item>Tágas</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Berepülés</item>
+        <item>Emelés</item>
+        <item>Elnyelés</item>
+        <item>"Ki"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Intelligens (egyet elvetés, többet lapozás)</item>
+        <item>Mindig elvetés</item>
+        <item>Csak kártyák váltása</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Elvetés"</item>
+        <item>Csere a fő pillel</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Nyitott kártya</item>
+        <item>"Alkalmazás indítása"</item>
+        <item>Elsődleges művelet (lejátszás/szünet)</item>
+        <item>Kicsinyítés gyűrűvé</item>
+        <item>"Elvetés"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Ki"</item>
+        <item>"5 másodperc"</item>
+        <item>8 másodperc</item>
+        <item>"15 másodperc"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Tevékenység / albumszín</item>
+        <item>Kiemelőszín</item>
+        <item>Prizma spektrum</item>
+        <item>Tiszta fehér</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Éles (0,9 mp)</item>
+        <item>Kiegyensúlyozott (1,2 mp)</item>
+        <item>Selymes (1,8 mp)</item>
+        <item>Kettős keringés</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Új értesítések"</item>
+        <item>Számváltás</item>
+        <item>"Töltés"</item>
+        <item>Kártya megnyitása</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Összes elrejtése</item>
+        <item>Csak hívások és kritikus riasztások</item>
+        <item>Csak szellem kameragyűrű</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Zene"</item>
+        <item>Üzenet</item>
+        <item>Időzítő</item>
+        <item>Hívás</item>
+        <item>"Töltés"</item>
+        <item>Pontszám</item>
+        <item>"Feloldás"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Zene"</item>
+        <item>"Üzenetek"</item>
+        <item>"Hívások"</item>
+        <item>Időzítők</item>
+        <item>Stopperóra</item>
+        <item>"Képernyőrögzítés"</item>
+        <item>"Töltés"</item>
+        <item>Élő eredmények</item>
+        <item>Navigáció</item>
+        <item>Élő frissítések</item>
+        <item>Hangfelvétel</item>
+        <item>"Feloldás"</item>
+        <item>Riasztási csúszka</item>
+        <item>Zseblámpa</item>
+        <item>"Letöltések"</item>
+        <item>Fülhallgató</item>
+        <item>"Hotspot"</item>
+        <item>VPN</item>
+        <item>Most játszott</item>
+        <item>"Tartalomátküldés"</item>
+        <item>"Alacsony töltöttség"</item>
+        <item>"Ne zavarjanak"</item>
+        <item>"Vágólap"</item>
+    </string-array>
+</resources>

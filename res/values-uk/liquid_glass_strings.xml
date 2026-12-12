@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Суцільний у режимі економії заряду</string>
     <string name="liquid_glass_battery_saver_summary">Вимикає скло, поки ввімкнено режим економії заряду</string>
     <string name="liquid_glass_footer">Скло також вимикається, коли телефон дуже нагрітий.</string>
+    <string name="liquid_glass_island_title">Острів RR</string>
+    <string name="liquid_glass_island_summary">Смужка та її картки, якщо вигляд острова — Glass</string>
+    <string name="liquid_glass_folders_title">Папки на головному екрані</string>
+    <string name="liquid_glass_folders_summary">Папки, коли вони відкриті</string>
+    <string name="liquid_glass_folder_cards_title">Картки папок на головному екрані</string>
+    <string name="liquid_glass_folder_cards_summary">Закриті папки на головному екрані та в доку</string>
+    <string name="liquid_glass_folder_cards_category">Картки папок</string>
+    <string name="liquid_glass_folder_card_opacity_title">Непрозорість</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Наскільки картки закривають фоновий малюнок, із склом або без нього</string>
 </resources>

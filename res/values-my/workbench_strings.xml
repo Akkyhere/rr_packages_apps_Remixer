@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Workbench</string>
+    <string name="workbench_settings_summary">လတ်တလော အက်ပ်ငါးခုအထိ ဖန်သားပြင်တစ်ခုတည်းတွင်</string>
+    <string name="workbench_feature">Workbench</string>
+    <string name="workbench_feature_summary">လတ်တလော အက်ပ်များကို ဖန်သားပြင်တစ်ခုတည်းတွင် အတူသုံးရန်</string>
+    <string name="workbench_stage_off">Workbench ပိတ်ထားသည်</string>
+    <string name="workbench_stage_left">ဘယ်ဘက်ရှိ အစင်း</string>
+    <string name="workbench_stage_top">အပေါ်ရှိ အစင်း</string>
+    <string name="workbench_stage_flat">ပြားသော သေးငယ်သော ဝင်းဒိုးများ</string>
+    <string name="workbench_stage_clipped">ဖြတ်ထားသော သေးငယ်သော ဝင်းဒိုးများ</string>
+    <string name="workbench_stage_tilted">စောင်းထားသော သေးငယ်သော ဝင်းဒိုးများ</string>
+    <string name="workbench_layout">မူလ အပြင်အဆင်</string>
+    <string name="workbench_layout_left">ဘယ်ဘက်တွင်</string>
+    <string name="workbench_layout_left_summary">ကော်လံအတိုင်း သေးငယ်သော ဝင်းဒိုးများ</string>
+    <string name="workbench_layout_top">အပေါ်တွင်</string>
+    <string name="workbench_layout_top_summary">အတန်းအတိုင်း သေးငယ်သော ဝင်းဒိုးများ</string>
+    <string name="workbench_windows">သေးငယ်သော ဝင်းဒိုးများ</string>
+    <string name="workbench_windows_flat">ပြား</string>
+    <string name="workbench_windows_clipped">ဖြတ်ထားသော</string>
+    <string name="workbench_windows_tilted">စောင်းထားသော</string>
+    <string name="workbench_ways_in">ဝင်ရာလမ်းများ</string>
+    <string name="workbench_recents_menu">လတ်တလော မီနူး</string>
+    <string name="workbench_recents_menu_summary">အက်ပ်မီနူးတွင် workbench သို့ ပို့ရန်</string>
+    <string name="workbench_tile_title">အမြန်ဆက်တင် tile</string>
+    <string name="workbench_tile_summary">အမြန်ဆက်တင်တွင် Workbench tile</string>
+    <string name="workbench_shortcut_title">ပင်မစာမျက်နှာ ဖြတ်လမ်းလင့်ခ်</string>
+    <string name="workbench_shortcut_summary">ပင်မစာမျက်နှာတွင် Workbench အိုင်ကွန်</string>
+    <string name="workbench_shortcut_unavailable">ဤ launcher သည် ဖြတ်လမ်းလင့်ခ်များကို ပင်ထိုးခွင့် မရှိပါ</string>
+    <string name="workbench_add">ထည့်</string>
+    <string name="workbench_added">ထည့်ထား</string>
+    <string name="workbench_tile_adding">အမြန်ဆက်တင်သို့ Workbench ထည့်နေသည်</string>
+    <string name="workbench_shortcut_off">ဘောင်ကိုင်ပိတ်ထားသည်</string>
+    <string name="workbench_shortcut_request">Workbench ဖြတ်လမ်းကို ဘယ်မှာထားမလဲ ရွေးပါ</string>
+    <string name="workbench_add_failed">ထိုနည်းလမ်းကို ထည့်၍မရပါ</string>
+    <string name="workbench_save_failed">ထို Workbench ဆက်တင်ကို သိမ်း၍မရပါ</string>
+</resources>

@@ -65,4 +65,8 @@
         <item>Inny Look przy każdym odblokowaniu</item>
         <item>Inny Look każdego dnia</item>
     </string-array>
+    <string name="looks_rename">"Zmień nazwę"</string>
+    <string name="looks_part_shortcuts">Skróty na ekranie blokady</string>
+    <string name="looks_shortcuts_swipe">Przesuń w górę lub przytrzymaj, aby użyć</string>
+    <string name="looks_shortcuts_hold">Przytrzymaj, aby użyć</string>
 </resources>

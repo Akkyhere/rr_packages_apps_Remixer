@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">ຮູບພື້ນຫຼັງຄວາມເລິກ</string>
+    <string name="depth_summary">ວາງວັດຖຸຫຼັກຂອງຮູບໄວ້ໜ້າໂມງ</string>
+    <string name="depth_use">ໃຊ້ຮູບພື້ນຫຼັງຄວາມເລິກ</string>
+    <string name="depth_stage_description">ຕົວຢ່າງໜ້າຈໍລັອກ. ແຕະເພື່ອຫຼິ້ນການປຸກຄືນໃໝ່</string>
+    <string name="depth_remix">ປັບແຕ່ງໃໝ່</string>
+    <string name="depth_wake">ປຸກ</string>
+    <string name="depth_tilt_stepper">ອຽງ <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">ອຽງໜ້ອຍລົງ</string>
+    <string name="depth_tilt_more">ອຽງຫຼາຍຂຶ້ນ</string>
+    <string name="depth_live">ສົດ</string>
+    <string name="depth_legend_clock">"ໂມງ"</string>
+    <string name="depth_legend_subject">ວັດຖຸຫຼັກ</string>
+    <string name="depth_legend_wall">ກຳແພງ</string>
+    <string name="depth_legend_unit">dp ເມື່ອອຽງສຸດ</string>
+    <string name="depth_clock">"ໂມງ"</string>
+    <string name="depth_clock_summary">ໂມງໜ້າຈໍລັອກໃດກໍໄດ້, ປັບໃຫ້ເໝາະກັບວັດຖຸຫຼັກ</string>
+    <string name="depth_clock_behind">ຢູ່ດ້ານຫຼັງວັດຖຸຫຼັກ</string>
+    <string name="depth_tag_depth">ຄວາມເລິກ</string>
+    <string name="depth_tag_yours">ຂອງທ່ານ</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · ຢູ່ໜ້າ</string>
+    <string name="depth_adjust">ປັບໂມງ</string>
+    <string name="depth_adjust_none">ຕຳແໜ່ງປົກກະຕິຂອງໜ້າປັດ</string>
+    <string name="depth_adjust_down">ລົງ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ຂຶ້ນ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">ຂວາ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ຊ້າຍ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"ແລ້ວໆ"</string>
+    <string name="depth_adjust_size">"ຂະໜາດ"</string>
+    <string name="depth_adjust_fit">ປັບໃຫ້ເໝາະກັບວັດຖຸຫຼັກ</string>
+    <string name="depth_adjust_canvas">ໂມງໜ້າຈໍລັອກ. ລາກເພື່ອຍ້າຍ, ຫຼືລາກປຸ່ມມຸມເພື່ອປັບຂະໜາດ</string>
+    <string name="depth_adjust_move_up">ຍ້າຍໂມງຂຶ້ນ</string>
+    <string name="depth_adjust_move_down">ຍ້າຍໂມງລົງ</string>
+    <string name="depth_adjust_move_left">ຍ້າຍໂມງໄປຊ້າຍ</string>
+    <string name="depth_adjust_move_right">ຍ້າຍໂມງໄປຂວາ</string>
+    <string name="depth_framing_stacked">ຊ້ອນກັນ</string>
+    <string name="depth_framing_framed">ມີກອບ</string>
+    <string name="depth_framing_in_front">ຢູ່ໜ້າ</string>
+    <string name="depth_depth">ຄວາມເລິກ</string>
+    <string name="depth_tilt">ອຽງ 3 ມິຕິ</string>
+    <string name="depth_tilt_summary">ເຊັນເຊີ gyro ເລື່ອນໂມງໄປດ້ານຫຼັງວັດຖຸຫຼັກ</string>
+    <string name="depth_tilt_value">ໂມງ ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"ປິດ"</string>
+    <string name="depth_tilt_subtle">ອ່ອນໆ</string>
+    <string name="depth_tilt_strong">ແຮງ</string>
+    <string name="depth_fade">ຈາງລົງດ້ານລຸ່ມ</string>
+    <string name="depth_fade_summary">ປະສານວັດຖຸຫຼັກເຂົ້າກັບພື້ນທີ່ວິດເຈັດ · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">ປິດ · ວັດຖຸຫຼັກຈະໄປຮອດດ້ານລຸ່ມ</string>
+    <string name="depth_opacity">ຄວາມໂປ່ງຂອງວັດຖຸຫຼັກ</string>
+    <string name="depth_opacity_summary">ຫຼຸດລົງເພື່ອໃຫ້ໂມງສະແດງຜ່ານ · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">ການເຄື່ອນໄຫວ</string>
+    <string name="depth_aod_reveal">ເປີດເຜີຍເມື່ອເປີດເ�eຄຣີນ</string>
+    <string name="depth_aod_reveal_summary">ວັດຖຸຫຼັກຈະເປັນສີມືດຈາງພ້ອມເສັ້ນສີເນັ້ນ; ເມື່ອປຸກຄືນ ຮູບພາບຈະເປີດເຜີຍອ້ອມຮອບມັນ</string>
+    <string name="depth_unlock_lift">ຍົກຂຶ້ນເມື່ອປົດລັອກ</string>
+    <string name="depth_unlock_lift_summary">ພາບທີ່ຕັດອອກຈະຍົກຂຶ້ນ ແລະ ຈາງຫາຍເມື່ອທ່ານປົດລັອກ</string>
+    <string name="depth_subject">ວັດຖຸຫຼັກ</string>
+    <string name="depth_subject_ready">ຕັດອອກສຳລັບຮູບພື້ນຫຼັງນີ້</string>
+    <string name="depth_subject_stale">ຕັດສຳລັບຮູບພື້ນຫຼັງເກົ່າ</string>
+    <string name="depth_subject_none">ເລືອກຮູບພາບທີ່ຕັດອອກແລ້ວ</string>
+    <string name="depth_remove">ລຶບວັດຖຸຫຼັກ</string>
+    <string name="depth_remove_summary">ໜ້າຈໍລັອກຈະກັບໄປເປັນຮູບທຳມະດາ</string>
+    <string name="depth_remove_title">ລຶບວັດຖຸຫຼັກບໍ?</string>
+    <string name="depth_remove_message">ຮູບພື້ນຫຼັງຄວາມເລິກຈະປິດຈົນກວ່າທ່ານຈະຕັດວັດຖຸຫຼັກອີກຄັ້ງ.</string>
+    <string name="depth_footer">ວິດເຈັດ, Now Bar ແລະ ການແຈ້ງເຕືອນຈະຢູ່ເໜືອວັດຖຸຫຼັກສະເໝີ. ວັດຖຸຫຼັກຈະຈາງຫາຍເມື່ອທ່ານດຶງແຖບແຈ້ງເຕືອນລົງ.</string>
+    <string name="depth_notice_none_title">ເລືອກວັດຖຸຫຼັກກ່ອນ</string>
+    <string name="depth_notice_none">ຕັດວັດຖຸຫຼັກອອກຈາກຮູບໜ້າຈໍລັອກ ເພື່ອວາງໄວ້ໜ້າໂມງ.</string>
+    <string name="depth_notice_stale_title">ຮູບພື້ນຫຼັງປ່ຽນແລ້ວ.</string>
+    <string name="depth_notice_stale">ກະລຸນາຕັດວັດຖຸຫຼັກອີກຄັ້ງ.</string>
+    <string name="depth_notice_unsupported_title">ບໍ່ມີຄວາມເລິກໃຫ້ໃຊ້</string>
+    <string name="depth_notice_service_title">ໂຫຼດໜ້າຈໍລັອກບໍ່ໄດ້</string>
+    <string name="depth_retry">"ລອງໃໝ່"</string>
+    <string name="depth_studio_title">ແກ້ໄຂວັດຖຸຫຼັກ</string>
+    <string name="depth_share_label">ຕັ້ງເປັນວັດຖຸຫຼັກຄວາມເລິກ</string>
+    <string name="depth_studio_canvas">ຕົວແກ້ໄຂວັດຖຸຫຼັກ. ລາກທີ່ຈັບເພື່ອປຽບທຽບກ່ອນ ແລະ ຫຼັງ</string>
+    <string name="depth_close">ປິດ</string>
+    <string name="depth_reset">"ຣີເຊັດ"</string>
+    <string name="depth_before">ກ່ອນ</string>
+    <string name="depth_after">ຫຼັງ</string>
+    <string name="depth_tool_auto">ຕັດອັດຕະໂນມັດ</string>
+    <string name="depth_tool_add">ເພີ່ມ</string>
+    <string name="depth_tool_erase">"ລຶບ"</string>
+    <string name="depth_tool_soft">ຄວາມນຸ່ມ</string>
+    <string name="depth_tool_move">"ຍ້າຍ"</string>
+    <string name="depth_tool_undo">"ຍົກເລີກ"</string>
+    <string name="depth_move_hint">ລາກເພື່ອຈັດໃຫ້ຢູ່ແນວດຽວກັນ</string>
+    <string name="depth_lined_up">ຈັດໃຫ້ຕົງກັບຮູບແລ້ວ</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · ປັບເຂົ້າທີ່ອັດຕະໂນມັດ</string>
+    <string name="depth_move_empty">ເລືອກພາບທີ່ຕັດອອກຂ້າງລຸ່ມເພື່ອວາງ</string>
+    <string name="depth_smaller">"ນ້ອຍລົງ"</string>
+    <string name="depth_bigger">ໃຫຍ່ຂຶ້ນ</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">ເພີ່ມແປງ</string>
+    <string name="depth_erase_brush">ແປງລຶບ</string>
+    <string name="depth_softness">ຄວາມນຸ່ມຂອບ</string>
+    <string name="depth_import">ໃຊ້ຮູບພາບທີ່ຕັດອອກແລ້ວ</string>
+    <string name="depth_import_none">ໄຟລ໌ PNG ທີ່ມີພື້ນຫຼັງໂປ່ງໃສ</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · ພົບຄ່າ alpha</string>
+    <string name="depth_import_current">ວັດຖຸຫຼັກປັດຈຸບັນ</string>
+    <string name="depth_import_image">"ຮູບພາບ"</string>
+    <string name="depth_pick">ເລືອກ</string>
+    <string name="depth_replace">"ແທນທີ່"</string>
+    <string name="depth_apply">"ນຳໃຊ້"</string>
+    <string name="depth_saving">ກຳລັງບັນທຶກ…</string>
+    <string name="depth_saved">ບັນທຶກວັດຖຸຫຼັກແລ້ວ</string>
+    <string name="depth_loading">ກຳລັງໂຫຼດຮູບພື້ນຫຼັງ…</string>
+    <string name="depth_canvas_empty">ເລືອກຮູບພາບທີ່ຕັດອອກຂ້າງລຸ່ມ ຫຼື ແຕ້ມວັດຖຸຫຼັກດ້ວຍ ເພີ່ມ</string>
+    <string name="depth_canvas_empty_auto">ແຕະ ຕັດອັດຕະໂນມັດ ຫຼື ເລືອກຮູບພາບທີ່ຕັດອອກຂ້າງລຸ່ມ</string>
+    <string name="depth_auto_working">ກຳລັງຊອກຫາວັດຖຸຫຼັກ…</string>
+    <string name="depth_auto_none">ບໍ່ພົບວັດຖຸຫຼັກ. ລອງໃຊ້ຮູບພາບທີ່ຕັດອອກແລ້ວ.</string>
+    <string name="depth_auto_failed">ການຕັດອັດຕະໂນມັດບໍ່ສຳເລັດ. ລອງໃຊ້ຮູບພາບທີ່ຕັດອອກແລ້ວ.</string>
+    <string name="depth_no_alpha">ຮູບນີ້ບໍ່ມີພື້ນຫຼັງໂປ່ງໃສ. ໃຊ້ຮູບທີ່ຕັດອອກແລ້ວ: ຄັດລອກວັດຖຸຫຼັກໃນ Photos ຫຼື Gallery, ຫຼື ລຶບພື້ນຫຼັງໃນໂປຣແກຣມແກ້ໄຂໃດກໍໄດ້</string>
+    <string name="depth_bad_image">ເປີດຮູບນັ້ນບໍ່ໄດ້</string>
+    <string name="depth_empty_image">ຮູບນັ້ນໂປ່ງໃສທັງໝົດ</string>
+    <string name="depth_error_invalid">ບັນທຶກວັດຖຸຫຼັກບໍ່ໄດ້. ລອງອີກຄັ້ງ</string>
+    <string name="depth_error_empty">ຍັງບໍ່ໄດ້ເລືອກສ່ວນໃດ. ໃຫ້ເພີ່ມບາງສ່ວນຂອງຮູບກ່ອນ</string>
+    <string name="depth_error_stale">ຮູບພື້ນຫຼັງປ່ຽນໃນລະຫວ່າງທີ່ທ່ານກຳລັງແກ້ໄຂ. ກະລຸນາເປີດ ແກ້ໄຂວັດຖຸຫຼັກ ອີກຄັ້ງ</string>
+    <string name="depth_error_unsupported">ຄວາມເລິກຕ້ອງໃຊ້ຮູບພາບເປັນຮູບພື້ນຫຼັງໜ້າຈໍລັອກ</string>
+    <string name="depth_error_service">System UI ບໍ່ຕອບສະໜອງ. ລອງອີກຄັ້ງ</string>
+</resources>

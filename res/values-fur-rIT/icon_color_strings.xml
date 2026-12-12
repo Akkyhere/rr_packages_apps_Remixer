@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_default">Predefinide</string>
+    <string name="icon_colors_wallpaper">Fonts</string>
+    <string name="icon_colors_lock">Schermade di bloc</string>
+    <string name="icon_colors_hue">Tonalitât</string>
+    <string name="icon_colors_clock">Orloi</string>
+    <string name="icon_colors_notifications">Notifichis</string>
+    <string name="icon_colors_wifi">Wi-Fi</string>
+    <string name="icon_colors_battery">Batarie</string>
+</resources>

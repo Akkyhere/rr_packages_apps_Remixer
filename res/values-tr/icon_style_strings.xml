@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Sinyal ve Wi-Fi simgeleri</string>
+    <string name="remixer_signal_icon">Mobil sinyal</string>
+    <string name="remixer_wifi_icon">"Kablosuz"</string>
+    <string name="remixer_icon_deck_signal">Sinyal</string>
+    <string name="remixer_icon_style_stock">Varsayılan</string>
+    <string name="remixer_icon_style_signal_deck">Sinyal grubu</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi grubu</string>
+    <string name="remixer_icon_style_deck_description">%1$s grubu: %2$s</string>
+    <string name="remixer_icon_style_previous">Önceki stil</string>
+    <string name="remixer_icon_style_next">Sonraki stil</string>
+    <string name="remixer_icon_style_matched">Eşleşen çift</string>
+    <string name="remixer_icon_style_mixed">Karıştır ve eşleştir</string>
+    <string name="remixer_icon_style_link">Sinyal ve Wi-Fi eşleşik kalsın</string>
+    <string name="remixer_icon_style_unlink">Sinyal ve Wi-Fi stillerini karıştır</string>
+    <string name="remixer_icon_style_level">Güç %1$d</string>
+    <string name="remixer_icon_style_weaker">Daha zayıf sinyal</string>
+    <string name="remixer_icon_style_stronger">Daha güçlü sinyal</string>
+    <string name="remixer_icon_style_no_internet">İnternet yok olarak göster</string>
+    <string name="remixer_icon_style_apply">"Uygula"</string>
+    <string name="remixer_icon_style_applied">Uygulandı</string>
+    <string name="remixer_icon_style_restart_title">Sistem Arayüzü yeniden başlatılsın mı?</string>
+    <string name="remixer_icon_style_restart_message">Yeni simgeleri yüklemek için durum çubuğu yeniden başlatılır.</string>
+    <string name="remixer_icon_style_sims_title">SIM simgelerini ayır</string>
+    <string name="remixer_icon_style_sims_summary">Her SIM, Android\'in üst üste bindirilmiş simgesi yerine kendi stilinizde simgesini alır</string>
+    <string name="remixer_icon_style_restart">"Yeniden başlat"</string>
+    <string name="remixer_icon_style_failed">Simgeler değiştirilemedi</string>
+</resources>

@@ -65,4 +65,8 @@
         <item>Әр құлыптаудан кейін басқа Look</item>
         <item>Әр күн сайын басқа Look</item>
     </string-array>
+    <string name="looks_rename">"Атын өзгерту"</string>
+    <string name="looks_part_shortcuts">Құлыптаулы экран жылдам жолдары</string>
+    <string name="looks_shortcuts_swipe">Жоғары сырғытыңыз немесе ұстап тұрыңыз</string>
+    <string name="looks_shortcuts_hold">Пайдалану үшін ұстап тұрыңыз</string>
 </resources>

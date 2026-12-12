@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Kuvake"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel classic</string>
+    <string name="remixer_now_playing_classic_tag">Vanhemmat Pixelit</string>
+    <string name="remixer_now_playing_art">Albumin kansikuva</string>
+    <string name="remixer_now_playing_art_tag">Kappaleen kansikuva</string>
+    <string name="remixer_now_playing_island">Myös saareke käyttää sitä</string>
+    <string name="remixer_now_playing_island_summary">Pillerin alku ja kortin kuva</string>
+    <string name="remixer_now_playing_note">Albumin kansikuva näkyy hetken jokaisen osuman jälkeen. Sen saapumiseen asti tai jos kappaleella ei ole kantta, näkyy Pixel 2026 -kuvake.</string>
+</resources>

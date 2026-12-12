@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">إظهار الطقس داخل واجهات الساعة التي تتسع له</string>
     <string name="remixer_weather_service">خدمة الطقس</string>
     <string name="remixer_weather_page_summary">طقس شاشة القفل وما يُعرض فيه</string>
+    <string name="weather_category_source">المصدر</string>
 </resources>

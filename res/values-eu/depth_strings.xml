@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Sakoneko horma-papera</string>
+    <string name="depth_summary">Jarri zure argazkiaren gaia ordularien aurrean</string>
+    <string name="depth_use">Erabili sakoneko horma-papera</string>
+    <string name="depth_stage_description">Pantaila blokeatuaren aurrebista. Sakatu berriro erreproduzitzeko esnatzea</string>
+    <string name="depth_remix">Remix egin</string>
+    <string name="depth_wake">Esnatu</string>
+    <string name="depth_tilt_stepper">Okertu <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Okerrago</string>
+    <string name="depth_tilt_more">Gehiago okertu</string>
+    <string name="depth_live">Zuzenean</string>
+    <string name="depth_legend_clock">"Erlojua"</string>
+    <string name="depth_legend_subject">Gaia</string>
+    <string name="depth_legend_wall">Horma</string>
+    <string name="depth_legend_unit">dp okerketa osoan</string>
+    <string name="depth_clock">"Erlojua"</string>
+    <string name="depth_clock_summary">Edozein pantaila blokeatuko ordulari, gaiera egokitua</string>
+    <string name="depth_clock_behind">Gaiaren atzean</string>
+    <string name="depth_tag_depth">Sakonera</string>
+    <string name="depth_tag_yours">Zurea</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · aurrean</string>
+    <string name="depth_adjust">Doitu ordularia</string>
+    <string name="depth_adjust_none">Ordularia normalean kokatzen den tokia</string>
+    <string name="depth_adjust_down">behera <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">gora <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">eskuinera <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ezkerrera <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Eginda"</string>
+    <string name="depth_adjust_size">"Tamaina"</string>
+    <string name="depth_adjust_fit">Egokitu gaiera</string>
+    <string name="depth_adjust_canvas">Pantaila blokeatuko ordularia. Arrastatu mugitzeko, edo arrastatu izkinako heldulekua tamaina aldatzeko</string>
+    <string name="depth_adjust_move_up">Mugitu erlojua gora</string>
+    <string name="depth_adjust_move_down">Mugitu erlojua behera</string>
+    <string name="depth_adjust_move_left">Mugitu erlojua ezkerrera</string>
+    <string name="depth_adjust_move_right">Mugitu erlojua eskuinera</string>
+    <string name="depth_framing_stacked">Pilatuta</string>
+    <string name="depth_framing_framed">Markoduna</string>
+    <string name="depth_framing_in_front">Aurrean</string>
+    <string name="depth_depth">Sakonera</string>
+    <string name="depth_tilt">3D inklinazioa</string>
+    <string name="depth_tilt_summary">Giroskopioak erlojua gaiaren atzean irristatzen du</string>
+    <string name="depth_tilt_value">erlojua ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Desaktibatuta"</string>
+    <string name="depth_tilt_subtle">Leuna</string>
+    <string name="depth_tilt_strong">Indartsua</string>
+    <string name="depth_fade">Behealdeko desagertzea</string>
+    <string name="depth_fade_summary">Gaia trepetako eremuarekin nahasten du · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Itzalita · gaia behera joaten da</string>
+    <string name="depth_opacity">Gaiaren opakutasuna</string>
+    <string name="depth_opacity_summary">Jaitsi erlojua argia uzteko · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Mugimendua</string>
+    <string name="depth_aod_reveal">Beti piztuta agerpena</string>
+    <string name="depth_aod_reveal_summary">Gaia tinta lauso gisa geratzen da azentu-marra batekin; esnatzean argazkia inguruan agertzen da</string>
+    <string name="depth_unlock_lift">Desblokeatze-altxaera</string>
+    <string name="depth_unlock_lift_summary">Ebaki-zatia altxatu eta desagertzen da desblokeatzean</string>
+    <string name="depth_subject">Gaia</string>
+    <string name="depth_subject_ready">Horma-paper honen ebaketa</string>
+    <string name="depth_subject_stale">Horma-paper zaharrago baten ebaketa</string>
+    <string name="depth_subject_none">Aukeratu ebaki-irudi bat</string>
+    <string name="depth_remove">Kendu gaia</string>
+    <string name="depth_remove_summary">Pantaila blokeatua argazki arruntera itzultzen da</string>
+    <string name="depth_remove_title">Gaia kendu?</string>
+    <string name="depth_remove_message">Sakonera-horma-papera itzali egingo da gaia berriro moztu arte.</string>
+    <string name="depth_footer">Trepetak, Now Bar eta jakinarazpenak beti geratzen dira gaiaren gainean. Gaia desagertu egiten da jakinarazpen-panela jaisten denean.</string>
+    <string name="depth_notice_none_title">Aukeratu lehenik gaia</string>
+    <string name="depth_notice_none">Ebaki gaia pantaila blokeatuko argazkitik ordularia aurrean jartzeko.</string>
+    <string name="depth_notice_stale_title">Horma-papera aldatu da.</string>
+    <string name="depth_notice_stale">Ebaki gaia berriro.</string>
+    <string name="depth_notice_unsupported_title">Sakonera ez dago erabilgarri</string>
+    <string name="depth_notice_service_title">Ezin izan da pantaila blokeatua kargatu</string>
+    <string name="depth_retry">"Saiatu berriro"</string>
+    <string name="depth_studio_title">Editatu gaia</string>
+    <string name="depth_share_label">Ezarri sakoneko gai gisa</string>
+    <string name="depth_studio_canvas">Gaiaren editorea. Arrastatu heldulekua aurretik eta ondoren konparatzeko</string>
+    <string name="depth_close">Itxi</string>
+    <string name="depth_reset">"Berrezarri"</string>
+    <string name="depth_before">Lehen</string>
+    <string name="depth_after">Ondoren</string>
+    <string name="depth_tool_auto">Automatikoki moztu</string>
+    <string name="depth_tool_add">Gehitu</string>
+    <string name="depth_tool_erase">"Ezabatu eduki guztia"</string>
+    <string name="depth_tool_soft">Leuntasuna</string>
+    <string name="depth_tool_move">"Mugitu"</string>
+    <string name="depth_tool_undo">"Desegin"</string>
+    <string name="depth_move_hint">Arrastatu lerrokatzeko</string>
+    <string name="depth_lined_up">Argazkiarekin lerrokatuta</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · egokitzeko ataka</string>
+    <string name="depth_move_empty">Aukeratu ebaki bat behean kokatzeko</string>
+    <string name="depth_smaller">"Txikiagoa"</string>
+    <string name="depth_bigger">Handiagoa</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Gehitu brotxa</string>
+    <string name="depth_erase_brush">Ezabatu brotxa</string>
+    <string name="depth_softness">Ertzen leuntasuna</string>
+    <string name="depth_import">Erabili ebaki-irudi bat</string>
+    <string name="depth_import_none">PNG bat atzealde gardenarekin</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa aurkituta</string>
+    <string name="depth_import_current">Oraingo gaia</string>
+    <string name="depth_import_image">"Irudia"</string>
+    <string name="depth_pick">Aukeratu</string>
+    <string name="depth_replace">"Ordeztu"</string>
+    <string name="depth_apply">"Aplikatu"</string>
+    <string name="depth_saving">Gordetzen…</string>
+    <string name="depth_saved">Gaia gordeta</string>
+    <string name="depth_loading">Horma-papera kargatzen…</string>
+    <string name="depth_canvas_empty">Aukeratu beheko mozketa-irudi bat, edo marraztu gaia Gehitu botoiarekin</string>
+    <string name="depth_canvas_empty_auto">Sakatu Automatikoki moztu, edo aukeratu beheko mozketa-irudi bat</string>
+    <string name="depth_auto_working">Gaia bilatzen…</string>
+    <string name="depth_auto_none">Ez da gairik aurkitu. Saiatu ebaki-irudi batekin.</string>
+    <string name="depth_auto_failed">Ebaki automatikoak huts egin du. Saiatu ebaki-irudi batekin.</string>
+    <string name="depth_no_alpha">Irudi honek ez du atzealde gardenik. Erabili ebaki-irudi bat: kopiatu gaia Argazkietan edo Galerian, edo kendu atzealdea edozein editorean</string>
+    <string name="depth_bad_image">Ezin izan da irudi hori ireki</string>
+    <string name="depth_empty_image">Irudi hori guztiz gardena da</string>
+    <string name="depth_error_invalid">Ezin izan da gaia gorde. Saiatu berriro</string>
+    <string name="depth_error_empty">Ez dago ezer hautatuta. Gehitu argazkiaren zati batzuk lehenik</string>
+    <string name="depth_error_stale">Horma-papera aldatu da editatzen ari zinen bitartean. Ireki berriro Editatu gaia</string>
+    <string name="depth_error_unsupported">Sakonerak argazki bat behar du pantaila blokeatuko horma-paper gisa</string>
+    <string name="depth_error_service">System UI-k ez du erantzun. Saiatu berriro</string>
+</resources>

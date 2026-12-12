@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Island</string>
+    <string name="island_summary">ការបង្ហាញផ្ទាល់ជុំវិញកាមេរ៉ា</string>
+    <string name="island_show">បង្ហាញ island</string>
+    <string name="island_preview">មើលជាមុន៖ <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"ទាំង​អស់"</string>
+    <string name="island_size">"ទំហំ"</string>
+    <string name="island_pill">ផ្ទាំង</string>
+    <string name="island_pill_summary">Island វែងប៉ុណ្ណា។ 100 គឺជាស្តង់ដារ</string>
+    <string name="island_thickness">ក្រាស់</string>
+    <string name="island_thickness_summary">Island ខ្ពស់ប៉ុណ្ណា។ តម្លៃទាបធ្វើឱ្យវាស្តើងជាង</string>
+    <string name="island_lens">រន្ធកាមេរ៉ា</string>
+    <string name="island_lens_summary">រង្វង់ជុំវិញរន្ធកាមេរ៉ា។ 100 ស្របនឹងរន្ធកាមេរ៉ា ហើយវានៅតែគ្របដណ្តប់</string>
+    <string name="island_look">រូបរាង</string>
+    <string name="island_rim">ពណ៌គែម</string>
+    <string name="island_apply">"ដាក់ប្រើ"</string>
+    <string name="island_applied">បានអនុវត្ត</string>
+    <string name="island_sweep">ការអូស</string>
+    <string name="island_surface">ផ្ទៃ</string>
+    <string name="island_rim_strength">កម្លាំងពន្លឺគែម</string>
+    <string name="island_rim_strength_summary">ភាពខ្លាំងនៃពន្លឺគែមជុំវិញ Pill និងកាតដែលបើក</string>
+    <string name="island_card_density">ដង់ស៊ីតេកាត</string>
+    <string name="island_motion">ចលនា និងកាយវិការ</string>
+    <string name="island_motion_summary">នៅពេលអ្នកត្រឡប់ទៅអេក្រង់ដើមពីកម្មវិធីរបស់វា</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">សកម្មភាពទីពីរបំបែកជាពពុះ</string>
+    <string name="island_card_swipe">ការអូសកាតទៅចំហៀង</string>
+    <string name="island_bubble_swipe">ការអូសពពុះទៅចំហៀង</string>
+    <string name="island_tap_action">សកម្មភាពពេលចុច</string>
+    <string name="island_hold_action">សកម្មភាពពេលចុចជាប់</string>
+    <string name="island_card_timeout">បង្រួមកាតដោយស្វ័យប្រវត្តិ</string>
+    <string name="island_sweep_category">ការអូសគែម</string>
+    <string name="island_sweep_glow">ពន្លឺអូសរបារស្ថានភាព</string>
+    <string name="island_sweep_glow_summary">ពន្លឺគែមខ្លីវិលជុំវិញនៅលើព្រឹត្តិការណ៍កោះដែលបានជ្រើស</string>
+    <string name="island_sweep_color">ពណ៌អូស</string>
+    <string name="island_sweep_style">រចនាប័ទ្មអូស</string>
+    <string name="island_sweep_events">កត្តាបណ្តាលឱ្យអូស</string>
+    <string name="island_shows">អ្វីដែលបង្ហាញ</string>
+    <string name="island_shows_ringer">សំឡេងរោទ៍</string>
+    <string name="island_calls_messages">ការហៅទូរស័ព្ទ និងសារ</string>
+    <string name="island_photo_first">រូបថតមុនគេ</string>
+    <string name="island_photo_first_summary">រូបថតអ្នកហៅ ឬអ្នកផ្ញើរយៈពេល ៣ វិនាទី បន្ទាប់មកដោយរូបតំណាងកម្មវិធី</string>
+    <string name="island_messages_popup">សារជំនួសការលោតឡើង</string>
+    <string name="island_messages_popup_summary">ការសន្ទនាបង្ហាញក្នុងកោះ មិនមែនជាការជូនដំណឹងលោត</string>
+    <string name="island_message_preview">ការមើលជាមុនសារ</string>
+    <string name="island_message_preview_summary">បង្ហាញខ្លឹមសារសារ មិនមែនគ្រាន់តែអ្នកផ្ញើ</string>
+    <string name="island_all_popups">ការជូនដំណឹងលោតទាំងអស់</string>
+    <string name="island_all_popups_summary">បញ្ជូនការជូនដំណឹងលោតទៅកោះដោយប្រើតម្រងសុវត្ថិភាព</string>
+    <string name="island_extras">ជម្រើសបន្ថែមកាត</string>
+    <string name="island_music_art_blur">ផ្ទៃក្រោយអាល់ប៊ុមព្រិល</string>
+    <string name="island_music_art_blur_summary">ពណ៌ស្រាលនៃរូបគម្របនៅក្រោយកាតតន្ត្រី</string>
+    <string name="island_charging_persistent">រក្សាទុកពេលសាកថ្ម</string>
+    <string name="island_charging_persistent_summary">នៅក្នុងរបារស្ថានភាពរហូតដល់ដកខ្សែ</string>
+    <string name="island_buds_persistent">រក្សាត្រចៀកកាកនៅក្នុងកោះ</string>
+    <string name="island_buds_persistent_summary">បិទបង្ហាញសារភ្ជាប់ខ្លី; បើកនៅតែបង្ហាញពេលភ្ជាប់</string>
+    <string name="island_battery">"ថ្ម"</string>
+    <string name="island_calm_bars">របារស្ងប់</string>
+    <string name="island_calm_bars_summary">របារតន្ត្រីនៅស្ងៀមជាមួយពណ៌អាល់ប៊ុម</string>
+    <string name="island_hide_fullscreen">លាក់នៅក្នុងកម្មវិធីអេក្រង់ពេញ</string>
+    <string name="island_hide_fullscreen_summary">ហ្គេម និងវីដេអូរក្សាអេក្រង់ទាំងមូល</string>
+    <string name="island_fullscreen_mode">ឥរិយាបថអេក្រង់ពេញ</string>
+    <string name="island_hide_landscape">លាក់ក្នុងទិសដេក</string>
+    <string name="island_footer">គ្មានអ្វីគូររាល់ពេលគ្មានការផ្លាស់ប្តូរ។ កំណត់ម៉ោងរំកិលមួយវិនាទីម្តង ហើយតែពេលអ្នកមើលឃើញប៉ុណ្ណោះ។</string>
+    <string-array name="island_looks">
+        <item>ពន្លឺរង្វង់</item>
+        <item>កញ្ចក់</item>
+        <item>នេអុង</item>
+        <item>ស្រអាប់</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"សកម្មភាព"</item>
+        <item>ពណ៌សំខាន់</item>
+        <item>"ប្រផេះ"</item>
+        <item>"បិទ"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>ពណ៌ Monet ថាមវន្ត</item>
+        <item>ខ្មៅ AMOLED ពិត</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>ខ្នាតតូច</item>
+        <item>ស្តង់ដារ</item>
+        <item>ទូលាយ</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>ហោះចូល</item>
+        <item>លើក</item>
+        <item>ស្រូប</item>
+        <item>"បិទ"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>ឆ្លាតវៃ (បិទតែមួយ, ទំព័រច្រើន)</item>
+        <item>បិទជានិច្ច</item>
+        <item>ប្តូរកាតតែប៉ុណ្ណោះ</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"ច្រានចោល"</item>
+        <item>ប្តូរជាមួយ Pill ចម្បង</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>កាតបើក</item>
+        <item>"បើកកម្មវិធី"</item>
+        <item>សកម្មភាពចម្បង (លេង/ផ្អាក)</item>
+        <item>បង្រួមទៅជារង្វង់</item>
+        <item>"ច្រានចោល"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"បិទ"</item>
+        <item>"៥ វិនាទី"</item>
+        <item>៨ វិនាទី</item>
+        <item>"១៥ វិនាទី"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>ពណ៌សកម្មភាព/អាល់ប៊ុម</item>
+        <item>ពណ៌ដៃ</item>
+        <item>វិសាលគម Prism</item>
+        <item>ពណ៌ស​សុទ្ធ</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>ច្បាស់ (០.៩ វិនាទី)</item>
+        <item>សមតុល្យ (១.២ វិនាទី)</item>
+        <item>រលោង (១.៨ វិនាទី)</item>
+        <item>វិលពីរជុំ</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"ការ​ជូន​ដំណឹង​ថ្មី"</item>
+        <item>ការផ្លាស់ប្តូរបទ</item>
+        <item>"កំពុងសាកថ្ម"</item>
+        <item>កាតបើក</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>លាក់ទាំងអស់</item>
+        <item>តែការហៅ &amp; ការជូនដំណឹងសំខាន់ៗ</item>
+        <item>តែរង្វង់កាមេរ៉ាស្រអាប់</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"តន្ត្រី"</item>
+        <item>សារ</item>
+        <item>កម្មវិធី​កំណត់​ម៉ោង</item>
+        <item>ហៅ</item>
+        <item>"កំពុងសាកថ្ម"</item>
+        <item>ពិន្ទុ</item>
+        <item>"ដោះ​សោ"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"តន្ត្រី"</item>
+        <item>"សារ"</item>
+        <item>"ការហៅទូរសព្ទ"</item>
+        <item>កម្មវិធីកំណត់ពេល</item>
+        <item>នាឡិកា​បញ្ឈប់</item>
+        <item>"ការថត​វីដេអូ​អេក្រង់"</item>
+        <item>"កំពុងសាកថ្ម"</item>
+        <item>ពិន្ទុផ្ទាល់</item>
+        <item>ការរុករក</item>
+        <item>ការអាប់ដេតផ្ទាល់</item>
+        <item>ការកត់សំឡេង</item>
+        <item>"ដោះ​សោ"</item>
+        <item>ប៊ូតុងបិទបើកសំឡេង (alert slider)</item>
+        <item>"ពិល"</item>
+        <item>"ការទាញយក"</item>
+        <item>កាស</item>
+        <item>"ហតស្ប៉ត"</item>
+        <item>VPN</item>
+        <item>កំពុងចាក់</item>
+        <item>"បញ្ជូន"</item>
+        <item>"ជិតអស់​ថ្មហើយ"</item>
+        <item>"កុំ​រំខាន"</item>
+        <item>"ក្ដារ​តម្បៀត​ខ្ទាស់"</item>
+    </string-array>
+</resources>

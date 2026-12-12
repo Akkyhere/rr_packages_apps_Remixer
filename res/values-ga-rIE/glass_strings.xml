@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_color_frosted">Bán</string>
+    <string name="glass_color_theme">Téama</string>
+    <string name="glass_smoke_none">Dada</string>
+    <string name="glass_smoke_color_black">Dubh</string>
+    <string name="glass_switch_point_later">Níos déanaí</string>
+    <string name="glass_rim_light_none">Dada</string>
+    <string name="glass_rainbow_none">Dada</string>
+    <string name="glass_shadow_none">Dada</string>
+    <string name="glass_tilt_amount_more">Tuilleadh</string>
+    <string name="glass_touch_glow_color_white">Bán</string>
+    <string name="glass_touch_glow_size_small">Beag</string>
+    <string name="glass_touch_glow_size_large">Mór</string>
+    <string name="glass_squish_off">As</string>
+    <string name="glass_tap_buzz_off">As</string>
+    <string name="glass_tap_buzz_light">Solas</string>
+    <string name="glass_tap_buzz_medium">Meánach</string>
+    <string name="glass_selector_magnify_off">As</string>
+    <string name="glass_morph_style_title">Stíl</string>
+    <string name="glass_morph_speed_title">Luas</string>
+    <string name="glass_morph_speed_slow">Mall</string>
+    <string name="glass_morph_speed_fast">Tapaidh</string>
+    <string name="glass_morph_power_menu_title">Roghchlár cumhachta</string>
+    <string name="glass_morph_notifications_title">Fógraí</string>
+    <string name="glass_morph_heads_up_title">Cinnirí suas</string>
+    <string name="glass_section_notifications">Fógraí</string>
+    <string name="glass_clock_weight_bold">Cló trom</string>
+    <string name="glass_clock_weight_heavy">Trom</string>
+    <string name="glass_clock_weight_black">Dubh</string>
+    <string name="glass_clock_roundness_crisp">Géar</string>
+    <string name="glass_clock_layout_title">Leagan Amach</string>
+    <string name="glass_stage_ok">Ceart go leor</string>
+    <string name="glass_style_title">Stíl</string>
+    <string name="glass_section_color">Dath</string>
+    <string name="glass_clock_section_numbers">Uimhreacha</string>
+</resources>

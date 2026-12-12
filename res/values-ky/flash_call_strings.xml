@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Кирүүчү чалуулар"</string>
+    <string name="flashlight_on_call_title">Келген чалууда фонарикти жыпылдатуу</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Тынчымды алба режимин эске албоо</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Тынчымды алба режими иштеп турганда да жыпылдатуу</string>
+    <string name="flashlight_on_call_rate_title">Жыпылдатуу ылдамдыгы</string>
+    <string name="flashlight_on_call_rate_value">%1$d Гц</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Өчүк"</item>
+        <item>Шыңгырап жатканда</item>
+        <item>Шыңгырооч үнсүз болгондо</item>
+        <item>Толук үнсүз болгондо (шыңгырооч же дирилдөөсүз)</item>
+        <item>"Ар дайым"</item>
+    </string-array>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Mga papasok na tawag"</string>
+    <string name="flashlight_on_call_title">Kumurap ang flashlight sa papasok na tawag</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Balewalain ang Huwag Istorbohin</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Kumurap kahit aktibo ang Huwag Istorbohin</string>
+    <string name="flashlight_on_call_rate_title">Bilis ng pagkurap</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Naka-disable"</item>
+        <item>Kapag tumutunog</item>
+        <item>Kapag tahimik ang ringer</item>
+        <item>Kapag ganap na tahimik (walang ringer o vibration)</item>
+        <item>"Palagi"</item>
+    </string-array>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">סמלי אות ו-Wi-Fi</string>
+    <string name="remixer_signal_icon">קליטת סלולר</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">אות</string>
+    <string name="remixer_icon_style_stock">ברירת מחדל</string>
+    <string name="remixer_icon_style_signal_deck">מחסנית האות</string>
+    <string name="remixer_icon_style_wifi_deck">מחסנית ה-Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">מחסנית %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">הסגנון הקודם</string>
+    <string name="remixer_icon_style_next">הסגנון הבא</string>
+    <string name="remixer_icon_style_matched">זוג תואם</string>
+    <string name="remixer_icon_style_mixed">ערבוב והתאמה</string>
+    <string name="remixer_icon_style_link">שמירה על התאמה בין אות ל-Wi-Fi</string>
+    <string name="remixer_icon_style_unlink">ערבוב סגנונות של אות ו-Wi-Fi</string>
+    <string name="remixer_icon_style_level">עוצמה %1$d</string>
+    <string name="remixer_icon_style_weaker">אות חלש יותר</string>
+    <string name="remixer_icon_style_stronger">אות חזק יותר</string>
+    <string name="remixer_icon_style_no_internet">הצג ללא אינטרנט</string>
+    <string name="remixer_icon_style_apply">"אישור"</string>
+    <string name="remixer_icon_style_applied">הוחל</string>
+    <string name="remixer_icon_style_restart_title">להפעיל מחדש את ממשק המערכת?</string>
+    <string name="remixer_icon_style_restart_message">שורת הסטטוס תופעל מחדש כדי לטעון את הסמלים החדשים.</string>
+    <string name="remixer_icon_style_sims_title">סמלי כרטיסי SIM נפרדים</string>
+    <string name="remixer_icon_style_sims_summary">לכל כרטיס SIM יהיה סמל משלו בסגנון שבחרת, במקום הסמל המוערם של Android</string>
+    <string name="remixer_icon_style_restart">"הפעלה מחדש"</string>
+    <string name="remixer_icon_style_failed">לא ניתן לשנות את הסמלים</string>
+</resources>

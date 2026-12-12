@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">启动器</string>
+    <string name="quick_switch_title">快速切换</string>
+    <string name="quick_switch_intro">主屏幕和最近任务每次只能来自一个启动器。</string>
+    <string name="quick_switch_rr_launcher">RR 启动器</string>
+    <string name="quick_switch_pixel_launcher">Pixel 桌面</string>
+    <string name="quick_switch_in_use">"正在使用"</string>
+    <string name="quick_switch_selected">"已选择"</string>
+    <string name="quick_switch_double_tap_title">双击休眠</string>
+    <string name="quick_switch_double_tap_summary">主屏幕空白处</string>
+    <string name="quick_switch_hide_pill_title">隐藏手势条</string>
+    <string name="quick_switch_foot">每个启动器各自保留主屏幕。霓虹图标、Slim 和 Spin 最近任务保留在 RR 启动器中。</string>
+    <string name="quick_switch_restart_into">重启并使用 <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">切换到 <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>？</string>
+    <string name="quick_switch_confirm_message">手机将重启系统以完成切换。打开的应用将关闭。你的 <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> 主屏幕已保存，返回时即可使用。</string>
+    <string name="quick_switch_confirm_restart">"重启"</string>
+</resources>

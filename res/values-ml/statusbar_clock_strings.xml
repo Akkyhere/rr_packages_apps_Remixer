@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">സമയത്തിനരികെ Flatline</string>
     <string name="sb_clock_flatline_summary">ചിപ്പിനകത്തെ RR-ന്റെ ഹൃദയമിടിപ്പ് രേഖ: സംഗീതത്തിനൊപ്പം മിടിക്കും, അറിയിപ്പ് വരുമ്പോൾ കുതിച്ചുയരും</string>
+    <string name="sb_privacy_indicators_category">സ്വകാര്യതാ സൂചകങ്ങൾ</string>
+    <string name="sb_mic_camera_indicator_title">മൈക്ക്, ക്യാമറ സൂചകം</string>
+    <string name="sb_mic_camera_indicator_summary">ഒരു ആപ്പ് മൈക്കോ ക്യാമറയോ ഉപയോഗിക്കുമ്പോൾ സൂചകം കാണിക്കുക</string>
+    <string name="sb_location_indicator_title">ലൊക്കേഷൻ സൂചകം</string>
+    <string name="sb_location_indicator_summary">ഒരു ആപ്പ് ലൊക്കേഷൻ ഉപയോഗിക്കുമ്പോൾ സൂചകം കാണിക്കുക</string>
+    <string name="sb_projection_indicator_title">സ്ക്രീൻ പങ്കിടൽ സൂചകം</string>
+    <string name="sb_projection_indicator_summary">സ്ക്രീൻ പങ്കിടുമ്പോഴോ റെക്കോർഡ് ചെയ്യുമ്പോഴോ സൂചകം കാണിക്കുക</string>
 </resources>

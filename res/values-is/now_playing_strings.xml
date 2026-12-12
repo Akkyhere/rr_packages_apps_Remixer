@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Tákn"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klassískt</string>
+    <string name="remixer_now_playing_classic_tag">Eldri Pixel-símar</string>
+    <string name="remixer_now_playing_art">Plötuumslag</string>
+    <string name="remixer_now_playing_art_tag">Plötuumslag lagsins</string>
+    <string name="remixer_now_playing_island">Eyjan notar það líka</string>
+    <string name="remixer_now_playing_island_summary">Upphaf pillunnar og mynd spjaldsins</string>
+    <string name="remixer_now_playing_note">Plötuumslag birtist augnabliki eftir hvern samsvörun. Þangað til það berst, eða ef lag er án umslags, birtist Pixel 2026 táknið í staðinn.</string>
+</resources>

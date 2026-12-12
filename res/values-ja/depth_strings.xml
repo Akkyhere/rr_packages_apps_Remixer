@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">深度エフェクト壁紙</string>
+    <string name="depth_summary">写真の被写体を時計の手前に配置する</string>
+    <string name="depth_use">奥行き壁紙を使う</string>
+    <string name="depth_stage_description">ロック画面のプレビュー。タップすると起動の動きを再生します</string>
+    <string name="depth_remix">リミックスする</string>
+    <string name="depth_wake">起動</string>
+    <string name="depth_tilt_stepper">傾き <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">傾きを弱める</string>
+    <string name="depth_tilt_more">傾きを強める</string>
+    <string name="depth_live">ライブ</string>
+    <string name="depth_legend_clock">時計</string>
+    <string name="depth_legend_subject">被写体</string>
+    <string name="depth_legend_wall">背景</string>
+    <string name="depth_legend_unit">最大傾斜時の dp</string>
+    <string name="depth_clock">時計</string>
+    <string name="depth_clock_summary">被写体に合わせて、どのロック画面時計にも対応</string>
+    <string name="depth_clock_behind">被写体の後ろ</string>
+    <string name="depth_tag_depth">奥行き</string>
+    <string name="depth_tag_yours">自分の</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · 手前</string>
+    <string name="depth_adjust">時計の位置を調整</string>
+    <string name="depth_adjust_none">時計が通常表示される位置</string>
+    <string name="depth_adjust_down">下 <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">上 <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">右 <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">左 <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"完了"</string>
+    <string name="depth_adjust_size">"サイズ"</string>
+    <string name="depth_adjust_fit">被写体に合わせる</string>
+    <string name="depth_adjust_canvas">ロック画面の時計。ドラッグして移動、角のつまみをドラッグしてサイズを変更できます</string>
+    <string name="depth_adjust_move_up">時計を上へ移動</string>
+    <string name="depth_adjust_move_down">時計を下へ移動</string>
+    <string name="depth_adjust_move_left">時計を左へ移動</string>
+    <string name="depth_adjust_move_right">時計を右へ移動</string>
+    <string name="depth_framing_stacked">積み重ね</string>
+    <string name="depth_framing_framed">枠付き</string>
+    <string name="depth_framing_in_front">手前に配置</string>
+    <string name="depth_depth">奥行き</string>
+    <string name="depth_tilt">3D 傾斜</string>
+    <string name="depth_tilt_summary">ジャイロで時計が被写体の後ろに移動します</string>
+    <string name="depth_tilt_value">時計 ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"OFF"</string>
+    <string name="depth_tilt_subtle">控えめ</string>
+    <string name="depth_tilt_strong">強め</string>
+    <string name="depth_fade">下部にフェード</string>
+    <string name="depth_fade_summary">被写体をウィジェット領域になじませます · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">オフ · 被写体を画面下端まで伸ばします</string>
+    <string name="depth_opacity">被写体の不透明度</string>
+    <string name="depth_opacity_summary">下げると時計が透けて見えます · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">動き</string>
+    <string name="depth_aod_reveal">AOD 表示</string>
+    <string name="depth_aod_reveal_summary">被写体は暗いインクとアクセントの細線で表示され、画面点灯時に周囲の写真が現れます</string>
+    <string name="depth_unlock_lift">ロック解除時のリフト</string>
+    <string name="depth_unlock_lift_summary">ロック解除時に切り抜きが持ち上がりながらフェードアウトします</string>
+    <string name="depth_subject">被写体</string>
+    <string name="depth_subject_ready">この壁紙の切り抜き</string>
+    <string name="depth_subject_stale">古い壁紙用の切り抜き</string>
+    <string name="depth_subject_none">切り抜き画像を選択</string>
+    <string name="depth_remove">被写体を削除</string>
+    <string name="depth_remove_summary">ロック画面は通常の写真に戻ります</string>
+    <string name="depth_remove_title">被写体を削除しますか？</string>
+    <string name="depth_remove_message">再度切り抜くまで、奥行き壁紙はオフになります。</string>
+    <string name="depth_footer">ウィジェット、Now Bar、通知は常に被写体より前面に表示されます。通知シェードを下げると被写体はフェードアウトします。</string>
+    <string name="depth_notice_none_title">先に被写体を選んでください</string>
+    <string name="depth_notice_none">ロック画面の写真から被写体を切り抜き、時計の手前に配置します。</string>
+    <string name="depth_notice_stale_title">壁紙が変更されました。</string>
+    <string name="depth_notice_stale">被写体をもう一度切り抜いてください。</string>
+    <string name="depth_notice_unsupported_title">奥行きは利用できません</string>
+    <string name="depth_notice_service_title">ロック画面を読み込めませんでした</string>
+    <string name="depth_retry">"再試行"</string>
+    <string name="depth_studio_title">被写体を編集</string>
+    <string name="depth_share_label">奥行きの被写体に設定</string>
+    <string name="depth_studio_canvas">被写体エディター。ハンドルをドラッグして、変更前後を比較できます</string>
+    <string name="depth_close">閉じる</string>
+    <string name="depth_reset">"リセット"</string>
+    <string name="depth_before">変更前</string>
+    <string name="depth_after">変更後</string>
+    <string name="depth_tool_auto">自動切り抜き</string>
+    <string name="depth_tool_add">追加</string>
+    <string name="depth_tool_erase">"消去"</string>
+    <string name="depth_tool_soft">ぼかし</string>
+    <string name="depth_tool_move">"移動"</string>
+    <string name="depth_tool_undo">"元に戻す"</string>
+    <string name="depth_move_hint">ドラッグして位置を合わせる</string>
+    <string name="depth_lined_up">写真に合わせて配置</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · 自動で位置に合わせます</string>
+    <string name="depth_move_empty">下の切り抜きを選んで配置してください</string>
+    <string name="depth_smaller">"小"</string>
+    <string name="depth_bigger">大きく</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">追加ブラシ</string>
+    <string name="depth_erase_brush">消去ブラシ</string>
+    <string name="depth_softness">エッジのぼかし</string>
+    <string name="depth_import">切り抜き画像を使う</string>
+    <string name="depth_import_none">背景が透明な PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · アルファ検出</string>
+    <string name="depth_import_current">現在の被写体</string>
+    <string name="depth_import_image">"画像"</string>
+    <string name="depth_pick">選択</string>
+    <string name="depth_replace">"置換"</string>
+    <string name="depth_apply">"適用"</string>
+    <string name="depth_saving">保存中…</string>
+    <string name="depth_saved">被写体を保存しました</string>
+    <string name="depth_loading">壁紙を読み込んでいます…</string>
+    <string name="depth_canvas_empty">下の切り抜き画像を選ぶか、「追加」で写真の被写体を塗ってください</string>
+    <string name="depth_canvas_empty_auto">「自動切り抜き」をタップするか、下の切り抜き画像を選んでください</string>
+    <string name="depth_auto_working">被写体を検出しています…</string>
+    <string name="depth_auto_none">被写体が見つかりません。切り抜き画像を試してください。</string>
+    <string name="depth_auto_failed">自動切り抜きできませんでした。切り抜き画像を試してください。</string>
+    <string name="depth_no_alpha">この画像には透明な背景がありません。写真アプリやギャラリーで被写体をコピーするか、任意の編集アプリで背景を削除した切り抜き画像を使ってください</string>
+    <string name="depth_bad_image">その画像を開けませんでした</string>
+    <string name="depth_empty_image">この画像は完全に透明です</string>
+    <string name="depth_error_invalid">被写体を保存できませんでした。もう一度お試しください</string>
+    <string name="depth_error_empty">何も選択されていません。まず写真の一部を追加してください</string>
+    <string name="depth_error_stale">編集中に壁紙が変更されました。「被写体を編集」をもう一度開いてください</string>
+    <string name="depth_error_unsupported">奥行きを使うには、ロック画面の壁紙として写真が必要です</string>
+    <string name="depth_error_service">システム UI が応答しませんでした。もう一度お試しください</string>
+</resources>

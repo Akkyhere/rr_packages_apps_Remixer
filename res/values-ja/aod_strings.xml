@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"常に表示状態のディスプレイ"</string>
+    <string name="aod_mode">表示のタイミング</string>
+    <string name="aod_mode_settings">設定で指定したとおり</string>
+    <string name="aod_mode_all_day">"終日"</string>
+    <string name="aod_mode_scheduled">"スケジュール設定済み"</string>
+    <string name="aod_mode_tap_lift">タップまたは持ち上げ時</string>
+    <string name="aod_mode_notifications">新しい通知のみ</string>
+    <string name="aod_mode_scheduled_window">スケジュール · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">開始</string>
+    <string name="aod_to">終了</string>
+    <string name="aod_face">"顔認証"</string>
+    <string name="aod_minmode_title">最小限の常時表示モード</string>
+    <string name="aod_minmode_summary">Google マップなど対応アプリで、常時表示ディスプレイの代わりに低電力の画面を表示できるようにします</string>
+    <string name="aod_footer">終日、タップまたは持ち上げ時、新しい通知のみは、常時表示ディスプレイの設定を一度だけ変更します。後から設定で変更できます。スケジュールは、開始時刻から次に画面が消えたタイミングで常時表示をオンにし、終了時刻でオフにします。ナイトスタンドの実行中やバッテリー セーバーで常時表示が一時停止している間は待機します。</string>
+</resources>

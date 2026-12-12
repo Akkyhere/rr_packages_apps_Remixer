@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Bez průhlednosti v režimu úspory</string>
     <string name="liquid_glass_battery_saver_summary">Vypne sklo, když je zapnutý režim úspory baterie</string>
     <string name="liquid_glass_footer">Sklo se vypne také při velkém zahřátí telefonu.</string>
+    <string name="liquid_glass_island_title">RR ostrůvek</string>
+    <string name="liquid_glass_island_summary">Pilulka a její karty, pokud je vzhled ostrůvku Glass</string>
+    <string name="liquid_glass_folders_title">Složky na ploše</string>
+    <string name="liquid_glass_folders_summary">Složky, když jsou otevřené</string>
+    <string name="liquid_glass_folder_cards_title">Karty složek na ploše</string>
+    <string name="liquid_glass_folder_cards_summary">Zavřené složky na ploše a v doku</string>
+    <string name="liquid_glass_folder_cards_category">Karty složek</string>
+    <string name="liquid_glass_folder_card_opacity_title">Krytí</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Kolik karty zakrývají tapetu, se sklem nebo bez něj</string>
 </resources>

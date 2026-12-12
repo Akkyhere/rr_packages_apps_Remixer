@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"ପରିବର୍ତ୍ତନ କରନ୍ତୁ"</string>
     <string name="now_bar_glance_settings">Google ଆପ ସେଟିଂସ</string>
     <string name="now_bar_glance_settings_summary">ଏହି ଡିଭାଇସରେ Google ଆପ ଏସବୁ ଦେଲେ, At a Glance ଓ ଏହାର Sports କେଉଁଠି ସେଟ ହୁଏ</string>
+    <string name="now_bar_modes">ବିରକ୍ତ କରନ୍ତୁ ନାହିଁ ଏବଂ ମୋଡ</string>
+    <string name="now_bar_modes_summary">ଚାଲୁଥିବା ମୋଡ ଏବଂ ଏହା କେବେ ସମାପ୍ତ ହେବ</string>
+    <string name="now_bar_above_fingerprint">ଫିଙ୍ଗର ପ୍ରିଣ୍ଟ ସେନ୍ସରର ଉପରେ</string>
+    <string name="now_bar_above_fingerprint_summary">ଫିଙ୍ଗର ପ୍ରିଣ୍ଟ ଆଇକନ ଉପରେ ବାର ସଫା ରଖେ</string>
+    <string name="now_bar_show_activities">କାର୍ଯ୍ୟକଳାପ</string>
+    <string name="now_bar_show_live">ଲାଇଭ</string>
+    <string name="now_bar_show_device">"ଡିଭାଇସ୍"</string>
 </resources>

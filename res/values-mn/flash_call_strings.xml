@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Ирж буй дуудлага"</string>
+    <string name="flashlight_on_call_title">Ирсэн дуудлагад гар чийдэнг анивчуулах</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Бүү саад бол горимыг үл тоох</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Бүү саад бол идэвхтэй үед ч анивчуулах</string>
+    <string name="flashlight_on_call_rate_title">Анивчих хурд</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Идэвхгүй болгосон"</item>
+        <item>Хонх дуугарах үед</item>
+        <item>Хонх чимээгүй байх үед</item>
+        <item>Бүрэн чимээгүй байх үед (хонх, чичиргээгүй)</item>
+        <item>"Байнга"</item>
+    </string-array>
+</resources>

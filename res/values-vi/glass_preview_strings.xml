@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Hình nền"</string>
+    <string name="glass_preview_background_light">Sáng</string>
+    <string name="glass_preview_background_lines">Đường kẻ</string>
+    <string name="glass_preview_buttons">Phím</string>
+    <string name="glass_preview_panels">"Bảng điều khiển"</string>
+    <string name="glass_preview_now_playing">"Hiện đang phát"</string>
+    <string name="glass_preview_tile_internet">"Internet"</string>
+    <string name="glass_preview_channel">Xem trước Liquid Glass</string>
+    <string name="glass_preview_sample_text">Đây là thông báo mẫu</string>
+    <string name="glass_melt_try_title">Thử tan chảy</string>
+    <string name="glass_melt_try_hint">Kéo các giọt vào nhau. Nhấn quay lại khi xong</string>
+</resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">লক স্ক্রিন রিস্টার্ট করবেন?</string>
     <string name="clock_faces_restart_message">সিস্টেম ঘড়ি ও কাস্টম ডিজাইনের মধ্যে বদলালে SystemUI রিস্টার্ট হবে। এক সেকেন্ডের জন্য স্ক্রিন অন্ধকার হবে।</string>
     <string name="clock_faces_note">প্রিভিউ আপনার লক স্ক্রিন ওয়ালপেপারে SystemUI দিয়ে আঁকা হয়। রং, আকার ও অবস্থান সঙ্গে সঙ্গে লক স্ক্রিনে বদলাবে।</string>
+    <string name="clock_faces_grid">গ্রিড ঘড়ি</string>
+    <string name="clock_faces_grid_tower">একটি লম্বা লাইনের উপরে তারিখ।</string>
+    <string name="clock_faces_grid_pillar">ঘণ্টা ওপরে, মিনিট নিচে। মিনিট দ্বিতীয় রঙ পায়।</string>
+    <string name="clock_faces_grid_stagger">চার সংখ্যা, ডান জোড়া 46 dp উঁচুতে।</string>
+    <string name="clock_faces_grid_block">কোলনছাড়া ও চৌকোণ কোণসহ Tower-এর মতো।</string>
+    <string name="clock_faces_grid_gala">চওড়া সেরিফ সংখ্যায় ঘণ্টা ওপরে, মিনিট নিচে।</string>
+    <string name="clock_faces_grid_column">মাঝখানে তারিখসহ চার সংখ্যার স্তর।</string>
+    <string name="clock_faces_grid_marquee">বড় মাঝখানের সময়ের উপরে তারিখ।</string>
+    <string name="clock_faces_grid_ledger">তারিখ, তথ্য লাইন ও সময়, সবই এক প্রান্তে।</string>
+    <string name="clock_faces_grid_stack">এক প্রান্তে ঘণ্টা ওপরে, মিনিট নিচে।</string>
+    <string name="clock_faces_grid_ticker">এক সারিতে সময়, দিন ও তথ্য, সঙ্গে বড় হালকা তারিখ।</string>
+    <string name="clock_faces_grid_card">দিন ও তথ্য, তারপর সময়, তারপর বড় তারিখ।</string>
+    <string name="clock_faces_color_hue">"রঙ বিন্যাস"</string>
+    <string name="clock_faces_brightness">"উজ্জ্বলতা"</string>
+    <string name="clock_faces_brightness_value">উজ্জ্বলতা · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"পাঠ্য"</string>
+    <string name="clock_faces_weight">পুরুত্ব</string>
+    <string name="clock_faces_weight_value">পুরুত্ব · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">পুরুত্ব · ফন্টের নিজস্ব</string>
+    <string name="clock_faces_weight_drawn">পুরুত্ব আঁকা সংখ্যার রেখার প্রস্থ ঠিক করে।</string>
+    <string name="clock_faces_typeface">টাইপফেস</string>
+    <string name="clock_faces_grid_size_hint">লক স্ক্রিন গ্রিডে কলাম × সারি</string>
+    <string name="clock_faces_grid_position">অবস্থান</string>
+    <string name="clock_faces_grid_left">"বাঁদিক"</string>
+    <string name="clock_faces_grid_center">মাঝখানে</string>
+    <string name="clock_faces_grid_right">"ডান"</string>
+    <string name="clock_faces_info">তথ্য লাইন</string>
+    <string name="clock_faces_info_off">"বন্ধ আছে"</string>
+    <string name="clock_faces_info_own">আপনার লেখা</string>
+    <string name="clock_faces_info_countdown">কাউন্টডাউন</string>
+    <string name="clock_faces_info_text">"পাঠ্য"</string>
+    <string name="clock_faces_info_text_empty">ঘড়ির নিচে একটি লাইন লিখতে ট্যাপ করুন</string>
+    <string name="clock_faces_info_label">লেবেল</string>
+    <string name="clock_faces_info_label_empty">"কোনওটিই নয়"</string>
+    <string name="clock_faces_info_date">"তারিখ"</string>
+    <string name="clock_faces_info_date_empty">যে দিন পর্যন্ত গুনবেন সেটি বেছে নিন</string>
+    <string name="clock_faces_give_way">বিজ্ঞপ্তির জায়গা করুন</string>
+    <string name="clock_faces_give_way_summary">বিজ্ঞপ্তি বা মিডিয়া প্লেয়ার দেখালে ছোট হয়, আর সর্বদা চালু ডিসপ্লেতে সরে যায়</string>
+    <string name="clock_faces_give_way_size">বিজ্ঞপ্তির সঙ্গে আকার</string>
+    <string name="clock_faces_give_way_size_value">বিজ্ঞপ্তির সঙ্গে আকার · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">গ্রিড ঘড়ি পরের ছোট আকারে নামে, যদি থাকে।</string>
+    <string name="clock_faces_aod_title">সর্বদা চালু মুখ</string>
+    <string name="clock_faces_aod_same">লক স্ক্রিনের মতো</string>
+    <string name="clock_faces_aod_same_desc">আপনার লক স্ক্রিনের মুখ, সর্বদা চালু ডিসপ্লেতে যেভাবে আঁকা হয়</string>
+    <string name="clock_faces_aod_system">সিস্টেম ঘড়ি তার নিজস্ব সর্বদা চালু রূপ রাখে। এখানে ব্যবহারের জন্য ঘড়ির মুখ থেকে একটি কাস্টম মুখ বেছে নিন।</string>
+    <string name="clock_faces_aod_note">প্রতিটি মুখ সর্বদা চালু ডিসপ্লেতে যেভাবে দেখায় সেভাবে আঁকা হয়: সাদা ও একটু ম্লান। আকার, অবস্থান, পুরুত্ব ও তথ্য লাইন ঘড়ির মুখ থেকে আসে। স্ক্রিন সর্বদা চালু মোডে গেলে মুখ বদলায়, আর জাগলে আবার ফিরে আসে।</string>
 </resources>

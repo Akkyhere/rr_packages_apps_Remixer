@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Մուտքային զանգեր"</string>
+    <string name="flashlight_on_call_title">Թարթել լապտերը մուտքային զանգի ժամանակ</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Անտեսել Չանհանգստացնել ռեժիմը</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Թարթել նույնիսկ երբ Չանհանգստացնել ռեժիմը միացված է</string>
+    <string name="flashlight_on_call_rate_title">Թարթման հաճախականություն</string>
+    <string name="flashlight_on_call_rate_value">%1$d Հց</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Անջատված է"</item>
+        <item>Երբ զանգում է</item>
+        <item>Երբ զանգի ձայնը անջատված է</item>
+        <item>Երբ լրիվ լռություն է (ոչ զանգ, ոչ թրթռոց)</item>
+        <item>"Միշտ"</item>
+    </string-array>
+</resources>

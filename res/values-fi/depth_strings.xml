@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Syvyystaustakuva</string>
+    <string name="depth_summary">Aseta kuvasi kohde kellon eteen</string>
+    <string name="depth_use">Käytä syvyystaustakuvaa</string>
+    <string name="depth_stage_description">Lukitusnäytön esikatselu. Napauta toistaaksesi herätyksen</string>
+    <string name="depth_remix">Remixaa</string>
+    <string name="depth_wake">Herätys</string>
+    <string name="depth_tilt_stepper">Kallistus <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Vähemmän kallistusta</string>
+    <string name="depth_tilt_more">Enemmän kallistusta</string>
+    <string name="depth_live">Live</string>
+    <string name="depth_legend_clock">"Kello"</string>
+    <string name="depth_legend_subject">Kohde</string>
+    <string name="depth_legend_wall">Seinä</string>
+    <string name="depth_legend_unit">dp täydellä kallistuksella</string>
+    <string name="depth_clock">"Kello"</string>
+    <string name="depth_clock_summary">Mikä tahansa lukitusnäytön kello, sovitettuna kohteeseesi</string>
+    <string name="depth_clock_behind">Kohteen takana</string>
+    <string name="depth_tag_depth">Syvyys</string>
+    <string name="depth_tag_yours">Oma</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · edessä</string>
+    <string name="depth_adjust">Säädä kelloa</string>
+    <string name="depth_adjust_none">Missä kellotaulu yleensä on</string>
+    <string name="depth_adjust_down">alas <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ylös <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">oikealle <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">vasemmalle <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Valmis"</string>
+    <string name="depth_adjust_size">"Koko"</string>
+    <string name="depth_adjust_fit">Sovita kohteeseen</string>
+    <string name="depth_adjust_canvas">Lukitusnäytön kello. Vedä sen siirtämiseen tai vedä kulmanuppia kokoa muuttaaksesi</string>
+    <string name="depth_adjust_move_up">Siirrä kelloa ylös</string>
+    <string name="depth_adjust_move_down">Siirrä kelloa alas</string>
+    <string name="depth_adjust_move_left">Siirrä kelloa vasemmalle</string>
+    <string name="depth_adjust_move_right">Siirrä kelloa oikealle</string>
+    <string name="depth_framing_stacked">Pinottu</string>
+    <string name="depth_framing_framed">Kehystetty</string>
+    <string name="depth_framing_in_front">Edessä</string>
+    <string name="depth_depth">Syvyys</string>
+    <string name="depth_tilt">3D-kallistus</string>
+    <string name="depth_tilt_summary">Gyroskooppi liu\'uttaa kellon kohteen taakse</string>
+    <string name="depth_tilt_value">kello ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Pois päältä"</string>
+    <string name="depth_tilt_subtle">Hienovarainen</string>
+    <string name="depth_tilt_strong">Voimakas</string>
+    <string name="depth_fade">Alareunan häivytys</string>
+    <string name="depth_fade_summary">Sulauttaa kohteen widgetialueeseen · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Pois · kohde ulottuu alareunaan</string>
+    <string name="depth_opacity">Kohteen peittävyys</string>
+    <string name="depth_opacity_summary">Laske, jotta kello näkyy läpi · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Liike</string>
+    <string name="depth_aod_reveal">Jatkuvan näytön paljastus</string>
+    <string name="depth_aod_reveal_summary">Kohde pysyy himmeänä mustana korostusvärisen ohuen reunaviivan kanssa; herätessä kuva paljastuu sen ympärillä</string>
+    <string name="depth_unlock_lift">Lukituksen nosto</string>
+    <string name="depth_unlock_lift_summary">Leikkaus nousee pois ja häipyy lukitusta avattaessa</string>
+    <string name="depth_subject">Kohde</string>
+    <string name="depth_subject_ready">Leikkaa irti tälle taustakuvalle</string>
+    <string name="depth_subject_stale">Leikkaus vanhemmalle taustakuvalle</string>
+    <string name="depth_subject_none">Valitse leikkauskuva</string>
+    <string name="depth_remove">Poista kohde</string>
+    <string name="depth_remove_summary">Lukitusnäyttö palautuu tavalliseen kuvaan</string>
+    <string name="depth_remove_title">Poistetaanko kohde?</string>
+    <string name="depth_remove_message">Syvyystaustakuva poistuu käytöstä, kunnes leikkaat kohteen uudelleen.</string>
+    <string name="depth_footer">Widgetit, Now Bar ja ilmoitukset pysyvät aina kohteen yläpuolella. Kohde häipyy, kun vedät ilmoitusvarjon alas.</string>
+    <string name="depth_notice_none_title">Valitse ensin kohde</string>
+    <string name="depth_notice_none">Leikkaa kohde lukitusnäytön kuvasta, jotta se saadaan kellon eteen.</string>
+    <string name="depth_notice_stale_title">Taustakuva vaihtui.</string>
+    <string name="depth_notice_stale">Leikkaa kohde uudelleen.</string>
+    <string name="depth_notice_unsupported_title">Syvyys ei ole käytettävissä</string>
+    <string name="depth_notice_service_title">Lukitusnäytön lataaminen epäonnistui</string>
+    <string name="depth_retry">"Yritä uudelleen"</string>
+    <string name="depth_studio_title">Muokkaa kohdetta</string>
+    <string name="depth_share_label">Aseta syvyyskohteeksi</string>
+    <string name="depth_studio_canvas">Kohteen muokkain. Vedä kahvaa vertaillaksesi ennen ja jälkeen</string>
+    <string name="depth_close">Sulje</string>
+    <string name="depth_reset">"Nollaa"</string>
+    <string name="depth_before">Ennen</string>
+    <string name="depth_after">Jälkeen</string>
+    <string name="depth_tool_auto">Automaattinen leikkaus</string>
+    <string name="depth_tool_add">Lisää</string>
+    <string name="depth_tool_erase">"Poista"</string>
+    <string name="depth_tool_soft">Pehmeys</string>
+    <string name="depth_tool_move">"Siirrä"</string>
+    <string name="depth_tool_undo">"Kumoa"</string>
+    <string name="depth_move_hint">Vedä kohdistaaksesi</string>
+    <string name="depth_lined_up">Kohdistettu kuvaan</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · kiinnittyy paikalleen</string>
+    <string name="depth_move_empty">Valitse alta leikkaus sijoittaaksesi sen</string>
+    <string name="depth_smaller">"Pienempi"</string>
+    <string name="depth_bigger">Suurempi</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Lisää-sivellin</string>
+    <string name="depth_erase_brush">Pyyhi-sivellin</string>
+    <string name="depth_softness">Reunan pehmeys</string>
+    <string name="depth_import">Käytä leikkauskuvaa</string>
+    <string name="depth_import_none">PNG, jossa läpinäkyvä tausta</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfakanava löytyi</string>
+    <string name="depth_import_current">Nykyinen kohde</string>
+    <string name="depth_import_image">"Kuva"</string>
+    <string name="depth_pick">Valitse</string>
+    <string name="depth_replace">"Korvaa"</string>
+    <string name="depth_apply">"Käytä"</string>
+    <string name="depth_saving">Tallennetaan…</string>
+    <string name="depth_saved">Kohde tallennettu</string>
+    <string name="depth_loading">Ladataan taustakuvaa…</string>
+    <string name="depth_canvas_empty">Valitse alta leikkauskuva tai maalaa kohde Lisää-työkalulla</string>
+    <string name="depth_canvas_empty_auto">Napauta Automaattinen leikkaus tai valitse alta leikkauskuva</string>
+    <string name="depth_auto_working">Etsitään kohdetta…</string>
+    <string name="depth_auto_none">Kohdetta ei löytynyt. Kokeile leikkauskuvaa.</string>
+    <string name="depth_auto_failed">Automaattinen leikkaus ei onnistunut. Kokeile leikkauskuvaa.</string>
+    <string name="depth_no_alpha">Tässä kuvassa ei ole läpinäkyvää taustaa. Käytä leikkauskuvaa: kopioi kohde Kuvat- tai Galleria-sovelluksessa tai poista tausta millä tahansa muokkausohjelmalla</string>
+    <string name="depth_bad_image">Kuvaa ei voitu avata</string>
+    <string name="depth_empty_image">Kuva on kokonaan läpinäkyvä</string>
+    <string name="depth_error_invalid">Kohdetta ei voitu tallentaa. Yritä uudelleen</string>
+    <string name="depth_error_empty">Mitään ei ole valittu. Lisää ensin osa kuvasta</string>
+    <string name="depth_error_stale">Taustakuva vaihtui muokkauksen aikana. Avaa Muokkaa kohdetta uudelleen</string>
+    <string name="depth_error_unsupported">Syvyys vaatii valokuvan lukitusnäytön taustakuvaksi</string>
+    <string name="depth_error_service">Järjestelmän käyttöliittymä ei vastannut. Yritä uudelleen</string>
+</resources>

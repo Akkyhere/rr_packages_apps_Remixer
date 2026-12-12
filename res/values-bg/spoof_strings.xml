@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Няма избрани приложения"</string>
     <string name="hide_developer_status_empty">Избери приложенията, които отказват да работят, когато опциите за разработчици или USB отстраняването на грешки са включени</string>
     <string name="hide_developer_status_clear">Изчистване</string>
+    <string name="ts_import_keybox_summary">Импортирайте XML файл с keybox или извлечете такъв от запис</string>
+    <string name="ts_keybox_extract_failed">Не може да се прочете keybox от този файл: %s</string>
+    <string name="ts_auto_target">Автоматично добавяй нови приложения</string>
+    <string name="ts_auto_target_summary">Автоматично добавя новоинсталираните приложения към списъка с цели. Магазините, root и системните инструменти и прокси клиентите винаги се пропускат.</string>
 </resources>

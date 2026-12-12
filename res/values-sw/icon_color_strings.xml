@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Rangi za aikoni</string>
+    <string name="icon_colors_default">"Chaguomsingi"</string>
+    <string name="icon_colors_accent">Lafudhi</string>
+    <string name="icon_colors_custom">Maalum</string>
+    <string name="icon_colors_wallpaper">"Mandhari"</string>
+    <string name="icon_colors_app">Programu nyeupe</string>
+    <string name="icon_colors_lock">"Skrini iliyofungwa"</string>
+    <string name="icon_colors_lock_summary">Aikoni, jina la mtoa huduma na betri kwenye skrini iliyofungwa</string>
+    <string name="icon_colors_shade">Kichwa cha kivuli</string>
+    <string name="icon_colors_shade_summary">Saa, aikoni na betri juu ya Mipangilio ya haraka</string>
+    <string name="icon_colors_warnings">Tahadhari za betri</string>
+    <string name="icon_colors_warnings_summary">Kijani inapochaji, nyekundu inapokuwa chini, kaharabu kwa kiokoa betri</string>
+    <string name="icon_colors_hue">"Rangi"</string>
+    <string name="icon_colors_pick">Chagua rangi yoyote</string>
+    <string name="icon_colors_pick_summary">Rangi yoyote inafanya kazi. Pau za giza na nyepesi kila moja hupata kivuli chake kinachosomeka kwa urahisi.</string>
+    <string name="icon_colors_parts">Paka rangi hizi</string>
+    <string name="icon_colors_clock">"Saa"</string>
+    <string name="icon_colors_notifications">"Arifa"</string>
+    <string name="icon_colors_signal">Mawimbi ya simu</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Betri"</string>
+    <string name="icon_colors_other">Aikoni nyingine</string>
+    <string name="icon_colors_traffic">Msongamano wa mtandao</string>
+    <string name="icon_colors_note">Inatumika papo hapo, bila kuanzisha upya System UI. Mtandao wa simu na Wi-Fi hubaki na mtindo uliochaguliwa chini ya Aikoni za Mtandao na Wi-Fi.</string>
+</resources>

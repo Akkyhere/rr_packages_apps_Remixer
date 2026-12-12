@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Signaali- ja Wi-Fi-kuvakkeet</string>
+    <string name="remixer_signal_icon">Mobiiliverkon signaali</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Signaali</string>
+    <string name="remixer_icon_style_stock">Oletus</string>
+    <string name="remixer_icon_style_signal_deck">Signaalipakka</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi-pakka</string>
+    <string name="remixer_icon_style_deck_description">%1$s-pakka: %2$s</string>
+    <string name="remixer_icon_style_previous">Edellinen tyyli</string>
+    <string name="remixer_icon_style_next">Seuraava tyyli</string>
+    <string name="remixer_icon_style_matched">Vastaava pari</string>
+    <string name="remixer_icon_style_mixed">Sekoita ja yhdistä</string>
+    <string name="remixer_icon_style_link">Pidä signaali ja Wi-Fi samankaltaisina</string>
+    <string name="remixer_icon_style_unlink">Sekoita signaalin ja Wi-Fi:n tyylejä</string>
+    <string name="remixer_icon_style_level">Voimakkuus %1$d</string>
+    <string name="remixer_icon_style_weaker">Heikompi signaali</string>
+    <string name="remixer_icon_style_stronger">Vahvempi signaali</string>
+    <string name="remixer_icon_style_no_internet">Näytä ei internetyhteyttä</string>
+    <string name="remixer_icon_style_apply">"Käytä"</string>
+    <string name="remixer_icon_style_applied">Otettu käyttöön</string>
+    <string name="remixer_icon_style_restart_title">Käynnistetäänkö järjestelmäkäyttöliittymä uudelleen?</string>
+    <string name="remixer_icon_style_restart_message">Tilapalkki käynnistyy uudelleen uusien kuvakkeiden lataamiseksi.</string>
+    <string name="remixer_icon_style_sims_title">Erilliset SIM-kuvakkeet</string>
+    <string name="remixer_icon_style_sims_summary">Kullekin SIM-kortille oma kuvake valitsemallasi tyylillä Androidin yhdistetyn kuvakkeen sijaan</string>
+    <string name="remixer_icon_style_restart">"Käynnistä uudelleen"</string>
+    <string name="remixer_icon_style_failed">Kuvakkeita ei voitu vaihtaa</string>
+</resources>

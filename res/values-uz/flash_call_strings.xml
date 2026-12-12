@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Kiruvchi chaqiruvlar"</string>
+    <string name="flashlight_on_call_title">Kiruvchi qo‘ng‘iroqda fonarni miltillatish</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Bezovta qilinmasinni e’tiborsiz qoldirish</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Bezovta qilinmasin yoqilgan bo‘lsa ham miltillatish</string>
+    <string name="flashlight_on_call_rate_title">Miltillash tezligi</string>
+    <string name="flashlight_on_call_rate_value">%1$d Gs</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Oʻchiq"</item>
+        <item>Jiringlaganda</item>
+        <item>Jiringlash o‘chirilganda</item>
+        <item>Butunlay jim bo‘lganda (jiringlash va tebranishsiz)</item>
+        <item>"Har doim"</item>
+    </string-array>
+</resources>

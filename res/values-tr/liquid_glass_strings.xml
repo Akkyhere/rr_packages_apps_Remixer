@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Pil Tasarrufu\'nda düz renk</string>
     <string name="liquid_glass_battery_saver_summary">Pil Tasarrufu açıkken camı kapatır</string>
     <string name="liquid_glass_footer">Telefon çok ısındığında cam da kapanır.</string>
+    <string name="liquid_glass_island_title">RR Ada</string>
+    <string name="liquid_glass_island_summary">Ada görünümü Cam olduğunda hap şekli ve kartları</string>
+    <string name="liquid_glass_folders_title">Ana ekran klasörleri</string>
+    <string name="liquid_glass_folders_summary">Açıkken klasörler</string>
+    <string name="liquid_glass_folder_cards_title">Ana ekran klasör kartları</string>
+    <string name="liquid_glass_folder_cards_summary">Ana ekrandaki ve dock\'taki kapalı klasörler</string>
+    <string name="liquid_glass_folder_cards_category">Klasör kartları</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opaklık</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Kartların duvar kağıdını ne kadar kapladığı, camlı veya camsız</string>
 </resources>

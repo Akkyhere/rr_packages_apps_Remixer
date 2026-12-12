@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"कुनै पनि एप चयन गरिएको छैन"</string>
     <string name="hide_developer_status_empty">विकासकर्ता विकल्प वा USB डिबगिङ सक्रिय हुँदा काम नगर्ने एपहरू छान्नुहोस्</string>
     <string name="hide_developer_status_clear">खाली गर्नुहोस्</string>
+    <string name="ts_import_keybox_summary">keybox XML फाइल आयात गर्नुहोस्, वा क्याप्चरबाट निकाल्नुहोस्</string>
+    <string name="ts_keybox_extract_failed">त्यो फाइलबाट keybox पढ्न सकिएन: %s</string>
+    <string name="ts_auto_target">नयाँ एपहरू स्वतः थप्नुहोस्</string>
+    <string name="ts_auto_target_summary">थप स्थापना गरिएका एपहरू स्वचालित रूपमा लक्ष्य सूचीमा थपिनेछन्। स्टोर, रुट तथा सिस्टम उपकरण र प्रोक्सी क्लाइन्टहरू सधैं छोडिनेछन्।</string>
 </resources>

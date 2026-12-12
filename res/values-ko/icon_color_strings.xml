@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">아이콘 색상</string>
+    <string name="icon_colors_default">"기본값"</string>
+    <string name="icon_colors_accent">강조</string>
+    <string name="icon_colors_custom">사용자 지정</string>
+    <string name="icon_colors_wallpaper">"배경화면"</string>
+    <string name="icon_colors_app">흰색 앱</string>
+    <string name="icon_colors_lock">"잠금 화면"</string>
+    <string name="icon_colors_lock_summary">잠금 화면의 아이콘, 통신사 이름, 배터리</string>
+    <string name="icon_colors_shade">상단 패널 머리글</string>
+    <string name="icon_colors_shade_summary">빠른 설정 위의 시계, 아이콘, 배터리</string>
+    <string name="icon_colors_warnings">배터리 경고</string>
+    <string name="icon_colors_warnings_summary">충전 중 녹색, 부족 빨간색, 세이버 주황색</string>
+    <string name="icon_colors_hue">"색조"</string>
+    <string name="icon_colors_pick">원하는 색상 선택</string>
+    <string name="icon_colors_pick_summary">어떤 색상이든 가능합니다. 밝은 막대와 어두운 막대에 각각 읽기 쉬운 음영이 적용됩니다.</string>
+    <string name="icon_colors_parts">다음에 색 적용</string>
+    <string name="icon_colors_clock">시계</string>
+    <string name="icon_colors_notifications">"알림"</string>
+    <string name="icon_colors_signal">모바일 신호</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"배터리"</string>
+    <string name="icon_colors_other">기타 아이콘</string>
+    <string name="icon_colors_traffic">네트워크 트래픽</string>
+    <string name="icon_colors_note">즉시 적용되며 System UI를 재시작하지 않습니다. 신호와 Wi-Fi는 신호 및 Wi-Fi 아이콘에서 선택한 스타일을 유지합니다.</string>
+</resources>

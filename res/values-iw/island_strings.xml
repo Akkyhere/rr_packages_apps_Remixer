@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">אי</string>
+    <string name="island_summary">פעילויות חיות סביב המצלמה</string>
+    <string name="island_show">הצגת האי</string>
+    <string name="island_preview">תצוגה מקדימה: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"הכול"</string>
+    <string name="island_size">"גודל"</string>
+    <string name="island_pill">קפסולה</string>
+    <string name="island_pill_summary">אורך האי. 100 הוא ברירת המחדל</string>
+    <string name="island_thickness">עובי</string>
+    <string name="island_thickness_summary">גובה האי. ערך נמוך יותר הופך אותו לדק יותר</string>
+    <string name="island_lens">חתך המצלמה</string>
+    <string name="island_lens_summary">העיגול סביב חתך המצלמה. 100 תואם לחתך, והוא נשאר מכוסה</string>
+    <string name="island_look">תבנית</string>
+    <string name="island_rim">צבע שפה</string>
+    <string name="island_apply">"אישור"</string>
+    <string name="island_applied">הוחל</string>
+    <string name="island_sweep">טשטוש</string>
+    <string name="island_surface">משטח</string>
+    <string name="island_rim_strength">עוצמת זוהר השפה</string>
+    <string name="island_rim_strength_summary">עוצמת קו המתאר סביב הגלולה והכרטיס הפתוח</string>
+    <string name="island_card_density">צפיפות הכרטיס</string>
+    <string name="island_motion">תנועה ומחוות</string>
+    <string name="island_motion_summary">כשחוזרים הביתה מהאפליקציה שלו</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">פעילות שנייה מתפצלת כבועה</string>
+    <string name="island_card_swipe">החלקה צידית בכרטיס</string>
+    <string name="island_bubble_swipe">החלקה צידית בבועה</string>
+    <string name="island_tap_action">פעולת הקשה</string>
+    <string name="island_hold_action">פעולת לחיצה ארוכה</string>
+    <string name="island_card_timeout">כיווץ אוטומטי של הכרטיס</string>
+    <string name="island_sweep_category">טשטוש קצה</string>
+    <string name="island_sweep_glow">זוהר טשטוש בשורת הסטטוס</string>
+    <string name="island_sweep_glow_summary">הבזק קצה קצר שמקיף את האי באירועים נבחרים</string>
+    <string name="island_sweep_color">צבע הטשטוש</string>
+    <string name="island_sweep_style">סגנון הטשטוש</string>
+    <string name="island_sweep_events">טריגרים לטשטוש</string>
+    <string name="island_shows">מה מוצג</string>
+    <string name="island_shows_ringer">צלצול</string>
+    <string name="island_calls_messages">שיחות והודעות</string>
+    <string name="island_photo_first">תמונה קודם</string>
+    <string name="island_photo_first_summary">תמונת המתקשר או השולח למשך 3 שניות, ואז סמל האפליקציה</string>
+    <string name="island_messages_popup">הודעות במקום חלונות קופצים</string>
+    <string name="island_messages_popup_summary">שיחות מוצגות באי, לא כהתראה צפה</string>
+    <string name="island_message_preview">תצוגה מקדימה של הודעה</string>
+    <string name="island_message_preview_summary">הצגת תוכן ההודעה, לא רק שולחה</string>
+    <string name="island_all_popups">כל ההתראות הקופצות</string>
+    <string name="island_all_popups_summary">ניתוב התראות צפות לאי באמצעות המסנן הבטוח</string>
+    <string name="island_extras">תוספות לכרטיס</string>
+    <string name="island_music_art_blur">רקע מטושטש מעטיפת האלבום</string>
+    <string name="island_music_art_blur_summary">גוון רך של עטיפת האלבום מאחורי כרטיס המוזיקה</string>
+    <string name="island_charging_persistent">השארה בזמן טעינה</string>
+    <string name="island_charging_persistent_summary">נשאר בשורת הסטטוס עד הניתוק מהחשמל</string>
+    <string name="island_buds_persistent">שמירת אוזניות באי</string>
+    <string name="island_buds_persistent_summary">כבוי מציג הודעת חיבור קצרה; מופעל נשאר בזמן החיבור</string>
+    <string name="island_battery">"סוללה"</string>
+    <string name="island_calm_bars">פסים רגועים</string>
+    <string name="island_calm_bars_summary">פסי המוזיקה נשארים דוממים בצבע האלבום</string>
+    <string name="island_hide_fullscreen">הסתרה באפליקציות במסך מלא</string>
+    <string name="island_hide_fullscreen_summary">משחקים וסרטונים משתמשים במסך כולו</string>
+    <string name="island_fullscreen_mode">התנהגות במסך מלא</string>
+    <string name="island_hide_landscape">הסתרה במצב לרוחב</string>
+    <string name="island_footer">שום דבר לא מצויר כשאין שינוי. טיימרים מתקתקים פעם בשנייה, ורק כשניתן לראותם.</string>
+    <string-array name="island_looks">
+        <item>הילה</item>
+        <item>זכוכית</item>
+        <item>ניאון</item>
+        <item>רפאים</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"פעילות"</item>
+        <item>הדגשה</item>
+        <item>"אפור"</item>
+        <item>"כבוי"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>גוון Monet דינמי</item>
+        <item>שחור AMOLED מוחלט</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>קומפקטי</item>
+        <item>רגיל</item>
+        <item>מרווח</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>כניסה מלמעלה</item>
+        <item>הרמה</item>
+        <item>ספיגה</item>
+        <item>"כבוי"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>חכם (סגירה ביחיד, דפדוף במרובה)</item>
+        <item>סגירה תמיד</item>
+        <item>החלפת כרטיסים בלבד</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"סגירה"</item>
+        <item>החלפה עם הגלולה הראשית</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>כרטיס פתוח</item>
+        <item>"פתיחת האפליקציה"</item>
+        <item>פעולה ראשית (ניגון/השהיה)</item>
+        <item>מזעור לטבעת</item>
+        <item>"סגירה"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"כבוי"</item>
+        <item>"5 שניות"</item>
+        <item>8 שניות</item>
+        <item>"15 שניות"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>צבע פעילות / אלבום</item>
+        <item>צבע הדגשה</item>
+        <item>ספקטרום פריזמה</item>
+        <item>לבן טהור</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>חד (0.9 שניות)</item>
+        <item>מאוזן (1.2 שניות)</item>
+        <item>משי (1.8 שניות)</item>
+        <item>מסלול כפול</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"התרעות חדשות"</item>
+        <item>שינוי רצועה</item>
+        <item>"בטעינה"</item>
+        <item>פתיחת כרטיס</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>הסתרת הכול</item>
+        <item>שיחות והתראות קריטיות בלבד</item>
+        <item>רק טבעת המצלמה הרפאים</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"מוזיקה"</item>
+        <item>הודעה</item>
+        <item>טיימר</item>
+        <item>שיחה</item>
+        <item>"בטעינה"</item>
+        <item>ציון</item>
+        <item>"ביטול נעילה"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"מוזיקה"</item>
+        <item>"הודעות"</item>
+        <item>"שיחות"</item>
+        <item>טיימרים</item>
+        <item>שעון עצר</item>
+        <item>"הקלטת המסך"</item>
+        <item>"בטעינה"</item>
+        <item>תוצאות חיות</item>
+        <item>ניווט</item>
+        <item>עדכונים חיים</item>
+        <item>זיהוי קולי</item>
+        <item>"ביטול נעילה"</item>
+        <item>מתג התראות</item>
+        <item>פנס</item>
+        <item>"הורדות"</item>
+        <item>אוזניות</item>
+        <item>"‏נקודת אינטרנט (hotspot)"</item>
+        <item>VPN</item>
+        <item>"מה שומעים עכשיו?"</item>
+        <item>"‏הפעלת Cast"</item>
+        <item>"הסוללה חלשה"</item>
+        <item>"נא לא להפריע"</item>
+        <item>"לוח"</item>
+    </string-array>
+</resources>

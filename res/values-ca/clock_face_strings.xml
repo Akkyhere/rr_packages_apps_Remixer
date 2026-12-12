@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Vols reiniciar la pantalla de bloqueig?</string>
     <string name="clock_faces_restart_message">En canviar entre el rellotge del sistema i els estils personalitzats, SystemUI es reinicia. La pantalla s\'apaga durant un segon.</string>
     <string name="clock_faces_note">SystemUI dibuixa les vista prèvies sobre el fons de pantalla de bloqueig. El color, la mida i la posició canvien la pantalla de bloqueig de seguida.</string>
+    <string name="clock_faces_grid">Rellotges de quadrícula</string>
+    <string name="clock_faces_grid_tower">La data sobre una línia alta.</string>
+    <string name="clock_faces_grid_pillar">Hora sobre minut. El minut pren el segon color.</string>
+    <string name="clock_faces_grid_stagger">Quatre dígits, el parell de la dreta situat 46 dp més amunt.</string>
+    <string name="clock_faces_grid_block">Com Tower, sense dos punts i amb cantonades quadrades.</string>
+    <string name="clock_faces_grid_gala">Hores sobre minuts amb dígits amplis amb serif.</string>
+    <string name="clock_faces_grid_column">Quatre dígits apilats amb la data al mig.</string>
+    <string name="clock_faces_grid_marquee">La data sobre una hora gran centrada.</string>
+    <string name="clock_faces_grid_ledger">Data, línia d\'informació i hora, totes en una vora.</string>
+    <string name="clock_faces_grid_stack">Hora sobre minut en una sola vora.</string>
+    <string name="clock_faces_grid_ticker">Una fila: hora, dia i informació, amb una data gran i lleugera.</string>
+    <string name="clock_faces_grid_card">Dia i informació, després l\'hora i una data gran.</string>
+    <string name="clock_faces_color_hue">"To de color"</string>
+    <string name="clock_faces_brightness">"Brillantor"</string>
+    <string name="clock_faces_brightness_value">Brillantor · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Text</string>
+    <string name="clock_faces_weight">Gruix</string>
+    <string name="clock_faces_weight_value">Gruix · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Gruix · El propi del rellotge</string>
+    <string name="clock_faces_weight_drawn">El gruix defineix l\'amplada del traç dels dígits.</string>
+    <string name="clock_faces_typeface">Tipografia</string>
+    <string name="clock_faces_grid_size_hint">Columnes × files a la quadrícula de la pantalla de bloqueig</string>
+    <string name="clock_faces_grid_position">Posició</string>
+    <string name="clock_faces_grid_left">"Esquerra"</string>
+    <string name="clock_faces_grid_center">Centre</string>
+    <string name="clock_faces_grid_right">"Dreta"</string>
+    <string name="clock_faces_info">Línia d\'informació</string>
+    <string name="clock_faces_info_off">"Desactivat"</string>
+    <string name="clock_faces_info_own">El teu text</string>
+    <string name="clock_faces_info_countdown">Compte enrere</string>
+    <string name="clock_faces_info_text">Text</string>
+    <string name="clock_faces_info_text_empty">Toca per escriure una línia sota el rellotge</string>
+    <string name="clock_faces_info_label">Etiqueta</string>
+    <string name="clock_faces_info_label_empty">"Cap"</string>
+    <string name="clock_faces_info_date">"Data"</string>
+    <string name="clock_faces_info_date_empty">Tria el dia fins al qual comptar</string>
+    <string name="clock_faces_give_way">Deixa espai per a les notificacions</string>
+    <string name="clock_faces_give_way_summary">Es redueix quan es mostren notificacions o el reproductor, i es desplaça cap a la pantalla sempre activa</string>
+    <string name="clock_faces_give_way_size">Mida amb notificacions</string>
+    <string name="clock_faces_give_way_size_value">Mida amb notificacions · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Els rellotges de quadrícula baixen a la mida més petita següent, si n\'hi ha.</string>
+    <string name="clock_faces_aod_title">Cara de la pantalla ambient</string>
+    <string name="clock_faces_aod_same">Igual que la pantalla de bloqueig</string>
+    <string name="clock_faces_aod_same_desc">El teu rellotge de la pantalla de bloqueig, tal com es dibuixa a la pantalla sempre activa</string>
+    <string name="clock_faces_aod_system">El rellotge del sistema manté el seu aspecte de pantalla sempre activa. Tria un rellotge personalitzat a Rellotges per utilitzar-ne un aquí.</string>
+    <string name="clock_faces_aod_note">Cada rellotge es dibuixa tal com es mostra a la pantalla sempre activa: blanc i una mica atenuat. La mida, la posició, el gruix i la línia d\'informació provenen de Rellotges. El rellotge canvia quan la pantalla passa a sempre activa i torna a canviar en despertar-se.</string>
 </resources>

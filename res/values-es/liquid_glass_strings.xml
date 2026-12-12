@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Sólido en Ahorro de batería</string>
     <string name="liquid_glass_battery_saver_summary">Desactiva el cristal mientras Ahorro de batería está activado</string>
     <string name="liquid_glass_footer">El cristal también se desactiva cuando el teléfono está muy caliente.</string>
+    <string name="liquid_glass_island_title">Isla RR</string>
+    <string name="liquid_glass_island_summary">La pastilla y sus tarjetas, cuando el aspecto de la isla es Glass</string>
+    <string name="liquid_glass_folders_title">Carpetas de la pantalla de inicio</string>
+    <string name="liquid_glass_folders_summary">Carpetas mientras están abiertas</string>
+    <string name="liquid_glass_folder_cards_title">Tarjetas de carpetas en la pantalla de inicio</string>
+    <string name="liquid_glass_folder_cards_summary">Carpetas cerradas en la pantalla de inicio y en el muelle</string>
+    <string name="liquid_glass_folder_cards_category">Tarjetas de carpeta</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opacidad</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Cuánto cubren las tarjetas el fondo, con o sin cristal</string>
 </resources>

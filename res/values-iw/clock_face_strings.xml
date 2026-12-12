@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">להפעיל מחדש את מסך הנעילה?</string>
     <string name="clock_faces_restart_message">המעבר בין שעון המערכת לעיצובים מותאמים מפעיל מחדש את SystemUI. המסך יכבה לשנייה.</string>
     <string name="clock_faces_note">התצוגות המקדימות מצוירות על ידי SystemUI על טפט מסך הנעילה. צבע, גודל ומיקום משתנים במסך הנעילה מיד.</string>
+    <string name="clock_faces_grid">שעונים ברשת</string>
+    <string name="clock_faces_grid_tower">התאריך מעל קו גבוה אחד.</string>
+    <string name="clock_faces_grid_pillar">שעה מעל דקה. הדקות מקבלות את הצבע השני.</string>
+    <string name="clock_faces_grid_stagger">ארבע ספרות, הזוג הימני מוגבה ב-46 dp.</string>
+    <string name="clock_faces_grid_block">כמו Tower בלי נקודתיים ועם פינות מרובעות.</string>
+    <string name="clock_faces_grid_gala">שעות מעל דקות בספרות סריפיות רחבות.</string>
+    <string name="clock_faces_grid_column">ארבע ספרות מוערמות עם התאריך באמצע.</string>
+    <string name="clock_faces_grid_marquee">התאריך מעל שעה גדולה וממורכזת.</string>
+    <string name="clock_faces_grid_ledger">תאריך, שורת מידע ושעה, הכל על קצה אחד.</string>
+    <string name="clock_faces_grid_stack">שעה מעל דקה על קצה אחד.</string>
+    <string name="clock_faces_grid_ticker">שורה אחת: שעה, יום ומידע, ותאריך גדול ודק.</string>
+    <string name="clock_faces_grid_card">יום ומידע, השעה, ואז תאריך גדול.</string>
+    <string name="clock_faces_color_hue">"גוון"</string>
+    <string name="clock_faces_brightness">"בהירות"</string>
+    <string name="clock_faces_brightness_value">בהירות · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">טקסט</string>
+    <string name="clock_faces_weight">משקל</string>
+    <string name="clock_faces_weight_value">משקל · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">משקל · של הפנים עצמן</string>
+    <string name="clock_faces_weight_drawn">המשקל קובע את רוחב הקו של הספרות המצוירות.</string>
+    <string name="clock_faces_typeface">גופן</string>
+    <string name="clock_faces_grid_size_hint">עמודות × שורות ברשת מסך הנעילה</string>
+    <string name="clock_faces_grid_position">מיקום</string>
+    <string name="clock_faces_grid_left">"שמאל"</string>
+    <string name="clock_faces_grid_center">מרכז</string>
+    <string name="clock_faces_grid_right">"ימין"</string>
+    <string name="clock_faces_info">שורת מידע</string>
+    <string name="clock_faces_info_off">"כבוי"</string>
+    <string name="clock_faces_info_own">הטקסט שלך</string>
+    <string name="clock_faces_info_countdown">ספירה לאחור</string>
+    <string name="clock_faces_info_text">טקסט</string>
+    <string name="clock_faces_info_text_empty">הקש כדי לכתוב שורה מתחת לשעון</string>
+    <string name="clock_faces_info_label">תווית</string>
+    <string name="clock_faces_info_label_empty">"ללא"</string>
+    <string name="clock_faces_info_date">"תאריך"</string>
+    <string name="clock_faces_info_date_empty">בחר את היום שאליו לספור</string>
+    <string name="clock_faces_give_way">פנה מקום להתראות</string>
+    <string name="clock_faces_give_way_summary">מתכווץ בזמן הצגת התראות או נגן מדיה, ומחליק אל תצוגת המצב</string>
+    <string name="clock_faces_give_way_size">גודל עם התראות</string>
+    <string name="clock_faces_give_way_size_value">גודל עם התראות · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">שעונים ברשת יורדים לגודל הקצר הבא שלהם, אם יש.</string>
+    <string name="clock_faces_aod_title">פנים תצוגת המצב</string>
+    <string name="clock_faces_aod_same">זהה למסך הנעילה</string>
+    <string name="clock_faces_aod_same_desc">פני מסך הנעילה שלך, כפי שתצוגת המצב מציירת אותם</string>
+    <string name="clock_faces_aod_system">שעון המערכת שומר על מראה תצוגת המצב שלו. בחר פנים מותאמים בשעונים כדי להשתמש בהם כאן.</string>
+    <string name="clock_faces_aod_note">כל פנים מצוירים כמו שתצוגת המצב מציגה אותם: לבנים ומעומעמים מעט. הגודל, המיקום, המשקל ושורת המידע מגיעים מהשעונים. הפנים מתחלפים כשהמסך עובר לתצוגת מצב ובחזרה כשהוא מתעורר.</string>
 </resources>

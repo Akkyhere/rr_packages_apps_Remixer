@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Ahas"</string>
+    <string name="snake_new_game">Bagong laro</string>
+    <string name="snake_level">Level</string>
+    <string name="snake_maze">Maze</string>
+    <string name="snake_screen">Screen</string>
+    <string name="snake_top_score">Pinakamataas na score</string>
+    <string name="snake_maze_none">Walang maze</string>
+    <string name="snake_maze_box">Box</string>
+    <string name="snake_maze_tunnel">Tunnel</string>
+    <string name="snake_screen_classic">Klasiko</string>
+    <string name="snake_screen_blue">"Asul"</string>
+    <string name="snake_screen_night">"Gabi"</string>
+    <string name="snake_paused">"Naka-pause"</string>
+    <string name="snake_continue">"Magpatuloy"</string>
+    <string name="snake_game_over">Tapos na ang laro!</string>
+    <string name="snake_your_score">Ang iyong score</string>
+    <string name="snake_new_top">Bagong pinakamataas na score</string>
+    <string name="snake_top">Nangungunang <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Maglaro muli</string>
+    <string name="snake_menu">Menu</string>
+    <string name="snake_info">Level <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Mag-swipe sa screen para kontrolin, o gamitin ang 2 4 6 8</string>
+    <string name="snake_back">Bumalik sa Ring sync</string>
+    <string name="snake_key_up">Pataas</string>
+    <string name="snake_key_down">Pababa</string>
+    <string name="snake_key_left">"Kaliwa"</string>
+    <string name="snake_key_right">"Kanan"</string>
+    <string name="snake_key_ok">OK</string>
+</resources>

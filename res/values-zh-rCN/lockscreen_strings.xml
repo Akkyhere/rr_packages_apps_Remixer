@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">距离传感器被遮挡时，屏幕不会唤醒并忽略触摸</string>
     <string name="screen_on_time_title">亮屏时间</string>
     <string name="screen_on_time_summary">充电时在锁定屏幕上以及省电模式功能块上显示自上次充满以来的亮屏时间</string>
+    <string name="lockscreen_shortcut_swipe_title">在快捷方式上上滑</string>
+    <string name="lockscreen_shortcut_swipe_summary">将锁定屏幕快捷方式向上拖动即可使用</string>
+    <string name="lockscreen_tap_ambient_title">轻触以显示息屏</string>
+    <string name="lockscreen_tap_ambient_summary">屏幕关闭时轻触会显示息屏显示，而不会唤醒手机</string>
+    <string name="lock_category_unlock">解锁</string>
+    <string name="unlock_to_home_title">解锁后</string>
+    <string-array name="unlock_to_home_entries">
+        <item>返回上一个应用</item>
+        <item>输入 PIN、图案或密码后回到主屏幕</item>
+        <item>始终回到主屏幕</item>
+    </string-array>
 </resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Да се рестартира заклучениот екран?</string>
     <string name="clock_faces_restart_message">Префрлањето помеѓу системскиот часовник и прилагодените лица го рестартира SystemUI. Екранот се затемнува една секунда.</string>
     <string name="clock_faces_note">Прегледите ги црта SystemUI на тапетот на заклучениот екран. Бојата, големината и положбата веднаш го менуваат заклучениот екран.</string>
+    <string name="clock_faces_grid">Мрежести часовници</string>
+    <string name="clock_faces_grid_tower">Датумот над една висока линија.</string>
+    <string name="clock_faces_grid_pillar">Час над минута. Минутата ја добива втората боја.</string>
+    <string name="clock_faces_grid_stagger">Четири цифри, десниот пар поставен 46 dp повисоко.</string>
+    <string name="clock_faces_grid_block">Како Tower без двоточка и со квадратни агли.</string>
+    <string name="clock_faces_grid_gala">Часови над минути во широки серифни цифри.</string>
+    <string name="clock_faces_grid_column">Четири наредени цифри со датумот во средина.</string>
+    <string name="clock_faces_grid_marquee">Датумот над голем центриран час.</string>
+    <string name="clock_faces_grid_ledger">Датум, информативна линија и време, сите на еден раб.</string>
+    <string name="clock_faces_grid_stack">Час над минута на еден раб.</string>
+    <string name="clock_faces_grid_ticker">Еден ред: време, ден и информација, голем светол датум.</string>
+    <string name="clock_faces_grid_card">Ден и информација, времето, па голем датум.</string>
+    <string name="clock_faces_color_hue">"Тон"</string>
+    <string name="clock_faces_brightness">"Осветленост"</string>
+    <string name="clock_faces_brightness_value">Светлина · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Испратете SMS"</string>
+    <string name="clock_faces_weight">Тежина</string>
+    <string name="clock_faces_weight_value">Тежина · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Тежина · Сопствена на лицето</string>
+    <string name="clock_faces_weight_drawn">Тежината ја поставува дебелината на цртаните цифри.</string>
+    <string name="clock_faces_typeface">Фонт на лицето</string>
+    <string name="clock_faces_grid_size_hint">Колони × редови на мрежата на заклучениот екран</string>
+    <string name="clock_faces_grid_position">Положба</string>
+    <string name="clock_faces_grid_left">"Лево"</string>
+    <string name="clock_faces_grid_center">Центар</string>
+    <string name="clock_faces_grid_right">"Десно"</string>
+    <string name="clock_faces_info">Информативна линија</string>
+    <string name="clock_faces_info_off">"Исклучено"</string>
+    <string name="clock_faces_info_own">Вашиот текст</string>
+    <string name="clock_faces_info_countdown">Одбројување</string>
+    <string name="clock_faces_info_text">"Испратете SMS"</string>
+    <string name="clock_faces_info_text_empty">Допрете за да напишете линија под часовникот</string>
+    <string name="clock_faces_info_label">Ознака</string>
+    <string name="clock_faces_info_label_empty">"Нема"</string>
+    <string name="clock_faces_info_date">"Датум"</string>
+    <string name="clock_faces_info_date_empty">Изберете го денот до кој да се брои</string>
+    <string name="clock_faces_give_way">Направи простор за известувања</string>
+    <string name="clock_faces_give_way_summary">Се собира додека се прикажуваат известувања или медиумскиот плеер и се лизга во приказот секогаш вклучено</string>
+    <string name="clock_faces_give_way_size">Големина со известувања</string>
+    <string name="clock_faces_give_way_size_value">Големина со известувања · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Мрежестите часовници се спуштаат до следната помала големина, кога има таква.</string>
+    <string name="clock_faces_aod_title">Лице за секогаш вклучено</string>
+    <string name="clock_faces_aod_same">Исто како заклучен екран</string>
+    <string name="clock_faces_aod_same_desc">Вашето лице на заклучен екран, како што го црта приказот секогаш вклучено</string>
+    <string name="clock_faces_aod_system">Системскиот часовник го задржува својот изглед за секогаш вклучено. Изберете посебно лице во Лица на часовникот за да користите едно тука.</string>
+    <string name="clock_faces_aod_note">Секој лик е прикажан како што го прикажува секогаш вклучениот екран: бел и малку затемнет. Големината, положбата, debelinata и информативната линија се земаат од Clock faces. Ликот се менува кога екранот преоѓа во секогаш вклучен режим и назад кога ќе се разбуди.</string>
 </resources>

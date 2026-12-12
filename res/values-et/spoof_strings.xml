@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Rakendusi pole valitud"</string>
     <string name="hide_developer_status_empty">Vali rakendused, mis ei tööta, kui arendajaseaded või USB-silumine on sisse lülitatud</string>
     <string name="hide_developer_status_clear">Tühjenda</string>
+    <string name="ts_import_keybox_summary">Impordi keybox XML-fail või eralda see jäädvustusest</string>
+    <string name="ts_keybox_extract_failed">Sellest failist ei õnnestunud keyboxi lugeda: %s</string>
+    <string name="ts_auto_target">Lisa uued rakendused automaatselt</string>
+    <string name="ts_auto_target_summary">Lisa uuesti installitud rakendused automaatselt sihtmärkide loendisse. Poodid, juur- ja süsteemitööriistad ning puhverserveri kliendid jäetakse alati vahele.</string>
 </resources>

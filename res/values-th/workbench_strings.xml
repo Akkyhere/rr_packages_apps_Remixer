@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">ม้านั่งงาน</string>
+    <string name="workbench_settings_summary">แอปล่าสุดสูงสุดห้าแอปในหน้าจอเดียว</string>
+    <string name="workbench_feature">ม้านั่งงาน</string>
+    <string name="workbench_feature_summary">ใช้แอปล่าสุดร่วมกันในหน้าจอเดียว</string>
+    <string name="workbench_stage_off">ปิด Workbench อยู่</string>
+    <string name="workbench_stage_left">แถบทางด้านซ้าย</string>
+    <string name="workbench_stage_top">แถบด้านบน</string>
+    <string name="workbench_stage_flat">หน้าต่างเล็กแบบแบน</string>
+    <string name="workbench_stage_clipped">หน้าต่างเล็กแบบถูกตัด</string>
+    <string name="workbench_stage_tilted">หน้าต่างเล็กแบบเอียง</string>
+    <string name="workbench_layout">เลย์เอาต์เริ่มต้น</string>
+    <string name="workbench_layout_left">ทางด้านซ้าย</string>
+    <string name="workbench_layout_left_summary">หน้าต่างเล็กเรียงเป็นคอลัมน์</string>
+    <string name="workbench_layout_top">ด้านบน</string>
+    <string name="workbench_layout_top_summary">หน้าต่างเล็กเรียงเป็นแถว</string>
+    <string name="workbench_windows">หน้าต่างเล็ก</string>
+    <string name="workbench_windows_flat">แบน</string>
+    <string name="workbench_windows_clipped">ถูกตัด</string>
+    <string name="workbench_windows_tilted">เอียง</string>
+    <string name="workbench_ways_in">ทางเข้า</string>
+    <string name="workbench_recents_menu">เมนูแอปล่าสุด</string>
+    <string name="workbench_recents_menu_summary">ส่งไปยัง Workbench จากเมนูของแอป</string>
+    <string name="workbench_tile_title">การ์ดการตั้งค่าด่วน</string>
+    <string name="workbench_tile_summary">การ์ด Workbench ในการตั้งค่าด่วน</string>
+    <string name="workbench_shortcut_title">ทางลัดบนหน้าจอหลัก</string>
+    <string name="workbench_shortcut_summary">ไอคอน Workbench บนหน้าจอหลัก</string>
+    <string name="workbench_shortcut_unavailable">ตัวเรียกใช้งานนี้ไม่รองรับการปักหมุดทางลัด</string>
+    <string name="workbench_add">เพิ่ม</string>
+    <string name="workbench_added">เพิ่มขึ้น</string>
+    <string name="workbench_tile_adding">กำลังเพิ่ม Workbench ไปยังการตั้งค่าด่วน</string>
+    <string name="workbench_shortcut_off">Workbench ปิดอยู่</string>
+    <string name="workbench_shortcut_request">เลือกตำแหน่งที่จะวางทางลัด Workbench</string>
+    <string name="workbench_add_failed">ไม่สามารถเพิ่มแบบนั้นได้</string>
+    <string name="workbench_save_failed">ไม่สามารถบันทึกการตั้งค่า Workbench นั้นได้</string>
+</resources>

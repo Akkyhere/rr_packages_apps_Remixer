@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Workbench</string>
+    <string name="workbench_settings_summary">ایک اسکرین پر پانچ حالیہ ایپس تک</string>
+    <string name="workbench_feature">Workbench</string>
+    <string name="workbench_feature_summary">حالیہ ایپس ایک ہی اسکرین پر ساتھ استعمال کریں</string>
+    <string name="workbench_stage_off">ورک بنچ بند ہے</string>
+    <string name="workbench_stage_left">بائیں جانب پٹی</string>
+    <string name="workbench_stage_top">اوپر کی پٹی</string>
+    <string name="workbench_stage_flat">سپاٹ چھوٹی ونڈوز</string>
+    <string name="workbench_stage_clipped">تراشی ہوئی چھوٹی ونڈوز</string>
+    <string name="workbench_stage_tilted">جھکی ہوئی چھوٹی ونڈوز</string>
+    <string name="workbench_layout">ڈیفالٹ لے آؤٹ</string>
+    <string name="workbench_layout_left">بائیں جانب</string>
+    <string name="workbench_layout_left_summary">کالم میں چھوٹی ونڈوز</string>
+    <string name="workbench_layout_top">اوپر</string>
+    <string name="workbench_layout_top_summary">قطار میں چھوٹی ونڈوز</string>
+    <string name="workbench_windows">چھوٹی ونڈوز</string>
+    <string name="workbench_windows_flat">ہموار</string>
+    <string name="workbench_windows_clipped">تراشی ہوئی</string>
+    <string name="workbench_windows_tilted">جھکی ہوئی</string>
+    <string name="workbench_ways_in">داخلے کے طریقے</string>
+    <string name="workbench_recents_menu">حالیہ مینیو</string>
+    <string name="workbench_recents_menu_summary">ایپ کے مینیو میں ورک بنچ پر بھیجیں</string>
+    <string name="workbench_tile_title">فوری ترتیبات ٹائل</string>
+    <string name="workbench_tile_summary">فوری ترتیبات میں ورک بنچ ٹائل</string>
+    <string name="workbench_shortcut_title">ہوم اسکرین شارٹ کٹ</string>
+    <string name="workbench_shortcut_summary">ہوم اسکرین پر ورک بنچ آئیکن</string>
+    <string name="workbench_shortcut_unavailable">یہ لانچر شارٹ کٹس پن نہیں کر سکتا</string>
+    <string name="workbench_add">شامل کریں</string>
+    <string name="workbench_added">اضافہ</string>
+    <string name="workbench_tile_adding">فوری ترتیبات میں ورک بنچ شامل کیا جا رہا ہے</string>
+    <string name="workbench_shortcut_off">ورک بنچ بند ہے</string>
+    <string name="workbench_shortcut_request">ورک بنچ شارٹ کٹ کہاں رکھنا ہے، چنیں</string>
+    <string name="workbench_add_failed">اس طریقے سے داخل نہیں ہو سکا</string>
+    <string name="workbench_save_failed">وہ ورک بنچ ترتیب محفوظ نہیں ہو سکی</string>
+</resources>

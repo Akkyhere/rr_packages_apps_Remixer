@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_apply">Apliche</string>
+    <string name="charging_source_nothing">Nuie</string>
+    <string name="charging_speed_fast">Svelte</string>
+    <string name="charging_label_normal">In cjarie</string>
+    <string name="charging_label_fast">Ricjarie rapide</string>
+    <string name="charging_effects_lockscreen">Schermade di bloc</string>
+    <string name="charging_effects_green">Vert</string>
+    <string name="charging_effect_plasma">Plasme</string>
+</resources>

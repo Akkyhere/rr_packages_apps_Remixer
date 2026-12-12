@@ -65,4 +65,8 @@
         <item>Një Look tjetër në çdo zhbllokim</item>
         <item>Një Look tjetër çdo ditë</item>
     </string-array>
+    <string name="looks_rename">"Riemërto"</string>
+    <string name="looks_part_shortcuts">Shkurtoret e ekranit të kyçjes</string>
+    <string name="looks_shortcuts_swipe">Rrëshqit lart ose prek dhe mbaj për ta përdorur</string>
+    <string name="looks_shortcuts_hold">Prek dhe mbaj për ta përdorur</string>
 </resources>

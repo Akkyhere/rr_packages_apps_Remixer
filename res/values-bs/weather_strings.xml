@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Prikaži vremensku prognozu na izgledima sata koji imaju mjesta za nju</string>
     <string name="remixer_weather_service">Usluga vremenske prognoze</string>
     <string name="remixer_weather_page_summary">Vremenska prognoza na zaključanom ekranu i šta prikazuje</string>
+    <string name="weather_category_source">Izvor</string>
 </resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Piktogramų spalvos</string>
+    <string name="icon_colors_default">"Numatytasis"</string>
+    <string name="icon_colors_accent">Akcentas</string>
+    <string name="icon_colors_custom">Pasirinktinis</string>
+    <string name="icon_colors_wallpaper">"Ekrano fonas"</string>
+    <string name="icon_colors_app">Balta programa</string>
+    <string name="icon_colors_lock">"Užrakinimo ekranas"</string>
+    <string name="icon_colors_lock_summary">Piktogramos, operatoriaus pavadinimas ir akumuliatorius užrakinimo ekrane</string>
+    <string name="icon_colors_shade">Pranešimų juostos antraštė</string>
+    <string name="icon_colors_shade_summary">Laikrodis, piktogramos ir akumuliatorius virš Spartiųjų nustatymų</string>
+    <string name="icon_colors_warnings">Akumuliatoriaus įspėjimai</string>
+    <string name="icon_colors_warnings_summary">Žalia kraunant, raudona esant mažam, gintaro – taupymo režimu</string>
+    <string name="icon_colors_hue">"Atspalvis"</string>
+    <string name="icon_colors_pick">Pasirinkite bet kurią spalvą</string>
+    <string name="icon_colors_pick_summary">Veikia bet kuri spalva. Tamsiosios ir šviesiosios juostos gauna jos atspalvį, kuris išlieka lengvai įskaitomas.</string>
+    <string name="icon_colors_parts">Dažyti šiuos</string>
+    <string name="icon_colors_clock">"Laikrodis"</string>
+    <string name="icon_colors_notifications">"Pranešimai"</string>
+    <string name="icon_colors_signal">Mobilusis signalas</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Akumuliatorius"</string>
+    <string name="icon_colors_other">Kitos piktogramos</string>
+    <string name="icon_colors_traffic">Tinklo srautas</string>
+    <string name="icon_colors_note">Taikoma iš karto, sistemos naudotojo sąsajos (SystemUI) paleisti iš naujo nereikia. Signalas ir Wi-Fi išlieka pagal stilių, pasirinktą skiltyje Signalo ir Wi-Fi piktogramos.</string>
+</resources>

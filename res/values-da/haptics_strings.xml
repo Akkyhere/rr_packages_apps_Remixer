@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Tilføj en apps notifikationer</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · tryk for at ændre, hold for kantfarve</string>
     <string name="haptic_remix_no_contacts">Der kom intet nummer tilbage fra Kontakter</string>
+    <string name="haptic_remix_app_edge_color">Kantlys for <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

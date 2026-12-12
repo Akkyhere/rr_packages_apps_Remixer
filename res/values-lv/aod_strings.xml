@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Nepārtraukti aktīvs displejs"</string>
+    <string name="aod_mode">Kad tā tiek rādīta</string>
+    <string name="aod_mode_settings">Kā iestatīts iestatījumos</string>
+    <string name="aod_mode_all_day">"Visu dienu"</string>
+    <string name="aod_mode_scheduled">"Ieplānots"</string>
+    <string name="aod_mode_tap_lift">Pieskarieties vai pacelieties</string>
+    <string name="aod_mode_notifications">Tikai jauniem paziņojumiem</string>
+    <string name="aod_mode_scheduled_window">Ieplānots · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Sākas</string>
+    <string name="aod_to">Beidzas</string>
+    <string name="aod_face">"Seja"</string>
+    <string name="aod_minmode_title">Minimāls režīms vienmēr ieslēgts</string>
+    <string name="aod_minmode_summary">Ļaut atbalstītām lietotnēm, piemēram, Google Maps, rādīt zema enerģijas patēriņa ekrānu, nevis vienmēr ieslēgto displeju</string>
+    <string name="aod_footer">Visu dienu, Pieskarties vai pacelt un Tikai jauniem paziņojumiem vienreiz maina vienmēr ieslēgtā displeja iestatījumus; vēlāk tos varat mainīt iestatījumos. Ieplānots ieslēdz vienmēr ieslēgto displeju sākumā, no nākamās reizes, kad ekrāns izslēdzas, un izslēdz beigās. Tas gaida, kamēr darbojas Nightstand vai Akumulatora taupītājs aptur vienmēr ieslēgto displeju.</string>
+</resources>

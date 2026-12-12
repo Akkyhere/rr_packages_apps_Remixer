@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Sperrbildschirm neu starten?</string>
     <string name="clock_faces_restart_message">Der Wechsel zwischen Systemuhr und eigenen Zifferblättern startet SystemUI neu. Der Bildschirm wird kurz dunkel.</string>
     <string name="clock_faces_note">Vorschauen zeichnet SystemUI auf deinem Sperrbildschirm-Hintergrund. Farbe, Größe und Position ändern den Sperrbildschirm sofort.</string>
+    <string name="clock_faces_grid">Raster-Uhren</string>
+    <string name="clock_faces_grid_tower">Das Datum über einer hohen Zeile.</string>
+    <string name="clock_faces_grid_pillar">Stunde über Minute. Die Minute erhält die zweite Farbe.</string>
+    <string name="clock_faces_grid_stagger">Vier Ziffern, das rechte Paar 46 dp höher.</string>
+    <string name="clock_faces_grid_block">Wie Tower, ohne Doppelpunkt und mit eckigen Ecken.</string>
+    <string name="clock_faces_grid_gala">Stunden über Minuten in breiten Serifenziffern.</string>
+    <string name="clock_faces_grid_column">Vier gestapelte Ziffern, das Datum in der Mitte.</string>
+    <string name="clock_faces_grid_marquee">Das Datum über einer großen, zentrierten Zeit.</string>
+    <string name="clock_faces_grid_ledger">Datum, Infozeile und Uhrzeit, alle an einer Kante.</string>
+    <string name="clock_faces_grid_stack">Stunde über Minute an einer Kante.</string>
+    <string name="clock_faces_grid_ticker">Eine Zeile: Uhrzeit, Tag und Info, ein großes helles Datum.</string>
+    <string name="clock_faces_grid_card">Tag und Info, dann die Uhrzeit, dann ein großes Datum.</string>
+    <string name="clock_faces_color_hue">"Farbton"</string>
+    <string name="clock_faces_brightness">"Helligkeit"</string>
+    <string name="clock_faces_brightness_value">Helligkeit · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Text</string>
+    <string name="clock_faces_weight">Stärke</string>
+    <string name="clock_faces_weight_value">Stärke · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Stärke · Eigene der Schrift</string>
+    <string name="clock_faces_weight_drawn">Die Stärke legt die Strichbreite der gezeichneten Ziffern fest.</string>
+    <string name="clock_faces_typeface">Schriftart</string>
+    <string name="clock_faces_grid_size_hint">Spalten × Zeilen im Raster des Sperrbildschirms</string>
+    <string name="clock_faces_grid_position">Position</string>
+    <string name="clock_faces_grid_left">"Links"</string>
+    <string name="clock_faces_grid_center">Mitte</string>
+    <string name="clock_faces_grid_right">"Rechts"</string>
+    <string name="clock_faces_info">Infozeile</string>
+    <string name="clock_faces_info_off">"Aus"</string>
+    <string name="clock_faces_info_own">Dein Text</string>
+    <string name="clock_faces_info_countdown">Countdown</string>
+    <string name="clock_faces_info_text">Text</string>
+    <string name="clock_faces_info_text_empty">Antippen, um eine Zeile unter der Uhr zu schreiben</string>
+    <string name="clock_faces_info_label">Beschriftung</string>
+    <string name="clock_faces_info_label_empty">"Keine"</string>
+    <string name="clock_faces_info_date">"Datum"</string>
+    <string name="clock_faces_info_date_empty">Wähle den Tag, auf den gezählt wird</string>
+    <string name="clock_faces_give_way">Platz für Benachrichtigungen schaffen</string>
+    <string name="clock_faces_give_way_summary">Schrumpft, während Benachrichtigungen oder der Mediaplayer angezeigt werden, und gleitet in die Immer-an-Anzeige</string>
+    <string name="clock_faces_give_way_size">Größe bei Benachrichtigungen</string>
+    <string name="clock_faces_give_way_size_value">Größe bei Benachrichtigungen · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Raster-Uhren wechseln auf ihre nächstkleinere Größe, sofern vorhanden.</string>
+    <string name="clock_faces_aod_title">Immer-an-Gesicht</string>
+    <string name="clock_faces_aod_same">Wie Sperrbildschirm</string>
+    <string name="clock_faces_aod_same_desc">Dein Sperrbildschirm-Design, so wie es die Immer-an-Anzeige darstellt</string>
+    <string name="clock_faces_aod_system">Die Systemuhr behält ihr eigenes Immer-an-Aussehen. Wähle unter Uhrdesigns ein eigenes Design, um hier eines zu verwenden.</string>
+    <string name="clock_faces_aod_note">Jedes Design wird so gezeichnet, wie die Immer-an-Anzeige es zeigt: weiß und leicht abgedunkelt. Größe, Position, Stärke und Infozeile stammen aus Uhrdesigns. Das Design wird beim Übergang in die Immer-an-Anzeige eingeblendet und beim Aufwachen wieder ausgetauscht.</string>
 </resources>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Animacja ładowania</string>
+    <string name="charging_animation_summary">Odtwarza się raz po podłączeniu</string>
+    <string name="charging_animation_switch">Animuj po podłączeniu</string>
+    <string name="charging_previous">Poprzedni styl</string>
+    <string name="charging_next">Następny styl</string>
+    <string name="charging_try">Wypróbuj na ekranie blokady</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Producenci</string>
+    <string name="charging_tab_roms">Inne ROM-y</string>
+    <string name="charging_apply">"Zastosuj"</string>
+    <string name="charging_applied">Zastosowano</string>
+    <string name="charging_off">"Wyłączono"</string>
+    <string name="charging_off_source">Nic nie odtwarza się po podłączeniu</string>
+    <string name="charging_style_rr_neon">Neonowe odrodzenie</string>
+    <string name="charging_style_rr_defib">Defibrylator</string>
+    <string name="charging_style_rr_pulse">Pierścień pulsu</string>
+    <string name="charging_style_pixel">Fala Pixel</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">Kapsuła One UI</string>
+    <string name="charging_style_hyperos">Bąbelki HyperOS</string>
+    <string name="charging_style_originos">Kula OriginOS</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Fala Glyph</string>
+    <string name="charging_style_bliss_flash">Błysk</string>
+    <string name="charging_style_bliss_glow">Pulsowanie blasku</string>
+    <string name="charging_style_bliss_battery">Wypełnienie baterii</string>
+    <string name="charging_source_rr">Oryginał RR</string>
+    <string name="charging_source_oneplus">OnePlus · na ekranie widać szkic</string>
+    <string name="charging_source_samsung">Styl Samsung</string>
+    <string name="charging_source_xiaomi">Styl Xiaomi</string>
+    <string name="charging_source_vivo">Styl vivo</string>
+    <string name="charging_source_huawei">Styl Huawei</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"Brak"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Normalny</string>
+    <string name="charging_speed_fast">Szybko</string>
+    <string name="charging_speed_super">Bardzo szybka</string>
+    <string name="charging_label_normal">"Ładowanie"</string>
+    <string name="charging_label_fast">"Szybkie ładowanie"</string>
+    <string name="charging_label_super">Szybkie ładowanie</string>
+    <string name="charging_effects_title">Efekty ekranu blokady</string>
+    <string name="charging_effects_switch">Efekty podczas ładowania</string>
+    <string name="charging_effects_off">"Wyłączono"</string>
+    <string name="charging_effects_on">Włączone · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Efekty z Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> z <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Ładowanie · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Ekran blokady"</string>
+    <string name="charging_effects_aod">Zawsze włączony</string>
+    <string name="charging_effects_color">Kolor</string>
+    <string name="charging_effects_green">"Zielony"</string>
+    <string name="charging_effects_accent">Akcent</string>
+    <string name="charging_effects_rainbow">Tęcza</string>
+    <string name="charging_effects_opacity">Krycie</string>
+    <string name="charging_effects_glow">Poświata</string>
+    <string name="charging_effects_image_opacity">Krycie obrazu</string>
+    <string name="charging_effects_image_strength">Płynięcie obrazu</string>
+    <string name="charging_effects_image_n">Obraz <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Strumień bąbelków</string>
+    <string name="charging_effect_neon">Neonowy spray</string>
+    <string name="charging_effect_beams">Wiązki</string>
+    <string name="charging_effect_plasma">"Osocze"</string>
+    <string name="charging_effect_sparks">Kwantowe iskry</string>
+    <string name="charging_effect_nebula">Mgławica</string>
+    <string name="charging_effect_matrix">Cyfrowa matryca</string>
+    <string name="charging_effect_geoflow">Geoprzepływ</string>
+    <string name="charging_effect_image_flow">Płynięcie obrazu</string>
+    <string name="charging_effect_image_lines">Linie obrazu</string>
+</resources>

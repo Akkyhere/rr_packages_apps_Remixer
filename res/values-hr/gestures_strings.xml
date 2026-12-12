@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Redak alata</string>
     <string name="sidebar_tools_summary">Snimka zaslona i svjetiljka ispod vaših aplikacija</string>
     <string name="sidebar_footer">Ručka je tanka crta u vašoj naglašenoj boji; povucite je da biste je pomaknuli uz rub. S navigacijom gestama pokriva samo svoj dio ruba, a natrag radi na ostatku.</string>
+    <string name="pie_category_where">Gdje se otvara</string>
+    <string name="pie_category_look">Izgled</string>
+    <string name="three_finger_swipe_title">Povuci prstima tri prsta prema dolje</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Bez akcije</item>
+        <item>"Snimka zaslona"</item>
+        <item>Djelomična snimka zaslona</item>
+        <item>"Nedavne aplikacije"</item>
+        <item>Posljednja aplikacija</item>
+        <item>"Podijeljeni zaslon"</item>
+        <item>"Otvori kameru"</item>
+        <item>Reproduciraj ili pauziraj glazbu</item>
+        <item>Promjeni načina zvona</item>
+        <item>"Isključi zaslon"</item>
+        <item>"Asistent"</item>
+    </string-array>
 </resources>

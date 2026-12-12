@@ -3,4 +3,23 @@
     <string name="volume_page_title">Paneli ya sauti</string>
     <string name="volume_page_summary">Neon, Kioo, Kidonge au RR ya Kawaida</string>
     <string name="volume_timeout_title">Ficha baada ya</string>
+    <string name="volume_previous">Mwonekano uliotangulia</string>
+    <string name="volume_next">Mwonekano unaofuata</string>
+    <string name="volume_try">Ijaribu</string>
+    <string name="volume_chip_left">"Kushoto"</string>
+    <string name="volume_chip_ringer">Mlio wa simu</string>
+    <string name="volume_chip_ticks">Alama za mizani</string>
+    <string name="volume_chip_percent">Asilimia</string>
+    <string-array name="volume_style_descriptions">
+        <item>Paneli ya kawaida</item>
+        <item>Giza, lenye mstari wa lafudhi unaong\'aa</item>
+        <item>Yenye ukungu na uwazi</item>
+        <item>Kidonge kimoja kipana unachoburuta, bila mpini</item>
+        <item>Juu ya skrini, lenye upau wa lafudhi</item>
+        <item>Inalingana na mipangilio ya haraka ya Bento</item>
+        <item>Inalingana na mipangilio ya haraka ya Shapes</item>
+        <item>Mistari myembamba na aikoni za mistari</item>
+        <item>Mlio na vitelezi kwa rangi mbili</item>
+        <item>Imara, yenye mistari laini</item>
+    </string-array>
 </resources>

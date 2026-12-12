@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Banco de traballo</string>
+    <string name="workbench_settings_summary">Ata cinco aplicacións recentes nunha pantalla</string>
+    <string name="workbench_feature">Banco de traballo</string>
+    <string name="workbench_feature_summary">Usa as aplicacións recentes xuntas nunha pantalla</string>
+    <string name="workbench_stage_off">O Workbench está desactivado</string>
+    <string name="workbench_stage_left">Franxa á esquerda</string>
+    <string name="workbench_stage_top">Franxa arriba</string>
+    <string name="workbench_stage_flat">Xanelas pequenas planas</string>
+    <string name="workbench_stage_clipped">Xanelas pequenas recortadas</string>
+    <string name="workbench_stage_tilted">Xanelas pequenas inclinadas</string>
+    <string name="workbench_layout">Disposición predeterminada</string>
+    <string name="workbench_layout_left">Á esquerda</string>
+    <string name="workbench_layout_left_summary">Xanelas pequenas en columna</string>
+    <string name="workbench_layout_top">Arriba</string>
+    <string name="workbench_layout_top_summary">Xanelas pequenas en fila</string>
+    <string name="workbench_windows">Xanelas pequenas</string>
+    <string name="workbench_windows_flat">Plano</string>
+    <string name="workbench_windows_clipped">Recortadas</string>
+    <string name="workbench_windows_tilted">Inclinadas</string>
+    <string name="workbench_ways_in">Formas de acceso</string>
+    <string name="workbench_recents_menu">Menú de recentes</string>
+    <string name="workbench_recents_menu_summary">Enviar ao Workbench desde o menú dunha aplicación</string>
+    <string name="workbench_tile_title">Atallo de Configuración rápida</string>
+    <string name="workbench_tile_summary">Un atallo do Workbench na Configuración rápida</string>
+    <string name="workbench_shortcut_title">Atallo na pantalla de inicio</string>
+    <string name="workbench_shortcut_summary">Unha icona do Workbench na pantalla de inicio</string>
+    <string name="workbench_shortcut_unavailable">Este lanzador non pode fixar atallos</string>
+    <string name="workbench_add">Engadir</string>
+    <string name="workbench_added">Engadido</string>
+    <string name="workbench_tile_adding">Engadindo o Workbench á Configuración rápida</string>
+    <string name="workbench_shortcut_off">O workbench está desactivado</string>
+    <string name="workbench_shortcut_request">Escolle onde pór o atallo do Workbench</string>
+    <string name="workbench_add_failed">Non se puido engadir ese xeito</string>
+    <string name="workbench_save_failed">Non se puido gardar esa configuración do Workbench</string>
+</resources>

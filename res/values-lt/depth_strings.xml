@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Gylio fonas</string>
+    <string name="depth_summary">Įdėkite fotografijos objektą priekyje prieš laikrodį</string>
+    <string name="depth_use">Naudoti gylio foną</string>
+    <string name="depth_stage_description">Užrakinimo ekrano peržiūra. Palieskite, kad vėl paleistumėte pažadinimą</string>
+    <string name="depth_remix">Perdarykite</string>
+    <string name="depth_wake">Pažadinimas</string>
+    <string name="depth_tilt_stepper">Pasvirimas <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Mažesnis pasvirimas</string>
+    <string name="depth_tilt_more">Didesnis pasvirimas</string>
+    <string name="depth_live">Gyvai</string>
+    <string name="depth_legend_clock">"Laikrodis"</string>
+    <string name="depth_legend_subject">Objektas</string>
+    <string name="depth_legend_wall">Siena</string>
+    <string name="depth_legend_unit">dp visiškai pasvirus</string>
+    <string name="depth_clock">"Laikrodis"</string>
+    <string name="depth_clock_summary">Bet koks užrakinimo ekrano laikrodis, pritaikytas prie jūsų objekto</string>
+    <string name="depth_clock_behind">Už objekto</string>
+    <string name="depth_tag_depth">Gylis</string>
+    <string name="depth_tag_yours">Jūsų</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · priekyje</string>
+    <string name="depth_adjust">Koreguoti laikrodį</string>
+    <string name="depth_adjust_none">Kur paprastai būna ciferblatas</string>
+    <string name="depth_adjust_down">žemyn <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">aukštyn <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">dešinėn <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">kairėn <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Atlikta"</string>
+    <string name="depth_adjust_size">"Dydis"</string>
+    <string name="depth_adjust_fit">Pritaikyti prie objekto</string>
+    <string name="depth_adjust_canvas">Užrakinimo ekrano laikrodis. Vilkite, kad perkeltumėte, arba vilkite jo kampinį rankenėlę, kad keistumėte dydį</string>
+    <string name="depth_adjust_move_up">Perkelti laikrodį aukštyn</string>
+    <string name="depth_adjust_move_down">Perkelti laikrodį žemyn</string>
+    <string name="depth_adjust_move_left">Perkelti laikrodį kairėn</string>
+    <string name="depth_adjust_move_right">Perkelti laikrodį dešinėn</string>
+    <string name="depth_framing_stacked">Sudėtas</string>
+    <string name="depth_framing_framed">Įrėmintas</string>
+    <string name="depth_framing_in_front">Priekyje</string>
+    <string name="depth_depth">Gylis</string>
+    <string name="depth_tilt">3D pasvirimas</string>
+    <string name="depth_tilt_summary">Giroskopas perkelia laikrodį už objekto</string>
+    <string name="depth_tilt_value">laikrodis ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Išjungta"</string>
+    <string name="depth_tilt_subtle">Subtilus</string>
+    <string name="depth_tilt_strong">Stipru</string>
+    <string name="depth_fade">Apatinis išblukimas</string>
+    <string name="depth_fade_summary">Sumaišo objektą su valdiklių sritimi · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Išjungta · objektas tęsiasi iki apačios</string>
+    <string name="depth_opacity">Objekto nepermatomumas</string>
+    <string name="depth_opacity_summary">Sumažinkite, kad laikrodis matytųsi pro objektą · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Judesys</string>
+    <string name="depth_aod_reveal">AOD atskleidimas</string>
+    <string name="depth_aod_reveal_summary">Objektas lieka kaip prigesintas tušas su akcento plona linija; pažadinimas atskleidžia aplinkinę nuotrauką</string>
+    <string name="depth_unlock_lift">Atrakinimo pakėlimas</string>
+    <string name="depth_unlock_lift_summary">Iškirpta dalis pakyla ir išblunka atrakinant</string>
+    <string name="depth_subject">Objektas</string>
+    <string name="depth_subject_ready">Iškirpti šiam ekrano fonui</string>
+    <string name="depth_subject_stale">Iškirpta senesniam ekrano fonui</string>
+    <string name="depth_subject_none">Pasirinkite iškirpto vaizdo failą</string>
+    <string name="depth_remove">Pašalinti objektą</string>
+    <string name="depth_remove_summary">Užrakinimo ekranas grįžta prie paprastos nuotraukos</string>
+    <string name="depth_remove_title">Pašalinti objektą?</string>
+    <string name="depth_remove_message">Gylio fonas išsijungia, kol vėl neiškirpsite objekto.</string>
+    <string name="depth_footer">Valdikliai, Now Bar ir pranešimai visada lieka virš objekto. Objektas išblunka, kai atitraukiate pranešimų juostą.</string>
+    <string name="depth_notice_none_title">Pirmiausia pasirinkite objektą</string>
+    <string name="depth_notice_none">Iškirpkite objektą iš užrakinimo ekrano nuotraukos, kad jis būtų priekyje prieš laikrodį.</string>
+    <string name="depth_notice_stale_title">Ekrano fonas pakeistas.</string>
+    <string name="depth_notice_stale">Iškirpkite objektą dar kartą.</string>
+    <string name="depth_notice_unsupported_title">Gylis nepasiekiamas</string>
+    <string name="depth_notice_service_title">Nepavyko įkelti užrakinimo ekrano</string>
+    <string name="depth_retry">"Bandyti dar kartą"</string>
+    <string name="depth_studio_title">Redaguoti objektą</string>
+    <string name="depth_share_label">Nustatyti kaip gylio objektą</string>
+    <string name="depth_studio_canvas">Objekto redaktorius. Vilkite rankenėlę, kad palygintumėte prieš ir po</string>
+    <string name="depth_close">Uždaryti</string>
+    <string name="depth_reset">"Nustatyti iš naujo"</string>
+    <string name="depth_before">Prieš</string>
+    <string name="depth_after">Po</string>
+    <string name="depth_tool_auto">Automatinis iškirpimas</string>
+    <string name="depth_tool_add">Pridėti</string>
+    <string name="depth_tool_erase">"Ištrinti"</string>
+    <string name="depth_tool_soft">Minkštumas</string>
+    <string name="depth_tool_move">"Perkelti"</string>
+    <string name="depth_tool_undo">"Anuliuoti"</string>
+    <string name="depth_move_hint">Vilkite, kad išlygiuotumėte</string>
+    <string name="depth_lined_up">Išlygiuota su nuotrauka</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · prisitraukia prie vietos</string>
+    <string name="depth_move_empty">Žemiau pasirinkite iškirpimą, kad jį padėtumėte</string>
+    <string name="depth_smaller">"Mažesnis"</string>
+    <string name="depth_bigger">Didesnis</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Pridėjimo teptukas</string>
+    <string name="depth_erase_brush">Trynimo teptukas</string>
+    <string name="depth_softness">Kraštų minkštumas</string>
+    <string name="depth_import">Naudoti iškirpto vaizdo failą</string>
+    <string name="depth_import_none">PNG su skaidriu fonu</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · rastas alfa kanalas</string>
+    <string name="depth_import_current">Dabartinis objektas</string>
+    <string name="depth_import_image">"Vaizdas"</string>
+    <string name="depth_pick">Pasirinkti</string>
+    <string name="depth_replace">"Pakeisti"</string>
+    <string name="depth_apply">"Taikyti"</string>
+    <string name="depth_saving">Įrašoma…</string>
+    <string name="depth_saved">Objektas įrašytas</string>
+    <string name="depth_loading">Įkeliamas ekrano fonas…</string>
+    <string name="depth_canvas_empty">Žemiau pasirinkite iškirpto vaizdo failą arba nudažykite objektą naudodami Pridėti</string>
+    <string name="depth_canvas_empty_auto">Palieskite Automatinis iškirpimas arba žemiau pasirinkite iškirpto vaizdo failą</string>
+    <string name="depth_auto_working">Ieškomas objektas…</string>
+    <string name="depth_auto_none">Objekto nerasta. Pabandykite iškirpto vaizdo failą.</string>
+    <string name="depth_auto_failed">Automatinis iškirpimas nepavyko. Pabandykite iškirpto vaizdo failą.</string>
+    <string name="depth_no_alpha">Šis vaizdas neturi skaidraus fono. Naudokite iškirpimą: nukopijuokite objektą Nuotraukose arba Galerijoje arba pašalinkite foną bet kuriame redaktoriuje</string>
+    <string name="depth_bad_image">Nepavyko atidaryti to vaizdo</string>
+    <string name="depth_empty_image">Tas vaizdas visiškai permatomas</string>
+    <string name="depth_error_invalid">Nepavyko įrašyti objekto. Bandykite dar kartą</string>
+    <string name="depth_error_empty">Nieko neiškirpta. Pirmiausia pridėkite šiek tiek nuotraukos</string>
+    <string name="depth_error_stale">Ekrano fonas pakeistas redaguojant. Atidarykite Redaguoti objektą iš naujo</string>
+    <string name="depth_error_unsupported">Gyliui reikia nuotraukos kaip užrakinimo ekrano fono</string>
+    <string name="depth_error_service">Sistemos naudotojo sąsaja neatsakė. Bandykite dar kartą</string>
+</resources>

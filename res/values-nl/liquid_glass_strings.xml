@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Effen in Batterijbesparing</string>
     <string name="liquid_glass_battery_saver_summary">Schakelt glas uit terwijl Batterijbesparing aan staat</string>
     <string name="liquid_glass_footer">Glas wordt ook uitgeschakeld wanneer de telefoon erg warm is.</string>
+    <string name="liquid_glass_island_title">RR-eiland</string>
+    <string name="liquid_glass_island_summary">De pil en zijn kaarten, wanneer de stijl van het eiland Glas is</string>
+    <string name="liquid_glass_folders_title">Mappen op het startscherm</string>
+    <string name="liquid_glass_folders_summary">Mappen terwijl ze open zijn</string>
+    <string name="liquid_glass_folder_cards_title">Mapkaarten op het startscherm</string>
+    <string name="liquid_glass_folder_cards_summary">Gesloten mappen op het startscherm en in het dock</string>
+    <string name="liquid_glass_folder_cards_category">Mapkaarten</string>
+    <string name="liquid_glass_folder_card_opacity_title">Dekking</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Hoeveel de kaarten de achtergrond bedekken, met of zonder glas</string>
 </resources>

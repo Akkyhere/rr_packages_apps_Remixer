@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">إعادة تشغيل شاشة القفل؟</string>
     <string name="clock_faces_restart_message">التبديل بين ساعة النظام والأشكال المخصصة يعيد تشغيل SystemUI. ستنطفئ الشاشة لثانية.</string>
     <string name="clock_faces_note">تُرسم المعاينات بواسطة SystemUI على خلفية شاشة القفل. تُطبَّق تغييرات اللون والحجم والموضع على شاشة القفل فوراً.</string>
+    <string name="clock_faces_grid">ساعات الشبكة</string>
+    <string name="clock_faces_grid_tower">التاريخ فوق خط عمودي واحد طويل.</string>
+    <string name="clock_faces_grid_pillar">الساعة فوق الدقيقة. تأخذ الدقيقة اللون الثاني.</string>
+    <string name="clock_faces_grid_stagger">أربعة أرقام، والزوج الأيمن مرفوع 46 dp.</string>
+    <string name="clock_faces_grid_block">مثل Tower بدون نقطتين وبزوايا مربعة.</string>
+    <string name="clock_faces_grid_gala">الساعات فوق الدقائق بأرقام serif عريضة.</string>
+    <string name="clock_faces_grid_column">أربعة أرقام متراكبة مع التاريخ في المنتصف.</string>
+    <string name="clock_faces_grid_marquee">التاريخ فوق وقت كبير في المنتصف.</string>
+    <string name="clock_faces_grid_ledger">التاريخ وسطر المعلومات والوقت، كلها على حافة واحدة.</string>
+    <string name="clock_faces_grid_stack">الساعة فوق الدقيقة على حافة واحدة.</string>
+    <string name="clock_faces_grid_ticker">صف واحد: الوقت واليوم والمعلومات، وتاريخ كبير خفيف.</string>
+    <string name="clock_faces_grid_card">اليوم والمعلومات، ثم الوقت، ثم تاريخ كبير.</string>
+    <string name="clock_faces_color_hue">"تدرج اللون"</string>
+    <string name="clock_faces_brightness">"السطوع"</string>
+    <string name="clock_faces_brightness_value">السطوع · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"رسالة نصية"</string>
+    <string name="clock_faces_weight">الوزن</string>
+    <string name="clock_faces_weight_value">الوزن · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">الوزن · خاص بالخط</string>
+    <string name="clock_faces_weight_drawn">يضبط الوزن عرض خطوط الأرقام المرسومة.</string>
+    <string name="clock_faces_typeface">نوع الخط</string>
+    <string name="clock_faces_grid_size_hint">الأعمدة × الصفوف في شبكة شاشة القفل</string>
+    <string name="clock_faces_grid_position">الموضع</string>
+    <string name="clock_faces_grid_left">اليسار</string>
+    <string name="clock_faces_grid_center">المنتصف</string>
+    <string name="clock_faces_grid_right">اليمين</string>
+    <string name="clock_faces_info">سطر المعلومات</string>
+    <string name="clock_faces_info_off">"الميزة غير مفعّلة"</string>
+    <string name="clock_faces_info_own">نصك</string>
+    <string name="clock_faces_info_countdown">العد التنازلي</string>
+    <string name="clock_faces_info_text">"رسالة نصية"</string>
+    <string name="clock_faces_info_text_empty">انقر لكتابة سطر أسفل الساعة</string>
+    <string name="clock_faces_info_label">التسمية</string>
+    <string name="clock_faces_info_label_empty">"بدون"</string>
+    <string name="clock_faces_info_date">"التاريخ"</string>
+    <string name="clock_faces_info_date_empty">اختر اليوم الذي تعدّ إليه</string>
+    <string name="clock_faces_give_way">أفسح مكانًا للإشعارات</string>
+    <string name="clock_faces_give_way_summary">يتقلص أثناء ظهور الإشعارات أو مشغل الوسائط، وينزلق إلى العرض الدائم</string>
+    <string name="clock_faces_give_way_size">الحجم مع الإشعارات</string>
+    <string name="clock_faces_give_way_size_value">الحجم مع الإشعارات · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">تنتقل ساعات الشبكة إلى حجمها الأقصر التالي، إن وُجد.</string>
+    <string name="clock_faces_aod_title">وجه العرض الدائم</string>
+    <string name="clock_faces_aod_same">مطابق لشاشة القفل</string>
+    <string name="clock_faces_aod_same_desc">وجه شاشة القفل كما يرسمه العرض الدائم</string>
+    <string name="clock_faces_aod_system">تحتفظ ساعة النظام بمظهرها الخاص في العرض الدائم. اختر وجهًا مخصصًا من أوجه الساعة لاستخدامه هنا.</string>
+    <string name="clock_faces_aod_note">يُرسم كل وجه كما يعرضه العرض الدائم: أبيض وباهت قليلًا. يأتي الحجم والموضع والوزن وسطر المعلومات من أوجه الساعة. يظهر الوجه مع انتقال الشاشة إلى العرض الدائم، ويعود عند الاستيقاظ.</string>
 </resources>

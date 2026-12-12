@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Сигнал және Wi-Fi белгішелері</string>
+    <string name="remixer_signal_icon">Ұялы сигнал</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Сигнал</string>
+    <string name="remixer_icon_style_stock">Стандартты</string>
+    <string name="remixer_icon_style_signal_deck">Сигнал тақтасы</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi тақтасы</string>
+    <string name="remixer_icon_style_deck_description">%1$s тақтасы: %2$s</string>
+    <string name="remixer_icon_style_previous">Алдыңғы стиль</string>
+    <string name="remixer_icon_style_next">Келесі стиль</string>
+    <string name="remixer_icon_style_matched">Сәйкес жұп</string>
+    <string name="remixer_icon_style_mixed">Араластыру және сәйкестендіру</string>
+    <string name="remixer_icon_style_link">Сигнал мен Wi-Fi сәйкестігін сақтау</string>
+    <string name="remixer_icon_style_unlink">Сигнал және Wi-Fi стильдерін араластыру</string>
+    <string name="remixer_icon_style_level">Күші %1$d</string>
+    <string name="remixer_icon_style_weaker">Әлсіз сигнал</string>
+    <string name="remixer_icon_style_stronger">Күшті сигнал</string>
+    <string name="remixer_icon_style_no_internet">Интернет жоқ екенін көрсету</string>
+    <string name="remixer_icon_style_apply">"Қолдану"</string>
+    <string name="remixer_icon_style_applied">Қолданылды</string>
+    <string name="remixer_icon_style_restart_title">SystemUI қайта іске қосылсын ба?</string>
+    <string name="remixer_icon_style_restart_message">Жаңа белгішелерді жүктеу үшін күйін көрсету жолағы қайта іске қосылады.</string>
+    <string name="remixer_icon_style_sims_title">SIM белгішелерін бөлek көрсету</string>
+    <string name="remixer_icon_style_sims_summary">Әрбір SIM өз стиліндегі жеке белгішеге ие болады, Android-тің біріктірілген белгішесінің орнына</string>
+    <string name="remixer_icon_style_restart">"Өшіріп қосу"</string>
+    <string name="remixer_icon_style_failed">Белгішелерді өзгерту мүмкін болмады</string>
+</resources>

@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Baguhin"</string>
     <string name="now_bar_glance_settings">Mga setting ng Google app</string>
     <string name="now_bar_glance_settings_summary">Dito itinatakda ang At a Glance at ang Sports nito, kapag inaalok ito ng Google app sa device na ito</string>
+    <string name="now_bar_modes">Huwag Istorbohin at mga mode</string>
+    <string name="now_bar_modes_summary">Ang mode na naka-on at kung kailan ito matatapos</string>
+    <string name="now_bar_above_fingerprint">Sa itaas ng fingerprint sensor</string>
+    <string name="now_bar_above_fingerprint_summary">Iniiwasan ang icon ng fingerprint sa bar</string>
+    <string name="now_bar_show_activities">Mga aktibidad</string>
+    <string name="now_bar_show_live">Live</string>
+    <string name="now_bar_show_device">Device</string>
 </resources>

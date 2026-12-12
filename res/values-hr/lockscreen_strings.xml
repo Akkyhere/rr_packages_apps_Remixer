@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Dok je senzor blizine prekriven, zaslon se ne budi i ignorira dodire</string>
     <string name="screen_on_time_title">Vrijeme uključenog zaslona</string>
     <string name="screen_on_time_summary">Prikaži vrijeme uključenog zaslona od posljednjeg potpunog punjenja na zaključanom zaslonu tijekom punjenja i na pločici Battery Saver</string>
+    <string name="lockscreen_shortcut_swipe_title">Prevucite prema gore na prečacima</string>
+    <string name="lockscreen_shortcut_swipe_summary">Povucite prečac zaključanog zaslona prema gore za korištenje</string>
+    <string name="lockscreen_tap_ambient_title">Dodirnite za prikaz pozadinskog zaslona</string>
+    <string name="lockscreen_tap_ambient_summary">Dodir dok je zaslon isključen prikazuje pozadinski zaslon umjesto buđenja telefona</string>
+    <string name="lock_category_unlock">Otključavanje</string>
+    <string name="unlock_to_home_title">Nakon otključavanja</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Vrati se na zadnju aplikaciju</item>
+        <item>Idi na početni zaslon nakon PIN-a, uzorka ili lozinke</item>
+        <item>Uvijek idi na početni zaslon</item>
+    </string-array>
 </resources>

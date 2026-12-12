@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Секогаш вклучен екран"</string>
+    <string name="aod_mode">Кога се прикажува</string>
+    <string name="aod_mode_settings">Како е поставено во Поставки</string>
+    <string name="aod_mode_all_day">Цел ден</string>
+    <string name="aod_mode_scheduled">"Закажано"</string>
+    <string name="aod_mode_tap_lift">Допри или подигни</string>
+    <string name="aod_mode_notifications">Само нови известувања</string>
+    <string name="aod_mode_scheduled_window">Закажано · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Почнува</string>
+    <string name="aod_to">Завршува</string>
+    <string name="aod_face">"Лик"</string>
+    <string name="aod_minmode_title">Минимален режим на секогаш вклучен екран</string>
+    <string name="aod_minmode_summary">Дозволи поддржани апликации, како Google Maps, да прикажуваат екран со мала потрошувачка наместо секогаш вклучениот екран</string>
+    <string name="aod_footer">Цел ден, Допри или подигни и Само нови известувања ги менуваат поставките за секогаш вклучениот екран еднаш; можете да ги промените подоцна во Поставки. Закажано го вклучува секогаш вклучениот екран на почеток, од следниот пат кога ќе се исклучи екранот, и го исклучува на крај. Чека додека работи Ноќна поставка или Штедачот на батерија не го паузира секогаш вклучениот екран.</string>
+</resources>

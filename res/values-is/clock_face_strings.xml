@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Endurræsa lásskjáinn?</string>
     <string name="clock_faces_restart_message">Skipt á milli kerfisklukkunnar og sérsniðinna viðmóta endurræsir SystemUI. Skjárinn slokknar í eina sekúndu.</string>
     <string name="clock_faces_note">SystemUI teiknar forskoðanir á veggfóðri lásskjásins. Litur, stærð og staðsetning breytast strax á lásskjánum.</string>
+    <string name="clock_faces_grid">Klukkur í reitum</string>
+    <string name="clock_faces_grid_tower">Dagsetningin yfir einni hárri línu.</string>
+    <string name="clock_faces_grid_pillar">Klukkustund yfir mínútu. Mínútan fær seinni litinn.</string>
+    <string name="clock_faces_grid_stagger">Fjórir tölustafir, hægri parið 46 dp hærra.</string>
+    <string name="clock_faces_grid_block">Eins og Tower án tvípunkts og með ferkantuðum hornum.</string>
+    <string name="clock_faces_grid_gala">Klukkustundir yfir mínútum í breiðum serif-tölum.</string>
+    <string name="clock_faces_grid_column">Fjórir staflaðir tölustafir með dagsetningu í miðju.</string>
+    <string name="clock_faces_grid_marquee">Dagsetningin yfir stórum miðjuðum tíma.</string>
+    <string name="clock_faces_grid_ledger">Dagsetning, upplýsingalína og tími, allt við eina brún.</string>
+    <string name="clock_faces_grid_stack">Klukkustund yfir mínútu við eina brún.</string>
+    <string name="clock_faces_grid_ticker">Ein röð: tími, dagur og upplýsingar, stór ljós dagsetning.</string>
+    <string name="clock_faces_grid_card">Dagur og upplýsingar, tíminn, síðan stór dagsetning.</string>
+    <string name="clock_faces_color_hue">"Litblær"</string>
+    <string name="clock_faces_brightness">"Birtustig"</string>
+    <string name="clock_faces_brightness_value">Birta · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Texti</string>
+    <string name="clock_faces_weight">Þykkt</string>
+    <string name="clock_faces_weight_value">Þykkt · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Þyngd · Eigin útlit skífunnar</string>
+    <string name="clock_faces_weight_drawn">Þykkt ákvarðar breidd strika teiknaðra tölustafa.</string>
+    <string name="clock_faces_typeface">Letur</string>
+    <string name="clock_faces_grid_size_hint">Dálkar × raðir á rist lásskjásins</string>
+    <string name="clock_faces_grid_position">Staðsetning</string>
+    <string name="clock_faces_grid_left">"Vinstri"</string>
+    <string name="clock_faces_grid_center">Miðja</string>
+    <string name="clock_faces_grid_right">"Hægri"</string>
+    <string name="clock_faces_info">Upplýsingalína</string>
+    <string name="clock_faces_info_off">"Slökkt"</string>
+    <string name="clock_faces_info_own">Þinn texti</string>
+    <string name="clock_faces_info_countdown">Niðurtalning</string>
+    <string name="clock_faces_info_text">Texti</string>
+    <string name="clock_faces_info_text_empty">Pikkaðu til að skrifa línu undir klukkunni</string>
+    <string name="clock_faces_info_label">Texti</string>
+    <string name="clock_faces_info_label_empty">"Ekkert"</string>
+    <string name="clock_faces_info_date">"Dagsetning"</string>
+    <string name="clock_faces_info_date_empty">Veldu daginn sem telja á til</string>
+    <string name="clock_faces_give_way">Rýmdu fyrir tilkynningum</string>
+    <string name="clock_faces_give_way_summary">Minnkar meðan tilkynningar eða margmiðlunarspilari birtast og rennur yfir í umhverfisskjáinn</string>
+    <string name="clock_faces_give_way_size">Stærð með tilkynningum</string>
+    <string name="clock_faces_give_way_size_value">Stærð með tilkynningum · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Klukkur í reitum minnka í næstu styttri stærð, ef hún er til.</string>
+    <string name="clock_faces_aod_title">Skjár alltaf á</string>
+    <string name="clock_faces_aod_same">Eins og lásskjár</string>
+    <string name="clock_faces_aod_same_desc">Andlit lásskjásins eins og umhverfisskjárinn teiknar það</string>
+    <string name="clock_faces_aod_system">Kerfisklukkan heldur sínu eigin útliti fyrir skjá alltaf á. Veldu sérsniðna skífu í Klukkuskífur til að nota hana hér.</string>
+    <string name="clock_faces_aod_note">Hver skífa er teiknuð eins og skjár alltaf á sýnir hana: hvít og aðeins dempuð. Stærð, staðsetning, þyngd og upplýsingalína koma frá Klukkuskífur. Skífan skiptir yfir þegar skjárinn fer í skjá alltaf á og aftur þegar hann vaknar.</string>
 </resources>

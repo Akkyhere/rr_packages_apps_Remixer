@@ -3,4 +3,23 @@
     <string name="volume_page_title">Ses paneli</string>
     <string name="volume_page_summary">Neon, Cam, Hap veya Klasik RR</string>
     <string name="volume_timeout_title">Şu süreden sonra gizle</string>
+    <string name="volume_previous">Önceki görünüm</string>
+    <string name="volume_next">Sonraki görünüm</string>
+    <string name="volume_try">Dene</string>
+    <string name="volume_chip_left">"Sol"</string>
+    <string name="volume_chip_ringer">Zil sesi</string>
+    <string name="volume_chip_ticks">Çentikler</string>
+    <string name="volume_chip_percent">Yüzde</string>
+    <string-array name="volume_style_descriptions">
+        <item>Standart panel</item>
+        <item>Koyu, parlayan vurgu çerçevesiyle</item>
+        <item>Buzlu ve saydam</item>
+        <item>Tutmak için tek geniş hap, kulp yok</item>
+        <item>Üstte, vurgu çubuğuyla</item>
+        <item>Bento hızlı ayarlarıyla eşleşir</item>
+        <item>Shapes hızlı ayarlarıyla eşleşir</item>
+        <item>İnce çerçeveler ve çizgi simgeler</item>
+        <item>Zil sesi ve kaydırıcılar iki tonda</item>
+        <item>Katı, yumuşak çerçevelerle</item>
+    </string-array>
 </resources>

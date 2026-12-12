@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline à côté de l\'heure</string>
     <string name="sb_clock_flatline_summary">La ligne de pouls de RR dans la puce : bat avec la musique, pique quand une notification arrive</string>
+    <string name="sb_privacy_indicators_category">Indicateurs de confidentialité</string>
+    <string name="sb_mic_camera_indicator_title">Indicateur micro et caméra</string>
+    <string name="sb_mic_camera_indicator_summary">Afficher un indicateur quand une application utilise le micro ou la caméra</string>
+    <string name="sb_location_indicator_title">Indicateur de localisation</string>
+    <string name="sb_location_indicator_summary">Afficher un indicateur quand une application utilise la localisation</string>
+    <string name="sb_projection_indicator_title">Indicateur de partage d\'écran</string>
+    <string name="sb_projection_indicator_summary">Afficher un indicateur quand l\'écran est partagé ou enregistré</string>
 </resources>

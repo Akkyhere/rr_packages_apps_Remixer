@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Vientisas taupymo režimu</string>
     <string name="liquid_glass_battery_saver_summary">Išjungia stiklą, kol įjungtas Akumuliatoriaus taupymo režimas</string>
     <string name="liquid_glass_footer">Stiklas taip pat išsijungia, kai telefonas labai įkaitęs.</string>
+    <string name="liquid_glass_island_title">RR sala</string>
+    <string name="liquid_glass_island_summary">Kapsulė ir jos kortelės, kai salos išvaizda yra Stiklas</string>
+    <string name="liquid_glass_folders_title">Pagrindinio ekrano aplankai</string>
+    <string name="liquid_glass_folders_summary">Aplankai, kol jie atidaryti</string>
+    <string name="liquid_glass_folder_cards_title">Pagrindinio ekrano aplankų kortelės</string>
+    <string name="liquid_glass_folder_cards_summary">Uždaryti aplankai pagrindiniame ekrane ir doke</string>
+    <string name="liquid_glass_folder_cards_category">Aplankų kortelės</string>
+    <string name="liquid_glass_folder_card_opacity_title">Nepermatomumas</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Kiek kortelės uždengia ekrano foną, su stiklu ar be jo</string>
 </resources>

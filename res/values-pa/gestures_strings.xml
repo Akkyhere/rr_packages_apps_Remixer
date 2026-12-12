@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">ਟੂਲ ਕਤਾਰ</string>
     <string name="sidebar_tools_summary">ਐਪਾਂ ਹੇਠਾਂ ਸਕ੍ਰੀਨਸ਼ਾਟ ਅਤੇ ਫਲੈਸ਼ਲਾਈਟ</string>
     <string name="sidebar_footer">ਹੈਂਡਲ ਲਹਿਜ਼ੇ ਦੀ ਪਤਲੀ ਲਾਈਨ ਹੈ; ਇਸਨੂੰ ਕਿਨਾਰੇ ਦੇ ਨਾਲ ਖਿੱਚ ਕੇ ਲੈ ਜਾਓ। ਜੇਸਚਰ ਨੈਵੀਗੇਸ਼ਨ ਨਾਲ ਇਹ ਸਿਰਫ਼ ਆਪਣੇ ਹਿੱਸੇ ਦੇ ਕਿਨਾਰੇ ਨੂੰ ਢੱਕਦਾ ਹੈ, ਅਤੇ ਬੈਕ ਬਾਕੀ ਹਰ ਥਾਂ ਕੰਮ ਕਰਦਾ ਹੈ।</string>
+    <string name="pie_category_where">ਕਿੱਥੇ ਖੁੱਲ੍ਹਦਾ ਹੈ</string>
+    <string name="pie_category_look">ਲੁੱਕ</string>
+    <string name="three_finger_swipe_title">ਤਿੰਨ ਉਂਗਲਾਂ ਨਾਲ ਹੇਠਾਂ ਸਵਾਈਪ ਕਰੋ</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>ਕੋਈ ਕਾਰਵਾਈ ਨਹੀਂ</item>
+        <item>"ਸਕ੍ਰੀਨਸ਼ਾਟ"</item>
+        <item>ਅੰਸ਼ਕ ਸਕ੍ਰੀਨਸ਼ਾਟ</item>
+        <item>"ਹਾਲੀਆ ਐਪਾਂ"</item>
+        <item>ਪਿਛਲੀ ਐਪ</item>
+        <item>"ਸਪਲਿਟ ਸਕ੍ਰੀਨ"</item>
+        <item>"ਕੈਮਰਾ ਖੋਲ੍ਹੋ"</item>
+        <item>ਸੰਗੀਤ ਚਲਾਓ ਜਾਂ ਰੋਕੋ</item>
+        <item>ਰਿੰਗਰ ਮੋਡ ਬਦਲੋ</item>
+        <item>"ਸਕ੍ਰੀਨ ਨੂੰ ਬੰਦ ਕਰੋ"</item>
+        <item>ਸਹਾਇਕ</item>
+    </string-array>
 </resources>

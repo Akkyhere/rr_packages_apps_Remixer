@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Ишке киргизгич</string>
+    <string name="quick_switch_title">Ыкчам которуу</string>
+    <string name="quick_switch_intro">Башкы экран жана акыркылар бир учурда бир ишке киргизгичтен келет.</string>
+    <string name="quick_switch_rr_launcher">RR ишке киргизгичи</string>
+    <string name="quick_switch_pixel_launcher">Pixel ишке киргизгичи</string>
+    <string name="quick_switch_in_use">"Колдонулууда"</string>
+    <string name="quick_switch_selected">"Тандалды"</string>
+    <string name="quick_switch_double_tap_title">Уйкуга өтүү үчүн эки жолу басуу</string>
+    <string name="quick_switch_double_tap_summary">Башкы экрандын бош жеринде</string>
+    <string name="quick_switch_hide_pill_title">Жаңсоо тилкесин жашыруу</string>
+    <string name="quick_switch_foot">Ар бир ишке киргизгич өз башкы экранын сактайт. Neon сүрөтчөлөрү, Slim жана Spin акыркылары RR Launcher менен калат.</string>
+    <string name="quick_switch_restart_into">Кайра иштетип <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> колдонуу</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ишине өтөсүзбү?</string>
+    <string name="quick_switch_confirm_message">Которуу үчүн телефон тутумун кайра иштетет. Ачык колдонмолор жабылат. Сиздин <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> башкы экраныңыз кайтып келгенде сакталып калат.</string>
+    <string name="quick_switch_confirm_restart">"Өчүрүп күйгүзүү"</string>
+</resources>

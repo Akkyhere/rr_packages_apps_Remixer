@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"ផ្លាស់ប្ដូរ"</string>
     <string name="now_bar_glance_settings">ការកំណត់កម្មវិធី Google</string>
     <string name="now_bar_glance_settings_summary">កន្លែងកំណត់ At a Glance និង Sports នៅពេលកម្មវិធី Google ផ្តល់ជូននៅលើឧបករណ៍នេះ</string>
+    <string name="now_bar_modes">កុំរំខាន និងរបៀប</string>
+    <string name="now_bar_modes_summary">របៀបដែលកំពុងបើក និងពេលវាបញ្ចប់</string>
+    <string name="now_bar_above_fingerprint">នៅខាងលើឧបករណ៍ចាប់ស្នាមម្រាមដៃ</string>
+    <string name="now_bar_above_fingerprint_summary">រក្សារបារឱ្យជាក់លាក់ពីរូបតំណាងស្នាមម្រាមដៃ</string>
+    <string name="now_bar_show_activities">សកម្មភាព</string>
+    <string name="now_bar_show_live">ផ្ទាល់</string>
+    <string name="now_bar_show_device">"ឧបករណ៍"</string>
 </resources>

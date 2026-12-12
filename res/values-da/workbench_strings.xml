@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Arbejdsbord</string>
+    <string name="workbench_settings_summary">Op til fem seneste apps på én skærm</string>
+    <string name="workbench_feature">Arbejdsbord</string>
+    <string name="workbench_feature_summary">Brug seneste apps sammen på én skærm</string>
+    <string name="workbench_stage_off">Arbejdsbord er slået fra</string>
+    <string name="workbench_stage_left">Bånd til venstre</string>
+    <string name="workbench_stage_top">Bånd foroven</string>
+    <string name="workbench_stage_flat">Flade små vinduer</string>
+    <string name="workbench_stage_clipped">Afklippede små vinduer</string>
+    <string name="workbench_stage_tilted">Skrå små vinduer</string>
+    <string name="workbench_layout">Standardlayout</string>
+    <string name="workbench_layout_left">Til venstre</string>
+    <string name="workbench_layout_left_summary">Små vinduer i en kolonne</string>
+    <string name="workbench_layout_top">Foroven</string>
+    <string name="workbench_layout_top_summary">Små vinduer i en række</string>
+    <string name="workbench_windows">Små vinduer</string>
+    <string name="workbench_windows_flat">Flad</string>
+    <string name="workbench_windows_clipped">Afklippet</string>
+    <string name="workbench_windows_tilted">Skrå</string>
+    <string name="workbench_ways_in">Adgangsveje</string>
+    <string name="workbench_recents_menu">Menuen Seneste</string>
+    <string name="workbench_recents_menu_summary">Send til arbejdsbord i en apps menu</string>
+    <string name="workbench_tile_title">Flise i Kvikmenu</string>
+    <string name="workbench_tile_summary">En Arbejdsbord-flise i Kvikmenu</string>
+    <string name="workbench_shortcut_title">Genvej på startskærmen</string>
+    <string name="workbench_shortcut_summary">Et Arbejdsbord-ikon på startskærmen</string>
+    <string name="workbench_shortcut_unavailable">Denne launcher kan ikke fastgøre genveje</string>
+    <string name="workbench_add">Tilføj</string>
+    <string name="workbench_added">Tilføjet</string>
+    <string name="workbench_tile_adding">Tilføjer Arbejdsbord til Kvikmenu</string>
+    <string name="workbench_shortcut_off">Arbejdsbordet er slået fra</string>
+    <string name="workbench_shortcut_request">Vælg, hvor Arbejdsbord-genvejen skal placeres</string>
+    <string name="workbench_add_failed">Kunne ikke tilføje adgangsvejen</string>
+    <string name="workbench_save_failed">Kunne ikke gemme den indstilling for Arbejdsbord</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Cuộc gọi đến"</string>
+    <string name="flashlight_on_call_title">Nháy đèn pin khi có cuộc gọi đến</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Bỏ qua chế độ không làm phiền</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Đèn flash có nhấp nháy khi chế độ Không làm phiền được kích hoạt hay không</string>
+    <string name="flashlight_on_call_rate_title">Tốc độ nhấp nháy</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Đã tắt"</item>
+        <item>Khi đổ chuông</item>
+        <item>Khi chuông đã im lặng</item>
+        <item>Khi hoàn toàn im lặng (không có chuông hoặc bộ rung)</item>
+        <item>"Luôn luôn"</item>
+    </string-array>
+</resources>

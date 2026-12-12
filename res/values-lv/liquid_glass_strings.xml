@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Nepārredzams akumulatora taupītājā</string>
     <string name="liquid_glass_battery_saver_summary">Izslēdz stiklu, kamēr ieslēgts akumulatora taupītājs</string>
     <string name="liquid_glass_footer">Stikls izslēdzas arī tad, kad tālrunis ir ļoti karsts.</string>
+    <string name="liquid_glass_island_title">RR sala</string>
+    <string name="liquid_glass_island_summary">Pilule un tās kartītes, ja salas izskats ir Stikls</string>
+    <string name="liquid_glass_folders_title">Sākuma ekrāna mapes</string>
+    <string name="liquid_glass_folders_summary">Mapes, kad tās ir atvērtas</string>
+    <string name="liquid_glass_folder_cards_title">Mapju kartītes sākuma ekrānā</string>
+    <string name="liquid_glass_folder_cards_summary">Aizvērtas mapes sākuma ekrānā un doka joslā</string>
+    <string name="liquid_glass_folder_cards_category">Mapju kartītes</string>
+    <string name="liquid_glass_folder_card_opacity_title">Caurspīdīgums</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Cik lielā mērā kartītes sedz fonu, ar stiklu vai bez tā</string>
 </resources>

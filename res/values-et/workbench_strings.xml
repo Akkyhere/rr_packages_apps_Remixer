@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Töölaud</string>
+    <string name="workbench_settings_summary">Kuni viis hiljutist rakendust ühel ekraanil</string>
+    <string name="workbench_feature">Töölaud</string>
+    <string name="workbench_feature_summary">Hiljutiste rakenduste kasutamine koos ühel ekraanil</string>
+    <string name="workbench_stage_off">Töölaud on välja lülitatud</string>
+    <string name="workbench_stage_left">Riba vasakul</string>
+    <string name="workbench_stage_top">Riba ülal</string>
+    <string name="workbench_stage_flat">Lamedad väikesed aknad</string>
+    <string name="workbench_stage_clipped">Lõigatud väikesed aknad</string>
+    <string name="workbench_stage_tilted">Kallutatud väikesed aknad</string>
+    <string name="workbench_layout">Vaikepaigutus</string>
+    <string name="workbench_layout_left">Vasakul</string>
+    <string name="workbench_layout_left_summary">Väikesed aknad veerus</string>
+    <string name="workbench_layout_top">Ülal</string>
+    <string name="workbench_layout_top_summary">Väikesed aknad reas</string>
+    <string name="workbench_windows">Väikesed aknad</string>
+    <string name="workbench_windows_flat">Lame</string>
+    <string name="workbench_windows_clipped">Lõigatud</string>
+    <string name="workbench_windows_tilted">Kallutatud</string>
+    <string name="workbench_ways_in">Sisenemise viisid</string>
+    <string name="workbench_recents_menu">Hiljutiste menüü</string>
+    <string name="workbench_recents_menu_summary">Saada töölauale rakenduse menüüst</string>
+    <string name="workbench_tile_title">Kiirseadete paan</string>
+    <string name="workbench_tile_summary">Töölaua paan kiirseadetes</string>
+    <string name="workbench_shortcut_title">Avakuva otsetee</string>
+    <string name="workbench_shortcut_summary">Töölaua ikoon avakuval</string>
+    <string name="workbench_shortcut_unavailable">See käivitaja ei saa otseteid kinnitada</string>
+    <string name="workbench_add">Lisa</string>
+    <string name="workbench_added">Lisatud</string>
+    <string name="workbench_tile_adding">Töölaua lisamine kiirseadetesse</string>
+    <string name="workbench_shortcut_off">Töölaud on välja lülitatud</string>
+    <string name="workbench_shortcut_request">Vali, kuhu töölaua otsetee panna</string>
+    <string name="workbench_add_failed">Sellist sisenemisviisi ei saanud lisada</string>
+    <string name="workbench_save_failed">Seda töölaua seadistust ei saanud salvestada</string>
+</resources>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">სიღრმის ფონი</string>
+    <string name="depth_summary">მოათავსეთ თქვენი ფოტოს სუბიექტი საათის წინ</string>
+    <string name="depth_use">სიღრმის ფონის გამოყენება</string>
+    <string name="depth_stage_description">ჩაკეტილი ეკრანის გადახედვა. შეეხეთ გასაშვებად გაღვიძებას</string>
+    <string name="depth_remix">გადაამუშავეთ</string>
+    <string name="depth_wake">გაღვიძება</string>
+    <string name="depth_tilt_stepper">დახრა <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">ნაკლები დახრა</string>
+    <string name="depth_tilt_more">მეტი დახრა</string>
+    <string name="depth_live">პირდაპირი</string>
+    <string name="depth_legend_clock">საათი</string>
+    <string name="depth_legend_subject">სუბიექტი</string>
+    <string name="depth_legend_wall">კედელი</string>
+    <string name="depth_legend_unit">dp მაქსიმალურ დახრაზე</string>
+    <string name="depth_clock">საათი</string>
+    <string name="depth_clock_summary">ნებისმიერი ჩაკეტილი ეკრანის საათი, მორგებული თქვენს სუბიექტზე</string>
+    <string name="depth_clock_behind">სუბიექტის უკან</string>
+    <string name="depth_tag_depth">სიღრმე</string>
+    <string name="depth_tag_yours">თქვენი</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · წინ</string>
+    <string name="depth_adjust">საათის მორგება</string>
+    <string name="depth_adjust_none">სად ჩვეულებრივ დგას ციფერბლატი</string>
+    <string name="depth_adjust_down">ქვემოთ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ზემოთ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">მარჯვნივ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">მარცხნივ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"მზადაა"</string>
+    <string name="depth_adjust_size">"ზომა"</string>
+    <string name="depth_adjust_fit">სუბიექტზე მორგება</string>
+    <string name="depth_adjust_canvas">ჩაკეტილი ეკრანის საათი. გადაათრიეთ გადასატანად, ან გადაათრიეთ კუთხის სახელური ზომის შესაცვლელად</string>
+    <string name="depth_adjust_move_up">საათი ზემოთ აწიეთ</string>
+    <string name="depth_adjust_move_down">საათი ქვემოთ დაწიეთ</string>
+    <string name="depth_adjust_move_left">საათი მარცხნივ გადაიტანეთ</string>
+    <string name="depth_adjust_move_right">საათი მარჯვნივ გადაიტანეთ</string>
+    <string name="depth_framing_stacked">დაწყობილი</string>
+    <string name="depth_framing_framed">ჩარჩოში</string>
+    <string name="depth_framing_in_front">წინ</string>
+    <string name="depth_depth">სიღრმე</string>
+    <string name="depth_tilt">3D დახრა</string>
+    <string name="depth_tilt_summary">გიროსკოპი საათს სუბიექტის უკან სრიალებს</string>
+    <string name="depth_tilt_value">საათი ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"გამორთული"</string>
+    <string name="depth_tilt_subtle">ჩუმი</string>
+    <string name="depth_tilt_strong">ძლიერი</string>
+    <string name="depth_fade">ქვედა გაქრობა</string>
+    <string name="depth_fade_summary">ურევს სუბიექტს ვიჯეტების არეში · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">გამორთულია · სუბიექტი ქვემოთ გრძელდება</string>
+    <string name="depth_opacity">სუბიექტის გაუმჭვირვალობა</string>
+    <string name="depth_opacity_summary">დაწიეთ, რომ საათი გამოჩნდეს · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">მოძრაობა</string>
+    <string name="depth_aod_reveal">AOD გამოჩენა</string>
+    <string name="depth_aod_reveal_summary">სუბიექტი რჩება მკრთალ ფერად აქცენტის თხელ ხაზთან ერთად; გაღვიძება ავლენს მის გარშემო ფოტოს</string>
+    <string name="depth_unlock_lift">განბლოკვით აწევა</string>
+    <string name="depth_unlock_lift_summary">ამოჭრილი ნაწილი იწევს და ქრება განბლოკვისას</string>
+    <string name="depth_subject">სუბიექტი</string>
+    <string name="depth_subject_ready">ამოჭრილი ამ ფონისთვის</string>
+    <string name="depth_subject_stale">ამოჭრილი უფრო ძველი ფონისთვის</string>
+    <string name="depth_subject_none">აირჩიეთ ამოჭრილი სურათი</string>
+    <string name="depth_remove">სუბიექტის წაშლა</string>
+    <string name="depth_remove_summary">ჩაკეტილი ეკრანი ისევ უბრალო ფოტოს დაუბრუნდება</string>
+    <string name="depth_remove_title">წავშალოთ სუბიექტი?</string>
+    <string name="depth_remove_message">სიღრმის ფონი გაითიშება, სანამ სუბიექტს თავიდან არ ამოჭრით.</string>
+    <string name="depth_footer">ვიჯეტები, Now Bar და შეტყობინებები ყოველთვის სუბიექტის ზემოთ დარჩება. სუბიექტი ქრება, როცა ზოლს ჩამოწევთ.</string>
+    <string name="depth_notice_none_title">ჯერ აირჩიეთ სუბიექტი</string>
+    <string name="depth_notice_none">ამოჭერით სუბიექტი ჩაკეტილი ეკრანის ფოტოდან, რომ საათის წინ დადგეს.</string>
+    <string name="depth_notice_stale_title">ფონი შეიცვალა.</string>
+    <string name="depth_notice_stale">სუბიექტი თავიდან ამოჭერით.</string>
+    <string name="depth_notice_unsupported_title">სიღრმე მიუწვდომელია</string>
+    <string name="depth_notice_service_title">ჩაკეტილი ეკრანის ჩატვირთვა ვერ მოხერხდა</string>
+    <string name="depth_retry">"ხელახლა ცდა"</string>
+    <string name="depth_studio_title">სუბიექტის redაქტირება</string>
+    <string name="depth_share_label">დაყენება სიღრმის სუბიექტად</string>
+    <string name="depth_studio_canvas">სუბიექტის რედაქტორი. გადაათრიეთ სახელური, რომ შეადაროთ მანამდე და შემდეგ</string>
+    <string name="depth_close">დახურვა</string>
+    <string name="depth_reset">"გადაყენება"</string>
+    <string name="depth_before">მანამდე</string>
+    <string name="depth_after">შემდეგ</string>
+    <string name="depth_tool_auto">ავტომატური ამოჭრა</string>
+    <string name="depth_tool_add">დამატება</string>
+    <string name="depth_tool_erase">"ამოშლა"</string>
+    <string name="depth_tool_soft">სირბილე</string>
+    <string name="depth_tool_move">"გადაადგილება"</string>
+    <string name="depth_tool_undo">"მოქმედების გაუქმება"</string>
+    <string name="depth_move_hint">გადაათრიეთ გასასწორებლად</string>
+    <string name="depth_lined_up">ფოტოსთან გასწორებულია</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · მორგდება ავტომატურად</string>
+    <string name="depth_move_empty">ქვემოთ აირჩიეთ ამოჭრილი, რომ მოათავსოთ</string>
+    <string name="depth_smaller">"უფრო პატარა"</string>
+    <string name="depth_bigger">უფრო დიდი</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">დამატების ფუნჯი</string>
+    <string name="depth_erase_brush">წაშლის ფუნჯი</string>
+    <string name="depth_softness">კიდის სირბილე</string>
+    <string name="depth_import">ამოჭრილი სურათის გამოყენება</string>
+    <string name="depth_import_none">PNG გამჭვირვალე ფონით</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alpha ნაპოვნია</string>
+    <string name="depth_import_current">მიმდინარე სუბიექტი</string>
+    <string name="depth_import_image">"სურათი"</string>
+    <string name="depth_pick">არჩევა</string>
+    <string name="depth_replace">"ჩანაცვლება"</string>
+    <string name="depth_apply">"გამოყენება"</string>
+    <string name="depth_saving">ინახება…</string>
+    <string name="depth_saved">სუბიექტი შენახულია</string>
+    <string name="depth_loading">ფონი იტვირთება…</string>
+    <string name="depth_canvas_empty">ქვემოთ აირჩიეთ ამოჭრილი სურათი ან დახატეთ სუბიექტი დამატებით</string>
+    <string name="depth_canvas_empty_auto">შეეხეთ ავტომატურ ამოჭრას ან აირჩიეთ ამოჭრილი სურათი ქვემოთ</string>
+    <string name="depth_auto_working">სუბიექტი იძებნება…</string>
+    <string name="depth_auto_none">სუბიექტი ვერ მოიძებნა. სცადეთ ამოჭრილი სურათი.</string>
+    <string name="depth_auto_failed">ავტომატურმა ამოჭრამ არ იმუშავა. სცადეთ ამოჭრილი სურათი.</string>
+    <string name="depth_no_alpha">ამ სურათს გამჭვირვალე ფონი არ აქვს. გამოიყენეთ ამოჭრილი: დააკოპირეთ სუბიექტი Photos ან Gallery-ში, ან წაშალეთ ფონი ნებისმიერ რედაქტორში</string>
+    <string name="depth_bad_image">ამ სურათის გახსნა ვერ მოხერხდა</string>
+    <string name="depth_empty_image">ეს სურათი სრულად გამჭვირვალეა</string>
+    <string name="depth_error_invalid">სუბიექტის შენახვა ვერ მოხერხდა. სცადეთ თავიდან</string>
+    <string name="depth_error_empty">არაფერია ამოჭრილი. ჯერ დაამატეთ ფოტოს ნაწილი</string>
+    <string name="depth_error_stale">ფონი შეიცვალა რედაქტირებისას. თავიდან გახსენით სუბიექტის რედაქტირება</string>
+    <string name="depth_error_unsupported">სიღრმისთვის ფონად ფოტო გჭირდებათ</string>
+    <string name="depth_error_service">სისტემურმა UI-მ არ უპასუხა. სცადეთ თავიდან</string>
+</resources>

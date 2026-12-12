@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">啟動器</string>
+    <string name="quick_switch_title">快速切換</string>
+    <string name="quick_switch_intro">主螢幕和最近任務每次只能來自一個啟動器。</string>
+    <string name="quick_switch_rr_launcher">RR 啟動器</string>
+    <string name="quick_switch_in_use">"使用中"</string>
+    <string name="quick_switch_selected">"已選取"</string>
+    <string name="quick_switch_double_tap_title">輕觸兩下即可休眠</string>
+    <string name="quick_switch_double_tap_summary">主螢幕空白處</string>
+    <string name="quick_switch_hide_pill_title">隱藏手勢條</string>
+    <string name="quick_switch_foot">每個啟動器各自保留主螢幕。霓虹圖示、Slim 和 Spin 最近任務保留在 RR 啟動器中。</string>
+    <string name="quick_switch_restart_into">重啟並使用 <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">切換到 <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>？</string>
+    <string name="quick_switch_confirm_message">手機將重啟系統以完成切換。開啟的應用程式將關閉。你的 <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> 主螢幕已儲存，返回時即可使用。</string>
+    <string name="quick_switch_confirm_restart">"重新啟動"</string>
+</resources>

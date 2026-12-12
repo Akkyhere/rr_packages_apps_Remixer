@@ -3,4 +3,23 @@
     <string name="volume_page_title">Panneau de volume</string>
     <string name="volume_page_summary">Néon, Verre, Pilule ou RR classique</string>
     <string name="volume_timeout_title">Masquer après</string>
+    <string name="volume_previous">Look précédent</string>
+    <string name="volume_next">Look suivant</string>
+    <string name="volume_try">Essayer</string>
+    <string name="volume_chip_left">"Gauche"</string>
+    <string name="volume_chip_ringer">Sonnerie</string>
+    <string name="volume_chip_ticks">Graduations</string>
+    <string name="volume_chip_percent">Pourcentage</string>
+    <string-array name="volume_style_descriptions">
+        <item>Le panneau d\'origine</item>
+        <item>Sombre, avec un contour d\'accent lumineux</item>
+        <item>Dépoli et translucide</item>
+        <item>Une seule pastille large à faire glisser, sans poignée</item>
+        <item>En haut, avec une barre d\'accent</item>
+        <item>Identique aux réglages rapides Bento</item>
+        <item>Identique aux réglages rapides Shapes</item>
+        <item>Contours fins et icônes en traits</item>
+        <item>Sonnerie et curseurs en deux teintes</item>
+        <item>Plein, avec des contours doux</item>
+    </string-array>
 </resources>

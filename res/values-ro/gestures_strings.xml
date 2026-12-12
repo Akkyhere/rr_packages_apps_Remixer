@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Rând de unelte</string>
     <string name="sidebar_tools_summary">Captură de ecran și lanternă sub aplicațiile tale</string>
     <string name="sidebar_footer">Mânerul este o linie subțire în culoarea accentului; trage-l ca să-l muți de-a lungul marginii. Cu navigarea prin gesturi, acoperă doar propria porțiune a marginii, iar înapoi funcționează în rest.</string>
+    <string name="pie_category_where">Unde se deschide</string>
+    <string name="pie_category_look">Aspect</string>
+    <string name="three_finger_swipe_title">Glisare în jos cu trei degete</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Nicio acțiune</item>
+        <item>"Captură de ecran"</item>
+        <item>Captură de ecran parțială</item>
+        <item>"Aplicații recente"</item>
+        <item>Ultima aplicație</item>
+        <item>"Ecran împărțit"</item>
+        <item>"Deschide camera foto"</item>
+        <item>Redă sau pune pauză muzicii</item>
+        <item>Schimbă modul soneriei</item>
+        <item>Oprește ecranul</item>
+        <item>"Asistent"</item>
+    </string-array>
 </resources>

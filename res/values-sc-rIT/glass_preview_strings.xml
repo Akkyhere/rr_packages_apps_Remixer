@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">Immàgine de isfundu</string>
+    <string name="glass_preview_background_light">Craru</string>
+    <string name="glass_preview_buttons">Butones</string>
+    <string name="glass_preview_now_playing">Riprodutzione in cursu</string>
+</resources>

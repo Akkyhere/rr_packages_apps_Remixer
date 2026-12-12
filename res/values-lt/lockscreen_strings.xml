@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Kol artumo jutiklis uždengtas, ekranas neįsijungia ir jautrumas liečiamam ekranui ignoruojamas</string>
     <string name="screen_on_time_title">Ekrano įjungimo laikas</string>
     <string name="screen_on_time_summary">Rodyti ekrano įjungimo laiką nuo paskutinio pilno įkrovimo užrakinimo ekrane įkrovimo metu ir akumuliatoriaus taupymo plytelėje</string>
+    <string name="lockscreen_shortcut_swipe_title">Perbraukti aukštyn ant spartiųjų klavišų</string>
+    <string name="lockscreen_shortcut_swipe_summary">Vilkite užrakinimo ekrano spartųjį klavišą aukštyn, kad jį naudotumėte</string>
+    <string name="lockscreen_tap_ambient_title">Palieskite, kad rodytumėte aplinkos ekraną</string>
+    <string name="lockscreen_tap_ambient_summary">Palietimas išjungto ekrano metu rodo aplinkos ekraną, o ne pažadina telefoną</string>
+    <string name="lock_category_unlock">Atrakinimas</string>
+    <string name="unlock_to_home_title">Atrakinus</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Grįžti į paskutinę programą</item>
+        <item>Po PIN kodo, piešinio ar slaptažodžio grįžti į pagrindinį ekraną</item>
+        <item>Visada grįžti į pagrindinį ekraną</item>
+    </string-array>
 </resources>

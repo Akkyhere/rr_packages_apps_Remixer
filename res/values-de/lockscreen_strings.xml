@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Solange der Näherungssensor verdeckt ist, wird der Bildschirm nicht aktiviert und ignoriert Berührungen</string>
     <string name="screen_on_time_title">Displayzeit</string>
     <string name="screen_on_time_summary">Zeigt die Displayzeit seit der letzten vollen Ladung beim Laden auf dem Sperrbildschirm und auf der Energiespar-Kachel</string>
+    <string name="lockscreen_shortcut_swipe_title">Nach oben wischen bei Verknüpfungen</string>
+    <string name="lockscreen_shortcut_swipe_summary">Ziehe eine Verknüpfung des Sperrbildschirms nach oben, um sie zu verwenden</string>
+    <string name="lockscreen_tap_ambient_title">Antippen, um Ambient anzuzeigen</string>
+    <string name="lockscreen_tap_ambient_summary">Ein Tippen bei ausgeschaltetem Bildschirm zeigt die Ambient-Anzeige, statt das Telefon aufzuwecken</string>
+    <string name="lock_category_unlock">Entsperren</string>
+    <string name="unlock_to_home_title">Nach dem Entsperren</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Zur letzten App zurückkehren</item>
+        <item>Nach PIN, Muster oder Passwort zum Startbildschirm wechseln</item>
+        <item>Immer zum Startbildschirm</item>
+    </string-array>
 </resources>

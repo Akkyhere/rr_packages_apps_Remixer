@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Muestra el clima en las esferas con espacio para ello</string>
     <string name="remixer_weather_service">Servicio del clima</string>
     <string name="remixer_weather_page_summary">Clima de la pantalla de bloqueo y lo que muestra</string>
+    <string name="weather_category_source">Origen</string>
 </resources>

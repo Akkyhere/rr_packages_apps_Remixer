@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Lanceur</string>
+    <string name="quick_switch_title">Changement rapide</string>
+    <string name="quick_switch_intro">Votre écran d\'accueil et les récents viennent d\'un seul lanceur à la fois.</string>
+    <string name="quick_switch_rr_launcher">Lanceur RR</string>
+    <string name="quick_switch_pixel_launcher">Lanceur Pixel</string>
+    <string name="quick_switch_in_use">"En cours d\'utilisation"</string>
+    <string name="quick_switch_selected">"Sélectionnée"</string>
+    <string name="quick_switch_double_tap_title">Double-appui pour mettre en veille</string>
+    <string name="quick_switch_double_tap_summary">Sur un espace vide de l\'écran d\'accueil</string>
+    <string name="quick_switch_hide_pill_title">Masquer la pastille de geste</string>
+    <string name="quick_switch_foot">Chaque lanceur garde son propre écran d\'accueil. Les icônes Neon, ainsi que les récents Slim et Spin, restent avec le lanceur RR.</string>
+    <string name="quick_switch_restart_into">Redémarrer et utiliser <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Passer à <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ?</string>
+    <string name="quick_switch_confirm_message">Le téléphone redémarre son système pour changer. Les applis ouvertes se ferment. Votre écran d\'accueil <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> reste enregistré pour votre retour.</string>
+    <string name="quick_switch_confirm_restart">"Redémarrer"</string>
+</resources>

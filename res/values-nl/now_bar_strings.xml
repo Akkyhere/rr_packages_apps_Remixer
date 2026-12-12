@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Wijzigen"</string>
     <string name="now_bar_glance_settings">Instellingen van de Google-app</string>
     <string name="now_bar_glance_settings_summary">Waar At a Glance en de sportfunctie zijn ingesteld, wanneer de Google-app die op dit apparaat aanbiedt</string>
+    <string name="now_bar_modes">Niet storen en modi</string>
+    <string name="now_bar_modes_summary">De modus die aan staat en wanneer die eindigt</string>
+    <string name="now_bar_above_fingerprint">Boven de vingerafdruksensor</string>
+    <string name="now_bar_above_fingerprint_summary">Houdt de balk vrij van het vingerafdrukpictogram</string>
+    <string name="now_bar_show_activities">Activiteiten</string>
+    <string name="now_bar_show_live">Live</string>
+    <string name="now_bar_show_device">"Apparaat"</string>
 </resources>

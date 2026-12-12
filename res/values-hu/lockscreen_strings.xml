@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Amíg a közelségérzékelő takarva van, a képernyő nem ébred fel, és az érintéseket figyelmen kívül hagyja</string>
     <string name="screen_on_time_title">Képernyő bekapcsolt idő</string>
     <string name="screen_on_time_summary">Az utolsó teljes töltés óta eltelt képernyő bekapcsolt idő megjelenítése a zárolási képernyőn töltés közben, és az Akkumulátorkímélő mozaikon</string>
+    <string name="lockscreen_shortcut_swipe_title">Húzás felfelé a parancsikonokon</string>
+    <string name="lockscreen_shortcut_swipe_summary">Húzd felfelé a lezárási képernyő parancsikonját a használatához</string>
+    <string name="lockscreen_tap_ambient_title">Koppintás az állandó kijelzőhöz</string>
+    <string name="lockscreen_tap_ambient_summary">A képernyő kikapcsolt állapotában a koppintás az állandó kijelzőt mutatja, nem ébreszti fel a telefont</string>
+    <string name="lock_category_unlock">Feloldás</string>
+    <string name="unlock_to_home_title">Feloldás után</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Vissza az utolsó alkalmazáshoz</item>
+        <item>Kezdőképernyőre lépés PIN-kód, minta vagy jelszó után</item>
+        <item>Mindig kezdőképernyőre</item>
+    </string-array>
 </resources>

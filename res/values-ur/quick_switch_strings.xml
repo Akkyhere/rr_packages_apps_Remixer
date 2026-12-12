@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">لانچر</string>
+    <string name="quick_switch_title">فوری تبدیلی</string>
+    <string name="quick_switch_intro">آپ کی ہوم اسکرین اور حالیہ ایپس ایک وقت میں ایک ہی لانچر سے آتی ہیں۔</string>
+    <string name="quick_switch_rr_launcher">RR لانچر</string>
+    <string name="quick_switch_pixel_launcher">Pixel لانچر</string>
+    <string name="quick_switch_in_use">"زیر استعمال"</string>
+    <string name="quick_switch_selected">"منتخب کردہ"</string>
+    <string name="quick_switch_double_tap_title">سلیپ کے لیے دو بار تھپتھپائیں</string>
+    <string name="quick_switch_double_tap_summary">ہوم اسکرین کی خالی جگہ پر</string>
+    <string name="quick_switch_hide_pill_title">اشاروں والی پل چھپائیں</string>
+    <string name="quick_switch_foot">ہر لانچر کی اپنی ہوم اسکرین ہوتی ہے۔ Neon آئیکنز، Slim اور Spin حالیہ ایپس RR لانچر کے ساتھ رہتے ہیں۔</string>
+    <string name="quick_switch_restart_into">دوبارہ شروع کریں اور <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> استعمال کریں</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> پر جائیں؟</string>
+    <string name="quick_switch_confirm_message">تبدیل کرنے کے لیے فون اپنا سسٹم دوبارہ شروع کرے گا۔ کھلی ایپس بند ہو جائیں گی۔ آپ کی <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> ہوم اسکرین واپس آنے کے لیے محفوظ رہے گی۔</string>
+    <string name="quick_switch_confirm_restart">"ری سٹارٹ کریں"</string>
+</resources>

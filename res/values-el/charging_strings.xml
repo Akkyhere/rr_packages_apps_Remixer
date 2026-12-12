@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Εφέ φόρτισης</string>
+    <string name="charging_animation_summary">Παίζει μία φορά όταν συνδέετε τη συσκευή</string>
+    <string name="charging_animation_switch">Κίνηση όταν είναι συνδεδεμένη</string>
+    <string name="charging_previous">Προηγούμενο στυλ</string>
+    <string name="charging_next">Επόμενο στυλ</string>
+    <string name="charging_try">Δοκιμή στην οθόνη κλειδώματος</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Κατασκευαστές</string>
+    <string name="charging_tab_roms">Άλλα ROM</string>
+    <string name="charging_apply">"Εφαρμογή"</string>
+    <string name="charging_applied">Εφαρμόστηκε</string>
+    <string name="charging_off">"Ανενεργό"</string>
+    <string name="charging_off_source">Δεν παίζει τίποτα όταν συνδέετε τη συσκευή</string>
+    <string name="charging_style_rr_neon">Νέον αναγέννηση</string>
+    <string name="charging_style_rr_defib">Απινιδωτής</string>
+    <string name="charging_style_rr_pulse">Παλμός δακτυλίου</string>
+    <string name="charging_style_pixel">Κύμα Pixel</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">Κάψουλα One UI</string>
+    <string name="charging_style_hyperos">Φυσαλίδες HyperOS</string>
+    <string name="charging_style_originos">Σφαίρα OriginOS</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Κύμα Glyph</string>
+    <string name="charging_style_bliss_flash">"Φλας"</string>
+    <string name="charging_style_bliss_glow">Παλμός λάμψης</string>
+    <string name="charging_style_bliss_battery">Γέμισμα μπαταρίας</string>
+    <string name="charging_source_rr">Αρχικό RR</string>
+    <string name="charging_source_oneplus">OnePlus · η οθόνη δείχνει σκαρίφημα</string>
+    <string name="charging_source_samsung">Στυλ Samsung</string>
+    <string name="charging_source_xiaomi">Στυλ Xiaomi</string>
+    <string name="charging_source_vivo">Στυλ vivo</string>
+    <string name="charging_source_huawei">Στυλ Huawei</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"Καμία"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Κανονική</string>
+    <string name="charging_speed_fast">Γρήγορη</string>
+    <string name="charging_speed_super">Πολύ γρήγορη</string>
+    <string name="charging_label_normal">"Φόρτιση"</string>
+    <string name="charging_label_fast">"Γρήγορη φόρτιση"</string>
+    <string name="charging_label_super">Γρήγορη υπερφόρτιση</string>
+    <string name="charging_effects_title">Εφέ οθόνης κλειδώματος</string>
+    <string name="charging_effects_switch">Εφέ κατά τη φόρτιση</string>
+    <string name="charging_effects_off">"Ανενεργό"</string>
+    <string name="charging_effects_on">Ενεργό · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Εφέ από Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> από <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Φόρτιση · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Οθόνη κλειδώματος"</string>
+    <string name="charging_effects_aod">Πάντα ενεργό</string>
+    <string name="charging_effects_color">Χρώμα</string>
+    <string name="charging_effects_green">"Πράσινο"</string>
+    <string name="charging_effects_accent">Έμφαση</string>
+    <string name="charging_effects_rainbow">Ουράνιο τόξο</string>
+    <string name="charging_effects_opacity">Αδιαφάνεια</string>
+    <string name="charging_effects_glow">Λάμψη</string>
+    <string name="charging_effects_image_opacity">Αδιαφάνεια εικόνας</string>
+    <string name="charging_effects_image_strength">Ροή εικόνας</string>
+    <string name="charging_effects_image_n">Εικόνα <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Ροή φυσαλίδων</string>
+    <string name="charging_effect_neon">Νέον ψεκασμός</string>
+    <string name="charging_effect_beams">Ακτίνες</string>
+    <string name="charging_effect_plasma">"Πλάσμα"</string>
+    <string name="charging_effect_sparks">Κβαντικές σπίθες</string>
+    <string name="charging_effect_nebula">Νεφέλωμα</string>
+    <string name="charging_effect_matrix">Ψηφιακή μήτρα</string>
+    <string name="charging_effect_geoflow">Γεωροή</string>
+    <string name="charging_effect_image_flow">Ροή εικόνας</string>
+    <string name="charging_effect_image_lines">Γραμμές εικόνας</string>
+</resources>

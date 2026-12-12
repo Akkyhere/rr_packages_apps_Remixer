@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Uvijek uključen zaslon"</string>
+    <string name="aod_mode">Kada se prikazuje</string>
+    <string name="aod_mode_settings">Kako je postavljeno u postavkama</string>
+    <string name="aod_mode_all_day">"Cijeli dan"</string>
+    <string name="aod_mode_scheduled">"Zakazano"</string>
+    <string name="aod_mode_tap_lift">Dodirni ili podigni</string>
+    <string name="aod_mode_notifications">Samo nove obavijesti</string>
+    <string name="aod_mode_scheduled_window">Zakazano · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Početak</string>
+    <string name="aod_to">Završava</string>
+    <string name="aod_face">"Lice"</string>
+    <string name="aod_minmode_title">Minimalni način rada uvijek uključen</string>
+    <string name="aod_minmode_summary">Dopusti podržanim aplikacijama poput Google Maps da prikažu zaslon male potrošnje umjesto zaslona uvijek uključenog</string>
+    <string name="aod_footer">Cijeli dan, Dodirni ili podigni i Samo nove obavijesti mijenjaju postavke zaslona uvijek uključenog samo jednom; kasnije ih možete promijeniti u postavkama. Zakazano uključuje zaslon uvijek uključen na početku, od sljedećeg gašenja zaslona, a isključuje ga na kraju. Čeka dok radi Noćni stolić ili dok Štednja baterije pauzira zaslon uvijek uključen.</string>
+</resources>

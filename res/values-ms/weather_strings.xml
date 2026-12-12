@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Tunjukkan cuaca dalam muka jam yang mempunyai ruang untuknya</string>
     <string name="remixer_weather_service">Perkhidmatan cuaca</string>
     <string name="remixer_weather_page_summary">Cuaca skrin kunci dan apa yang ditunjukkannya</string>
+    <string name="weather_category_source">Sumber</string>
 </resources>

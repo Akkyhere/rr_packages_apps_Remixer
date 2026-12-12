@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Isiqalisi</string>
+    <string name="quick_switch_title">Shintsha ngokushesha</string>
+    <string name="quick_switch_intro">Isikrini sakho sasekhaya nokwakamuva kuvela esiqalisini esisodwa ngesikhathi.</string>
+    <string name="quick_switch_rr_launcher">I-RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">I-Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Kuyasebenza"</string>
+    <string name="quick_switch_selected">"Okukhethiwe"</string>
+    <string name="quick_switch_double_tap_title">Thinta kabili ukuze ulale</string>
+    <string name="quick_switch_double_tap_summary">Endaweni engenalutho esikrinini sasekhaya</string>
+    <string name="quick_switch_hide_pill_title">Fihla ibha yokuthinta</string>
+    <string name="quick_switch_foot">Isiqalisi ngasinye sigcina isikrini sasekhaya saso. Izithonjana ze-Neon, i-Slim kanye no-Spin zokwakamuva zihlala ne-RR Launcher.</string>
+    <string name="quick_switch_restart_into">Qalisa kabusha bese usebenzisa i-<xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Shintsha ukuya ku-<xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Ifoni iqalisa kabusha uhlelo lwayo ukuze ishintshe. Izinhlelo zokusebenza ezivulekile ziyavala. Isikrini sasekhaya se-<xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> sigcinwe ukuze usibuyele kuso.</string>
+    <string name="quick_switch_confirm_restart">"Qala kabusha"</string>
+</resources>

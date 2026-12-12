@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">İkon rəngləri</string>
+    <string name="icon_colors_default">"Defolt"</string>
+    <string name="icon_colors_accent">Vurğu</string>
+    <string name="icon_colors_custom">Fərdi</string>
+    <string name="icon_colors_wallpaper">"Divar kağızı"</string>
+    <string name="icon_colors_app">Ağ tətbiq</string>
+    <string name="icon_colors_lock">"Ekran kilidi"</string>
+    <string name="icon_colors_lock_summary">Ekran kilidində ikonlar, operator adı və batareya</string>
+    <string name="icon_colors_shade">Status başlığı</string>
+    <string name="icon_colors_shade_summary">Saat, ikonlar və batareya Sürətli ayarların üstündə</string>
+    <string name="icon_colors_warnings">Batareya xəbərdarlıqları</string>
+    <string name="icon_colors_warnings_summary">Yaşıl şarj, qırmızı az, kəhrəba qənaət</string>
+    <string name="icon_colors_hue">"Çalar"</string>
+    <string name="icon_colors_pick">İstənilən rəngi seçin</string>
+    <string name="icon_colors_pick_summary">İstənilən rəng işləyir. Tünd və açıq panellər üçün oxunaqlı bu rəngin çaları yaradılır.</string>
+    <string name="icon_colors_parts">Bunları rənglə</string>
+    <string name="icon_colors_clock">Saat</string>
+    <string name="icon_colors_notifications">"Bildirişlər"</string>
+    <string name="icon_colors_signal">Mobil siqnal</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Batareya"</string>
+    <string name="icon_colors_other">Digər ikonlar</string>
+    <string name="icon_colors_traffic">Şəbəkə trafiki</string>
+    <string name="icon_colors_note">Sistem UI yenidən başlamadan dərhal tətbiq olunur. Siqnal və Wi-Fi Siqnal və Wi-Fi ikonları altında seçilmiş üslubu saxlayır.</string>
+</resources>

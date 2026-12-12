@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">景深桌布</string>
+    <string name="depth_summary">把照片主體放在時鐘前方</string>
+    <string name="depth_use">使用景深桌布</string>
+    <string name="depth_stage_description">鎖定螢幕預覽。點選可重播喚醒動畫</string>
+    <string name="depth_remix">開始混搭</string>
+    <string name="depth_wake">喚醒</string>
+    <string name="depth_tilt_stepper">傾斜 <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">減少傾斜</string>
+    <string name="depth_tilt_more">增加傾斜</string>
+    <string name="depth_live">即時</string>
+    <string name="depth_legend_clock">時鐘</string>
+    <string name="depth_legend_subject">主體</string>
+    <string name="depth_legend_wall">牆面</string>
+    <string name="depth_legend_unit">dp，滿傾斜時</string>
+    <string name="depth_clock">時鐘</string>
+    <string name="depth_clock_summary">適用於任意鎖定螢幕時鐘，貼合主體</string>
+    <string name="depth_clock_behind">主體後方</string>
+    <string name="depth_tag_depth">深度</string>
+    <string name="depth_tag_yours">自定義</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · 前方</string>
+    <string name="depth_adjust">調整時鐘</string>
+    <string name="depth_adjust_none">時鐘通常所在的位置</string>
+    <string name="depth_adjust_down">下移 <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">上移 <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">右移 <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">左移 <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"完成"</string>
+    <string name="depth_adjust_size">"大小"</string>
+    <string name="depth_adjust_fit">適配主體</string>
+    <string name="depth_adjust_canvas">鎖定螢幕時鐘。拖動可移動，拖動角落把手可調整大小</string>
+    <string name="depth_adjust_move_up">上移時鐘</string>
+    <string name="depth_adjust_move_down">下移時鐘</string>
+    <string name="depth_adjust_move_left">左移時鐘</string>
+    <string name="depth_adjust_move_right">右移時鐘</string>
+    <string name="depth_framing_stacked">堆疊</string>
+    <string name="depth_framing_framed">帶框</string>
+    <string name="depth_framing_in_front">前方</string>
+    <string name="depth_depth">深度</string>
+    <string name="depth_tilt">3D 傾斜</string>
+    <string name="depth_tilt_summary">陀螺儀會將時鐘滑到主體後方</string>
+    <string name="depth_tilt_value">時鐘 ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"關閉"</string>
+    <string name="depth_tilt_subtle">輕微</string>
+    <string name="depth_tilt_strong">強</string>
+    <string name="depth_fade">底部淡出</string>
+    <string name="depth_fade_summary">讓主體融入小元件區域 · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">關 · 主體延伸至底部</string>
+    <string name="depth_opacity">主體不透明度</string>
+    <string name="depth_opacity_summary">調低可讓時鐘透出 · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">動效</string>
+    <string name="depth_aod_reveal">螢幕保持開啟揭示</string>
+    <string name="depth_aod_reveal_summary">主體以暗色線條和強調色細邊呈現；喚醒時照片在其周圍顯現</string>
+    <string name="depth_unlock_lift">解鎖提升</string>
+    <string name="depth_unlock_lift_summary">解鎖時摳出的主體會上浮並淡出</string>
+    <string name="depth_subject">主體</string>
+    <string name="depth_subject_ready">為此桌布摳圖</string>
+    <string name="depth_subject_stale">為舊桌布摳圖</string>
+    <string name="depth_subject_none">選擇摳圖圖片</string>
+    <string name="depth_remove">移除主體</string>
+    <string name="depth_remove_summary">鎖定螢幕恢復為普通照片</string>
+    <string name="depth_remove_title">移除主體？</string>
+    <string name="depth_remove_message">在重新摳出主體之前，景深桌布將關閉。</string>
+    <string name="depth_footer">小元件、Now Bar 和通知始終位於主體上方。下拉通知欄時主體會淡出。</string>
+    <string name="depth_notice_none_title">請先選擇主體</string>
+    <string name="depth_notice_none">從鎖定螢幕照片中摳出主體，使其位於時鐘前方。</string>
+    <string name="depth_notice_stale_title">桌布已更改。</string>
+    <string name="depth_notice_stale">請重新摳出主體。</string>
+    <string name="depth_notice_unsupported_title">景深不可用</string>
+    <string name="depth_notice_service_title">無法載入鎖定螢幕</string>
+    <string name="depth_retry">"再試一次"</string>
+    <string name="depth_studio_title">編輯主體</string>
+    <string name="depth_share_label">設為景深主體</string>
+    <string name="depth_studio_canvas">主體編輯器。拖動把手可對比前後效果</string>
+    <string name="depth_close">關閉</string>
+    <string name="depth_reset">"重設"</string>
+    <string name="depth_before">前</string>
+    <string name="depth_after">後</string>
+    <string name="depth_tool_auto">自動摳圖</string>
+    <string name="depth_tool_add">新增</string>
+    <string name="depth_tool_erase">"清除"</string>
+    <string name="depth_tool_soft">柔和度</string>
+    <string name="depth_tool_move">"移動"</string>
+    <string name="depth_tool_undo">"復原"</string>
+    <string name="depth_move_hint">拖動以對齊</string>
+    <string name="depth_lined_up">已與照片對齊</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · 自動貼合</string>
+    <string name="depth_move_empty">請在下方選擇摳圖以放置</string>
+    <string name="depth_smaller">"較小"</string>
+    <string name="depth_bigger">放大</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">新增畫筆</string>
+    <string name="depth_erase_brush">擦除畫筆</string>
+    <string name="depth_softness">邊緣柔和度</string>
+    <string name="depth_import">使用摳圖圖片</string>
+    <string name="depth_import_none">帶透明背景的 PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · 檢測到透明通道</string>
+    <string name="depth_import_current">當前主體</string>
+    <string name="depth_import_image">"圖片"</string>
+    <string name="depth_pick">選擇</string>
+    <string name="depth_replace">"取代"</string>
+    <string name="depth_apply">"套用"</string>
+    <string name="depth_saving">正在儲存…</string>
+    <string name="depth_saved">主體已儲存</string>
+    <string name="depth_loading">正在載入桌布…</string>
+    <string name="depth_canvas_empty">請在下方選擇摳圖圖片，或使用“新增”塗抹主體</string>
+    <string name="depth_canvas_empty_auto">點選“自動摳圖”，或在下方選擇摳圖圖片</string>
+    <string name="depth_auto_working">正在查詢主體…</string>
+    <string name="depth_auto_none">未找到主體。請嘗試摳圖圖片。</string>
+    <string name="depth_auto_failed">自動摳圖失敗。請嘗試摳圖圖片。</string>
+    <string name="depth_no_alpha">此圖片沒有透明背景。請使用摳圖：在“照片”或“相簿”中複製主體，或用任意編輯器去除背景</string>
+    <string name="depth_bad_image">無法開啟該圖片</string>
+    <string name="depth_empty_image">該圖片完全透明</string>
+    <string name="depth_error_invalid">無法儲存主體，請重試</string>
+    <string name="depth_error_empty">尚未選中任何內容，請先塗抹照片</string>
+    <string name="depth_error_stale">編輯期間桌布已更改，請重新開啟“編輯主體”</string>
+    <string name="depth_error_unsupported">景深需要將照片設為鎖定螢幕桌布</string>
+    <string name="depth_error_service">SystemUI 無響應，請重試</string>
+</resources>

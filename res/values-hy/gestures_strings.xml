@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Գործիքների շարք</string>
     <string name="sidebar_tools_summary">Սքրինշոթ և լապտեր ձեր հավելվածների տակ</string>
     <string name="sidebar_footer">Ձողիկը ձեր ակցենտի բարակ գիծ է․ քաշեք այն՝ եզրի երկայնքով տեղափոխելու համար։ Ժեստային նավիգացիայի դեպքում այն ծածկում է միայն իր մասը, իսկ հետ գնալը աշխատում է մնացած ամբողջ եզրում։</string>
+    <string name="pie_category_where">Որտեղ է բացվում</string>
+    <string name="pie_category_look">Տեսք</string>
+    <string name="three_finger_swipe_title">Երեք մատով վար քաշել</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Գործողություն չկա</item>
+        <item>"Սքրինշոթ"</item>
+        <item>Մասնակի սքրինշոթ</item>
+        <item>"Վերջին հավելվածներ"</item>
+        <item>Վերջին հավելվածը</item>
+        <item>"Տրոհված էկրան"</item>
+        <item>"Բացել տեսախցիկը"</item>
+        <item>Նվագարկել կամ դադարեցնել երաժշտությունը</item>
+        <item>Փոխել զանգի ռեժիմը</item>
+        <item>"Անջատել էկրանը"</item>
+        <item>"Օգնական"</item>
+    </string-array>
 </resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">ലോഞ്ചർ</string>
+    <string name="quick_switch_title">ദ്രുത മാറ്റം</string>
+    <string name="quick_switch_intro">നിങ്ങളുടെ ഹോം സ്‌ക്രീനും പുതിയവയും ഒരേസമയം ഒരു ലോഞ്ചറിൽ നിന്നാണ് വരുന്നത്.</string>
+    <string name="quick_switch_rr_launcher">RR ലോഞ്ചർ</string>
+    <string name="quick_switch_pixel_launcher">Pixel ലോഞ്ചർ</string>
+    <string name="quick_switch_in_use">"ഉപയോഗത്തിലാണ്"</string>
+    <string name="quick_switch_selected">"തിരഞ്ഞെടുത്തു"</string>
+    <string name="quick_switch_double_tap_title">സ്ലീപ്പ് ചെയ്യാൻ ഡബിൾ ടാപ്പ് ചെയ്യുക</string>
+    <string name="quick_switch_double_tap_summary">ഹോം സ്‌ക്രീനിലെ ഒഴിഞ്ഞ സ്ഥലത്ത്</string>
+    <string name="quick_switch_hide_pill_title">ജെസ്ചർ പിൽ മറയ്ക്കുക</string>
+    <string name="quick_switch_foot">ഓരോ ലോഞ്ചറിനും അവരുടേതായ ഹോം സ്‌ക്രീൻ ഉണ്ട്. Neon ഐക്കണുകളും Slim, Spin പുതിയവയും RR ലോഞ്ചറിൽ തന്നെ തുടരും.</string>
+    <string name="quick_switch_restart_into">പുനരാരംഭിച്ച് <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ഉപയോഗിക്കുക</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>-ലേക്ക് മാറണോ?</string>
+    <string name="quick_switch_confirm_message">മാറാൻ ഫോൺ സിസ്റ്റം പുനരാരംഭിക്കും. തുറന്ന ആപ്പുകൾ അടയും. നിങ്ങൾ തിരിച്ചുവരുമ്പോൾ <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> ഹോം സ്‌ക്രീൻ സേവ് ചെയ്തിരിക്കും.</string>
+    <string name="quick_switch_confirm_restart">"റീസ്റ്റാർട്ട് ചെയ്യൂ"</string>
+</resources>

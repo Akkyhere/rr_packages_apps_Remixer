@@ -3,4 +3,23 @@
     <string name="volume_page_title">Ovoz paneli</string>
     <string name="volume_page_summary">Neon, shisha, kapsula yoki klassik RR</string>
     <string name="volume_timeout_title">Keyin yashirish</string>
+    <string name="volume_previous">Oldingi look</string>
+    <string name="volume_next">Keyingi look</string>
+    <string name="volume_try">Sinab ko‘ring</string>
+    <string name="volume_chip_left">"Chap"</string>
+    <string name="volume_chip_ringer">Jiringlatish</string>
+    <string name="volume_chip_ticks">Belgilar</string>
+    <string name="volume_chip_percent">Foiz</string>
+    <string-array name="volume_style_descriptions">
+        <item>Standart panel</item>
+        <item>Qorong‘i, yorqin kontur bilan</item>
+        <item>Xiralashgan va shaffof</item>
+        <item>Siljitiladigan bitta keng tugma, dastak yo‘q</item>
+        <item>Yuqorida, urg‘u chizig‘i bilan</item>
+        <item>Bento tezkor sozlamalariga mos</item>
+        <item>Shakllar tezkor sozlamalariga mos</item>
+        <item>Ingichka konturlar va chiziqli belgilar</item>
+        <item>Jiringlash va sirpanchlar ikki xil soyada</item>
+        <item>Yaxlit, yumshoq konturlar bilan</item>
+    </string-array>
 </resources>

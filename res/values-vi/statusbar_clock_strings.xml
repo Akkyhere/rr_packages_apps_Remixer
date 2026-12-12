@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Đường Flatline bên cạnh giờ</string>
     <string name="sb_clock_flatline_summary">Đường nhịp tim của RR bên trong chip: đập theo nhạc, tăng vọt khi có thông báo đến</string>
+    <string name="sb_privacy_indicators_category">Chỉ báo quyền riêng tư</string>
+    <string name="sb_mic_camera_indicator_title">Chỉ báo micro và camera</string>
+    <string name="sb_mic_camera_indicator_summary">Hiện chỉ báo khi ứng dụng dùng micro hoặc camera</string>
+    <string name="sb_location_indicator_title">Chỉ báo vị trí</string>
+    <string name="sb_location_indicator_summary">Hiện chỉ báo khi ứng dụng dùng vị trí</string>
+    <string name="sb_projection_indicator_title">Chỉ báo chia sẻ màn hình</string>
+    <string name="sb_projection_indicator_summary">Hiện chỉ báo khi màn hình được chia sẻ hoặc ghi lại</string>
 </resources>

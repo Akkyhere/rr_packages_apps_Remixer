@@ -65,4 +65,8 @@
         <item>ہر بار انلاک پر ایک مختلف لُک</item>
         <item>ہر روز ایک مختلف لُک</item>
     </string-array>
+    <string name="looks_rename">"نام تبدیل کریں"</string>
+    <string name="looks_part_shortcuts">مقفل اسکرین شارٹ کٹس</string>
+    <string name="looks_shortcuts_swipe">استعمال کے لیے اوپر سوائپ کریں یا چھو کر دبائے رکھیں</string>
+    <string name="looks_shortcuts_hold">استعمال کے لیے چھو کر دبائے رکھیں</string>
 </resources>

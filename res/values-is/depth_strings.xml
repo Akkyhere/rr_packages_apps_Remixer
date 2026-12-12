@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Dýptarveggfóður</string>
+    <string name="depth_summary">Settu viðfangsefni myndarinnar þinnar fyrir framan klukkuna</string>
+    <string name="depth_use">Nota dýptarveggfóður</string>
+    <string name="depth_stage_description">Forskoðun lásskjás. Tappaðu til að spila vöknunina aftur</string>
+    <string name="depth_remix">Endurgerðu</string>
+    <string name="depth_wake">Vöknun</string>
+    <string name="depth_tilt_stepper">Halli <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Minni halli</string>
+    <string name="depth_tilt_more">Meiri halli</string>
+    <string name="depth_live">Í beinni</string>
+    <string name="depth_legend_clock">Klukka</string>
+    <string name="depth_legend_subject">Viðfangsefni</string>
+    <string name="depth_legend_wall">Veggur</string>
+    <string name="depth_legend_unit">dp við fullan halla</string>
+    <string name="depth_clock">Klukka</string>
+    <string name="depth_clock_summary">Hvaða klukka sem er á lásskjá, löguð að viðfangsefninu</string>
+    <string name="depth_clock_behind">Fyrir aftan viðfangsefni</string>
+    <string name="depth_tag_depth">Dýpt</string>
+    <string name="depth_tag_yours">Þitt</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · fyrir framan</string>
+    <string name="depth_adjust">Stilla klukku</string>
+    <string name="depth_adjust_none">Þar sem andlitið er venjulega</string>
+    <string name="depth_adjust_down">niður <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">upp <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">hægri <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">vinstri <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Lokið"</string>
+    <string name="depth_adjust_size">"Stærð"</string>
+    <string name="depth_adjust_fit">Laga að viðfangsefni</string>
+    <string name="depth_adjust_canvas">Klukka á lásskjá. Dragðu hana til að færa hana, eða dragðu hornhnappinn til að breyta stærðinni</string>
+    <string name="depth_adjust_move_up">Færa klukkuna upp</string>
+    <string name="depth_adjust_move_down">Færa klukkuna niður</string>
+    <string name="depth_adjust_move_left">Færa klukkuna til vinstri</string>
+    <string name="depth_adjust_move_right">Færa klukkuna til hægri</string>
+    <string name="depth_framing_stacked">Staflað</string>
+    <string name="depth_framing_framed">Í ramma</string>
+    <string name="depth_framing_in_front">Fyrir framan</string>
+    <string name="depth_depth">Dýpt</string>
+    <string name="depth_tilt">3D halli</string>
+    <string name="depth_tilt_summary">Gírinn færir klukkuna fyrir aftan viðfangsefnið</string>
+    <string name="depth_tilt_value">klukka ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Slökkt"</string>
+    <string name="depth_tilt_subtle">Lúmskt</string>
+    <string name="depth_tilt_strong">Sterkt</string>
+    <string name="depth_fade">Neðri hverfing</string>
+    <string name="depth_fade_summary">Blandar viðfangsefninu saman við græjusvæðið · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Slökkt · viðfangsefnið nær niður í botn</string>
+    <string name="depth_opacity">Ógegnsæi viðfangsefnis</string>
+    <string name="depth_opacity_summary">Lækkaðu það til að klukkan sjáist í gegn · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Hreyfing</string>
+    <string name="depth_aod_reveal">Birting á skjá sem er alltaf á</string>
+    <string name="depth_aod_reveal_summary">Viðfangsefnið verður áfram dauft með áherslulitri línu; vöknun sýnir myndina í kringum það</string>
+    <string name="depth_unlock_lift">Lyfting við opnun</string>
+    <string name="depth_unlock_lift_summary">Úrklippan lyftist og dofnar þegar þú opnar</string>
+    <string name="depth_subject">Viðfangsefni</string>
+    <string name="depth_subject_ready">Klippt út fyrir þetta veggfóður</string>
+    <string name="depth_subject_stale">Klippt út fyrir eldra veggfóður</string>
+    <string name="depth_subject_none">Veldu úrklippumynd</string>
+    <string name="depth_remove">Fjarlægja viðfangsefni</string>
+    <string name="depth_remove_summary">Lásskjárinn fer aftur í venjulega mynd</string>
+    <string name="depth_remove_title">Fjarlægja viðfangsefnið?</string>
+    <string name="depth_remove_message">Dýptarveggfóður slekkur á sér þar til þú klippir út viðfangsefni aftur.</string>
+    <string name="depth_footer">Græjur, Now Bar og tilkynningar eru alltaf fyrir ofan viðfangsefnið. Viðfangsefnið dofnar þegar þú dregur niður skuggann.</string>
+    <string name="depth_notice_none_title">Veldu viðfangsefni fyrst</string>
+    <string name="depth_notice_none">Klipptu viðfangsefnið út úr lásskjámyndinni til að setja það fyrir framan klukkuna.</string>
+    <string name="depth_notice_stale_title">Veggfóðrið breyttist.</string>
+    <string name="depth_notice_stale">Klipptu viðfangsefnið út aftur.</string>
+    <string name="depth_notice_unsupported_title">Dýpt er ekki tiltæk</string>
+    <string name="depth_notice_service_title">Ekki tókst að hlaða lásskjánum</string>
+    <string name="depth_retry">"Reyna aftur"</string>
+    <string name="depth_studio_title">Breyta viðfangsefni</string>
+    <string name="depth_share_label">Stilla sem dýptarviðfangsefni</string>
+    <string name="depth_studio_canvas">Ritill viðfangsefnis. Dragðu handfangið til að bera saman fyrir og eftir</string>
+    <string name="depth_close">Loka</string>
+    <string name="depth_reset">"Endurstilla"</string>
+    <string name="depth_before">Fyrir</string>
+    <string name="depth_after">Eftir</string>
+    <string name="depth_tool_auto">Sjálfvirk klipping</string>
+    <string name="depth_tool_add">Bæta við</string>
+    <string name="depth_tool_erase">"Hreinsa"</string>
+    <string name="depth_tool_soft">Mýkt</string>
+    <string name="depth_tool_move">"Færa"</string>
+    <string name="depth_tool_undo">"Afturkalla"</string>
+    <string name="depth_move_hint">Dragðu til að stilla af</string>
+    <string name="depth_lined_up">Stillt af með myndinni</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · smellur á sinn stað</string>
+    <string name="depth_move_empty">Veldu úrklippu hér að neðan til að staðsetja hana</string>
+    <string name="depth_smaller">"Minna"</string>
+    <string name="depth_bigger">Stærra</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Bæta við pensli</string>
+    <string name="depth_erase_brush">Strokleður</string>
+    <string name="depth_softness">Mýkt brúna</string>
+    <string name="depth_import">Nota úrklippumynd</string>
+    <string name="depth_import_none">PNG með gegnsæjum bakgrunni</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa fannst</string>
+    <string name="depth_import_current">Núverandi viðfangsefni</string>
+    <string name="depth_import_image">"Mynd"</string>
+    <string name="depth_pick">Velja</string>
+    <string name="depth_replace">"Skipta út"</string>
+    <string name="depth_apply">"Nota"</string>
+    <string name="depth_saving">Vista…</string>
+    <string name="depth_saved">Viðfangsefni vistað</string>
+    <string name="depth_loading">Hleð veggfóðrinu…</string>
+    <string name="depth_canvas_empty">Veldu úrklippumynd hér að neðan, eða málaðu viðfangsefnið með Bæta við</string>
+    <string name="depth_canvas_empty_auto">Tappaðu á Sjálfvirk klipping eða veldu úrklippumynd hér að neðan</string>
+    <string name="depth_auto_working">Finn viðfangsefnið…</string>
+    <string name="depth_auto_none">Ekkert viðfangsefni fannst. Prófaðu úrklippumynd.</string>
+    <string name="depth_auto_failed">Sjálfvirk klipping virkaði ekki. Prófaðu úrklippumynd.</string>
+    <string name="depth_no_alpha">Þessi mynd er ekki með gegnsæjum bakgrunni. Notaðu úrklippu: afritaðu viðfangsefnið í Myndir eða Gallerí, eða fjarlægðu bakgrunninn í hvaða myndvinnsluforriti sem er</string>
+    <string name="depth_bad_image">Ekki tókst að opna þá mynd</string>
+    <string name="depth_empty_image">Myndin er alveg gegnsæ</string>
+    <string name="depth_error_invalid">Ekki tókst að vista viðfangsefnið. Reyndu aftur</string>
+    <string name="depth_error_empty">Ekkert er valið. Bættu fyrst við hluta af myndinni</string>
+    <string name="depth_error_stale">Veggfóðrið breyttist meðan þú varst að breyta. Opnaðu Breyta viðfangsefni aftur</string>
+    <string name="depth_error_unsupported">Dýpt þarf mynd sem lásskjáveggfóður</string>
+    <string name="depth_error_service">System UI svaraði ekki. Reyndu aftur</string>
+</resources>

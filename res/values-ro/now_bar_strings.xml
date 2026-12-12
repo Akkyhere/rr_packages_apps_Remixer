@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Modifică"</string>
     <string name="now_bar_glance_settings">Setările aplicației Google</string>
     <string name="now_bar_glance_settings_summary">Unde se configurează Privire rapidă și Sporturile sale, când aplicația Google le oferă pe acest dispozitiv</string>
+    <string name="now_bar_modes">Nu deranja și modurile</string>
+    <string name="now_bar_modes_summary">Modul activ și când se termină</string>
+    <string name="now_bar_above_fingerprint">Deasupra senzorului de amprentă</string>
+    <string name="now_bar_above_fingerprint_summary">Menține bara liberă de pictograma amprentei</string>
+    <string name="now_bar_show_activities">Activități</string>
+    <string name="now_bar_show_live">Live</string>
+    <string name="now_bar_show_device">"Dispozitiv"</string>
 </resources>

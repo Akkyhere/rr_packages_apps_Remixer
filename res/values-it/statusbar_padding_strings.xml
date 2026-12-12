@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="statusbar_extra_padding_category">Riempimento extra</string>
+    <string name="statusbar_extra_padding_start_title">Inizio riempimento</string>
+    <string name="statusbar_extra_padding_top_title">Riempimento superiore</string>
+    <string name="statusbar_extra_padding_end_title">Fine riempimento</string>
+    <string name="statusbar_extra_padding_value">%1$d dp</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Isithombe sangemuva"</string>
+    <string name="glass_preview_background_light">"Ukukhanya"</string>
+    <string name="glass_preview_background_lines">Imigqa</string>
+    <string name="glass_preview_buttons">"Izinkinobho"</string>
+    <string name="glass_preview_panels">"Amaphaneli"</string>
+    <string name="glass_preview_now_playing">"Okudlalwa manje"</string>
+    <string name="glass_preview_tile_internet">"I-inthanethi"</string>
+    <string name="glass_preview_channel">Ukubuka kuqala kwe-Liquid Glass</string>
+    <string name="glass_preview_sample_text">Lesi yisaziso sesampula</string>
+    <string name="glass_melt_try_title">Zama ukuncibilika</string>
+    <string name="glass_melt_try_hint">Hudula amaconsi ngaphakathi kwamanye. Emuva uma useqedile</string>
+</resources>

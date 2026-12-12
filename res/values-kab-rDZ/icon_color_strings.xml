@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_default">Akk-a kan</string>
+    <string name="icon_colors_wallpaper">Agalis</string>
+    <string name="icon_colors_lock">Agdil usewḥel</string>
+    <string name="icon_colors_hue">Tiɣmi</string>
+    <string name="icon_colors_clock">Tamrint</string>
+    <string name="icon_colors_notifications">Ilɣa</string>
+    <string name="icon_colors_wifi">Wi-Fi</string>
+    <string name="icon_colors_battery">Aẓru</string>
+</resources>

@@ -65,4 +65,8 @@
         <item>ప్రతి అన్‌లాక్‌కు వేరే లుక్</item>
         <item>ప్రతి రోజు వేరే లుక్</item>
     </string-array>
+    <string name="looks_rename">"పేరు మార్చండి"</string>
+    <string name="looks_part_shortcuts">లాక్ స్క్రీన్ షార్ట్‌కట్‌లు</string>
+    <string name="looks_shortcuts_swipe">ఉపయోగించడానికి పైకి స్వైప్ చేయండి లేదా తాకి పట్టుకోండి</string>
+    <string name="looks_shortcuts_hold">ఉపయోగించడానికి తాకి పట్టుకోండి</string>
 </resources>

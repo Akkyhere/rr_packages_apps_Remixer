@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"ଇନ୍‌କମିଙ୍ଗ କଲ୍"</string>
+    <string name="flashlight_on_call_title">ଇନକମିଙ୍ଗ କଲରେ ଫ୍ଲାସଲାଇଟ ଝଲସାନ୍ତୁ</string>
+    <string name="flashlight_on_call_ignore_dnd_title">ବିରକ୍ତ କରନ୍ତୁ ନାହିଁ ଅଣଦେଖା କରନ୍ତୁ</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">ବିରକ୍ତ କରନ୍ତୁ ନାହିଁ ସକ୍ରିୟ ଥିଲେ ମଧ୍ୟ ଝଲସାନ୍ତୁ</string>
+    <string name="flashlight_on_call_rate_title">ଝଲସିବାର ହାର</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"ଅକ୍ଷମ କରାଯାଇଛି"</item>
+        <item>ରିଙ୍ଗ ହେଲେ</item>
+        <item>ରିଙ୍ଗର ନୀରବ ଥିଲେ</item>
+        <item>ସମ୍ପୂର୍ଣ୍ଣ ନୀରବ ଥିଲେ (ରିଙ୍ଗର କିମ୍ବା କମ୍ପନ ନାହିଁ)</item>
+        <item>"ସର୍ବଦା"</item>
+    </string-array>
+</resources>

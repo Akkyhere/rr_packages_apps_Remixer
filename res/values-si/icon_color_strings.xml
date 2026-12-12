@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">අයිකන වර්ණ</string>
+    <string name="icon_colors_default">"පෙරනිමි"</string>
+    <string name="icon_colors_accent">උච්චාරණ</string>
+    <string name="icon_colors_custom">අභිරුචි</string>
+    <string name="icon_colors_wallpaper">"වෝල්පේපරය"</string>
+    <string name="icon_colors_app">සුදු යෙදුම</string>
+    <string name="icon_colors_lock">"අගුලු තිරය"</string>
+    <string name="icon_colors_lock_summary">අගුලු තිරයේ අයිකන, වාහක නම සහ බැටරිය</string>
+    <string name="icon_colors_shade">තිර ශීර්ෂය</string>
+    <string name="icon_colors_shade_summary">ක්ෂණික සැකසීම් ඉහළ ඔරලෝසුව, අයිකන සහ බැටරිය</string>
+    <string name="icon_colors_warnings">බැටරි අanතර්ක</string>
+    <string name="icon_colors_warnings_summary">චාජ් වීම කොළ, අඩු වීම රතු, සුරැකුම කහ</string>
+    <string name="icon_colors_hue">"පාට"</string>
+    <string name="icon_colors_pick">ඕනෑම වර්ණයක් තෝරන්න</string>
+    <string name="icon_colors_pick_summary">ඕනෑම වර්ණයක් ක්‍රියා කරයි. අඳුරු සහ ආලෝක තීරු දෙකටම එහි කivත් ටෝනයක් ලැබේ, එය කියවීමට පහසුය.</string>
+    <string name="icon_colors_parts">මේවා වර්ණ ගන්වන්න</string>
+    <string name="icon_colors_clock">"ඔරලෝසුව"</string>
+    <string name="icon_colors_notifications">"දැනුම්දීම්"</string>
+    <string name="icon_colors_signal">ජංගම සං‍ඥාව</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"බැටරිය"</string>
+    <string name="icon_colors_other">අනෙකුත් අයිකන</string>
+    <string name="icon_colors_traffic">ජාල තදබදය</string>
+    <string name="icon_colors_note">වහාම යෙදේ, පද්ධති UI නැවත ආරම්භ නොවේ. සං‍ඥා සහ Wi-Fi, සං‍ඥා සහ Wi-Fi නිරූපක යටතේ තෝරා ගත් ශෛලිය තබා ගනී.</string>
+</resources>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Тереңдік тұсқағазы</string>
+    <string name="depth_summary">Фотоңыздың субъектісін сағаттың алдына қойыңыз</string>
+    <string name="depth_use">Тереңдік тұсқағазын қолдану</string>
+    <string name="depth_stage_description">Құлыптаулы экранның алдын ала қарауы. Оянуды қайталау үшін басыңыз</string>
+    <string name="depth_remix">Қайта өңдеңіз</string>
+    <string name="depth_wake">Ояну</string>
+    <string name="depth_tilt_stepper">Еңкейту <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Азырақ еңкейту</string>
+    <string name="depth_tilt_more">Көбірек еңкейту</string>
+    <string name="depth_live">Тікелей</string>
+    <string name="depth_legend_clock">Cағат</string>
+    <string name="depth_legend_subject">Субъект</string>
+    <string name="depth_legend_wall">Қабырға</string>
+    <string name="depth_legend_unit">dp толық еңкейгенде</string>
+    <string name="depth_clock">Cағат</string>
+    <string name="depth_clock_summary">Кез келген құлыптаулы экран сағаты, субъектіге сәйкестендіріледі</string>
+    <string name="depth_clock_behind">Субъектінің артында</string>
+    <string name="depth_tag_depth">Тереңдік</string>
+    <string name="depth_tag_yours">Өзіңіздікі</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · алдыңда</string>
+    <string name="depth_adjust">Сағатты реттеу</string>
+    <string name="depth_adjust_none">Әдетте бет орналасатын жер</string>
+    <string name="depth_adjust_down">төмен <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">жоғары <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">оңға <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">солға <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Дайын"</string>
+    <string name="depth_adjust_size">"Өлшем"</string>
+    <string name="depth_adjust_fit">Субъектіге сәйкестендіру</string>
+    <string name="depth_adjust_canvas">Құлыптаулы экран сағаты. Жылжыту үшін сүйреңіз, өлшемін өзгерту үшін бұрыштағы тұтқасын сүйреңіз</string>
+    <string name="depth_adjust_move_up">Сағатты жоғары жылжыту</string>
+    <string name="depth_adjust_move_down">Сағатты төмен жылжыту</string>
+    <string name="depth_adjust_move_left">Сағатты солға жылжыту</string>
+    <string name="depth_adjust_move_right">Сағатты оңға жылжыту</string>
+    <string name="depth_framing_stacked">Үйіліп тұрған</string>
+    <string name="depth_framing_framed">Жақтаулы</string>
+    <string name="depth_framing_in_front">Алдыңда</string>
+    <string name="depth_depth">Тереңдік</string>
+    <string name="depth_tilt">3D еңкейту</string>
+    <string name="depth_tilt_summary">Гироскоп сағатты субъектінің артына жылжытады</string>
+    <string name="depth_tilt_value">сағат ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Өшірулі"</string>
+    <string name="depth_tilt_subtle">Нәзік</string>
+    <string name="depth_tilt_strong">Күшті</string>
+    <string name="depth_fade">Төменгі өшу</string>
+    <string name="depth_fade_summary">Субъектіні виджеттер аймағына араластырады · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Өшірулі · субъект төменге дейін созылады</string>
+    <string name="depth_opacity">Субъект мөлдірлігі</string>
+    <string name="depth_opacity_summary">Сағат көрінуі үшін төмендетіңіз · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Қозғалыс</string>
+    <string name="depth_aod_reveal">AOD ашылуы</string>
+    <string name="depth_aod_reveal_summary">Субъект акцент сызығымен күңгірт сия ретінде қалады; ояну фотоны айналасында ашады</string>
+    <string name="depth_unlock_lift">Құлыптан шығару көтерілуі</string>
+    <string name="depth_unlock_lift_summary">Құлыпты ашқанда кесінді көтеріліп, өшеді</string>
+    <string name="depth_subject">Субъект</string>
+    <string name="depth_subject_ready">Осы тұсқағаз үшін кесу</string>
+    <string name="depth_subject_stale">Ескі тұсқағаз үшін кесу</string>
+    <string name="depth_subject_none">Кесінді суретті таңдаңыз</string>
+    <string name="depth_remove">Субъектіні өшіру</string>
+    <string name="depth_remove_summary">Құлыптаулы экран қарапайым фотоға қайтады</string>
+    <string name="depth_remove_title">Субъектіні өшірбе?</string>
+    <string name="depth_remove_message">Субъектіні қайтадан кескенше тереңдік тұсқағазы өшеді.</string>
+    <string name="depth_footer">Виджеттер, Now Bar және хабарландырулар әрқашан субъектінің үстінде қалады. Панельді төмен тартқанда субъект өшеді.</string>
+    <string name="depth_notice_none_title">Алдымен субъектіні таңдаңыз</string>
+    <string name="depth_notice_none">Субъектіні сағаттың алдына қою үшін құлыптаулы экран фотосынан кесіп алыңыз.</string>
+    <string name="depth_notice_stale_title">Тұсқағаз өзгерді.</string>
+    <string name="depth_notice_stale">Субъектіні қайтадан кесіңіз.</string>
+    <string name="depth_notice_unsupported_title">Тереңдік қолжетімді емес</string>
+    <string name="depth_notice_service_title">Құлыптаулы экранды жүктеу мүмкін болмады</string>
+    <string name="depth_retry">"Қайталау"</string>
+    <string name="depth_studio_title">Субъектіні өңдеу</string>
+    <string name="depth_share_label">Тереңдік субъектісі ретінде орнату</string>
+    <string name="depth_studio_canvas">Субъект редакторы. Салыстыру үшін тұтқаны сүйреңіз</string>
+    <string name="depth_close">Жабу</string>
+    <string name="depth_reset">"Бастапқы күйге қайтару"</string>
+    <string name="depth_before">Дейін</string>
+    <string name="depth_after">Кейін</string>
+    <string name="depth_tool_auto">Автоматты кесу</string>
+    <string name="depth_tool_add">Қосу</string>
+    <string name="depth_tool_erase">"Тазарту"</string>
+    <string name="depth_tool_soft">Жұмсақтық</string>
+    <string name="depth_tool_move">"Жылжыту"</string>
+    <string name="depth_tool_undo">"Қайтару"</string>
+    <string name="depth_move_hint">Туралау үшін сүйреңіз</string>
+    <string name="depth_lined_up">Фотомен туралануда</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · орнына сәйкес келеді</string>
+    <string name="depth_move_empty">Орналастыру үшін төмендегі кесіндіні таңдаңыз</string>
+    <string name="depth_smaller">"Кішірек"</string>
+    <string name="depth_bigger">Үлкенірек</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Қосу қылқалам</string>
+    <string name="depth_erase_brush">Өшіру қылқалам</string>
+    <string name="depth_softness">Жиек жұмсақтығы</string>
+    <string name="depth_import">Кесінді суретті қолдану</string>
+    <string name="depth_import_none">Мөлдір фонды PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · альфа табылды</string>
+    <string name="depth_import_current">Ағымдағы субъект</string>
+    <string name="depth_import_image">"Сурет"</string>
+    <string name="depth_pick">Таңдау</string>
+    <string name="depth_replace">"Алмастыру"</string>
+    <string name="depth_apply">"Қолдану"</string>
+    <string name="depth_saving">Сақталуда…</string>
+    <string name="depth_saved">Субъект сақталды</string>
+    <string name="depth_loading">Тұсқағаз жүктелуде…</string>
+    <string name="depth_canvas_empty">Төменнен кесінді суретті таңдаңыз немесе Қосу арқылы субъектіні бояңыз</string>
+    <string name="depth_canvas_empty_auto">Автоматты кесуді басыңыз немесе төменнен кесінді суретті таңдаңыз</string>
+    <string name="depth_auto_working">Субъект табылуда…</string>
+    <string name="depth_auto_none">Субъект табылмады. Кесінді суретті көріңіз.</string>
+    <string name="depth_auto_failed">Автоматты кесу жұмыс істемеді. Кесінді суретті көріңіз.</string>
+    <string name="depth_no_alpha">Бұл суретте мөлдір фон жоқ. Кесінді пайдаланыңыз: Photos немесе Gallery ішінде субъектіні көшіріңіз немесе кез келген редакторда фонды жойыңыз</string>
+    <string name="depth_bad_image">Бұл суретті ашу мүмкін болмады</string>
+    <string name="depth_empty_image">Бұл сурет толығымен мөлдір</string>
+    <string name="depth_error_invalid">Субъектіні сақтау мүмкін болмады. Қайталап көріңіз</string>
+    <string name="depth_error_empty">Ештеңе таңдалмаған. Алдымен фотосуреттің бір бөлігін қосыңыз</string>
+    <string name="depth_error_stale">Тұсқағаз өңдеу кезінде өзгерді. Субъектіні өңдеуді қайта ашыңыз</string>
+    <string name="depth_error_unsupported">Тереңдік үшін құлыптаулы экранның тұсқағазы ретінде фото керек</string>
+    <string name="depth_error_service">SystemUI жауап бермеді. Қайта көріңіз</string>
+</resources>

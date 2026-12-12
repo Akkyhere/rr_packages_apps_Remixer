@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline ຂ້າງເວລາ</string>
     <string name="sb_clock_flatline_summary">ເສັ້ນຫົວໃຈຂອງ RR ພາຍໃນຊິບ: ເຕັ້ນຕາມເພງ, ແຫຼມເມື່ອມີການແຈ້ງເຕືອນເຂົ້າມາ</string>
+    <string name="sb_privacy_indicators_category">ຕົວບອກຄວາມເປັນສ່ວນຕົວ</string>
+    <string name="sb_mic_camera_indicator_title">ຕົວບອກໄມໂຄຣໂຟນ ແລະກ້ອງ</string>
+    <string name="sb_mic_camera_indicator_summary">ສະແດງຕົວບອກເມື່ອແອັບໃຊ້ໄມໂຄຣໂຟນ ຫຼືກ້ອງ</string>
+    <string name="sb_location_indicator_title">ຕົວບອກສະຖານທີ່</string>
+    <string name="sb_location_indicator_summary">ສະແດງຕົວບອກເມື່ອແອັບໃຊ້ສະຖານທີ່</string>
+    <string name="sb_projection_indicator_title">ຕົວບອກການແບ່ງປັນໜ້າຈໍ</string>
+    <string name="sb_projection_indicator_summary">ສະແດງຕົວບອກເມື່ອໜ້າຈໍຖືກແບ່ງປັນ ຫຼືບັນທຶກ</string>
 </resources>

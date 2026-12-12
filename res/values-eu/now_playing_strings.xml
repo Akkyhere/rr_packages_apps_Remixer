@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Ikonoa"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klasikoa</string>
+    <string name="remixer_now_playing_classic_tag">Pixel zaharragoak</string>
+    <string name="remixer_now_playing_art">Albumaren azala</string>
+    <string name="remixer_now_playing_art_tag">Abestiaren azala</string>
+    <string name="remixer_now_playing_island">Uhartean ere erabiltzen da</string>
+    <string name="remixer_now_playing_island_summary">Pilularen lehen ikonoa eta txartelaren irudia</string>
+    <string name="remixer_now_playing_note">Albumaren arte-irudia une bat geroago agertzen da bakoitzean. Iritsi arte, edo abestiak azalik ez duenean, Pixel 2026 ikonoak ordezkatzen du.</string>
+</resources>

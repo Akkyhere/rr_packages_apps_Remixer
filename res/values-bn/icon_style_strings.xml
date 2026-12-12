@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">সিগন্যাল ও Wi-Fi আইকন</string>
+    <string name="remixer_signal_icon">মোবাইল সিগন্যাল</string>
+    <string name="remixer_wifi_icon">"ওয়াই-ফাই"</string>
+    <string name="remixer_icon_deck_signal">সিগন্যাল</string>
+    <string name="remixer_icon_style_stock">স্টক</string>
+    <string name="remixer_icon_style_signal_deck">সিগন্যাল ডেক</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi ডেক</string>
+    <string name="remixer_icon_style_deck_description">%1$s ডেক: %2$s</string>
+    <string name="remixer_icon_style_previous">আগের স্টাইল</string>
+    <string name="remixer_icon_style_next">পরের স্টাইল</string>
+    <string name="remixer_icon_style_matched">মিলে যাওয়া জোড়া</string>
+    <string name="remixer_icon_style_mixed">মিশিয়ে ও মিলিয়ে</string>
+    <string name="remixer_icon_style_link">সিগন্যাল ও Wi-Fi মিলিয়ে রাখুন</string>
+    <string name="remixer_icon_style_unlink">সিগন্যাল ও Wi-Fi স্টাইল মিশিয়ে নিন</string>
+    <string name="remixer_icon_style_level">শক্তি %1$d</string>
+    <string name="remixer_icon_style_weaker">দুর্বল সিগন্যাল</string>
+    <string name="remixer_icon_style_stronger">শক্তিশালী সিগন্যাল</string>
+    <string name="remixer_icon_style_no_internet">ইন্টারনেট না থাকা দেখান</string>
+    <string name="remixer_icon_style_apply">"প্রয়োগ করুন"</string>
+    <string name="remixer_icon_style_applied">প্রয়োগ করা হয়েছে</string>
+    <string name="remixer_icon_style_restart_title">System UI পুনরায় চালু করবেন?</string>
+    <string name="remixer_icon_style_restart_message">নতুন আইকন লোড করতে স্ট্যাটাস বার পুনরায় চালু হবে।</string>
+    <string name="remixer_icon_style_sims_title">আলাদা SIM আইকন</string>
+    <string name="remixer_icon_style_sims_summary">প্রতিটি SIM Android-এর একত্রিত আইকনের বদলে আপনার স্টাইলে নিজস্ব আইকন পাবে</string>
+    <string name="remixer_icon_style_restart">"রিস্টার্ট করুন"</string>
+    <string name="remixer_icon_style_failed">আইকন পরিবর্তন করা যায়নি</string>
+</resources>

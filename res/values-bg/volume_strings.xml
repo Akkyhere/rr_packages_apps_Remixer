@@ -3,4 +3,23 @@
     <string name="volume_page_title">Звуков панел</string>
     <string name="volume_page_summary">Неон, стъкло, лента или класически RR</string>
     <string name="volume_timeout_title">Скриване след</string>
+    <string name="volume_previous">Предишен пресет</string>
+    <string name="volume_next">Следващ пресет</string>
+    <string name="volume_try">Опитай</string>
+    <string name="volume_chip_left">"Ляво"</string>
+    <string name="volume_chip_ringer">Звънец</string>
+    <string name="volume_chip_ticks">Отметки</string>
+    <string name="volume_chip_percent">Процент</string>
+    <string-array name="volume_style_descriptions">
+        <item>Стандартният панел</item>
+        <item>Тъмен, със светещ контур в цвят на акцента</item>
+        <item>Матов и прозрачен</item>
+        <item>Една широка лента, която се плъзга, без дръжка</item>
+        <item>В горната част, с лента в цвят на акцента</item>
+        <item>Съвпада с бързите настройки Bento</item>
+        <item>Съвпада с бързите настройки Shapes</item>
+        <item>Тънки контури и линейни икони</item>
+        <item>Звънец и плъзгачи в два нюанса</item>
+        <item>Плътен, с меки контури</item>
+    </string-array>
 </resources>

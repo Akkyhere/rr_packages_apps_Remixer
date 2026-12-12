@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">उपकरण पङ्क्ति</string>
     <string name="sidebar_tools_summary">तपाईंका एपहरूमुनि स्क्रिनसट र फ्ल्यासलाइट</string>
     <string name="sidebar_footer">ह्यान्डल तपाईंको एक्सेन्टमा पातलो रेखा हो; किनारमा सार्न यसलाई तान्नुहोस्। जेस्चर नेभिगेसनसँग यो आफ्नै भागमा मात्र हुन्छ, र अन्य ठाउँमा फिर्ता जाने कार्य काम गर्छ।</string>
+    <string name="pie_category_where">कहाँ खुल्छ</string>
+    <string name="pie_category_look">लुक</string>
+    <string name="three_finger_swipe_title">तीन औंलाले तल स्वाइप</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>कुनै कार्य छैन</item>
+        <item>"स्क्रिनसट"</item>
+        <item>आंशिक स्क्रिनसट</item>
+        <item>"हालसालै चलाइएका एपहरू"</item>
+        <item>अन्तिम एप</item>
+        <item>"स्प्लिट स्क्रिन"</item>
+        <item>"क्यामेरा खोल्नुहोस्"</item>
+        <item>सङ्गीत चलाउनुहोस् वा रोक्नुहोस्</item>
+        <item>घन्टी मोड परिवर्तन गर्नुहोस्</item>
+        <item>"स्क्रिनलाई निष्क्रिय पार्नुहोस्"</item>
+        <item>"सहायक"</item>
+    </string-array>
 </resources>

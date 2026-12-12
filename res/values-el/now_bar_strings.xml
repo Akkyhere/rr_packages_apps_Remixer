@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Αλλαγή"</string>
     <string name="now_bar_glance_settings">Ρυθμίσεις εφαρμογής Google</string>
     <string name="now_bar_glance_settings_summary">Πού ρυθμίζονται το At a Glance και τα Sports του, όταν η εφαρμογή Google τα προσφέρει σε αυτήν τη συσκευή</string>
+    <string name="now_bar_modes">Μην ενοχλείτε και λειτουργίες</string>
+    <string name="now_bar_modes_summary">Η λειτουργία που είναι ενεργή και πότε λήγει</string>
+    <string name="now_bar_above_fingerprint">Πάνω από τον αισθητήρα δακτυλικών αποτυπωμάτων</string>
+    <string name="now_bar_above_fingerprint_summary">Κρατά τη γραμμή καθαρή από το εικονίδιο δακτυλικού αποτυπώματος</string>
+    <string name="now_bar_show_activities">Δραστηριότητες</string>
+    <string name="now_bar_show_live">Ζωντανά</string>
+    <string name="now_bar_show_device">"Συσκευή"</string>
 </resources>

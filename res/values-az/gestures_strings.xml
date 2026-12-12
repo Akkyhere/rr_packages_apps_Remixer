@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Alətlər sırası</string>
     <string name="sidebar_tools_summary">Tətbiqlərinizin altında skrinşot və fənər</string>
     <string name="sidebar_footer">Tutacaq vurğu rənginizdə nazik xəttdir; onu kənar boyunca sürükləyərək yerini dəyişin. Jestlər ilə naviqasiya zamanı o, yalnız öz hissəsini əhatə edir, geri düyməsi isə hər yerdə işləyir.</string>
+    <string name="pie_category_where">Harada açılır</string>
+    <string name="pie_category_look">Görünüş</string>
+    <string name="three_finger_swipe_title">Üç barmaqla aşağı sürüşdürmə</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Hərəkət yoxdur</item>
+        <item>"Skrinşot"</item>
+        <item>Hissə skrinşotu</item>
+        <item>"Son tətbiqlər"</item>
+        <item>Son tətbiq</item>
+        <item>"Bölünmüş ekran"</item>
+        <item>"Kameranı açın"</item>
+        <item>Musiqini oynat və ya dayandır</item>
+        <item>Zəng rejimini dəyişdir</item>
+        <item>Ekranı söndür</item>
+        <item>"Assistent"</item>
+    </string-array>
 </resources>

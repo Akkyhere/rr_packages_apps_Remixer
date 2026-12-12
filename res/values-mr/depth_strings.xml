@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">डेप्थ वॉलपेपर</string>
+    <string name="depth_summary">तुमच्या फोटोतील विषय घड्याळासमोर ठेवा</string>
+    <string name="depth_use">डेप्थ वॉलपेपर वापरा</string>
+    <string name="depth_stage_description">लॉक स्क्रीन पूर्वावलोकन. वेक पुन्हा पाहण्यासाठी टॅप करा</string>
+    <string name="depth_remix">पुन्हा रीमिक्स करा</string>
+    <string name="depth_wake">जागे करा</string>
+    <string name="depth_tilt_stepper">टिल्ट <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">कमी टिल्ट</string>
+    <string name="depth_tilt_more">अधिक टिल्ट</string>
+    <string name="depth_live">लाइव्ह</string>
+    <string name="depth_legend_clock">"घड्याळ"</string>
+    <string name="depth_legend_subject">विषय</string>
+    <string name="depth_legend_wall">भिंत</string>
+    <string name="depth_legend_unit">पूर्ण टिल्टवर dp</string>
+    <string name="depth_clock">"घड्याळ"</string>
+    <string name="depth_clock_summary">कोणतेही लॉक स्क्रीन घड्याळ, तुमच्या विषयानुसार बसवलेले</string>
+    <string name="depth_clock_behind">विषयामागे</string>
+    <string name="depth_tag_depth">डेप्थ</string>
+    <string name="depth_tag_yours">तुमचे</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · समोर</string>
+    <string name="depth_adjust">घड्याळ समायोजित करा</string>
+    <string name="depth_adjust_none">घड्याळ सामान्यतः जिथे असते तिथे</string>
+    <string name="depth_adjust_down">खाली <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">वर <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">उजवीकडे <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">डावीकडे <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"पूर्ण झाले"</string>
+    <string name="depth_adjust_size">"आकार"</string>
+    <string name="depth_adjust_fit">विषयाशी जुळवा</string>
+    <string name="depth_adjust_canvas">लॉक स्क्रीन घड्याळ. हलवण्यासाठी ड्रॅग करा, किंवा आकार बदलण्यासाठी त्याच्या कोपऱ्यावरील नॉब ड्रॅग करा</string>
+    <string name="depth_adjust_move_up">घड्याळ वर हलवा</string>
+    <string name="depth_adjust_move_down">घड्याळ खाली हलवा</string>
+    <string name="depth_adjust_move_left">घड्याळ डावीकडे सरका</string>
+    <string name="depth_adjust_move_right">घड्याळ उजवीकडे हलवा</string>
+    <string name="depth_framing_stacked">रचलेले</string>
+    <string name="depth_framing_framed">फ्रेम</string>
+    <string name="depth_framing_in_front">समोर</string>
+    <string name="depth_depth">डेप्थ</string>
+    <string name="depth_tilt">3D टिल्ट</string>
+    <string name="depth_tilt_summary">जायरो घड्याळ विषयामागे सरकवतो</string>
+    <string name="depth_tilt_value">घड्याळ ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"बंद आहे"</string>
+    <string name="depth_tilt_subtle">सौम्य</string>
+    <string name="depth_tilt_strong">जोरदार</string>
+    <string name="depth_fade">तळाशी फिकट होणे</string>
+    <string name="depth_fade_summary">विषय विजेट क्षेत्रात मिसळतो · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">बंद · विषय तळापर्यंत जातो</string>
+    <string name="depth_opacity">विषयाची अपारदर्शकता</string>
+    <string name="depth_opacity_summary">घड्याळ दिसण्यासाठी कमी करा · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">हालचाल</string>
+    <string name="depth_aod_reveal">AOD प्रकटीकरण</string>
+    <string name="depth_aod_reveal_summary">विषय मंद शाईसारखा राहतो आणि अॅक्सेंट रेषा असते; जागे झाल्यावर त्याभोवती फोटो दिसतो</string>
+    <string name="depth_unlock_lift">अनलॉक उचल</string>
+    <string name="depth_unlock_lift_summary">अनलॉक करताना कट-आउट वर उचलले जाते आणि फिकट होते</string>
+    <string name="depth_subject">विषय</string>
+    <string name="depth_subject_ready">या वॉलपेपरसाठी कापा</string>
+    <string name="depth_subject_stale">जुन्या वॉलपेपरसाठी कापलेला</string>
+    <string name="depth_subject_none">कट-आउट प्रतिमा निवडा</string>
+    <string name="depth_remove">विषय काढा</string>
+    <string name="depth_remove_summary">लॉक स्क्रीन पुन्हा साधा फोटो दाखवते</string>
+    <string name="depth_remove_title">विषय काढायचा?</string>
+    <string name="depth_remove_message">विषय पुन्हा कापेपर्यंत डेप्थ वॉलपेपर बंद होतो.</string>
+    <string name="depth_footer">विजेट्स, Now Bar आणि सूचना नेहमी विषयाच्या वर राहतात. तुम्ही शेड खाली ओढता तेव्हा विषय फिकट होतो.</string>
+    <string name="depth_notice_none_title">आधी विषय निवडा</string>
+    <string name="depth_notice_none">घड्याळासमोर ठेवण्यासाठी तुमच्या लॉक स्क्रीन फोटोतील विषय कापा.</string>
+    <string name="depth_notice_stale_title">वॉलपेपर बदलला आहे.</string>
+    <string name="depth_notice_stale">विषय पुन्हा कापा.</string>
+    <string name="depth_notice_unsupported_title">डेप्थ उपलब्ध नाही</string>
+    <string name="depth_notice_service_title">लॉक स्क्रीन लोड करता आली नाही</string>
+    <string name="depth_retry">"पुन्हा प्रयत्न करा"</string>
+    <string name="depth_studio_title">विषय संपादित करा</string>
+    <string name="depth_share_label">डेप्थ विषय म्हणून सेट करा</string>
+    <string name="depth_studio_canvas">विषय संपादक. आधी आणि नंतर तुलना करण्यासाठी हँडल ड्रॅग करा</string>
+    <string name="depth_close">बंद करा</string>
+    <string name="depth_reset">"रीसेट करा"</string>
+    <string name="depth_before">आधी</string>
+    <string name="depth_after">नंतर</string>
+    <string name="depth_tool_auto">स्वयं कट</string>
+    <string name="depth_tool_add">जोडा</string>
+    <string name="depth_tool_erase">"मिटवा"</string>
+    <string name="depth_tool_soft">मऊपणा</string>
+    <string name="depth_tool_move">"हलवा"</string>
+    <string name="depth_tool_undo">"पहिल्यासारखे करा"</string>
+    <string name="depth_move_hint">रेषेत आणण्यासाठी ड्रॅग करा</string>
+    <string name="depth_lined_up">फोटोशी रेषेत</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · फिट होण्यासाठी स्नॅप होते</string>
+    <string name="depth_move_empty">ठेवण्यासाठी खालील कट-आउट निवडा</string>
+    <string name="depth_smaller">"अधिक लहान"</string>
+    <string name="depth_bigger">मोठे</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">ॲड ब्रश</string>
+    <string name="depth_erase_brush">इरेज ब्रश</string>
+    <string name="depth_softness">कडेचा मऊपणा</string>
+    <string name="depth_import">कट-आउट प्रतिमा वापरा</string>
+    <string name="depth_import_none">पारदर्शक पार्श्वभूमी असलेली PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · अल्फा आढळला</string>
+    <string name="depth_import_current">सध्याचा विषय</string>
+    <string name="depth_import_image">"इमेज"</string>
+    <string name="depth_pick">निवडा</string>
+    <string name="depth_replace">"पुनर्स्थित करा"</string>
+    <string name="depth_apply">"लागू करा"</string>
+    <string name="depth_saving">सेव्ह होत आहे…</string>
+    <string name="depth_saved">विषय सेव्ह झाला</string>
+    <string name="depth_loading">वॉलपेपर लोड होत आहे…</string>
+    <string name="depth_canvas_empty">खाली कट-आउट इमेज निवडा, किंवा जोडा वापरून विषय रंगवा</string>
+    <string name="depth_canvas_empty_auto">स्वयं कट टॅप करा, किंवा खाली कट-आउट इमेज निवडा</string>
+    <string name="depth_auto_working">विषय शोधत आहे…</string>
+    <string name="depth_auto_none">कोणताही विषय सापडला नाही. कट-आउट इमेज वापरून पहा.</string>
+    <string name="depth_auto_failed">Auto cut काम करले नाही. कट-आउट इमेज वापरून पहा.</string>
+    <string name="depth_no_alpha">या इमेजला पारदर्शक पार्श्वभूमी नाही. कट-आउट वापरा: फोटोज किंवा गॅलरीमध्ये विषय कॉपी करा, किंवा कोणत्याही एडिटरमध्ये पार्श्वभूमी काढा</string>
+    <string name="depth_bad_image">ती इमेज उघडता आली नाही</string>
+    <string name="depth_empty_image">ती इमेज पूर्णपणे पारदर्शक आहे</string>
+    <string name="depth_error_invalid">विषय सेव्ह करता आला नाही. पुन्हा प्रयत्न करा</string>
+    <string name="depth_error_empty">काहीही निवडलेले नाही. आधी फोटोचा काही भाग निवडा</string>
+    <string name="depth_error_stale">तुम्ही संपादन करत असताना वॉलपेपर बदलला गेला. Edit subject पुन्हा उघडा</string>
+    <string name="depth_error_unsupported">Depth साठी लॉक स्क्रीन वॉलपेपर म्हणून फोटो हवा</string>
+    <string name="depth_error_service">System UI ने उत्तर दिले नाही. पुन्हा प्रयत्न करा</string>
+</resources>

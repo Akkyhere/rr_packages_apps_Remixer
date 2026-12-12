@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">जब प्रॉक्सिमिटी सेंसर ढका हो, तो स्क्रीन चालू नहीं होगी और टच को अनदेखा किया जाएगा</string>
     <string name="screen_on_time_title">स्क्रीन-ऑन समय</string>
     <string name="screen_on_time_summary">चार्ज होते समय लॉक स्क्रीन पर और बैटरी सेवर टाइल पर पिछली पूरी चार्जिंग के बाद का स्क्रीन-ऑन समय दिखाएं</string>
+    <string name="lockscreen_shortcut_swipe_title">शॉर्टकट पर ऊपर स्वाइप करें</string>
+    <string name="lockscreen_shortcut_swipe_summary">इस्तेमाल के लिए लॉक स्क्रीन शॉर्टकट को ऊपर खींचें</string>
+    <string name="lockscreen_tap_ambient_title">एम्बिएंट दिखाने के लिए टैप करें</string>
+    <string name="lockscreen_tap_ambient_summary">स्क्रीन बंद होने पर एक टैप फ़ोन जगाने की बजाय एम्बिएंट डिस्प्ले दिखाता है</string>
+    <string name="lock_category_unlock">अनलॉक हो रहा है</string>
+    <string name="unlock_to_home_title">अनलॉक करने के बाद</string>
+    <string-array name="unlock_to_home_entries">
+        <item>आखिरी ऐप पर वापस जाएं</item>
+        <item>PIN, पैटर्न या पासवर्ड के बाद होम पर जाएं</item>
+        <item>हमेशा होम पर जाएं</item>
+    </string-array>
 </resources>

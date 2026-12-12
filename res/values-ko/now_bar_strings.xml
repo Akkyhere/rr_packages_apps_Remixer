@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"변경"</string>
     <string name="now_bar_glance_settings">Google 앱 설정</string>
     <string name="now_bar_glance_settings_summary">기기에서 Google 앱이 제공하는 경우, Now 카드와 스포츠 항목을 설정하는 곳</string>
+    <string name="now_bar_modes">방해 금지 모드 및 모드</string>
+    <string name="now_bar_modes_summary">켜져 있는 모드와 종료 시점</string>
+    <string name="now_bar_above_fingerprint">지문 센서 위</string>
+    <string name="now_bar_above_fingerprint_summary">지문 아이콘과 겹치지 않도록 표시줄을 비워 둡니다</string>
+    <string name="now_bar_show_activities">활동</string>
+    <string name="now_bar_show_live">실시간</string>
+    <string name="now_bar_show_device">"기기"</string>
 </resources>

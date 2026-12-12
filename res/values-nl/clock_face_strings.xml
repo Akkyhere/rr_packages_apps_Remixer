@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Vergrendelscherm opnieuw starten?</string>
     <string name="clock_faces_restart_message">Wisselen tussen de systeemklok en aangepaste stijlen start SystemUI opnieuw. Het scherm wordt een seconde donker.</string>
     <string name="clock_faces_note">Voorbeelden worden door SystemUI getekend op je achtergrond voor het vergrendelscherm. Kleur, grootte en positie passen het vergrendelscherm meteen aan.</string>
+    <string name="clock_faces_grid">Rasterklokken</string>
+    <string name="clock_faces_grid_tower">De datum boven één hoge regel.</string>
+    <string name="clock_faces_grid_pillar">Uur boven minuut. De minuut krijgt de tweede kleur.</string>
+    <string name="clock_faces_grid_stagger">Vier cijfers, het rechterpaar 46 dp hoger geplaatst.</string>
+    <string name="clock_faces_grid_block">Zoals Tower zonder dubbele punt en met vierkante hoeken.</string>
+    <string name="clock_faces_grid_gala">Uren boven minuten in brede schreefcijfers.</string>
+    <string name="clock_faces_grid_column">Vier gestapelde cijfers met de datum in het midden.</string>
+    <string name="clock_faces_grid_marquee">De datum boven een grote, gecentreerde tijd.</string>
+    <string name="clock_faces_grid_ledger">Datum, inforegel en tijd, alles aan één rand.</string>
+    <string name="clock_faces_grid_stack">Uur boven minuut aan één rand.</string>
+    <string name="clock_faces_grid_ticker">Eén rij: tijd, dag en info, een grote lichte datum.</string>
+    <string name="clock_faces_grid_card">Dag en info, de tijd, dan een grote datum.</string>
+    <string name="clock_faces_color_hue">"Kleurschakering"</string>
+    <string name="clock_faces_brightness">"Helderheid"</string>
+    <string name="clock_faces_brightness_value">Helderheid · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Tekst</string>
+    <string name="clock_faces_weight">Dikte</string>
+    <string name="clock_faces_weight_value">Dikte · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Dikte · Die van het lettertype</string>
+    <string name="clock_faces_weight_drawn">Dikte bepaalt de lijndikte van de getekende cijfers.</string>
+    <string name="clock_faces_typeface">Lettertype</string>
+    <string name="clock_faces_grid_size_hint">Kolommen × rijen in het raster van het vergrendelscherm</string>
+    <string name="clock_faces_grid_position">Positie</string>
+    <string name="clock_faces_grid_left">"Links"</string>
+    <string name="clock_faces_grid_center">Midden</string>
+    <string name="clock_faces_grid_right">"Rechts"</string>
+    <string name="clock_faces_info">Inforegel</string>
+    <string name="clock_faces_info_off">"Uit"</string>
+    <string name="clock_faces_info_own">Je tekst</string>
+    <string name="clock_faces_info_countdown">Aftellen</string>
+    <string name="clock_faces_info_text">Tekst</string>
+    <string name="clock_faces_info_text_empty">Tik om een regel onder de klok te schrijven</string>
+    <string name="clock_faces_info_label">Label</string>
+    <string name="clock_faces_info_label_empty">"Geen"</string>
+    <string name="clock_faces_info_date">"Datum"</string>
+    <string name="clock_faces_info_date_empty">Kies de dag om naartoe af te tellen</string>
+    <string name="clock_faces_give_way">Ruimte maken voor meldingen</string>
+    <string name="clock_faces_give_way_summary">Wordt kleiner zolang meldingen of de mediaspeler getoond worden, en schuift naar het always-on-scherm</string>
+    <string name="clock_faces_give_way_size">Grootte met meldingen</string>
+    <string name="clock_faces_give_way_size_value">Grootte met meldingen · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Rasterklokken schakelen naar hun volgende kleinere grootte, als die er is.</string>
+    <string name="clock_faces_aod_title">Always-on-scherm</string>
+    <string name="clock_faces_aod_same">Zelfde als vergrendelscherm</string>
+    <string name="clock_faces_aod_same_desc">Je vergrendelschermklok, zoals het always-on-scherm die tekent</string>
+    <string name="clock_faces_aod_system">De systeemklok behoudt zijn eigen always-on-uitstraling. Kies een aangepaste klok bij Klokken om hier een te gebruiken.</string>
+    <string name="clock_faces_aod_note">Elke klok wordt getekend zoals het always-on-scherm die toont: wit en iets gedimd. Grootte, positie, dikte en de inforegel komen van Klokken. De klok wisselt in wanneer het scherm naar always-on gaat en terug bij wekken.</string>
 </resources>

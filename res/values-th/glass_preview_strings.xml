@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"วอลเปเปอร์"</string>
+    <string name="glass_preview_background_light">"น้อย"</string>
+    <string name="glass_preview_background_lines">เส้น</string>
+    <string name="glass_preview_buttons">"ปุ่ม"</string>
+    <string name="glass_preview_panels">"แผง"</string>
+    <string name="glass_preview_now_playing">"กำลังเล่น"</string>
+    <string name="glass_preview_tile_internet">"อินเทอร์เน็ต"</string>
+    <string name="glass_preview_channel">ตัวอย่าง Liquid Glass</string>
+    <string name="glass_preview_sample_text">นี่คือการแจ้งเตือนตัวอย่าง</string>
+    <string name="glass_melt_try_title">ลองทำให้ละลาย</string>
+    <string name="glass_melt_try_hint">ลากหยดน้ำให้มาชนกัน เมื่อเสร็จแล้วกดย้อนกลับ</string>
+</resources>

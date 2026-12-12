@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Радок інструментаў</string>
     <string name="sidebar_tools_summary">Здымак экрана і ліхтарык пад вашымі праграмамі</string>
     <string name="sidebar_footer">Ручка — тонкая лінія ў вашым акцэнтным колеры; перацягніце яе, каб перамясціць уздоўж краю. Пры навігацыі жэстамі яна займае толькі сваю частку краю, а «назад» працуе ўсюды астатнім.</string>
+    <string name="pie_category_where">Дзе адкрываецца</string>
+    <string name="pie_category_look">Выгляд</string>
+    <string name="three_finger_swipe_title">Смахванне трыма пальцамі ўніз</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Няма дзеяння</item>
+        <item>"Здымак экрана"</item>
+        <item>Частковы здымак экрана</item>
+        <item>"Нядаўнія праграмы"</item>
+        <item>Апошняя праграма</item>
+        <item>"Падзелены экран"</item>
+        <item>"Адкрыць камеру"</item>
+        <item>Прайграць або прыпыніць музыку</item>
+        <item>Змяніць рэжым званка</item>
+        <item>"Выключыць экран"</item>
+        <item>"Памочнік"</item>
+    </string-array>
 </resources>

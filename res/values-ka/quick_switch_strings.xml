@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">ლაუნჩერი</string>
+    <string name="quick_switch_title">სწრაფი გადართვა</string>
+    <string name="quick_switch_intro">მთავარ ეკრანს და ბოლოდროინდელს ერთ დროს მხოლოდ ერთი ლაუნჩერი აკონტროლებს.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"გამოიყენება"</string>
+    <string name="quick_switch_selected">"არჩეულია"</string>
+    <string name="quick_switch_double_tap_title">ორჯერ შეხებით ძილი</string>
+    <string name="quick_switch_double_tap_summary">მთავარი ეკრანის ცარიელ ადგილას</string>
+    <string name="quick_switch_hide_pill_title">ჟესტების ზოლის დამალვა</string>
+    <string name="quick_switch_foot">თითოეულ ლაუნჩერს საკუთარი მთავარი ეკრანი აქვს. Neon ხატულები, Slim და Spin ბოლოდროინდელი რჩება RR Launcher-თან.</string>
+    <string name="quick_switch_restart_into">გადატვირთვა და <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>-ის გამოყენება</string>
+    <string name="quick_switch_confirm_title">გადავრთოთ <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>-ზე?</string>
+    <string name="quick_switch_confirm_message">ტელეფონი სისტემას გადატვირთავს გადასართავად. ღია აპები დაიხურება. თქვენი <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> მთავარი ეკრანი შენახული დარჩება დასაბრუნებლად.</string>
+    <string name="quick_switch_confirm_restart">"გადატვირთვა"</string>
+</resources>

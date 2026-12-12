@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Вхідні виклики"</string>
+    <string name="flashlight_on_call_title">Блимати ліхтариком при вхідному дзвінку</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ігнорувати режим Не турбувати</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Блимання навіть коли режим \"Не турбувати\" активний</string>
+    <string name="flashlight_on_call_rate_title">Частота кадрів</string>
+    <string name="flashlight_on_call_rate_value">%1$d Гц</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Вимкнено"</item>
+        <item>При дзвінку</item>
+        <item>Коли дзвінок беззвучний</item>
+        <item>У повному беззвучному режимі (без дзвінка та вібрації)</item>
+        <item>"Завжди"</item>
+    </string-array>
+</resources>

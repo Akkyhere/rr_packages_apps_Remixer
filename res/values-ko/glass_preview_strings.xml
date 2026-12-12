@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"배경화면"</string>
+    <string name="glass_preview_background_light">밝은 테마</string>
+    <string name="glass_preview_background_lines">선</string>
+    <string name="glass_preview_buttons">버튼</string>
+    <string name="glass_preview_panels">"패널"</string>
+    <string name="glass_preview_now_playing">"지금 재생 중"</string>
+    <string name="glass_preview_tile_internet">"인터넷"</string>
+    <string name="glass_preview_channel">Liquid Glass 미리보기</string>
+    <string name="glass_preview_sample_text">이것은 샘플 알림입니다</string>
+    <string name="glass_melt_try_title">녹여 보기</string>
+    <string name="glass_melt_try_hint">물방울들을 서로 끌어 합치세요. 끝나면 뒤로 가기를 누르세요</string>
+</resources>

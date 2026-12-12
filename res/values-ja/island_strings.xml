@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">アイランド</string>
+    <string name="island_summary">カメラ周辺に表示されるライブアクティビティ</string>
+    <string name="island_show">アイランドを表示</string>
+    <string name="island_preview">プレビュー: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"すべて"</string>
+    <string name="island_size">"サイズ"</string>
+    <string name="island_pill">ピル</string>
+    <string name="island_pill_summary">アイランドの長さ。100 が標準です</string>
+    <string name="island_thickness">太さ</string>
+    <string name="island_thickness_summary">アイランドの高さ。低くすると薄くなります</string>
+    <string name="island_lens">カメラのくり抜き</string>
+    <string name="island_lens_summary">カメラのくり抜き周りの円。100 でくり抜きに合わせ、常に覆われた状態になります</string>
+    <string name="island_look">ルック</string>
+    <string name="island_rim">縁の色</string>
+    <string name="island_apply">"適用"</string>
+    <string name="island_applied">適用済み</string>
+    <string name="island_sweep">スイープ</string>
+    <string name="island_surface">サーフェス</string>
+    <string name="island_rim_strength">縁の光の強さ</string>
+    <string name="island_rim_strength_summary">ピルと開いたカードの周りの輪郭の強さ</string>
+    <string name="island_card_density">カードの密度</string>
+    <string name="island_motion">動きとジェスチャー</string>
+    <string name="island_motion_summary">そのアプリからホームに戻ったとき</string>
+    <string name="island_duo">デュオ</string>
+    <string name="island_duo_summary">2 つ目のアクティビティがバブルとして分かれて表示されます</string>
+    <string name="island_card_swipe">カードの左右スワイプ</string>
+    <string name="island_bubble_swipe">バブルの左右スワイプ</string>
+    <string name="island_tap_action">タップ時の動作</string>
+    <string name="island_hold_action">長押し時の動作</string>
+    <string name="island_card_timeout">カードの自動折りたたみ</string>
+    <string name="island_sweep_category">端のスイープ</string>
+    <string name="island_sweep_glow">ステータスバーのスイープ光</string>
+    <string name="island_sweep_glow_summary">選択したアイランドのイベント時に、画面の端を短く光が周回します</string>
+    <string name="island_sweep_color">スイープの色</string>
+    <string name="island_sweep_style">スイープのスタイル</string>
+    <string name="island_sweep_events">スイープのトリガー</string>
+    <string name="island_shows">表示内容</string>
+    <string name="island_shows_ringer">着信音</string>
+    <string name="island_calls_messages">通話とメッセージ</string>
+    <string name="island_photo_first">写真を優先</string>
+    <string name="island_photo_first_summary">発信者や送信者の写真を 3 秒表示し、その後アプリのアイコンを表示します</string>
+    <string name="island_messages_popup">ポップアップの代わりにメッセージ</string>
+    <string name="island_messages_popup_summary">会話はヘッドアップ通知ではなくアイランドに表示されます</string>
+    <string name="island_message_preview">メッセージのプレビュー</string>
+    <string name="island_message_preview_summary">送信者だけでなく、メッセージの内容も表示します</string>
+    <string name="island_all_popups">すべてのポップアップ通知</string>
+    <string name="island_all_popups_summary">安全フィルターを使い、ヘッドアップ通知をアイランドに表示します</string>
+    <string name="island_extras">カードの追加情報</string>
+    <string name="island_music_art_blur">ぼかしたアルバムの背景</string>
+    <string name="island_music_art_blur_summary">ミュージック カードの背後に、ジャケット画像の色をやわらかく敷きます</string>
+    <string name="island_charging_persistent">充電中は保持</string>
+    <string name="island_charging_persistent_summary">取り外されるまでステータスバーに表示したままにします</string>
+    <string name="island_buds_persistent">イヤホンをアイランドに保持</string>
+    <string name="island_buds_persistent_summary">オフの場合は短い接続通知を表示し、オンの場合は接続中ずっと表示します</string>
+    <string name="island_battery">"バッテリー"</string>
+    <string name="island_calm_bars">落ち着いたバー</string>
+    <string name="island_calm_bars_summary">ミュージックのバーがアルバムの色で動かずに表示されます</string>
+    <string name="island_hide_fullscreen">全画面アプリで非表示</string>
+    <string name="island_hide_fullscreen_summary">ゲームや動画では画面全体を使用します</string>
+    <string name="island_fullscreen_mode">全画面時の動作</string>
+    <string name="island_hide_landscape">横向きで非表示</string>
+    <string name="island_footer">変化がないときは何も描画しません。タイマーは 1 秒ごとに更新され、表示されている間だけ動作します。</string>
+    <string-array name="island_looks">
+        <item>ヘイロー</item>
+        <item>ガラス</item>
+        <item>ネオン</item>
+        <item>ゴースト</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"アクティビティ"</item>
+        <item>アクセント</item>
+        <item>"グレー"</item>
+        <item>"OFF"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>ダイナミック Monet ティント</item>
+        <item>ピュア AMOLED ブラック</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>コンパクト</item>
+        <item>標準</item>
+        <item>ゆったり</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>フライイン</item>
+        <item>リフト</item>
+        <item>吸収</item>
+        <item>"OFF"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>スマート（1 件は閉じる、複数はページ送り）</item>
+        <item>常に閉じる</item>
+        <item>カードの切り替えのみ</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"閉じる"</item>
+        <item>メインのピルと入れ替え</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>開いたカード</item>
+        <item>"アプリを開く"</item>
+        <item>主な操作（再生/一時停止）</item>
+        <item>リングに最小化</item>
+        <item>"閉じる"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"OFF"</item>
+        <item>"5秒"</item>
+        <item>8 秒</item>
+        <item>"15秒"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>アクティビティ / アルバムの色</item>
+        <item>アクセントカラー</item>
+        <item>プリズムのスペクトル</item>
+        <item>純白</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>くっきり（0.9 秒）</item>
+        <item>バランス（1.2 秒）</item>
+        <item>なめらか（1.8 秒）</item>
+        <item>二重の周回</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"緊急速報メール"</item>
+        <item>曲の切り替え</item>
+        <item>"充電中"</item>
+        <item>カードを開いたとき</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>すべて非表示</item>
+        <item>通話と重要なアラートのみ</item>
+        <item>ゴーストのカメラリングのみ</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"音楽"</item>
+        <item>"メッセージ"</item>
+        <item>タイマー</item>
+        <item>通話</item>
+        <item>"充電中"</item>
+        <item>スコア</item>
+        <item>"ロック解除"</item>
+        <item>デュオ</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"音楽"</item>
+        <item>"メッセージ"</item>
+        <item>"通話"</item>
+        <item>タイマー</item>
+        <item>ストップウォッチ</item>
+        <item>"スクリーン レコード"</item>
+        <item>"充電中"</item>
+        <item>ライブスコア</item>
+        <item>ナビゲーション</item>
+        <item>ライブアップデート</item>
+        <item>音声認識</item>
+        <item>"ロック解除"</item>
+        <item>アラートスライダー</item>
+        <item>"ライト"</item>
+        <item>"ダウンロード"</item>
+        <item>イヤホン</item>
+        <item>"アクセスポイント"</item>
+        <item>VPN</item>
+        <item>"この曲なに？"</item>
+        <item>"キャスト"</item>
+        <item>"バッテリー残量: 少ない"</item>
+        <item>"サイレント モード"</item>
+        <item>"クリップボード"</item>
+    </string-array>
+</resources>

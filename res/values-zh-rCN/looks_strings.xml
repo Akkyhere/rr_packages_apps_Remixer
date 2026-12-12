@@ -71,4 +71,8 @@
         <item>每次解锁都换一个造型</item>
         <item>每天都换一个造型</item>
     </string-array>
+    <string name="looks_rename">"重命名"</string>
+    <string name="looks_part_shortcuts">锁定屏幕快捷方式</string>
+    <string name="looks_shortcuts_swipe">上滑或长按以使用</string>
+    <string name="looks_shortcuts_hold">长按以使用</string>
 </resources>

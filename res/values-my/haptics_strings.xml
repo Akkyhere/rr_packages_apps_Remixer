@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">အက်ပ်၏ အကြောင်းကြားချက်များကို ထည့်ရန်</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · ပြောင်းရန် နှိပ်ပါ၊ အစွန်းအရောင်အတွက် ကြာကြာနှိပ်ပါ</string>
     <string name="haptic_remix_no_contacts">အဆက်အသွယ်များမှ နံပါတ် မရရှိပါ</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g> အတွက် အစွန်းအလင်း</string>
 </resources>

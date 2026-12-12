@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"চিহ্ন"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel ক্লাছিক</string>
+    <string name="remixer_now_playing_classic_tag">পুৰণি Pixel সমূহ</string>
+    <string name="remixer_now_playing_art">এলবাম আৰ্ট</string>
+    <string name="remixer_now_playing_art_tag">গানটোৰ কভাৰ</string>
+    <string name="remixer_now_playing_island">আইলেণ্ডেও ইয়াক ব্যৱহাৰ কৰে</string>
+    <string name="remixer_now_playing_island_summary">Pill ৰ আৰম্ভণি আৰু কাৰ্ডৰ ছবি</string>
+    <string name="remixer_now_playing_note">প্ৰতিটো মিলৰ পিছত এটা মুহূৰ্ত পিছত এলবাম আৰ্ট দেখা যায়। ইয়াৰ আগলৈকে, বা গানৰ কভাৰ নথকিলে Pixel 2026 আইকন দেখা যায়।</string>
+</resources>

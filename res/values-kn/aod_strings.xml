@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"ಯಾವಾಗಲೂ ಡಿಸ್‌ಪ್ಲೇ ಆನ್‌ ಆಗಿರಲಿ"</string>
+    <string name="aod_mode">ಅದು ಯಾವಾಗ ತೋರಿಸುತ್ತದೆ</string>
+    <string name="aod_mode_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಹೊಂದಿಸಿದಂತೆ</string>
+    <string name="aod_mode_all_day">ದಿನಪೂರ್ತಿ</string>
+    <string name="aod_mode_scheduled">"ನಿಗದಿಪಡಿಸಲಾಗಿದೆ"</string>
+    <string name="aod_mode_tap_lift">ಟ್ಯಾಪ್ ಅಥವಾ ಲಿಫ್ಟ್</string>
+    <string name="aod_mode_notifications">ಹೊಸ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ಮಾತ್ರ</string>
+    <string name="aod_mode_scheduled_window">ನಿಗದಿತ · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">ಪ್ರಾರಂಭ</string>
+    <string name="aod_to">ಅಂತ್ಯ</string>
+    <string name="aod_face">"ಫೇಸ್"</string>
+    <string name="aod_minmode_title">ಕನಿಷ್ಠ ಯಾವಾಗಲೂ ಆನ್ ಮೋಡ್</string>
+    <string name="aod_minmode_summary">Google Maps ನಂತಹ ಬೆಂಬಲಿತ ಆ್ಯಪ್‌ಗಳಿಗೆ ಯಾವಾಗಲೂ ಆನ್ ಡಿಸ್‌ಪ್ಲೇಯ ಬದಲು ಕಡಿಮೆ ವಿದ್ಯುತ್ ಪರದೆ ತೋರಿಸಲು ಅನುಮತಿಸಿ</string>
+    <string name="aod_footer">ಪೂರ್ಣ ದಿನ, ಟ್ಯಾಪ್ ಅಥವಾ ಲಿಫ್ಟ್ ಮತ್ತು ಹೊಸ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ಮಾತ್ರ ಯಾವಾಗಲೂ ಆನ್ ಡಿಸ್‌ಪ್ಲೇ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಒಮ್ಮೆ ಮಾತ್ರ ಬದಲಾಯಿಸುತ್ತವೆ; ನಂತರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಬದಲಾಯಿಸಬಹುದು. ನಿಗದಿತವು ಪ್ರಾರಂಭದಲ್ಲಿ ಯಾವಾಗಲೂ ಆನ್ ಡಿಸ್‌ಪ್ಲೇ ಆನ್ ಮಾಡುತ್ತದೆ, ಮತ್ತು ಅಂತ್ಯದಲ್ಲಿ ಆಫ್ ಮಾಡುತ್ತದೆ. ನೈಟ್‌ಸ್ಟ್ಯಾಂಡ್ ಚಾಲನೆಯಲ್ಲಿದ್ದರೆ ಅಥವಾ ಬ್ಯಾಟರಿ ಸೇವರ್ ಯಾವಾಗಲೂ ಆನ್ ಡಿಸ್‌ಪ್ಲೇ ಅನ್ನು ವಿರಾಮಗೊಳಿಸಿದರೆ ಅದು ಕಾಯುತ್ತದೆ.</string>
+</resources>

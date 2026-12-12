@@ -54,4 +54,7 @@
     <string name="sidebar_tools_title">工具行</string>
     <string name="sidebar_tools_summary">應用程式下方的螢幕截圖和手電筒</string>
     <string name="sidebar_footer">手柄是一條強調色細線；拖動可沿邊緣移動。使用手勢導航時，它只佔據自己所在的邊緣部分，其他位置仍可返回。</string>
+    <string name="pie_category_where">開啟位置</string>
+    <string name="pie_category_look">外觀</string>
+    <string name="three_finger_swipe_title">三指下滑</string>
 </resources>

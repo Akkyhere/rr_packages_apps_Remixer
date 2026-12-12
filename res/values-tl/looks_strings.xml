@@ -65,4 +65,8 @@
         <item>Ibang Look sa bawat unlock</item>
         <item>Ibang Look sa bawat araw</item>
     </string-array>
+    <string name="looks_rename">"Palitan ang pangalan"</string>
+    <string name="looks_part_shortcuts">Mga shortcut sa lock screen</string>
+    <string name="looks_shortcuts_swipe">Mag-swipe pataas o pindutin nang matagal para magamit</string>
+    <string name="looks_shortcuts_hold">Pindutin nang matagal para magamit</string>
 </resources>

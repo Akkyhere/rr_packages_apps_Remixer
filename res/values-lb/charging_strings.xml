@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_apply">Applizéieren</string>
+    <string name="charging_off">Aus</string>
+    <string name="charging_style_bliss_flash">Blëtz</string>
+    <string name="charging_source_nothing">Näischt</string>
+    <string name="charging_effects_off">Aus</string>
+    <string name="charging_effects_green">Gréng</string>
+</resources>

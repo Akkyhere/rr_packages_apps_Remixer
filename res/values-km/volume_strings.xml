@@ -3,4 +3,23 @@
     <string name="volume_page_title">បន្ទះកម្រិតសំឡេង</string>
     <string name="volume_page_summary">Neon, Glass, Pill ឬ Classic RR</string>
     <string name="volume_timeout_title">លាក់បន្ទាប់ពី</string>
+    <string name="volume_previous">រូបរាងមុន</string>
+    <string name="volume_next">រូបរាងបន្ទាប់</string>
+    <string name="volume_try">សាកល្បង</string>
+    <string name="volume_chip_left">"ឆ្វេង"</string>
+    <string name="volume_chip_ringer">សំឡេងរោទ៍</string>
+    <string name="volume_chip_ticks">សញ្ញាចុច</string>
+    <string name="volume_chip_percent">ភាគរយ</string>
+    <string-array name="volume_style_descriptions">
+        <item>ផ្ទាំងស្តង់ដារ</item>
+        <item>ងងឹត មានគែមពណ៌ដៃភ្លឺ</item>
+        <item>ថ្លាស្រអាប់</item>
+        <item>គ្រាប់មូលទូលាយមួយដែលអូសបាន គ្មានដៃចាប់</item>
+        <item>នៅផ្នែកខាងលើ មានរបារពណ៌ដៃ</item>
+        <item>ដូចការកំណត់រហ័ស Bento</item>
+        <item>ដូចការកំណត់រហ័ស Shapes</item>
+        <item>គែមស្តើង និងរូបតំណាងខ្សែ</item>
+        <item>រោទ៍ និងរនុកជាពណ៌ពីរកម្រិត</item>
+        <item>រឹង មានគែមទន់</item>
+    </string-array>
 </resources>

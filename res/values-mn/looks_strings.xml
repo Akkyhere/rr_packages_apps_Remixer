@@ -71,4 +71,8 @@
         <item>Түгжээ тайлах бүрт өөр Look</item>
         <item>Өдөр бүр өөр Look</item>
     </string-array>
+    <string name="looks_rename">"Нэр өөрчлөх"</string>
+    <string name="looks_part_shortcuts">Түгжээтэй дэлгэцийн товчлол</string>
+    <string name="looks_shortcuts_swipe">Дээш шударж эсвэл удаан дарж ашиглана уу</string>
+    <string name="looks_shortcuts_hold">Удаан дарж ашиглана уу</string>
 </resources>

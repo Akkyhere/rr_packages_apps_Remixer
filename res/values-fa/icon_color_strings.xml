@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">رنگ آیکون‌ها</string>
+    <string name="icon_colors_default">"پیش‌فرض"</string>
+    <string name="icon_colors_accent">لهجه</string>
+    <string name="icon_colors_custom">سفارشی</string>
+    <string name="icon_colors_wallpaper">"کاغذدیواری"</string>
+    <string name="icon_colors_app">برنامه سفید</string>
+    <string name="icon_colors_lock">"صفحه قفل"</string>
+    <string name="icon_colors_lock_summary">آیکون‌ها، نام اپراتور و باتری در صفحه قفل</string>
+    <string name="icon_colors_shade">سربرگ پرده</string>
+    <string name="icon_colors_shade_summary">ساعت، آیکون‌ها و باتری بالای تنظیمات فوری</string>
+    <string name="icon_colors_warnings">هشدارهای باتری</string>
+    <string name="icon_colors_warnings_summary">سبز برای شارژ، قرمز برای کم، کهربایی برای بهینه‌ساز</string>
+    <string name="icon_colors_hue">"رنگ‌مایه"</string>
+    <string name="icon_colors_pick">هر رنگی را انتخاب کن</string>
+    <string name="icon_colors_pick_summary">هر رنگی کار می‌کند. نوارهای تیره و روشن هرکدام سایه‌ای از آن را می‌گیرند که خوانا بماند.</string>
+    <string name="icon_colors_parts">این‌ها را رنگی کن</string>
+    <string name="icon_colors_clock">ساعت</string>
+    <string name="icon_colors_notifications">"اعلان‌ها"</string>
+    <string name="icon_colors_signal">آنتن موبایل</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"باتری"</string>
+    <string name="icon_colors_other">سایر آیکون‌ها</string>
+    <string name="icon_colors_traffic">ترافیک شبکه</string>
+    <string name="icon_colors_note">بی‌نیاز از راه‌اندازی مجدد SystemUI فوراً اعمال می‌شود. سیگنال و وای‌فای سبک انتخاب‌شده در «آیکون‌های سیگنال و وای‌فای» را حفظ می‌کنند.</string>
+</resources>

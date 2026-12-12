@@ -3,4 +3,23 @@
     <string name="volume_page_title">Ձայնի վահանակ</string>
     <string name="volume_page_summary">Neon, Glass, Pill կամ Classic RR</string>
     <string name="volume_timeout_title">Թաքցնել հետո</string>
+    <string name="volume_previous">Նախորդ look</string>
+    <string name="volume_next">Հաջորդ look</string>
+    <string name="volume_try">Փորձեք</string>
+    <string name="volume_chip_left">"Ձախ"</string>
+    <string name="volume_chip_ringer">Զանգի ձայն</string>
+    <string name="volume_chip_ticks">Նշաններ</string>
+    <string name="volume_chip_percent">Տոկոս</string>
+    <string-array name="volume_style_descriptions">
+        <item>Ստանդարտ վահանակ</item>
+        <item>Մութ, փայլող շեշտադրված եզրագծով</item>
+        <item>Սառցապատ և թափանցիկ</item>
+        <item>Մեկ լայն գիծ, որը քաշում եք, առանց բռնակի</item>
+        <item>Վերևում, շեշտադրման գծով</item>
+        <item>Համապատասխանում է Bento արագ կարգավորումներին</item>
+        <item>Համապատասխանում է Shapes արագ կարգավորումներին</item>
+        <item>Բարակ եզրագծեր և գծային պատկերակներ</item>
+        <item>Զանգի ձայնը և սլայդերները երկու երանգով</item>
+        <item>Ամբողջական, փափուկ եզրագծերով</item>
+    </string-array>
 </resources>

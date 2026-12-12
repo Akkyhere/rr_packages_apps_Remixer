@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">Canvi ràpid</string>
+    <string name="quick_switch_intro">La pantalla d\'inici i les recents provenen d\'un únic launcher alhora.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"En ús"</string>
+    <string name="quick_switch_selected">"Seleccionat"</string>
+    <string name="quick_switch_double_tap_title">Toqueu dues vegades per activar el repòs</string>
+    <string name="quick_switch_double_tap_summary">A l\'espai buit de la pantalla d\'inici</string>
+    <string name="quick_switch_hide_pill_title">Amaga la píndola de gestos</string>
+    <string name="quick_switch_foot">Cada launcher manté la seva pròpia pantalla d\'inici. Les icones Neon i les recents Slim i Spin es queden amb RR Launcher.</string>
+    <string name="quick_switch_restart_into">Reinicia i fes servir <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Canviar a <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">El telèfon es reinicia per canviar. Les aplicacions obertes es tancaran. La teva pantalla d\'inici de <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> es desa perquè la recuperis quan tornis.</string>
+    <string name="quick_switch_confirm_restart">"Reinicia"</string>
+</resources>

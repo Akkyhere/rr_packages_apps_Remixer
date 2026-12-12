@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">Auer</string>
+    <string name="depth_clock">Auer</string>
+    <string name="depth_adjust_done">Fäerdeg</string>
+    <string name="depth_adjust_size">Gréisst</string>
+    <string name="depth_tilt_off">Aus</string>
+    <string name="depth_retry">Nees probéieren</string>
+    <string name="depth_reset">Zrécksetzen</string>
+    <string name="depth_tool_move">Réckelen</string>
+    <string name="depth_tool_undo">Réckgängeg maachen</string>
+    <string name="depth_replace">Ersetzen</string>
+    <string name="depth_apply">Applizéieren</string>
+</resources>

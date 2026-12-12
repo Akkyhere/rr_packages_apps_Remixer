@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Pokretač</string>
+    <string name="quick_switch_title">Brzo prebacivanje</string>
+    <string name="quick_switch_intro">Početni ekran i nedavne aplikacije dolaze iz jednog pokretača u isto vreme.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"U upotrebi"</string>
+    <string name="quick_switch_selected">"Izabrano"</string>
+    <string name="quick_switch_double_tap_title">Dvostruki dodir za spavanje</string>
+    <string name="quick_switch_double_tap_summary">Na praznom prostoru početnog ekrana</string>
+    <string name="quick_switch_hide_pill_title">Sakrij pilulu za pokrete</string>
+    <string name="quick_switch_foot">Svaki pokretač zadržava svoj početni ekran. Neon ikone, Slim i Spin nedavne ostaju uz RR Launcher.</string>
+    <string name="quick_switch_restart_into">Ponovo pokreni i koristi <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Prebaciti na <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Telefon se ponovo pokreće da bi se prebacio. Otvorene aplikacije se zatvaraju. Vaš početni ekran <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> ostaje sačuvan za kada se vratite.</string>
+    <string name="quick_switch_confirm_restart">"Restartuj"</string>
+</resources>

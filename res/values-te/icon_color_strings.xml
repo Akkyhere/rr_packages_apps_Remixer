@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">చిహ్న రంగులు</string>
+    <string name="icon_colors_default">"ఆటోమేటిక్"</string>
+    <string name="icon_colors_accent">యాక్సెంట్</string>
+    <string name="icon_colors_custom">కస్టమ్‌</string>
+    <string name="icon_colors_wallpaper">"వాల్‌పేపర్"</string>
+    <string name="icon_colors_app">తెలుపు యాప్</string>
+    <string name="icon_colors_lock">"లాక్ స్క్రీన్"</string>
+    <string name="icon_colors_lock_summary">లాక్ స్క్రీన్‌పై చిహ్నాలు, క్యారియర్ పేరు మరియు బ్యాటరీ</string>
+    <string name="icon_colors_shade">షేడ్ హెడర్</string>
+    <string name="icon_colors_shade_summary">క్విక్ సెట్టింగ్స్ పైన గడియారం, చిహ్నాలు మరియు బ్యాటరీ</string>
+    <string name="icon_colors_warnings">బ్యాటరీ హెచ్చరికలు</string>
+    <string name="icon_colors_warnings_summary">ఛార్జింగ్ ఆకుపచ్చ, తక్కువ ఎరుపు, సేవర్ అంబర్</string>
+    <string name="icon_colors_hue">"వర్ణ సంబంధం"</string>
+    <string name="icon_colors_pick">ఏ రంగైనా ఎంచుకోండి</string>
+    <string name="icon_colors_pick_summary">ఏ రంగైనా పనిచేస్తుంది. చీకటి మరియు తేలికైన బార్‌లకు చదవడానికి సులభమైన ఆ రంగు యొక్క షేడ్ లభిస్తుంది.</string>
+    <string name="icon_colors_parts">వీటికి రంగు వేయండి</string>
+    <string name="icon_colors_clock">"గడియారం"</string>
+    <string name="icon_colors_notifications">"నోటిఫికేషన్‌లు"</string>
+    <string name="icon_colors_signal">మొబైల్ సిగ్నల్</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"బ్యాటరీ"</string>
+    <string name="icon_colors_other">ఇతర చిహ్నాలు</string>
+    <string name="icon_colors_traffic">నెట్‌వర్క్ ట్రాఫిక్</string>
+    <string name="icon_colors_note">సిస్టమ్ UI పునఃప్రారంభం లేకుండా వెంటనే వర్తిస్తుంది. సిగ్నల్ మరియు Wi-Fi సిగ్నల్ &amp; Wi-Fi చిహ్నాల కింద ఎంచుకున్న శైలినే ఉంచుతాయి.</string>
+</resources>

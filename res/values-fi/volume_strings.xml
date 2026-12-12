@@ -3,4 +3,23 @@
     <string name="volume_page_title">Äänenvoimakkuuspaneeli</string>
     <string name="volume_page_summary">Neon, Glass, Pill or Classic RR → Neon, Glass, Pill vai Classic RR</string>
     <string name="volume_timeout_title">Piilota jälkeen</string>
+    <string name="volume_previous">Edellinen ulkoasu</string>
+    <string name="volume_next">Seuraava ulkoasu</string>
+    <string name="volume_try">Kokeile</string>
+    <string name="volume_chip_left">"Vasen"</string>
+    <string name="volume_chip_ringer">Soittoääni</string>
+    <string name="volume_chip_ticks">Merkit</string>
+    <string name="volume_chip_percent">Prosentti</string>
+    <string-array name="volume_style_descriptions">
+        <item>Alkuperäinen paneeli</item>
+        <item>Tumma, hehkuvalla korostusreunuksella</item>
+        <item>Huurrettu ja läpinäkyvä</item>
+        <item>Yksi leveä vedettävä kapseli ilman kahvaa</item>
+        <item>Yläreunassa korostuspalkilla</item>
+        <item>Vastaa Bento-pika-asetuksia</item>
+        <item>Vastaa Shapes-pika-asetuksia</item>
+        <item>Ohuet reunat ja viivakuvakkeet</item>
+        <item>Soittoääni ja liukusäätimet kahdessa sävyssä</item>
+        <item>Täyte, pehmeillä reunoilla</item>
+    </string-array>
 </resources>

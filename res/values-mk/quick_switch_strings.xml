@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Лансер</string>
+    <string name="quick_switch_title">Брзо префрлување</string>
+    <string name="quick_switch_intro">Вашиот почетен екран и неодамнешните апликации доаѓаат од еден лансер во исто време.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Во употреба"</string>
+    <string name="quick_switch_selected">"Избрано"</string>
+    <string name="quick_switch_double_tap_title">Двоен допир за заспивање</string>
+    <string name="quick_switch_double_tap_summary">На празен простор на почетниот екран</string>
+    <string name="quick_switch_hide_pill_title">Сокриј ја лентата за движења</string>
+    <string name="quick_switch_foot">Секој лансер го чува својот почетен екран. Neon икони, Slim и Spin неодамнешни остануваат со RR Launcher.</string>
+    <string name="quick_switch_restart_into">Рестартирај и користи <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Да се префрли на <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Телефонот ќе се рестартира за да се префрли. Отворените апликации ќе се затворат. Вашиот почетен екран на <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> ќе остане зачуван за кога ќе се вратите.</string>
+    <string name="quick_switch_confirm_restart">"Рестартирај"</string>
+</resources>

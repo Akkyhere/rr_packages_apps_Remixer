@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">Cambio rapido</string>
+    <string name="quick_switch_intro">La schermata Home e i Recenti provengono da un solo launcher alla volta.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"In uso"</string>
+    <string name="quick_switch_selected">"Selezionato"</string>
+    <string name="quick_switch_double_tap_title">Doppio tocco per sospendere</string>
+    <string name="quick_switch_double_tap_summary">Sullo spazio vuoto della schermata Home</string>
+    <string name="quick_switch_hide_pill_title">Nascondi la pillola dei gesti</string>
+    <string name="quick_switch_foot">Ogni launcher mantiene la propria schermata Home. Icone neon e Recenti Slim e Spin restano con RR Launcher.</string>
+    <string name="quick_switch_restart_into">Riavvia e usa <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Passare a <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Il telefono riavvia il sistema per passare. Le app aperte si chiudono. La tua schermata Home di <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> resta salvata per quando torni.</string>
+    <string name="quick_switch_confirm_restart">"Riavvia"</string>
+</resources>

@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline az idő mellett</string>
     <string name="sb_clock_flatline_summary">Az RR szívverés-vonala a chipen belül: zenére lüktet, értesítés érkezésekor kiugrik</string>
+    <string name="sb_privacy_indicators_category">Adatvédelmi jelzők</string>
+    <string name="sb_mic_camera_indicator_title">Mikrofon- és kamerajelző</string>
+    <string name="sb_mic_camera_indicator_summary">Jelzés, ha egy alkalmazás a mikrofont vagy a kamerát használja</string>
+    <string name="sb_location_indicator_title">Helyjelző</string>
+    <string name="sb_location_indicator_summary">Jelzés, ha egy alkalmazás a helyzetedet használja</string>
+    <string name="sb_projection_indicator_title">Képernyőmegosztás-jelző</string>
+    <string name="sb_projection_indicator_summary">Jelzés, ha a képernyő megosztásra vagy rögzítésre kerül</string>
 </resources>

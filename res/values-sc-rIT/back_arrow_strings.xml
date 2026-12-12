@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="back_arrow_slow">Lentu</string>
+    <string name="back_arrow_style">Istile</string>
+    <string name="back_arrow_size">Mannària</string>
+    <string name="back_arrow_none">Perunu</string>
+    <string name="back_arrow_tint_auto">Automàticu</string>
+    <string name="back_arrow_tint_theme">Immàgine de isfundu</string>
+</resources>

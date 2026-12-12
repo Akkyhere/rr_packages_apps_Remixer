@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline поред времена</string>
     <string name="sb_clock_flatline_summary">RR-ова линија откуцаја унутар чипа: откуцава уз музику, скаче кад стигне обавештење</string>
+    <string name="sb_privacy_indicators_category">Индикатори приватности</string>
+    <string name="sb_mic_camera_indicator_title">Индикатор микрофона и камере</string>
+    <string name="sb_mic_camera_indicator_summary">Прикажи индикатор када апликација користи микрофон или камеру</string>
+    <string name="sb_location_indicator_title">Индикатор локације</string>
+    <string name="sb_location_indicator_summary">Прикажи индикатор када апликација користи локацију</string>
+    <string name="sb_projection_indicator_title">Индикатор дељења екрана</string>
+    <string name="sb_projection_indicator_summary">Прикажи индикатор када се екран дели или снима</string>
 </resources>

@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">പ്രോക്സിമിറ്റി സെൻസർ മൂടിയിരിക്കുമ്പോൾ സ്ക്രീൻ ഓൺ ആകില്ല, ടച്ചുകൾ അവഗണിക്കും</string>
     <string name="screen_on_time_title">സ്ക്രീൻ-ഓൺ സമയം</string>
     <string name="screen_on_time_summary">ചാർജ് ചെയ്യുമ്പോഴും Battery Saver ടൈലിലും, അവസാന പൂർണ ചാർജ് മുതലുള്ള സ്ക്രീൻ-ഓൺ സമയം ലോക്ക് സ്‌ക്രീനിൽ കാണിക്കുക</string>
+    <string name="lockscreen_shortcut_swipe_title">ഷോർട്ട്കട്ടുകളിൽ മുകളിലേക്ക് സ്വൈപ്പ് ചെയ്യുക</string>
+    <string name="lockscreen_shortcut_swipe_summary">ഉപയോഗിക്കാൻ ലോക്ക് സ്‌ക്രീൻ ഷോർട്ട്കട്ട് മുകളിലേക്ക് വലിച്ചിടുക</string>
+    <string name="lockscreen_tap_ambient_title">ambient കാണിക്കാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="lockscreen_tap_ambient_summary">സ്ക്രീൻ ഓഫ് ആയിരിക്കുമ്പോഴുള്ള ടാപ്പ് ഫോൺ ഉണർത്തുന്നതിന് പകരം ambient ഡിസ്പ്ലേ കാണിക്കും</string>
+    <string name="lock_category_unlock">അൺലോക്ക് ചെയ്യുന്നു</string>
+    <string name="unlock_to_home_title">അൺലോക്ക് ചെയ്ത ശേഷം</string>
+    <string-array name="unlock_to_home_entries">
+        <item>അവസാന ആപ്പിലേക്ക് തിരികെ പോകുക</item>
+        <item>PIN, പാറ്റേൺ അല്ലെങ്കിൽ പാസ്‌വേഡ് കഴിഞ്ഞാൽ ഹോമിലേക്ക് പോകുക</item>
+        <item>എപ്പോഴും ഹോമിലേക്ക് പോകുക</item>
+    </string-array>
 </resources>

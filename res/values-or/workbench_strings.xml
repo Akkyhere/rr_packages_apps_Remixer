@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">ୱାର୍କବେଞ୍ଚ</string>
+    <string name="workbench_settings_summary">ଏକ ସ୍କ୍ରିନରେ ପାଞ୍ଚଟି ପର୍ଯ୍ୟନ୍ତ ସାମ୍ପ୍ରତିକ ଆପ୍</string>
+    <string name="workbench_feature">ୱାର୍କବେଞ୍ଚ</string>
+    <string name="workbench_feature_summary">ଏକ ସ୍କ୍ରିନରେ ସାମ୍ପ୍ରତିକ ଆପ୍ ଏକାସାଙ୍ଗରେ ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="workbench_stage_off">ୱର୍କବେଞ୍ଚ ବନ୍ଦ ଅଛି</string>
+    <string name="workbench_stage_left">ବାମ ପାର୍ଶ୍ୱରେ ଷ୍ଟ୍ରିପ୍</string>
+    <string name="workbench_stage_top">ଉପରେ ଷ୍ଟ୍ରିପ୍</string>
+    <string name="workbench_stage_flat">ସମତଳ ଛୋଟ ୱିଣ୍ଡୋ</string>
+    <string name="workbench_stage_clipped">କ୍ଲିପ୍ ହୋଇଥିବା ଛୋଟ ୱିଣ୍ଡୋ</string>
+    <string name="workbench_stage_tilted">ଢଳା ଛୋଟ ୱିଣ୍ଡୋ</string>
+    <string name="workbench_layout">ଡିଫଲ୍ଟ ଲେଆଉଟ</string>
+    <string name="workbench_layout_left">ବାମ ପାର୍ଶ୍ୱରେ</string>
+    <string name="workbench_layout_left_summary">ଏକ ସ୍ତମ୍ଭରେ ଛୋଟ ୱିଣ୍ଡୋ</string>
+    <string name="workbench_layout_top">ଉପରେ</string>
+    <string name="workbench_layout_top_summary">ଏକ ସାରିରେ ଛୋଟ ୱିଣ୍ଡୋ</string>
+    <string name="workbench_windows">ଛୋଟ ୱିଣ୍ଡୋ</string>
+    <string name="workbench_windows_flat">ଫ୍ଲାଟ</string>
+    <string name="workbench_windows_clipped">କ୍ଲିପ୍ ହୋଇଛି</string>
+    <string name="workbench_windows_tilted">ଢଳା</string>
+    <string name="workbench_ways_in">ପ୍ରବେଶର ଉପାୟ</string>
+    <string name="workbench_recents_menu">ସାମ୍ପ୍ରତିକ ମେନୁ</string>
+    <string name="workbench_recents_menu_summary">ଆପ୍ ମେନୁରେ ୱର୍କବେଞ୍ଚକୁ ପଠାନ୍ତୁ</string>
+    <string name="workbench_tile_title">କ୍ୱିକ ସେଟିଂସ ଟାଇଲ</string>
+    <string name="workbench_tile_summary">କ୍ୱିକ ସେଟିଂସରେ ଏକ ୱର୍କବେଞ୍ଚ ଟାଇଲ</string>
+    <string name="workbench_shortcut_title">ହୋମ ସ୍କ୍ରିନ ସର୍ଟକଟ</string>
+    <string name="workbench_shortcut_summary">ହୋମ ସ୍କ୍ରିନରେ ଏକ ୱର୍କବେଞ୍ଚ ଆଇକନ</string>
+    <string name="workbench_shortcut_unavailable">ଏହି ଲଞ୍ଚର ସର୍ଟକଟ ପିନ୍ କରିପାରିବ ନାହିଁ</string>
+    <string name="workbench_add">ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="workbench_added">ଯୋଡ଼ାଗଲା</string>
+    <string name="workbench_tile_adding">କ୍ୱିକ ସେଟିଂସରେ ୱର୍କବେଞ୍ଚ ଯୋଗ ହେଉଛି</string>
+    <string name="workbench_shortcut_off">ୱର୍କବେଞ୍ଚ ବନ୍ଦ ଅଛି</string>
+    <string name="workbench_shortcut_request">ୱର୍କବେଞ୍ଚ ସର୍ଟକଟ କେଉଁଠାରେ ରଖିବେ ବାଛନ୍ତୁ</string>
+    <string name="workbench_add_failed">ସେ ଉପାୟରେ ଯୋଡ଼ି ହେଲା ନାହିଁ</string>
+    <string name="workbench_save_failed">ସେହି ୱର୍କବେଞ୍ଚ ସେଟିଂ ସଞ୍ଚୟ ହେଲା ନାହିଁ</string>
+</resources>

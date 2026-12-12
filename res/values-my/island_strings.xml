@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">ကျွန်း</string>
+    <string name="island_summary">ကင်မရာပတ်လည် တိုက်ရိုက်လှုပ်ရှားမှုများ</string>
+    <string name="island_show">ကျွန်းကို ပြရန်</string>
+    <string name="island_preview">အစမ်းကြည့်ရှုခြင်း- <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"အားလုံး"</string>
+    <string name="island_size">"အရွယ်အစား"</string>
+    <string name="island_pill">ပင်နိုး</string>
+    <string name="island_pill_summary">ကျွန်း၏ အလျား။ 100 သည် စံဖြစ်သည်</string>
+    <string name="island_thickness">အထူ</string>
+    <string name="island_thickness_summary">ကျွန်း၏ အမြင့်။ နည်းလေ ပိုပါးလေ</string>
+    <string name="island_lens">ကင်မရာ အဖုံး</string>
+    <string name="island_lens_summary">ကင်မရာ အဖုံးပတ်လည်ရှိ စက်ဝိုင်း။ 100 သည် အဖုံးနှင့် ကိုက်ညီပြီး အမြဲဖုံးထားသည်</string>
+    <string name="island_look">ပုံစံ</string>
+    <string name="island_rim">အနားသတ်အရောင်</string>
+    <string name="island_apply">"အသုံးပြုရန်"</string>
+    <string name="island_applied">သုံးထားသည်</string>
+    <string name="island_sweep">လှည့်ပတ်</string>
+    <string name="island_surface">မျက်နှာပြင်</string>
+    <string name="island_rim_strength">အနားသတ်အလင်းအား</string>
+    <string name="island_rim_strength_summary">အဖြူဘောင်၏ အပြင်ဘက်ရှိ လိုင်းအားအား</string>
+    <string name="island_card_density">ကဒ်သိပ်သည်းဆ</string>
+    <string name="island_motion">လှုပ်ရှားမှုနှင့် လက်ဟန်များ</string>
+    <string name="island_motion_summary">ထိုအက်ပ်မှ ပင်မစာမျက်နှာသို့ ပြန်သွားသောအခါ</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">ဒုတိယလှုပ်ရှားမှုတစ်ခု ပူဖောင်းကွင်းအဖြစ် ခွဲထွက်သည်</string>
+    <string name="island_card_swipe">ကဒ် ဘေးသို့ ပွတ်ဆွဲမှု</string>
+    <string name="island_bubble_swipe">ပူဖောင်း ဘေးသို့ ပွတ်ဆွဲမှု</string>
+    <string name="island_tap_action">နှိပ်ခြင်း လုပ်ဆောင်ချက်</string>
+    <string name="island_hold_action">ကြာကြာနှိပ်ခြင်း လုပ်ဆောင်ချက်</string>
+    <string name="island_card_timeout">ကဒ် အလိုအလျောက် ခေါက်သိမ်းခြင်း</string>
+    <string name="island_sweep_category">အနားသတ် လှည့်ပတ်မှု</string>
+    <string name="island_sweep_glow">အခြေအနေဘား အလင်းတန်းမှု</string>
+    <string name="island_sweep_glow_summary">ရွေးချယ်ထားသော ကျွန်းဖြစ်ရပ်များတွင် အနားသတ်အလင်း လှည့်ပတ်မှု ခဏ</string>
+    <string name="island_sweep_color">လှည့်ပတ်အရောင်</string>
+    <string name="island_sweep_style">လှည့်ပတ်ပုံစံ</string>
+    <string name="island_sweep_events">လှည့်ပတ်စေသော အခြေအနေများ</string>
+    <string name="island_shows">ပြသမည့်အရာများ</string>
+    <string name="island_shows_ringer">အသံလွှင့်ခလုတ်</string>
+    <string name="island_calls_messages">ခေါ်ဆိုမှုများနှင့် မက်ဆေ့ချ်များ</string>
+    <string name="island_photo_first">ဓာတ်ပုံကို ဦးစားပေး</string>
+    <string name="island_photo_first_summary">ခေါ်ဆိုသူ သို့မဟုတ် ပို့သူ၏ ဓာတ်ပုံကို ၃ စက္ကန့်ပြပြီး၊ ထို့နောက် အက်ပ်အိုင်ကွန်</string>
+    <string name="island_messages_popup">ပေါ့ပ်အပ်အစား မက်ဆေ့ချ်များ</string>
+    <string name="island_messages_popup_summary">စကားဝိုင်းများကို ကျွန်းတွင် ပြမည်၊ heads-up အဖြစ် မဟုတ်ပါ</string>
+    <string name="island_message_preview">မက်ဆေ့ချ်အကျဉ်းချုပ်</string>
+    <string name="island_message_preview_summary">မည်သူပို့ကြောင်းသာမက မက်ဆေ့ချ်ထဲ၌ ဘာပါသည်ကိုပါ ပြမည်</string>
+    <string name="island_all_popups">ပေါ့ပ်အပ် အကြောင်းကြားချက်အားလုံး</string>
+    <string name="island_all_popups_summary">လုံခြုံသော စစ်ထုတ်မှုကို အသုံးပြု၍ heads-up သတိပေးချက်များကို ကျွန်းသို့ လွှဲပြောင်းမည်</string>
+    <string name="island_extras">ကဒ်အပိုများ</string>
+    <string name="island_music_art_blur">ဝါးလင်းသော အယ်လ်ဘမ်နောက်ခံ</string>
+    <string name="island_music_art_blur_summary">Music ကဒ်နောက်ကွယ်တွင် ဖုံးပုံ၏ အရောင်ပျော့ပျော့</string>
+    <string name="island_charging_persistent">အားသွင်းနေစဉ် ထားရှိရန်</string>
+    <string name="island_charging_persistent_summary">ဖုတ်မဖြုတ်မချင်း အခြေအနေဘားတွင် ဆက်ရှိနေမည်</string>
+    <string name="island_buds_persistent">ကျွန်းတွင် နားကြပ်ကို ထားရန်</string>
+    <string name="island_buds_persistent_summary">ပိတ်ထားလျှင် ချိတ်ဆက်မှု အသိပေးချက်တိုသာ ပြမည်၊ ဖွင့်ထားလျှင် ချိတ်ဆက်စဉ် ဆက်ရှိနေမည်</string>
+    <string name="island_battery">"ဘက်ထရီ"</string>
+    <string name="island_calm_bars">တည်ငြိမ်သော ဘားများ</string>
+    <string name="island_calm_bars_summary">Music ဘားများသည် အယ်လ်ဘမ်အရောင်ဖြင့် မလှုပ်ဘဲ ရပ်နေသည်</string>
+    <string name="island_hide_fullscreen">မျက်နှာပြင်အပြည့် အက်ပ်များတွင် ဖျောက်ရန်</string>
+    <string name="island_hide_fullscreen_summary">ဂိမ်းနှင့် ဗီဒီယိုများက မျက်နှာပြင်တစ်ခုလုံးကို ထားသည်</string>
+    <string name="island_fullscreen_mode">မျက်နှာပြင်အပြည့် အပြုအမူ</string>
+    <string name="island_hide_landscape">အလျားလိုက်တွင် ဖျောက်ရန်</string>
+    <string name="island_footer">ပြောင်းလဲမှုမရှိလျှင် ဘာမှဆွဲမည်မဟုတ်ပါ။ တိုင်မာများသည် တစ်စက္ကန့်လျှင် တစ်ကြိမ်သာ ရွေ့ပြီး မြင်နိုင်စဉ်တွင်သာ ရွေ့မည်။</string>
+    <string-array name="island_looks">
+        <item>ဟေလို</item>
+        <item>မှန်</item>
+        <item>နီယွန်</item>
+        <item>ဂို့စ်</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"လုပ်ဆောင်ချက်"</item>
+        <item>အဓိကအရောင်</item>
+        <item>"မီးခိုးရောင်"</item>
+        <item>"ပိတ်"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>ဒိုင်နမစ် Monet အရောင်ဆေး</item>
+        <item>Pitch AMOLED အနက်</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>ကျစ်လစ်သော</item>
+        <item>ပုံမှန်</item>
+        <item>ကျယ်ဝန်းသော</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>ပျံဝင်ခြင်း</item>
+        <item>မတ်တတ်မြှောက်ခြင်း</item>
+        <item>စုပ်ယူခြင်း</item>
+        <item>"ပိတ်"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>စမတ် (တစ်ခုပိတ်၊ များများ စာမျက်နှာခွဲ)</item>
+        <item>အမြဲပိတ်ရန်</item>
+        <item>ကဒ်များကိုသာ ပြောင်းရန်</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"ပယ်ရန်"</item>
+        <item>အဓိကပူဖောင်းနှင့် လဲလှယ်ရန်</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>ကဒ်ဖွင့်ရန်</item>
+        <item>"အက်ပ်ဖွင့်ရန်"</item>
+        <item>အဓိကလုပ်ဆောင်ချက် (ဖွင့်/ခေတ္တရပ်)</item>
+        <item>လက်စွပ်အဖြစ် ချုံ့ရန်</item>
+        <item>"ပယ်ရန်"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"ပိတ်"</item>
+        <item>"၅ စက္ကန့်"</item>
+        <item>၈ စက္ကန့်</item>
+        <item>"၁၅ စက္ကန့်"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>လှုပ်ရှားမှု / အယ်လ်ဘမ်အရောင်</item>
+        <item>အဓိကအရောင်</item>
+        <item>ပရစ်ဇမ်စပက်ထရမ်</item>
+        <item>သန့်စင်သော အဖြူ</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>ကြည်လင် (0.9 စက္ကန့်)</item>
+        <item>မျှတ (1.2 စက္ကန့်)</item>
+        <item>ပျော့ညံ့ (1.8 စက္ကန့်)</item>
+        <item>နှစ်ထပ်လှည့်ပတ်ခြင်း</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"သတိပေးချက် အသစ်များ"</item>
+        <item>သီချင်းပြောင်းလဲမှု</item>
+        <item>"အားသွင်းနေပါသည်"</item>
+        <item>ကဒ်ဖွင့်ခြင်း</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>အားလုံးဖျောက်ရန်</item>
+        <item>ခေါ်ဆိုမှုနှင့် အရေးကြီးသတိပေးချက်များသာ</item>
+        <item>ဂို့စ်ကင်မရာ လက်စွပ်သာ</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"တေးဂီတ"</item>
+        <item>မက်ဆေ့ဂျ်</item>
+        <item>တိုင်မာ</item>
+        <item>ခေါ်ဆို</item>
+        <item>"အားသွင်းနေပါသည်"</item>
+        <item>ရမှတ်</item>
+        <item>"ဆင်းမ်ကတ် ဖွင့်ပါ"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"တေးဂီတ"</item>
+        <item>"မက်ဆေ့ဂျ်များ"</item>
+        <item>"ခေါ်ဆိုမှုများ"</item>
+        <item>အချိန်တိုင်းစက်များ</item>
+        <item>အချိန်ဖမ်းနာရီ</item>
+        <item>"စခရင် ရိုက်ကူးရန်"</item>
+        <item>"အားသွင်းနေပါသည်"</item>
+        <item>တိုက်ရိုက် အမှတ်များ</item>
+        <item>လမ်းညွှန်</item>
+        <item>တိုက်ရိုက်အပ်ဒိတ်များ</item>
+        <item>အသံဖြင့်ရှာဖွေခြင်း</item>
+        <item>"ဆင်းမ်ကတ် ဖွင့်ပါ"</item>
+        <item>သတိပေးချက် ခလုတ်</item>
+        <item>"ဖလက်ရှ်မီး"</item>
+        <item>"ဒေါင်းလုဒ်များ"</item>
+        <item>နားကြပ်များ</item>
+        <item>"ဟော့စပေါ့"</item>
+        <item>VPN</item>
+        <item>ယခုဖွင့်နေသည်</item>
+        <item>"သရုပ်ဆောင်​များ"</item>
+        <item>"ဘက်ထရီ အားနည်းနေသည်"</item>
+        <item>"မနှောင့်ယှက်ရ"</item>
+        <item>"ကလစ်ဘုတ်"</item>
+    </string-array>
+</resources>

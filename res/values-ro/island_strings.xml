@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Island</string>
+    <string name="island_summary">Activități live în jurul camerei</string>
+    <string name="island_show">Afișează island-ul</string>
+    <string name="island_preview">Previzualizare: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Toate"</string>
+    <string name="island_size">"Dimensiune"</string>
+    <string name="island_pill">Pastilă</string>
+    <string name="island_pill_summary">Cât de lat este island-ul. 100 este standard</string>
+    <string name="island_thickness">Grosime</string>
+    <string name="island_thickness_summary">Cât de înalt este island-ul. Valori mai mici îl fac mai subțire</string>
+    <string name="island_lens">Decupajul camerei</string>
+    <string name="island_lens_summary">Cercul din jurul decupajului camerei. 100 se potrivește cu decupajul și rămâne acoperit</string>
+    <string name="island_look">Aspect</string>
+    <string name="island_rim">Culoarea marginii</string>
+    <string name="island_apply">"Aplică"</string>
+    <string name="island_applied">Aplicat</string>
+    <string name="island_sweep">Baleiaj</string>
+    <string name="island_surface">Suprafață</string>
+    <string name="island_rim_strength">Intensitatea strălucirii marginii</string>
+    <string name="island_rim_strength_summary">Intensitatea conturului din jurul pastilei și al cardului deschis</string>
+    <string name="island_card_density">Densitatea cardului</string>
+    <string name="island_motion">Mișcare și gesturi</string>
+    <string name="island_motion_summary">Când revii acasă din aplicația sa</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">O a doua activitate se desprinde ca un balon</string>
+    <string name="island_card_swipe">Glisare laterală a cardului</string>
+    <string name="island_bubble_swipe">Glisare laterală a bulei</string>
+    <string name="island_tap_action">Acțiune la atingere</string>
+    <string name="island_hold_action">Acțiune la apăsare lungă</string>
+    <string name="island_card_timeout">Restrângere automată a cardului</string>
+    <string name="island_sweep_category">Baleiaj pe margine</string>
+    <string name="island_sweep_glow">Strălucire baleiaj bară de stare</string>
+    <string name="island_sweep_glow_summary">Scurtă orbită de lumină pe margine la anumite evenimente ale island-ului</string>
+    <string name="island_sweep_color">Culoarea măturării</string>
+    <string name="island_sweep_style">Stilul măturării</string>
+    <string name="island_sweep_events">Declanșatoarele măturării</string>
+    <string name="island_shows">Ce se afișează</string>
+    <string name="island_shows_ringer">Sonerie</string>
+    <string name="island_calls_messages">Apeluri și mesaje</string>
+    <string name="island_photo_first">Mai întâi fotografia</string>
+    <string name="island_photo_first_summary">Fotografia apelantului sau a expeditorului timp de 3 s, apoi pictograma aplicației</string>
+    <string name="island_messages_popup">Mesaje în loc de notificări pop-up</string>
+    <string name="island_messages_popup_summary">Conversațiile apar în island, nu ca notificare pop-up</string>
+    <string name="island_message_preview">Previzualizarea mesajului</string>
+    <string name="island_message_preview_summary">Arată ce spune mesajul, nu doar cine l-a trimis</string>
+    <string name="island_all_popups">Toate notificările pop-up</string>
+    <string name="island_all_popups_summary">Direcționează alertele de tip heads-up în zona insulă folosind filtrul sigur</string>
+    <string name="island_extras">Extra pentru card</string>
+    <string name="island_music_art_blur">Fundal estompat din albumul de muzică</string>
+    <string name="island_music_art_blur_summary">Nuanță discretă din coperta albumului în spatele cardului Muzică</string>
+    <string name="island_charging_persistent">Păstrează în timpul încărcării</string>
+    <string name="island_charging_persistent_summary">Rămâne în bara de stare până la deconectare</string>
+    <string name="island_buds_persistent">Păstrează căștile în island</string>
+    <string name="island_buds_persistent_summary">Dezactivat afișează o scurtă notificare de conectare; activat rămâne cât timp e conectat</string>
+    <string name="island_battery">"Baterie"</string>
+    <string name="island_calm_bars">Bare calme</string>
+    <string name="island_calm_bars_summary">Barele muzicii rămân nemișcate în culoarea albumului</string>
+    <string name="island_hide_fullscreen">Ascunde în aplicațiile pe ecran complet</string>
+    <string name="island_hide_fullscreen_summary">Jocurile și videoclipurile folosesc tot ecranul</string>
+    <string name="island_fullscreen_mode">Comportamentul ecranului complet</string>
+    <string name="island_hide_landscape">Ascunde în orientare orizontală</string>
+    <string name="island_footer">Nimic nu se desenează când nimic nu se schimbă. Cronometrele bat o dată pe secundă, doar când le poți vedea.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Sticlă</item>
+        <item>Neon</item>
+        <item>Fantomă</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Activitate"</item>
+        <item>Accent</item>
+        <item>"Gri"</item>
+        <item>"Dezactivat"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Nuanță Monet dinamică</item>
+        <item>AMOLED negru pur</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Compact</item>
+        <item>Standard</item>
+        <item>Spațios</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Intrare din lateral</item>
+        <item>Ridicare</item>
+        <item>Absorbție</item>
+        <item>"Dezactivat"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Inteligent (închide una, pagina pe mai multe)</item>
+        <item>Închide mereu</item>
+        <item>Doar schimbă cardurile</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Închide"</item>
+        <item>Schimbă cu pastila principală</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Card deschis</item>
+        <item>"Deschide aplicația"</item>
+        <item>Acțiune principală (redare/pauză)</item>
+        <item>Minimizează în inel</item>
+        <item>"Închide"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Dezactivat"</item>
+        <item>"5 secunde"</item>
+        <item>8 secunde</item>
+        <item>"15 secunde"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Culoarea albumului sau a activității</item>
+        <item>Culoare de accent</item>
+        <item>Spectru prismă</item>
+        <item>Alb pur</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Precis (0,9 s)</item>
+        <item>Echilibrat (1,2 s)</item>
+        <item>Fluid (1,8 s)</item>
+        <item>Orbită dublă</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Alerte noi"</item>
+        <item>Schimbare de melodie</item>
+        <item>"Încărcare"</item>
+        <item>Card deschis</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Ascunde tot</item>
+        <item>Doar apeluri și alerte critice</item>
+        <item>Doar inelul fantomă al camerei</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Muzică"</item>
+        <item>"Mesaj"</item>
+        <item>Temporizator</item>
+        <item>Apel</item>
+        <item>"Încărcare"</item>
+        <item>Scor</item>
+        <item>"Deblochează"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Muzică"</item>
+        <item>"Mesaje"</item>
+        <item>"Apeluri"</item>
+        <item>Temporizatoare</item>
+        <item>Cronometru</item>
+        <item>"Înregistrarea ecranului"</item>
+        <item>"Încărcare"</item>
+        <item>Scoruri live</item>
+        <item>Navigare</item>
+        <item>Actualizări live</item>
+        <item>Recunoaștere vocală</item>
+        <item>"Deblochează"</item>
+        <item>Glisorul de alertă</item>
+        <item>Lanternă</item>
+        <item>"Descărcări"</item>
+        <item>Căști</item>
+        <item>"Hotspot"</item>
+        <item>VPN</item>
+        <item>Se redă acum</item>
+        <item>"Proiectează"</item>
+        <item>"Nivel scăzut al bateriei"</item>
+        <item>"Nu deranja"</item>
+        <item>Clipboard</item>
+    </string-array>
+</resources>

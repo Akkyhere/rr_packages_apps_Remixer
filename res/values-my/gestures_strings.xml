@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">ကိရိယာ အတန်း</string>
     <string name="sidebar_tools_summary">သင့်အက်ပ်များအောက်တွင် ဖန်သားပြင်ပုံနှင့် ဖလက်ရှ်မီး</string>
     <string name="sidebar_footer">ကိုင်တွယ်ရာသည် သင့်အာဆင့်အရောင်ရှိ ပါးလွှာသော မျဉ်းတစ်ကြောင်းဖြစ်ပြီး အစွန်းတလျှောက် ရွှေ့ရန် ဆွဲယူပါ။ လက်ဟန်လမ်းညွှန်ဖြင့် ၎င်း၏ကိုယ်ပိုင်အပိုင်းကိုသာ ခြုံထားပြီး နောက်သို့ပြန်ရန်မှာ အခြားနေရာများတွင် အလုပ်လုပ်ပါသည်။</string>
+    <string name="pie_category_where">ဘယ်နေရာတွင် ဖွင့်မည်နည်း</string>
+    <string name="pie_category_look">ပုံစံ</string>
+    <string name="three_finger_swipe_title">သုံးလက်ချောင်းဖြင့် အောက်သို့ ပွတ်ဆွဲခြင်း</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>လုပ်ဆောင်ချက် မရှိပါ</item>
+        <item>"ဖန်သားပြင်ပုံ"</item>
+        <item>တစ်စိတ်တစ်ပိုင်း ဖန်သားပြင်ပုံ</item>
+        <item>"မကြာသေးမီက အက်ပ်များ"</item>
+        <item>နောက်ဆုံးအက်ပ်</item>
+        <item>"မျက်နှာပြင် ခွဲ၍ပြသခြင်း"</item>
+        <item>"ကင်မရာဖွင့်ရန်"</item>
+        <item>သီချင်းဖွင့်ရန် သို့မဟုတ် ခေတ္တရပ်ရန်</item>
+        <item>အသံမုဒ်ကို ပြောင်းရန်</item>
+        <item>"မျက်နှာပြင်ကို ပိတ်ပါ"</item>
+        <item>လက်ထောက်</item>
+    </string-array>
 </resources>

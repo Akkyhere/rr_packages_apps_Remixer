@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"蛇"</string>
+    <string name="snake_new_game">新遊戲</string>
+    <string name="snake_level">關卡</string>
+    <string name="snake_maze">迷宮</string>
+    <string name="snake_screen">"螢幕"</string>
+    <string name="snake_top_score">最高分</string>
+    <string name="snake_maze_none">無迷宮</string>
+    <string name="snake_maze_box">方塊</string>
+    <string name="snake_maze_tunnel">隧道</string>
+    <string name="snake_screen_classic">經典</string>
+    <string name="snake_screen_blue">"藍色"</string>
+    <string name="snake_screen_night">夜間</string>
+    <string name="snake_paused">已暫停</string>
+    <string name="snake_continue">"繼續"</string>
+    <string name="snake_game_over">遊戲結束！</string>
+    <string name="snake_your_score">你的分數</string>
+    <string name="snake_new_top">新的最高分</string>
+    <string name="snake_top">最高 <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">再玩一次</string>
+    <string name="snake_menu">"選單"</string>
+    <string name="snake_info">第 <xliff:g id="level" example="5">%1$d</xliff:g> 關 · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">在螢幕上滑動以轉向，或使用 2 4 6 8</string>
+    <string name="snake_back">返回 Ring sync</string>
+    <string name="snake_key_up">上</string>
+    <string name="snake_key_down">下</string>
+    <string name="snake_key_left">"左"</string>
+    <string name="snake_key_right">"右"</string>
+    <string name="snake_key_ok">"確定"</string>
+</resources>

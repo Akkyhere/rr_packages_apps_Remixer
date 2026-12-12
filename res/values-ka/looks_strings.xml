@@ -65,4 +65,8 @@
         <item>ყოველ განბლოკვაზე სხვა Look</item>
         <item>ყოველ დღე სხვა Look</item>
     </string-array>
+    <string name="looks_rename">"გადარქმევა"</string>
+    <string name="looks_part_shortcuts">ჩაკეტილი ეკრანის მალსახმობები</string>
+    <string name="looks_shortcuts_swipe">გადაფურცლეთ ზემოთ ან დააჭირეთ და ხანგრძლივად გამოსაყენებლად</string>
+    <string name="looks_shortcuts_hold">დააჭირეთ და ხანგრძლივად გამოსაყენებლად</string>
 </resources>

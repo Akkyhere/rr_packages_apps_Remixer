@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Колеры значкаў</string>
+    <string name="icon_colors_default">"Стандартна"</string>
+    <string name="icon_colors_accent">Акцэнт</string>
+    <string name="icon_colors_custom">Уласны</string>
+    <string name="icon_colors_wallpaper">"Шпалеры"</string>
+    <string name="icon_colors_app">Белая праграма</string>
+    <string name="icon_colors_lock">"Экран блакіроўкі"</string>
+    <string name="icon_colors_lock_summary">Значкі, назва аператара і батарэя на экране блакіроўкі</string>
+    <string name="icon_colors_shade">Загаловак адценняў</string>
+    <string name="icon_colors_shade_summary">Гадзіннік, значкі і батарэя над хуткімі наладамі</string>
+    <string name="icon_colors_warnings">Папярэджанні пра батарэю</string>
+    <string name="icon_colors_warnings_summary">Зялёны пры зарадцы, чырвоны пры нізкім, бурштынавы пры энергазберажэнні</string>
+    <string name="icon_colors_hue">Адценне</string>
+    <string name="icon_colors_pick">Выберыце любы колер</string>
+    <string name="icon_colors_pick_summary">Падыходзіць любы колер. Цёмныя і светлыя панэлі атрымліваюць яго адценне, якое добра чытаецца.</string>
+    <string name="icon_colors_parts">Зрабіць гэтыя колеры</string>
+    <string name="icon_colors_clock">Гадзіннік</string>
+    <string name="icon_colors_notifications">"Апавяшчэнні"</string>
+    <string name="icon_colors_signal">Сотавы сігнал</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Акумулятар"</string>
+    <string name="icon_colors_other">Іншыя значкі</string>
+    <string name="icon_colors_traffic">Сеткавы трафік</string>
+    <string name="icon_colors_note">Прымяняецца адразу, перазапуск SystemUI не патрабуецца. Сігнал і Wi-Fi захоўваюць стыль, выбраны ў наладах значкоў сігналу і Wi-Fi.</string>
+</resources>

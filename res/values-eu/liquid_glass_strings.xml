@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Solidoa Bateria-aurrezlean</string>
     <string name="liquid_glass_battery_saver_summary">Kristala itzaltzen du Bateria-aurrezlea aktibo dagoenean</string>
     <string name="liquid_glass_footer">Kristala ere itzaltzen da telefonoa oso beroa dagoenean.</string>
+    <string name="liquid_glass_island_title">RR uhartea</string>
+    <string name="liquid_glass_island_summary">Pilula eta bere txartelak, uharteak Glass itxura duenean</string>
+    <string name="liquid_glass_folders_title">Orri nagusiko karpetak</string>
+    <string name="liquid_glass_folders_summary">Karpetak irekita daudenean</string>
+    <string name="liquid_glass_folder_cards_title">Orri nagusiko karpeta-txartelak</string>
+    <string name="liquid_glass_folder_cards_summary">Itxitako karpetak orri nagusian eta atrakan</string>
+    <string name="liquid_glass_folder_cards_category">Karpeta-txartelak</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opakutasuna</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Zenbateraino estaltzen duten txartelek horma-papera, beira-efektuarekin edo gabe</string>
 </resources>

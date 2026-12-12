@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Bonisa isimo sezulu ngaphakathi kwezisikhathi zewashi ezinendawo yakho</string>
     <string name="remixer_weather_service">Insiza yesimo sezulu</string>
     <string name="remixer_weather_page_summary">Isimo sezulu esikrinini sokukhiya nokuthi sibonisani</string>
+    <string name="weather_category_source">Umthombo</string>
 </resources>

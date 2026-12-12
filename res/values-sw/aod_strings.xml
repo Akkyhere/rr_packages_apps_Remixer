@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Skrini inayowaka kila wakati"</string>
+    <string name="aod_mode">Wakati wa kuonyesha</string>
+    <string name="aod_mode_settings">Kama ilivyowekwa kwenye Mipangilio</string>
+    <string name="aod_mode_all_day">"Siku nzima"</string>
+    <string name="aod_mode_scheduled">"Imeratibiwa"</string>
+    <string name="aod_mode_tap_lift">Gusa au inua</string>
+    <string name="aod_mode_notifications">Arifa mpya pekee</string>
+    <string name="aod_mode_scheduled_window">Imepangwa · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Huanza</string>
+    <string name="aod_to">Huisha</string>
+    <string name="aod_face">"Uso"</string>
+    <string name="aod_minmode_title">Hali ndogo ya kuonyeshwa kila wakati</string>
+    <string name="aod_minmode_summary">Ruhusu programu zinazotumika kama Ramani za Google zionyeshe skrini ya nguvu ndogo badala ya onyesho la kila wakati</string>
+    <string name="aod_footer">Siku nzima, Gusa au inua na Arifa mpya pekee hubadilisha mipangilio ya onyesho la kila wakati mara moja tu; unaweza kuibadilisha baadaye kwenye Mipangilio. Imepangwa huwasha onyesho la kila wakati mwanzoni, kuanzia wakati skrini itakapozimwa mara ijayo, na kulizima mwishoni. Husubiri Nightstand ikiwa inaendesha au Kiokoa betri kikisitisha onyesho la kila wakati.</string>
+</resources>

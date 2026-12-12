@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Додај обавештења апликације</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · додирните за промену, задржите за боју ивице</string>
     <string name="haptic_remix_no_contacts">Контакти нису вратили број</string>
+    <string name="haptic_remix_app_edge_color">Ивично светло за <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

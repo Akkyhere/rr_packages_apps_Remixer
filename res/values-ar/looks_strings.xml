@@ -76,4 +76,8 @@
         <item>نمط مختلف عند كل فتح للقفل</item>
         <item>يختلف الـLook في كل يوم</item>
     </string-array>
+    <string name="looks_rename">"إعادة تسمية"</string>
+    <string name="looks_part_shortcuts">اختصارات شاشة القفل</string>
+    <string name="looks_shortcuts_swipe">مرّر لأعلى أو اضغط مطولًا للاستخدام</string>
+    <string name="looks_shortcuts_hold">اضغط مطولًا للاستخدام</string>
 </resources>

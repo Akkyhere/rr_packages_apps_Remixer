@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Iş masası</string>
+    <string name="workbench_settings_summary">Bir ekranda beşə qədər son tətbiq</string>
+    <string name="workbench_feature">Iş masası</string>
+    <string name="workbench_feature_summary">Son tətbiqləri birlikdə bir ekranda istifadə edin</string>
+    <string name="workbench_stage_off">İş masası söndürülüb</string>
+    <string name="workbench_stage_left">Solda zolaq</string>
+    <string name="workbench_stage_top">Yuxarıda zolaq</string>
+    <string name="workbench_stage_flat">Düz kiçik pəncərələr</string>
+    <string name="workbench_stage_clipped">Kəsilmiş kiçik pəncərələr</string>
+    <string name="workbench_stage_tilted">Əyilmiş kiçik pəncərələr</string>
+    <string name="workbench_layout">Standart düzülüş</string>
+    <string name="workbench_layout_left">Solda</string>
+    <string name="workbench_layout_left_summary">Sütunda kiçik pəncərələr</string>
+    <string name="workbench_layout_top">Yuxarıda</string>
+    <string name="workbench_layout_top_summary">Sətirdə kiçik pəncərələr</string>
+    <string name="workbench_windows">Kiçik pəncərələr</string>
+    <string name="workbench_windows_flat">Düz</string>
+    <string name="workbench_windows_clipped">Kəsilmiş</string>
+    <string name="workbench_windows_tilted">Əyilmiş</string>
+    <string name="workbench_ways_in">Giriş yolları</string>
+    <string name="workbench_recents_menu">Sonuncular menyusu</string>
+    <string name="workbench_recents_menu_summary">Tətbiqin menyusunda iş masasına göndərin</string>
+    <string name="workbench_tile_title">Sürətli ayarlar kafeli</string>
+    <string name="workbench_tile_summary">Sürətli ayarlarda İş masası kafeli</string>
+    <string name="workbench_shortcut_title">Əsas ekran qısayolu</string>
+    <string name="workbench_shortcut_summary">Əsas ekranda İş masası ikonu</string>
+    <string name="workbench_shortcut_unavailable">Bu launcher qısayolları sabitləyə bilmir</string>
+    <string name="workbench_add">Əlavə et</string>
+    <string name="workbench_added">Əlavə edildi</string>
+    <string name="workbench_tile_adding">İş masası sürətli ayarlara əlavə olunur</string>
+    <string name="workbench_shortcut_off">İş masası söndürülüb</string>
+    <string name="workbench_shortcut_request">İş masası qısayolunun yerini seçin</string>
+    <string name="workbench_add_failed">Bu giriş yolu əlavə edilmədi</string>
+    <string name="workbench_save_failed">Bu İş masası ayarı saxlanılmadı</string>
+</resources>

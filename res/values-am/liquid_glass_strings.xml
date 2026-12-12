@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">በባትሪ ቆጣቢ ጊዜ ጠጣር</string>
     <string name="liquid_glass_battery_saver_summary">ባትሪ ቆጣቢ ሲበራ መስታወቱን ያጠፋል</string>
     <string name="liquid_glass_footer">ስልኩ በጣም ሲሞቅም መስታወቱ ይጠፋል።</string>
+    <string name="liquid_glass_island_title">RR ደሴት</string>
+    <string name="liquid_glass_island_summary">ፒሉ እና ካርዶቹ፣ የደሴቱ መልክ Glass ሲሆን</string>
+    <string name="liquid_glass_folders_title">የመነሻ ገፅ አቃፊዎች</string>
+    <string name="liquid_glass_folders_summary">አቃፊዎች ሲከፈቱ</string>
+    <string name="liquid_glass_folder_cards_title">የመነሻ ገፅ ማህደር ካርዶች</string>
+    <string name="liquid_glass_folder_cards_summary">በመነሻ ገፅ እና በዶክ ላይ የተዘጉ ማህደሮች</string>
+    <string name="liquid_glass_folder_cards_category">ማህደር ካርዶች</string>
+    <string name="liquid_glass_folder_card_opacity_title">ግልጽነት</string>
+    <string name="liquid_glass_folder_card_opacity_summary">ካርዶቹ ልጣፉን ምን ያህል እንደሚሸፍኑ፣ ከብርጭቆ ጋርም ሆነ ያለ</string>
 </resources>

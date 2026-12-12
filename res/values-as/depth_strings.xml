@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">গভীৰতাৰ ৱালপেপাৰ</string>
+    <string name="depth_summary">আপোনাৰ ফটোৰ বিষয়বস্তু ঘড়ীৰ সন্মুখত ৰাখক</string>
+    <string name="depth_use">গভীৰতাৰ ৱালপেপাৰ ব্যৱহাৰ কৰক</string>
+    <string name="depth_stage_description">লক স্ক্ৰীনৰ পূৰ্বদৰ্শন। জাগৰণ পুনৰ চাবলৈ টেপ কৰক</string>
+    <string name="depth_remix">Remix কৰক</string>
+    <string name="depth_wake">জাগৰণ</string>
+    <string name="depth_tilt_stepper">হেলনি <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">কম হেলনি</string>
+    <string name="depth_tilt_more">বেছি হেলনি</string>
+    <string name="depth_live">লাইভ</string>
+    <string name="depth_legend_clock">"ঘড়ী"</string>
+    <string name="depth_legend_subject">বিষয়বস্তু</string>
+    <string name="depth_legend_wall">বেকগ্ৰাউণ্ড</string>
+    <string name="depth_legend_unit">dp সম্পূৰ্ণ হেলনিত</string>
+    <string name="depth_clock">"ঘড়ী"</string>
+    <string name="depth_clock_summary">যিকোনো লক স্ক্ৰীন ঘড়ী, আপোনাৰ বিষয়বস্তুৰ সৈতে খাপ খোৱাকৈ</string>
+    <string name="depth_clock_behind">বিষয়বস্তুৰ পিছত</string>
+    <string name="depth_tag_depth">গভীৰতা</string>
+    <string name="depth_tag_yours">আপোনাৰ</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · সন্মুখত</string>
+    <string name="depth_adjust">ঘড়ী সলনি কৰক</string>
+    <string name="depth_adjust_none">সাধাৰণতে ঘড়ী যি ঠাইত থাকে</string>
+    <string name="depth_adjust_down">তললৈ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ওপৰলৈ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">সোঁফাললৈ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">বাওঁফাললৈ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"হ’ল"</string>
+    <string name="depth_adjust_size">"আকাৰ"</string>
+    <string name="depth_adjust_fit">বিষয়বস্তুৰ সৈতে খাপ খাওক</string>
+    <string name="depth_adjust_canvas">লক স্ক্ৰীন ঘড়ী। ইয়াক স্থানান্তৰ কৰিবলৈ টানক, বা আকাৰ সলনি কৰিবলৈ ইয়াৰ কোণৰ নব টানক</string>
+    <string name="depth_adjust_move_up">ঘড়ী ওপৰলৈ নিয়ক</string>
+    <string name="depth_adjust_move_down">ঘড়ী তললৈ নিয়ক</string>
+    <string name="depth_adjust_move_left">ঘড়ী বাওঁফাললৈ নিয়ক</string>
+    <string name="depth_adjust_move_right">ঘড়ী সোঁফাললৈ নিয়ক</string>
+    <string name="depth_framing_stacked">ষ্টেক কৰা</string>
+    <string name="depth_framing_framed">ফ্ৰেমযুক্ত</string>
+    <string name="depth_framing_in_front">সন্মুখত</string>
+    <string name="depth_depth">গভীৰতা</string>
+    <string name="depth_tilt">3D হেলনি</string>
+    <string name="depth_tilt_summary">জাইৰোৱে ঘড়ীটো বিষয়বস্তুৰ পিছত স্লাইড কৰে</string>
+    <string name="depth_tilt_value">ঘড়ী ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"অফ আছে"</string>
+    <string name="depth_tilt_subtle">মৃদু</string>
+    <string name="depth_tilt_strong">প্ৰবল</string>
+    <string name="depth_fade">তলৰ ফেইড</string>
+    <string name="depth_fade_summary">বিষয়বস্তুক উইজেট ক্ষেত্ৰৰ সৈতে মিহলাই দিয়ে · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">বন্ধ · বিষয়বস্তু তললৈ যায়</string>
+    <string name="depth_opacity">বিষয়বস্তুৰ অস্বচ্ছতা</string>
+    <string name="depth_opacity_summary">ঘড়ী দেখিবলৈ ইয়াক কম কৰক · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">গতি</string>
+    <string name="depth_aod_reveal">AOD প্ৰকাশ</string>
+    <string name="depth_aod_reveal_summary">বিষয়বস্তু এটা উজ্জ্বল ৰঙৰ ৰেখাৰ সৈতে মলিন কালি হিচাপে থাকে; জাগৰণে ইয়াৰ চাৰিওফালৰ ফটো প্ৰকাশ কৰে</string>
+    <string name="depth_unlock_lift">আনলক উত্তোলন</string>
+    <string name="depth_unlock_lift_summary">আনলক কৰোঁতে কাটি উলিওৱা অংশটো উঠি আৰু বিবৰ্ণ হৈ যায়</string>
+    <string name="depth_subject">বিষয়বস্তু</string>
+    <string name="depth_subject_ready">এই ৱালপেপাৰৰ বাবে কাটি উলিওৱা</string>
+    <string name="depth_subject_stale">পুৰণি ৱালপেপাৰৰ বাবে কাটি উলিওৱা</string>
+    <string name="depth_subject_none">এটা কাটি উলিওৱা ছবি বাছক</string>
+    <string name="depth_remove">বিষয়বস্তু আঁতৰাওক</string>
+    <string name="depth_remove_summary">লক স্ক্ৰীন সাধাৰণ ফটোলৈ ওভতি যায়</string>
+    <string name="depth_remove_title">বিষয়বস্তু আঁতৰাবনে?</string>
+    <string name="depth_remove_message">আকৌ এটা বিষয়বস্তু কাটি উলিওৱালৈকে গভীৰতাৰ ৱালপেপাৰ বন্ধ থাকিব।</string>
+    <string name="depth_footer">উইজেট, Now Bar আৰু জাননীসমূহ সদায় বিষয়বস্তুৰ ওপৰত থাকে। আপুনি জাননী দণ্ড তললৈ টানিলে বিষয়বস্তু ক্ৰমশঃ বিলীন হয়।</string>
+    <string name="depth_notice_none_title">প্ৰথমে এটা বিষয়বস্তু বাছক</string>
+    <string name="depth_notice_none">ঘড়ীৰ সন্মুখত ৰাখিবলৈ লক স্ক্ৰীন ফটোৰ পৰা বিষয়বস্তু কাটি উলিওৱা।</string>
+    <string name="depth_notice_stale_title">ৱালপেপাৰ সলনি হৈছে।</string>
+    <string name="depth_notice_stale">বিষয়বস্তু আকৌ কাটি উলিয়াওক।</string>
+    <string name="depth_notice_unsupported_title">গভীৰতা উপলব্ধ নহয়</string>
+    <string name="depth_notice_service_title">লক স্ক্ৰীন লোড কৰিব পৰা নগ\'ল</string>
+    <string name="depth_retry">"পুনৰ চেষ্টা কৰক"</string>
+    <string name="depth_studio_title">বিষয়বস্তু সম্পাদনা কৰক</string>
+    <string name="depth_share_label">গভীৰতাৰ বিষয়বস্তু হিচাপে ছেট কৰক</string>
+    <string name="depth_studio_canvas">বিষয়বস্তু সম্পাদক। আগৰ আৰু পিছৰ তুলনা কৰিবলৈ হেণ্ডেল টানক</string>
+    <string name="depth_close">বন্ধ কৰক</string>
+    <string name="depth_reset">"ৰিছেট কৰক"</string>
+    <string name="depth_before">আগৰ</string>
+    <string name="depth_after">পিছৰ</string>
+    <string name="depth_tool_auto">স্বয়ংক্ৰিয় কাটনি</string>
+    <string name="depth_tool_add">যোগ কৰক</string>
+    <string name="depth_tool_erase">"মচক"</string>
+    <string name="depth_tool_soft">কোমলতা</string>
+    <string name="depth_tool_move">"স্থানান্তৰ কৰক"</string>
+    <string name="depth_tool_undo">"আনডু কৰক"</string>
+    <string name="depth_move_hint">সজাবলৈ টানক</string>
+    <string name="depth_lined_up">ফটোৰ সৈতে সজোৱা হৈছে</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · খাপ খাবলৈ স্থিৰ হয়</string>
+    <string name="depth_move_empty">স্থাপন কৰিবলৈ তলৰ এটা কাটি উলিওৱা ছবি বাছক</string>
+    <string name="depth_smaller">"অধিক সৰু"</string>
+    <string name="depth_bigger">ডাঙৰ</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">আঁচনি যোগ কৰক</string>
+    <string name="depth_erase_brush">আঁচনি মচক</string>
+    <string name="depth_softness">কিনাৰাৰ কোমলতা</string>
+    <string name="depth_import">কাটি উলিওৱা ছবি ব্যৱহাৰ কৰক</string>
+    <string name="depth_import_none">স্বচ্ছ পটভূমিৰ PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · আলফা পোৱা গ\'ল</string>
+    <string name="depth_import_current">বৰ্তমানৰ বিষয়বস্তু</string>
+    <string name="depth_import_image">"ছবি"</string>
+    <string name="depth_pick">বাছক</string>
+    <string name="depth_replace">"সলনি কৰক"</string>
+    <string name="depth_apply">"প্ৰয়োগ কৰক"</string>
+    <string name="depth_saving">সংৰক্ষণ হৈ আছে…</string>
+    <string name="depth_saved">বিষয়বস্তু সংৰক্ষিত হ\'ল</string>
+    <string name="depth_loading">ৱালপেপাৰ লোড হৈ আছে…</string>
+    <string name="depth_canvas_empty">তলৰ এটা কাটি উলিওৱা ছবি বাছক, নাইবা যোগ দি বিষয়বস্তু আঁকক</string>
+    <string name="depth_canvas_empty_auto">স্বয়ংক্ৰিয় কাটনি টেপ কৰক, নাইবা তলৰ এটা কাটি উলিওৱা ছবি বাছক</string>
+    <string name="depth_auto_working">বিষয়বস্তু বিচাৰি আছে…</string>
+    <string name="depth_auto_none">কোনো বিষয়বস্তু পোৱা নগ\'ল। কাটি উলিওৱা ছবি এটা চেষ্টা কৰক।</string>
+    <string name="depth_auto_failed">স্বয়ংক্ৰিয় কাটনি কাম কৰা নাই। কাটি উলিওৱা ছবি এটা চেষ্টা কৰক।</string>
+    <string name="depth_no_alpha">এই ছবিৰ স্বচ্ছ পটভূমি নাই। কাটি উলিওৱা ছবি ব্যৱহাৰ কৰক: Photos বা Gallery ত বিষয়বস্তু কপি কৰক, নাইবা যিকোনো সম্পাদকত পটভূমি আঁতৰাওক</string>
+    <string name="depth_bad_image">সেই ছবি খুলিব নোৱাৰি</string>
+    <string name="depth_empty_image">সেই ছবি সম্পূৰ্ণ স্বচ্ছ</string>
+    <string name="depth_error_invalid">বিষয়বস্তু সংৰক্ষণ কৰিব নোৱাৰি। আকৌ চেষ্টা কৰক</string>
+    <string name="depth_error_empty">কোনো কিছু বাছা হোৱা নাই। প্ৰথমে ফটোৰ কিছু অংশ যোগ কৰক</string>
+    <string name="depth_error_stale">সম্পাদনাৰ সময়ত ৱালপেপাৰ সলনি হৈছে। বিষয়বস্তু সম্পাদনা কৰক পুনৰ খোলক</string>
+    <string name="depth_error_unsupported">গভীৰতাৰ বাবে লক স্ক্ৰীন ৱালপেপাৰ হিচাপে এখন ফটো লাগে</string>
+    <string name="depth_error_service">System UI এ উত্তৰ দিয়া নাই। আকৌ চেষ্টা কৰক</string>
+</resources>

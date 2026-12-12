@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Terwyl die nabyheidsensor bedek is, word die skerm nie wakker nie en ignoreer dit raak</string>
     <string name="screen_on_time_title">Skermaantyd</string>
     <string name="screen_on_time_summary">Wys skermaantyd sedert die laaste volle laai op die sluitskerm tydens laai en op die Batterybespaarder-teël</string>
+    <string name="lockscreen_shortcut_swipe_title">Swiep op op kortpaaie</string>
+    <string name="lockscreen_shortcut_swipe_summary">Sleep \'n sluitskerm-kortpad op om dit te gebruik</string>
+    <string name="lockscreen_tap_ambient_title">Tik om omgewing te wys</string>
+    <string name="lockscreen_tap_ambient_summary">\'n Tik terwyl die skerm af is, wys die omgewingsvertoning in plaas van om die foon wakker te maak</string>
+    <string name="lock_category_unlock">Ontsluit</string>
+    <string name="unlock_to_home_title">Na ontsluiting</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Keer terug na die laaste app</item>
+        <item>Gaan tuis toe na \'n PIN, patroon of wagwoord</item>
+        <item>Gaan altyd tuis toe</item>
+    </string-array>
 </resources>

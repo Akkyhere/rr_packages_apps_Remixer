@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Gaunamieji skambučiai"</string>
+    <string name="flashlight_on_call_title">Mirksėti žibintuvėliu gaunant skambutį</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ignoruoti netrukdymo režimą</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Mirksėti net tada, kai įjungtas netrukdymo režimas</string>
+    <string name="flashlight_on_call_rate_title">Mirksėjimo dažnis</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Išjungta"</item>
+        <item>Skambant</item>
+        <item>Kai zvonėjimas tylus</item>
+        <item>Kai visiškai tylu (be zvonėjimo ir vibracijos)</item>
+        <item>"Visada"</item>
+    </string-array>
+</resources>

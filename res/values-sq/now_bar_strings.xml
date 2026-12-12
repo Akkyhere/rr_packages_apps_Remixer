@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Ndrysho"</string>
     <string name="now_bar_glance_settings">Cilësimet e aplikacionit Google</string>
     <string name="now_bar_glance_settings_summary">Ku vendosen Një Vështrim dhe Sportet e tij, kur aplikacioni Google i ofron në këtë pajisje</string>
+    <string name="now_bar_modes">Mos shqetëso dhe modalitetet</string>
+    <string name="now_bar_modes_summary">Modaliteti që është aktiv dhe kur përfundon</string>
+    <string name="now_bar_above_fingerprint">Mbi sensorin e gjurmëve të gishtave</string>
+    <string name="now_bar_above_fingerprint_summary">E mban shiritin të lirë nga ikona e gjurmës së gishtit</string>
+    <string name="now_bar_show_activities">Aktivitetet</string>
+    <string name="now_bar_show_live">Drejtpërdrejt</string>
+    <string name="now_bar_show_device">"Pajisja"</string>
 </resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Alltaf á skjánum"</string>
+    <string name="aod_mode">Hvenær það birtist</string>
+    <string name="aod_mode_settings">Eins og stillt er í Stillingum</string>
+    <string name="aod_mode_all_day">Allur dagurinn</string>
+    <string name="aod_mode_scheduled">"Tímasett"</string>
+    <string name="aod_mode_tap_lift">Pikkaðu eða lyftu</string>
+    <string name="aod_mode_notifications">Aðeins nýjar tilkynningar</string>
+    <string name="aod_mode_scheduled_window">Áætlað · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Byrjar</string>
+    <string name="aod_to">Endar</string>
+    <string name="aod_face">"Andlit"</string>
+    <string name="aod_minmode_title">Lágmarksstilling alltaf á</string>
+    <string name="aod_minmode_summary">Leyfa studdum forritum eins og Google Maps að sýna skjá með lítilli orkunotkun í stað skjásins sem er alltaf á</string>
+    <string name="aod_footer">Allan daginn, Tappa eða lyfta og Aðeins nýjar tilkynningar breyta stillingum skjásins sem er alltaf á einu sinni; þú getur breytt þeim síðar í Stillingum. Áætlað kveikir á skjánum sem er alltaf á þegar byrjar og slekkur á honum þegar endar, frá næstu skipti sem skjárinn slokknar. Hann bíður meðan Náttborð er í gangi eða Rafhlöðusparnaður gerir hlé á skjánum sem er alltaf á.</string>
+</resources>

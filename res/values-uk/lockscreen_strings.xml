@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Поки датчик наближення закритий, екран не вмикається і ігнорує дотики</string>
     <string name="screen_on_time_title">Час увімкненого екрана</string>
     <string name="screen_on_time_summary">Показувати час увімкненого екрана з моменту останнього повного заряджання на заблокованому екрані під час заряджання та на плитці «Економія заряду»</string>
+    <string name="lockscreen_shortcut_swipe_title">Проведення вгору за ярликами</string>
+    <string name="lockscreen_shortcut_swipe_summary">Перетягніть ярлик заблокованого екрана вгору, щоб використати його</string>
+    <string name="lockscreen_tap_ambient_title">Торкніться, щоб показати постійний дисплей</string>
+    <string name="lockscreen_tap_ambient_summary">Дотик під час вимкненого екрана показує постійний дисплей, а не вмикає телефон</string>
+    <string name="lock_category_unlock">Розблокування</string>
+    <string name="unlock_to_home_title">Після розблокування</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Повертатися до останнього застосунку</item>
+        <item>Переходити на головний екран після PIN-коду, графічного ключа або пароля</item>
+        <item>Завжди на головний екран</item>
+    </string-array>
 </resources>

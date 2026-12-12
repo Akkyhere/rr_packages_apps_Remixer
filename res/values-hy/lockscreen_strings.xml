@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Մինչ մոտեցման սենսորը ծածկված է, էկրանը չի արթնանում և անտեսում է հպումները</string>
     <string name="screen_on_time_title">Էկրանի միացված ժամանակ</string>
     <string name="screen_on_time_summary">Լիցքավորման ժամանակ և Battery Saver սալիկում ցուցադրել էկրանի միացված ժամանակը վերջին լրիվ լիցքավորումից ի վեր</string>
+    <string name="lockscreen_shortcut_swipe_title">Սահեցրեք վերև դյուրանցումների վրա</string>
+    <string name="lockscreen_shortcut_swipe_summary">Քաշեք կողպէկրանի դյուրանցումը վերև՝ օգտագործելու համար</string>
+    <string name="lockscreen_tap_ambient_title">Հպեք ambient ցուցադրելու համար</string>
+    <string name="lockscreen_tap_ambient_summary">Էկրանը անջատված լինելիս հպումը ցուցադրում է ambient էկրանը, այլ ոչ թե արթնացնում հեռախոսը</string>
+    <string name="lock_category_unlock">Ապակողպում</string>
+    <string name="unlock_to_home_title">Ապակողպելուց հետո</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Վերադառնալ վերջին հավելված</item>
+        <item>Գնալ հիմնական էկրան PIN-ից, նկարից կամ գաղտնաբառից հետո</item>
+        <item>Միշտ գնալ հիմնական էկրան</item>
+    </string-array>
 </resources>

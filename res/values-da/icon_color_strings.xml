@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Ikonfarver</string>
+    <string name="icon_colors_default">"Standard"</string>
+    <string name="icon_colors_accent">Accent</string>
+    <string name="icon_colors_custom">Tilpasset</string>
+    <string name="icon_colors_wallpaper">"Baggrund"</string>
+    <string name="icon_colors_app">Hvid app</string>
+    <string name="icon_colors_lock">"Låseskærm"</string>
+    <string name="icon_colors_lock_summary">Ikoner, operatørnavn og batteri på låseskærmen</string>
+    <string name="icon_colors_shade">Statusbjælkens header</string>
+    <string name="icon_colors_shade_summary">Ur, ikoner og batteri over Kvikmenu</string>
+    <string name="icon_colors_warnings">Batterialarmer</string>
+    <string name="icon_colors_warnings_summary">Grøn ved opladning, rød ved lavt, gul ved sparefunktion</string>
+    <string name="icon_colors_hue">"Nuance"</string>
+    <string name="icon_colors_pick">Vælg en hvilken som helst farve</string>
+    <string name="icon_colors_pick_summary">Alle farver virker. Mørke og lyse bjælker får hver en nuance af den, der er let at læse.</string>
+    <string name="icon_colors_parts">Farvelæg disse</string>
+    <string name="icon_colors_clock">Ur</string>
+    <string name="icon_colors_notifications">"Notifikationer"</string>
+    <string name="icon_colors_signal">Mobilsignal</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Batteri"</string>
+    <string name="icon_colors_other">Andre ikoner</string>
+    <string name="icon_colors_traffic">Netværkstrafik</string>
+    <string name="icon_colors_note">Træder i kraft med det samme, uden genstart af SystemUI. Signal og Wi-Fi beholder stilen valgt under Signal- og Wi-Fi-ikoner.</string>
+</resources>

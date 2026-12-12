@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Ikoonide värvid</string>
+    <string name="icon_colors_default">"Vaikeseade"</string>
+    <string name="icon_colors_accent">Aktsent</string>
+    <string name="icon_colors_custom">Kohandatud</string>
+    <string name="icon_colors_wallpaper">"Taustapilt"</string>
+    <string name="icon_colors_app">Valge rakendus</string>
+    <string name="icon_colors_lock">"Lukustuskuva"</string>
+    <string name="icon_colors_lock_summary">Ikoonid, operaatori nimi ja aku lukustuskuval</string>
+    <string name="icon_colors_shade">Varju päis</string>
+    <string name="icon_colors_shade_summary">Kell, ikoonid ja aku kiirseadete kohal</string>
+    <string name="icon_colors_warnings">Akuhoiatused</string>
+    <string name="icon_colors_warnings_summary">Roheline laadimisel, punane madal, oranž säästja</string>
+    <string name="icon_colors_hue">"Värvitoon"</string>
+    <string name="icon_colors_pick">Vali mis tahes värv</string>
+    <string name="icon_colors_pick_summary">Iga värv sobib. Tume ja hele riba saavad kumbki selle varjundi, mis jääb hästi loetavaks.</string>
+    <string name="icon_colors_parts">Värvi need</string>
+    <string name="icon_colors_clock">"Kell"</string>
+    <string name="icon_colors_notifications">"Märguanded"</string>
+    <string name="icon_colors_signal">Mobiilside signaal</string>
+    <string name="icon_colors_wifi">"WiFi"</string>
+    <string name="icon_colors_battery">"Aku"</string>
+    <string name="icon_colors_other">Muud ikoonid</string>
+    <string name="icon_colors_traffic">Võrguliiklus</string>
+    <string name="icon_colors_note">Rakendub kohe, süsteemi kasutajaliidese taaskäivitust pole vaja. Signaal ja Wi-Fi jäävad jaotises Signaali ja Wi-Fi ikoonid valitud stiili juurde.</string>
+</resources>

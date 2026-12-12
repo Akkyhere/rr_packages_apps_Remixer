@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Tambah pemberitahuan apl</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · ketik untuk tukar, tekan lama untuk warna tepi</string>
     <string name="haptic_remix_no_contacts">Tiada nombor dikembalikan daripada Kenalan</string>
+    <string name="haptic_remix_app_edge_color">Cahaya tepi untuk <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

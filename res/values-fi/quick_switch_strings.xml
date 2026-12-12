@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Käynnistysohjelma</string>
+    <string name="quick_switch_title">Pikavaihto</string>
+    <string name="quick_switch_intro">Aloitusnäyttö ja viimeaikaiset käyttävät kerrallaan yhtä käynnistysohjelmaa.</string>
+    <string name="quick_switch_rr_launcher">RR-käynnistysohjelma</string>
+    <string name="quick_switch_pixel_launcher">Pixel-käynnistysohjelma</string>
+    <string name="quick_switch_in_use">"Käytössä"</string>
+    <string name="quick_switch_selected">"Valittu"</string>
+    <string name="quick_switch_double_tap_title">Kaksoisnapautus nukkumaan</string>
+    <string name="quick_switch_double_tap_summary">Aloitusnäytön tyhjällä alueella</string>
+    <string name="quick_switch_hide_pill_title">Piilota eleiden navigointipalkki</string>
+    <string name="quick_switch_foot">Kumpikin käynnistysohjelma pitää oman aloitusnäyttönsä. Neon-kuvakkeet sekä Slim- ja Spin-viimeaikaiset pysyvät RR-käynnistysohjelmalla.</string>
+    <string name="quick_switch_restart_into">Käynnistä uudelleen ja käytä <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Vaihdetaanko <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Puhelin käynnistää järjestelmänsä uudelleen vaihtaakseen. Avoimet sovellukset sulkeutuvat. Aloitusnäyttösi <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g>-versio tallennetaan odottamaan paluutasi.</string>
+    <string name="quick_switch_confirm_restart">"Käynnistä uudelleen"</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"ໄອຄອນ"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel ແບບຄລາສສິກ</string>
+    <string name="remixer_now_playing_classic_tag">Pixel ລຸ້ນເກົ່າ</string>
+    <string name="remixer_now_playing_art">ປົກອະລະບ້ຳ</string>
+    <string name="remixer_now_playing_art_tag">ປົກເພງ</string>
+    <string name="remixer_now_playing_island">ໄອແລນໃຊ້ດ້ວຍເຊັ່ນກັນ</string>
+    <string name="remixer_now_playing_island_summary">ຮູບນຳໜ້າຂອງແຖບ ແລະ ຮູບໃນກາດ</string>
+    <string name="remixer_now_playing_note">ຮູບປົກອາລະບຳຈະປະກົດຫຼັງຈາກແຕ່ລະການຈັບຄູ່ໄດ້ບໍ່ດົນ. ຈົນກວ່າມັນຈະມາ ຫຼື ເມື່ອເພງບໍ່ມີປົກ, ໄອຄອນ Pixel 2026 ຈະສະແດງແທນ.</string>
+</resources>

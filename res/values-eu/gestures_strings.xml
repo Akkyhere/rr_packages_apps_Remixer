@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Tresna-errenkada</string>
     <string name="sidebar_tools_summary">Pantaila-argazkia eta linterna zure aplikazioen azpian</string>
     <string name="sidebar_footer">Heldulekua zure azentuko lerro mehea da; arrastatu ertzean zehar mugitzeko. Keinu bidezko nabigazioarekin ertzaren bere zatia baino ez du hartzen, eta atzera joateak beste leku guztietan funtzionatzen du.</string>
+    <string name="pie_category_where">Non irekitzen den</string>
+    <string name="pie_category_look">Look</string>
+    <string name="three_finger_swipe_title">Hiru hatzekin behera irristatu</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Ekintzarik ez</item>
+        <item>"Pantaila-argazkia"</item>
+        <item>Pantaila-argazki partziala</item>
+        <item>"Azkenaldiko aplikazioak"</item>
+        <item>Azken aplikazioa</item>
+        <item>"Pantaila zatitzea"</item>
+        <item>"Ireki kamera"</item>
+        <item>Musika erreproduzitu edo pausatu</item>
+        <item>Aldatu tonu-modua</item>
+        <item>"Itzali pantaila"</item>
+        <item>"Laguntzailea"</item>
+    </string-array>
 </resources>

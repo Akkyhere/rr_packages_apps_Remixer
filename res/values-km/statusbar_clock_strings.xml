@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline ក្បែរម៉ោង</string>
     <string name="sb_clock_flatline_summary">បន្ទាត់បេះដូង RR នៅក្នុងប្រអប់ ញ័រតាមតន្ត្រី ហើយឡើងខ្ពស់ពេលមានការជូនដំណឹងចូល</string>
+    <string name="sb_privacy_indicators_category">សូចនាករឯកជនភាព</string>
+    <string name="sb_mic_camera_indicator_title">សូចនាករមីក្រូហ្វូន និងកាមេរ៉ា</string>
+    <string name="sb_mic_camera_indicator_summary">បង្ហាញសូចនាករនៅពេលកម្មវិធីប្រើមីក្រូហ្វូន ឬកាមេរ៉ា</string>
+    <string name="sb_location_indicator_title">សូចនាករទីតាំង</string>
+    <string name="sb_location_indicator_summary">បង្ហាញសូចនាករនៅពេលកម្មវិធីប្រើទីតាំង</string>
+    <string name="sb_projection_indicator_title">សូចនាករចែករំលែកអេក្រង់</string>
+    <string name="sb_projection_indicator_summary">បង្ហាញសូចនាករនៅពេលអេក្រង់ត្រូវបានចែករំលែក ឬថតទុក</string>
 </resources>

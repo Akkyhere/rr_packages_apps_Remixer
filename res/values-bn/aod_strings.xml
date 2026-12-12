@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"\'ডিসপ্লে সবসময় চালু\' ফিচার"</string>
+    <string name="aod_mode">কখন দেখাবে</string>
+    <string name="aod_mode_settings">সেটিংসে যেমন ঠিক করা আছে</string>
+    <string name="aod_mode_all_day">সারা দিন</string>
+    <string name="aod_mode_scheduled">"শিডিউল করা আছে"</string>
+    <string name="aod_mode_tap_lift">ট্যাপ বা তুলে ধরলে</string>
+    <string name="aod_mode_notifications">শুধু নতুন বিজ্ঞপ্তিতে</string>
+    <string name="aod_mode_scheduled_window">নির্ধারিত · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">শুরু</string>
+    <string name="aod_to">শেষ</string>
+    <string name="aod_face">"ফেস"</string>
+    <string name="aod_minmode_title">ন্যূনতম সবসময়-চালু মোড</string>
+    <string name="aod_minmode_summary">Google Maps-এর মতো সমর্থিত অ্যাপগুলোকে সবসময়-চালু ডিসপ্লের বদলে কম শক্তির স্ক্রিন দেখানোর অনুমতি দিন</string>
+    <string name="aod_footer">সারাদিন, ট্যাপ বা তুলে ধরলে এবং শুধু নতুন বিজ্ঞপ্তিতে, এগুলো সবসময়-চালু ডিসপ্লের সেটিং শুধু একবার বদলায়; পরে সেটিংসে বদলাতে পারবেন। নির্ধারিত মোডে শুরুর সময়ে সবসময়-চালু ডিসপ্লে চালু হয়, পরের বার স্ক্রিন বন্ধ হওয়ার পর থেকে, এবং শেষ সময়ে বন্ধ হয়। নাইটস্ট্যান্ড চললে বা ব্যাটারি সেভার সবসময়-চালু ডিসপ্লে থামালে এটি অপেক্ষা করে।</string>
+</resources>

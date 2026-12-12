@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Gelen çağrılar"</string>
+    <string name="flashlight_on_call_title">Gelen aramalarda el fenerini yakıp söndür</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Rahatsız etmeyini yoksay</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Rahatsız etmeyin modundayken yanıp yanmayacağı</string>
+    <string name="flashlight_on_call_rate_title">Yanma hızı</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Devre dışı"</item>
+        <item>Zil sesi çalarken</item>
+        <item>Zil sesi sessiz olduğunda</item>
+        <item>Tamamen sessizken (zil sesi veya titreşim yok)</item>
+        <item>"Her zaman"</item>
+    </string-array>
+</resources>

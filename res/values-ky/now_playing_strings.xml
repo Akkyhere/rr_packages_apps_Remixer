@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Сүрөтчө"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel классикалык</string>
+    <string name="remixer_now_playing_classic_tag">Эски Pixel\'дер</string>
+    <string name="remixer_now_playing_art">Альбом сүрөтү</string>
+    <string name="remixer_now_playing_art_tag">Ырдын мукабасы</string>
+    <string name="remixer_now_playing_island">Арал да колдонот</string>
+    <string name="remixer_now_playing_island_summary">Жаракчанын башы жана картанын сүрөтү</string>
+    <string name="remixer_now_playing_note">Альбомдун сүрөтү ар бир дал келгенден кийин бир аз убакыттан кийин көрүнөт. Ал келгенге чейин же ырдын мукабасы болбосо, Pixel 2026 сүрөтчөсү көрсөтүлөт.</string>
+</resources>

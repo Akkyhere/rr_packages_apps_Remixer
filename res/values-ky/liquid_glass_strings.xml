@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Батареяны үнөмдөгүчтө катуу</string>
     <string name="liquid_glass_battery_saver_summary">Батареяны үнөмдөгүч күйгөндө айнекти өчүрөт</string>
     <string name="liquid_glass_footer">Телефон абдан ысып турганда да айнек өчөт.</string>
+    <string name="liquid_glass_island_title">RR арал</string>
+    <string name="liquid_glass_island_summary">Аралдын көрүнүшү Glass болгондо, жаракча жана анын карталары</string>
+    <string name="liquid_glass_folders_title">Башкы экрандагы папкалар</string>
+    <string name="liquid_glass_folders_summary">Ачылган учурдагы папкалар</string>
+    <string name="liquid_glass_folder_cards_title">Башкы экрандагы папка карталары</string>
+    <string name="liquid_glass_folder_cards_summary">Башкы экран жана панелдеги жабык папкалар</string>
+    <string name="liquid_glass_folder_cards_category">Папка карталары</string>
+    <string name="liquid_glass_folder_card_opacity_title">Мөлдүрлүгү</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Карталар тушкагазды канчалык жаап турат, айнек менен же айнексиз</string>
 </resources>

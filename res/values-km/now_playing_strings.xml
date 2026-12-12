@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"រូប​តំណាង"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel បុរាណ</string>
+    <string name="remixer_now_playing_classic_tag">Pixel ជំនាន់ចាស់</string>
+    <string name="remixer_now_playing_art">សិល្បៈអាល់ប៊ុម</string>
+    <string name="remixer_now_playing_art_tag">ផ្ទាំងគម្របចម្រៀង</string>
+    <string name="remixer_now_playing_island">Island ក៏ប្រើដែរ</string>
+    <string name="remixer_now_playing_island_summary">ផ្នែកមុខនៃ pill និងរូបភាពនៃកាត</string>
+    <string name="remixer_now_playing_note">រូបភាពអាល់ប៊ុមបង្ហាញបន្ទាប់ពីការផ្គូផ្គងនីមួយៗមួយភ្លែត។ រហូតដល់វាមកដល់ ឬនៅពេលចម្រៀងមិនមានគម្រប រូបតំណាង Pixel 2026 នឹងជំនួសវិញ។</string>
+</resources>

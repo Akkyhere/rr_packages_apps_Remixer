@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Aina päällä oleva näyttö"</string>
+    <string name="aod_mode">Milloin se näkyy</string>
+    <string name="aod_mode_settings">Asetusten mukaan</string>
+    <string name="aod_mode_all_day">"Koko päivä"</string>
+    <string name="aod_mode_scheduled">"Ajoitettu"</string>
+    <string name="aod_mode_tap_lift">Napauta tai nosta</string>
+    <string name="aod_mode_notifications">Vain uudet ilmoitukset</string>
+    <string name="aod_mode_scheduled_window">Ajastettu · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Alkaa</string>
+    <string name="aod_to">Päättyy</string>
+    <string name="aod_face">"Kasvot"</string>
+    <string name="aod_minmode_title">Minimaalinen jatkuva näyttö</string>
+    <string name="aod_minmode_summary">Salli tuetuille sovelluille, kuten Google Mapsille, näyttää virransäästötila pysyvän näytön sijaan</string>
+    <string name="aod_footer">Kaikki päivä, Napauta tai nosta ja Vain uudet ilmoitukset muuttavat pysyvän näytön asetuksia vain kerran; voit muuttaa niitä myöhemmin Asetuksissa. Ajastettu kytkee pysyvän näytön päälle alkaessaan, seuraavasta näytön sammumisesta alkaen, ja pois päältä päättyessään. Se odottaa, kun Yöpöytä on käynnissä tai Akkusäästö keskeyttää pysyvän näytön.</string>
+</resources>

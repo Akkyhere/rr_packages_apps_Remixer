@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">വർക്ക്ബെഞ്ച്</string>
+    <string name="workbench_settings_summary">ഒരു സ്‌ക്രീനിൽ പരമാവധി അഞ്ച് സമീപകാല ആപ്പുകൾ</string>
+    <string name="workbench_feature">വർക്ക്ബെഞ്ച്</string>
+    <string name="workbench_feature_summary">ഒരു സ്‌ക്രീനിൽ സമീപകാല ആപ്പുകൾ ഒരുമിച്ച് ഉപയോഗിക്കുക</string>
+    <string name="workbench_stage_off">വർക്ക്ബെഞ്ച് ഓഫാണ്</string>
+    <string name="workbench_stage_left">ഇടതുവശത്തെ സ്ട്രിപ്പ്</string>
+    <string name="workbench_stage_top">മുകളിലെ സ്ട്രിപ്പ്</string>
+    <string name="workbench_stage_flat">പരന്ന ചെറിയ വിൻഡോകൾ</string>
+    <string name="workbench_stage_clipped">ക്ലിപ്പ് ചെയ്ത ചെറിയ വിൻഡോകൾ</string>
+    <string name="workbench_stage_tilted">ചരിഞ്ഞ ചെറിയ വിൻഡോകൾ</string>
+    <string name="workbench_layout">സാധാരണ ലേഔട്ട്</string>
+    <string name="workbench_layout_left">ഇടതുവശത്ത്</string>
+    <string name="workbench_layout_left_summary">ഒരു കോളത്തിൽ ചെറിയ വിൻഡോകൾ</string>
+    <string name="workbench_layout_top">മുകളിൽ</string>
+    <string name="workbench_layout_top_summary">ഒരു വരിയിൽ ചെറിയ വിൻഡോകൾ</string>
+    <string name="workbench_windows">ചെറിയ വിൻഡോകൾ</string>
+    <string name="workbench_windows_flat">ഫ്ലാറ്റ്</string>
+    <string name="workbench_windows_clipped">ക്ലിപ്പ് ചെയ്ത</string>
+    <string name="workbench_windows_tilted">ചരിഞ്ഞ</string>
+    <string name="workbench_ways_in">പ്രവേശന മാർഗങ്ങൾ</string>
+    <string name="workbench_recents_menu">സമീപകാല മെനു</string>
+    <string name="workbench_recents_menu_summary">ആപ്പിന്റെ മെനുവിൽ വർക്ക്ബെഞ്ചിലേക്ക് അയയ്ക്കുക</string>
+    <string name="workbench_tile_title">ദ്രുത ക്രമീകരണ ടൈൽ</string>
+    <string name="workbench_tile_summary">ദ്രുത ക്രമീകരണത്തിൽ ഒരു വർക്ക്ബെഞ്ച് ടൈൽ</string>
+    <string name="workbench_shortcut_title">ഹോം സ്‌ക്രീൻ ഷോർട്ട്‌കട്ട്</string>
+    <string name="workbench_shortcut_summary">ഹോം സ്‌ക്രീനിൽ ഒരു വർക്ക്ബെഞ്ച് ഐക്കൺ</string>
+    <string name="workbench_shortcut_unavailable">ഈ ലോഞ്ചറിന് ഷോർട്ട്‌കട്ടുകൾ പിൻ ചെയ്യാൻ കഴിയില്ല</string>
+    <string name="workbench_add">ചേർക്കുക</string>
+    <string name="workbench_added">ചേർത്തത്</string>
+    <string name="workbench_tile_adding">വർക്ക്ബെഞ്ച് ദ്രുത ക്രമീകരണത്തിൽ ചേർക്കുന്നു</string>
+    <string name="workbench_shortcut_off">വർക്ക്ബെഞ്ച് ഓഫാണ്</string>
+    <string name="workbench_shortcut_request">വർക്ക്ബെഞ്ച് കുറുക്കുവഴി എവിടെ വയ്ക്കണമെന്ന് തിരഞ്ഞെടുക്കുക</string>
+    <string name="workbench_add_failed">ആ രീതിയിൽ ചേർക്കാനായില്ല</string>
+    <string name="workbench_save_failed">ആ വർക്ക്ബെഞ്ച് ക്രമീകരണം സേവ് ചെയ്യാനായില്ല</string>
+</resources>

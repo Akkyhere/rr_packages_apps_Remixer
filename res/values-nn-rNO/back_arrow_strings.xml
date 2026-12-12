@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="back_arrow_left">Venstre kant</string>
+    <string name="back_arrow_right">Høgre kant</string>
+    <string name="back_arrow_slow">Sein</string>
+    <string name="back_arrow_style">Stil</string>
+    <string name="back_arrow_size">Storleik</string>
+    <string name="back_arrow_none">Ingen</string>
+    <string name="back_arrow_tint_auto">Automatisk</string>
+    <string name="back_arrow_tint_theme">Bakgrunnsbilete</string>
+</resources>

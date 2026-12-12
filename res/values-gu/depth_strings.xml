@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">ડેપ્થ વૉલપેપર</string>
+    <string name="depth_summary">તમારા ફોટાનો વિષય ઘડિયાળની સામે મૂકો</string>
+    <string name="depth_use">ડેપ્થ વૉલપેપર વાપરો</string>
+    <string name="depth_stage_description">લૉક સ્ક્રીન પૂર્વાવલોકન. વેક ફરીથી જોવા ટૅપ કરો</string>
+    <string name="depth_remix">ફરીથી રીમિક્સ કરો</string>
+    <string name="depth_wake">વેક</string>
+    <string name="depth_tilt_stepper">ટિલ્ટ <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">ઓછો ટિલ્ટ</string>
+    <string name="depth_tilt_more">વધુ ટિલ્ટ</string>
+    <string name="depth_live">લાઇવ</string>
+    <string name="depth_legend_clock">ઘડિયાળ</string>
+    <string name="depth_legend_subject">વિષય</string>
+    <string name="depth_legend_wall">દીવાલ</string>
+    <string name="depth_legend_unit">પૂર્ણ ટિલ્ટ પર dp</string>
+    <string name="depth_clock">ઘડિયાળ</string>
+    <string name="depth_clock_summary">કોઈપણ લૉક સ્ક્રીન ઘડિયાળ, તમારા વિષય સાથે ફિટ</string>
+    <string name="depth_clock_behind">વિષયની પાછળ</string>
+    <string name="depth_tag_depth">ઊંડાણ</string>
+    <string name="depth_tag_yours">તમારું</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · સામે</string>
+    <string name="depth_adjust">ઘડિયાળ ગોઠવો</string>
+    <string name="depth_adjust_none">જ્યાં ચહેરો સામાન્ય રીતે હોય</string>
+    <string name="depth_adjust_down">નીચે <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ઉપર <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">જમણે <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ડાબે <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"થઈ ગયું"</string>
+    <string name="depth_adjust_size">"કદ"</string>
+    <string name="depth_adjust_fit">વિષય સાથે ફિટ કરો</string>
+    <string name="depth_adjust_canvas">લૉક સ્ક્રીન ઘડિયાળ. ખસેડવા ખેંચો, અથવા કદ બદલવા ખૂણાની નોબ ખેંચો</string>
+    <string name="depth_adjust_move_up">ઘડિયાળ ઉપર ખસેડો</string>
+    <string name="depth_adjust_move_down">ઘડિયાળ નીચે ખસેડો</string>
+    <string name="depth_adjust_move_left">ઘડિયાળ ડાબે ખસેડો</string>
+    <string name="depth_adjust_move_right">ઘડિયાળ જમણે ખસેડો</string>
+    <string name="depth_framing_stacked">ઉપર-નીચે</string>
+    <string name="depth_framing_framed">ફ્રેમવાળું</string>
+    <string name="depth_framing_in_front">સામે</string>
+    <string name="depth_depth">ઊંડાણ</string>
+    <string name="depth_tilt">3D ટિલ્ટ</string>
+    <string name="depth_tilt_summary">ગાયરો ઘડિયાળને વિષયની પાછળ સરકાવે છે</string>
+    <string name="depth_tilt_value">ઘડિયાળ ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"બંધ છે"</string>
+    <string name="depth_tilt_subtle">સૂક્ષ્મ</string>
+    <string name="depth_tilt_strong">મજબૂત</string>
+    <string name="depth_fade">નીચેનો ફેડ</string>
+    <string name="depth_fade_summary">વિષયને વિજેટ્સ વિસ્તારમાં ભેળવે · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">બંધ · વિષય નીચે સુધી જાય છે</string>
+    <string name="depth_opacity">વિષયની અપારદર્શિતા</string>
+    <string name="depth_opacity_summary">ઘડિયાળ દેખાડવા નીચું કરો · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">ગતિ</string>
+    <string name="depth_aod_reveal">AOD પ્રગટ</string>
+    <string name="depth_aod_reveal_summary">વિષય ઍક્સેન્ટ પાતળી રેખા સાથે ઝાંખી શાહી તરીકે રહે; જાગવાથી આસપાસનો ફોટો દેખાય</string>
+    <string name="depth_unlock_lift">અનલૉક લિફ્ટ</string>
+    <string name="depth_unlock_lift_summary">અનલૉક કરતાં કટ-આઉટ ઉપડીને ઝાંખું થાય</string>
+    <string name="depth_subject">વિષય</string>
+    <string name="depth_subject_ready">આ વૉલપેપર માટે કટ-આઉટ</string>
+    <string name="depth_subject_stale">જૂના વૉલપેપર માટે કટ</string>
+    <string name="depth_subject_none">કટ-આઉટ ઇમેજ પસંદ કરો</string>
+    <string name="depth_remove">વિષય કાઢી નાખો</string>
+    <string name="depth_remove_summary">લૉક સ્ક્રીન સાદા ફોટા પર પાછી જાય છે</string>
+    <string name="depth_remove_title">વિષય કાઢી નાખીએ?</string>
+    <string name="depth_remove_message">ફરીથી વિષય કાપો ત્યાં સુધી ડેપ્થ વૉલપેપર બંધ રહેશે.</string>
+    <string name="depth_footer">વિજેટ્સ, Now Bar અને સૂચનાઓ હંમેશાં વિષયની ઉપર રહે છે. શેડ ખેંચો ત્યારે વિષય ઝાંખો થાય છે.</string>
+    <string name="depth_notice_none_title">પહેલા વિષય પસંદ કરો</string>
+    <string name="depth_notice_none">ઘડિયાળની સામે મૂકવા માટે લૉક સ્ક્રીન ફોટામાંથી વિષય કાપો.</string>
+    <string name="depth_notice_stale_title">વૉલપેપર બદલાયું.</string>
+    <string name="depth_notice_stale">ફરીથી વિષય કાપો.</string>
+    <string name="depth_notice_unsupported_title">ડેપ્થ ઉપલબ્ધ નથી</string>
+    <string name="depth_notice_service_title">લૉક સ્ક્રીન લોડ ન થઈ</string>
+    <string name="depth_retry">"ફરી પ્રયાસ કરો"</string>
+    <string name="depth_studio_title">વિષય સંપાદિત કરો</string>
+    <string name="depth_share_label">ડેપ્થ વિષય તરીકે સેટ કરો</string>
+    <string name="depth_studio_canvas">વિષય સંપાદક. પહેલાં અને પછી સરખામણી કરવા હૅન્ડલ ખેંચો</string>
+    <string name="depth_close">બંધ કરો</string>
+    <string name="depth_reset">"રીસેટ કરો"</string>
+    <string name="depth_before">પહેલાં</string>
+    <string name="depth_after">પછી</string>
+    <string name="depth_tool_auto">આપોઆપ કાપો</string>
+    <string name="depth_tool_add">ઉમેરો</string>
+    <string name="depth_tool_erase">"કાઢી નાખો"</string>
+    <string name="depth_tool_soft">નરમાઈ</string>
+    <string name="depth_tool_move">"ખસેડો"</string>
+    <string name="depth_tool_undo">"છેલ્લો ફેરફાર રદ કરો"</string>
+    <string name="depth_move_hint">ગોઠવવા ખેંચો</string>
+    <string name="depth_lined_up">ફોટા સાથે ગોઠવાયું</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · ફિટ થવા ખસે છે</string>
+    <string name="depth_move_empty">મૂકવા માટે નીચેનું કટ-આઉટ પસંદ કરો</string>
+    <string name="depth_smaller">"વધુ નાના"</string>
+    <string name="depth_bigger">મોટું</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">ઉમેરો બ્રશ</string>
+    <string name="depth_erase_brush">ભૂંસો બ્રશ</string>
+    <string name="depth_softness">કિનારની નરમાઈ</string>
+    <string name="depth_import">કટ-આઉટ ઇમેજ વાપરો</string>
+    <string name="depth_import_none">પારદર્શક પૃષ્ઠભૂમિવાળું PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · આલ્ફા મળ્યો</string>
+    <string name="depth_import_current">હાલનો વિષય</string>
+    <string name="depth_import_image">"છબી"</string>
+    <string name="depth_pick">પસંદ કરો</string>
+    <string name="depth_replace">"બદલો"</string>
+    <string name="depth_apply">"લાગુ કરો"</string>
+    <string name="depth_saving">સાચવી રહ્યા છીએ…</string>
+    <string name="depth_saved">વિષય સાચવ્યો</string>
+    <string name="depth_loading">વૉલપેપર લોડ થાય છે…</string>
+    <string name="depth_canvas_empty">નીચે કટ-આઉટ ઇમેજ પસંદ કરો, અથવા ઉમેરો વડે ફોટામાં વિષય રંગો</string>
+    <string name="depth_canvas_empty_auto">આપોઆપ કાપો ટૅપ કરો, અથવા નીચે કટ-આઉટ ઇમેજ પસંદ કરો</string>
+    <string name="depth_auto_working">વિષય શોધાય છે…</string>
+    <string name="depth_auto_none">કોઈ વિષય મળ્યો નહીં. કટ-આઉટ ઇમેજ અજમાવો.</string>
+    <string name="depth_auto_failed">આપોઆપ કાપો કામ ન કર્યું. કટ-આઉટ ઇમેજ અજમાવો.</string>
+    <string name="depth_no_alpha">આ ઇમેજની પૃષ્ઠભૂમિ પારદર્શક નથી. કટ-આઉટ વાપરો: Photos અથવા Gallery માં વિષય કૉપી કરો, અથવા કોઈપણ એડિટરમાં પૃષ્ઠભૂમિ કાઢો</string>
+    <string name="depth_bad_image">તે ઇમેજ ખોલી શકાઈ નહીં</string>
+    <string name="depth_empty_image">તે ઇમેજ સંપૂર્ણ પારદર્શક છે</string>
+    <string name="depth_error_invalid">વિષય સાચવી શકાયો નહીં. ફરી પ્રયાસ કરો</string>
+    <string name="depth_error_empty">કંઈ પસંદ થયું નથી. પહેલા ફોટામાંથી થોડું ઉમેરો</string>
+    <string name="depth_error_stale">સંપાદન દરમિયાન વૉલપેપર બદલાયું. ફરીથી વિષય સંપાદિત કરો ખોલો</string>
+    <string name="depth_error_unsupported">ડેપ્થ માટે લૉક સ્ક્રીન વૉલપેપર તરીકે ફોટો જોઈએ</string>
+    <string name="depth_error_service">System UI જવાબ ન આપ્યો. ફરી પ્રયાસ કરો</string>
+</resources>

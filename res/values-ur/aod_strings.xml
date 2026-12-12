@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"ہمیشہ آن ڈسپلے خصوصیت"</string>
+    <string name="aod_mode">کب دکھائی دے</string>
+    <string name="aod_mode_settings">سیٹنگز میں جیسا مقرر ہو</string>
+    <string name="aod_mode_all_day">پورے دن</string>
+    <string name="aod_mode_scheduled">"شیڈول کردہ"</string>
+    <string name="aod_mode_tap_lift">ٹیپ کریں یا اٹھائیں</string>
+    <string name="aod_mode_notifications">صرف نئی اطلاعات</string>
+    <string name="aod_mode_scheduled_window">شیڈول · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">شروع</string>
+    <string name="aod_to">ختم</string>
+    <string name="aod_face">"چہرہ"</string>
+    <string name="aod_minmode_title">کم سے کم ہمیشہ آن موڈ</string>
+    <string name="aod_minmode_summary">گوگل میپس جیسی معاون ایپس کو ہمیشہ آن ڈسپلے کی بجائے کم بجلی والی اسکرین دکھانے کی اجازت دیں</string>
+    <string name="aod_footer">دن بھر، ٹیپ کریں یا اٹھائیں اور صرف نئی اطلاعات ہمیشہ آن ڈسپلے کی ترتیبات ایک بار تبدیل کرتے ہیں؛ آپ بعد میں سیٹنگز میں انہیں بدل سکتے ہیں۔ شیڈول شروع پر ہمیشہ آن ڈسپلے آن کرتا ہے، اگلی بار اسکرین بند ہونے سے، اور اختتام پر بند کرتا ہے۔ جب نائٹ اسٹینڈ چل رہا ہو یا بیٹری سیور ہمیشہ آن ڈسپلے کو روکے تو یہ انتظار کرتا ہے۔</string>
+</resources>

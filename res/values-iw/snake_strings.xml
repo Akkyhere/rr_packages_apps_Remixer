@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"נחש"</string>
+    <string name="snake_new_game">משחק חדש</string>
+    <string name="snake_level">שלב</string>
+    <string name="snake_maze">מבוך</string>
+    <string name="snake_screen">"מסך"</string>
+    <string name="snake_top_score">שיא</string>
+    <string name="snake_maze_none">ללא מבוך</string>
+    <string name="snake_maze_box">קופסה</string>
+    <string name="snake_maze_tunnel">מנהרה</string>
+    <string name="snake_screen_classic">קלאסי</string>
+    <string name="snake_screen_blue">"כחול"</string>
+    <string name="snake_screen_night">לילה</string>
+    <string name="snake_paused">מושהה</string>
+    <string name="snake_continue">"המשך"</string>
+    <string name="snake_game_over">המשחק נגמר!</string>
+    <string name="snake_your_score">הניקוד שלך</string>
+    <string name="snake_new_top">שיא חדש</string>
+    <string name="snake_top">שיא <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">שחק שוב</string>
+    <string name="snake_menu">"תפריט"</string>
+    <string name="snake_info">שלב <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">החלק על המסך כדי לנווט, או השתמש ב-2 4 6 8</string>
+    <string name="snake_back">חזרה ל-Ring sync</string>
+    <string name="snake_key_up">למעלה</string>
+    <string name="snake_key_down">למטה</string>
+    <string name="snake_key_left">"שמאל"</string>
+    <string name="snake_key_right">"ימין"</string>
+    <string name="snake_key_ok">"אישור"</string>
+</resources>

@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Massiv under batterisparetilstand</string>
     <string name="liquid_glass_battery_saver_summary">Slår glas fra, mens batterisparetilstand er til</string>
     <string name="liquid_glass_footer">Glas slås også fra, mens telefonen er meget varm.</string>
+    <string name="liquid_glass_island_title">RR-ø</string>
+    <string name="liquid_glass_island_summary">Bevægelsespillen og dens kort, når øens udseende er Glas</string>
+    <string name="liquid_glass_folders_title">Mapper på startskærmen</string>
+    <string name="liquid_glass_folders_summary">Mapper, mens de er åbne</string>
+    <string name="liquid_glass_folder_cards_title">Kort for mapper på startskærmen</string>
+    <string name="liquid_glass_folder_cards_summary">Lukkede mapper på startskærmen og i dock</string>
+    <string name="liquid_glass_folder_cards_category">Mappekort</string>
+    <string name="liquid_glass_folder_card_opacity_title">Gennemsigtighed</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Hvor meget kortene dækker baggrunden, med eller uden glas</string>
 </resources>

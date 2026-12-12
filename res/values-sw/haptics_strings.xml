@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Ongeza arifa za programu</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · gusa kubadilisha, bonyeza kwa muda kwa rangi ya kingo</string>
     <string name="haptic_remix_no_contacts">Hakuna nambari iliyopatikana kutoka Anwani</string>
+    <string name="haptic_remix_app_edge_color">Mwanga wa ukingo kwa <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

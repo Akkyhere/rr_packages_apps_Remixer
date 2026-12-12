@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">துவக்கி</string>
+    <string name="quick_switch_title">விரைவு மாற்றம்</string>
+    <string name="quick_switch_intro">உங்கள் முகப்புத் திரையும் சமீபத்தியவையும் ஒரு நேரத்தில் ஒரு துவக்கியிலிருந்து வரும்.</string>
+    <string name="quick_switch_rr_launcher">RR துவக்கி</string>
+    <string name="quick_switch_pixel_launcher">Pixel துவக்கி</string>
+    <string name="quick_switch_in_use">"பயன்பாட்டில் உள்ளது"</string>
+    <string name="quick_switch_selected">"தேர்ந்தெடுக்கப்பட்டது"</string>
+    <string name="quick_switch_double_tap_title">உறங்க இருமுறை தட்டு</string>
+    <string name="quick_switch_double_tap_summary">முகப்புத் திரையின் வெற்றிடத்தில்</string>
+    <string name="quick_switch_hide_pill_title">வழிசெலுத்தல் பில்லை மறை</string>
+    <string name="quick_switch_foot">ஒவ்வொரு துவக்கியும் தனக்கென முகப்புத் திரையை வைத்திருக்கும். Neon ஐகான்கள், Slim மற்றும் Spin சமீபத்தியவை RR துவக்கியிலேயே இருக்கும்.</string>
+    <string name="quick_switch_restart_into">மறுதொடக்கம் செய்து <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>ஐப் பயன்படுத்து</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>க்கு மாறவா?</string>
+    <string name="quick_switch_confirm_message">மாற்ற ஃபோன் அதன் அமைப்பை மறுதொடக்கம் செய்யும். திறந்துள்ள பயன்பாடுகள் மூடப்படும். நீங்கள் திரும்பும்போது உங்கள் <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> முகப்புத் திரை சேமிக்கப்பட்டிருக்கும்.</string>
+    <string name="quick_switch_confirm_restart">"மீண்டும் தொடங்கு"</string>
+</resources>

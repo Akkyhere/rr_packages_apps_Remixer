@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">సిగ్నల్ &amp; Wi-Fi ఐకాన్‌లు</string>
+    <string name="remixer_signal_icon">మొబైల్ సిగ్నల్</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">సిగ్నల్</string>
+    <string name="remixer_icon_style_stock">స్టాక్</string>
+    <string name="remixer_icon_style_signal_deck">సిగ్నల్ డెక్</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi డెక్</string>
+    <string name="remixer_icon_style_deck_description">%1$s డెక్: %2$s</string>
+    <string name="remixer_icon_style_previous">మునుపటి శైలి</string>
+    <string name="remixer_icon_style_next">తదుపరి శైలి</string>
+    <string name="remixer_icon_style_matched">సరిపోలిన జత</string>
+    <string name="remixer_icon_style_mixed">కలిపి &amp; సరిపోల్చు</string>
+    <string name="remixer_icon_style_link">సిగ్నల్ మరియు Wi-Fi సరిపోలికను ఉంచు</string>
+    <string name="remixer_icon_style_unlink">సిగ్నల్ మరియు Wi-Fi శైలులను కలపండి</string>
+    <string name="remixer_icon_style_level">బలం %1$d</string>
+    <string name="remixer_icon_style_weaker">బలహీన సిగ్నల్</string>
+    <string name="remixer_icon_style_stronger">బలమైన సిగ్నల్</string>
+    <string name="remixer_icon_style_no_internet">ఇంటర్నెట్ లేదని చూపించు</string>
+    <string name="remixer_icon_style_apply">"వర్తింపజేయండి"</string>
+    <string name="remixer_icon_style_applied">వర్తింపజేయబడింది</string>
+    <string name="remixer_icon_style_restart_title">సిస్టమ్ UIని పునఃప్రారంభించాలా?</string>
+    <string name="remixer_icon_style_restart_message">కొత్త ఐకాన్‌లను లోడ్ చేయడానికి స్టేటస్ బార్ పునఃప్రారంభమవుతుంది.</string>
+    <string name="remixer_icon_style_sims_title">వేరు SIM ఐకాన్‌లు</string>
+    <string name="remixer_icon_style_sims_summary">ఆండ్రాయిడ్ ఒకే ఐకాన్‌లో చూపే బదులు, ప్రతి SIMకు మీ శైలిలో దాని స్వంత ఐకాన్ లభిస్తుంది</string>
+    <string name="remixer_icon_style_restart">"రీస్టార్ట్ చేయండి"</string>
+    <string name="remixer_icon_style_failed">ఐకాన్‌లను మార్చలేకపోయాం</string>
+</resources>

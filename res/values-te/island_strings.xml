@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">ఐలాండ్</string>
+    <string name="island_summary">కెమెరా చుట్టూ లైవ్ కార్యకలాపాలు</string>
+    <string name="island_show">ఐలాండ్‌ను చూపండి</string>
+    <string name="island_preview">ప్రివ్యూ: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"అన్నీ"</string>
+    <string name="island_size">"సైజ్‌"</string>
+    <string name="island_pill">పిల్</string>
+    <string name="island_pill_summary">ఐలాండ్ ఎంత వెడల్పుగా ఉంటుంది. 100 ప్రామాణికం</string>
+    <string name="island_thickness">మందం</string>
+    <string name="island_thickness_summary">ఐలాండ్ ఎంత ఎత్తుగా ఉంటుంది. తక్కువ చేస్తే సన్నగా ఉంటుంది</string>
+    <string name="island_lens">కెమెరా కటౌట్</string>
+    <string name="island_lens_summary">కెమెరా కటౌట్ చుట్టూ ఉన్న వృత్తం. 100 కటౌట్‌తో సరిపోతుంది, అది ఎల్లప్పుడూ కప్పబడి ఉంటుంది</string>
+    <string name="island_look">లుక్</string>
+    <string name="island_rim">అంచు రంగు</string>
+    <string name="island_apply">"వర్తింపజేయండి"</string>
+    <string name="island_applied">వర్తింపజేయబడింది</string>
+    <string name="island_sweep">స్వీప్</string>
+    <string name="island_surface">సర్ఫేస్</string>
+    <string name="island_rim_strength">అంచు కాంతి బలం</string>
+    <string name="island_rim_strength_summary">పిల్ మరియు తెరిచిన కార్డు చుట్టూ రూపురేఖల తీవ్రత</string>
+    <string name="island_card_density">కార్డు సాంద్రత</string>
+    <string name="island_motion">మోషన్ మరియు సైగలు</string>
+    <string name="island_motion_summary">దాని యాప్ నుండి హోమ్‌కు వెళ్ళినప్పుడు</string>
+    <string name="island_duo">డ్యుయో</string>
+    <string name="island_duo_summary">రెండవ కార్యకలాపం బబుల్‌గా విడిపోతుంది</string>
+    <string name="island_card_swipe">కార్డు పక్కకు స్వైప్</string>
+    <string name="island_bubble_swipe">బబుల్ పక్కకు స్వైప్</string>
+    <string name="island_tap_action">ట్యాప్ చర్య</string>
+    <string name="island_hold_action">లాంగ్-ప్రెస్ చర్య</string>
+    <string name="island_card_timeout">కార్డు ఆటో-కుదింపు</string>
+    <string name="island_sweep_category">అంచు స్వీప్</string>
+    <string name="island_sweep_glow">స్టేటస్ స్వీప్ కాంతి</string>
+    <string name="island_sweep_glow_summary">ఎంచుకున్న ఐలాండ్ ఈవెంట్‌లపై అంచు చుట్టూ చిన్న కాంతి తిరుగుతుంది</string>
+    <string name="island_sweep_color">స్వీప్ రంగు</string>
+    <string name="island_sweep_style">స్వీప్ శైలి</string>
+    <string name="island_sweep_events">స్వీప్ ట్రిగ్గర్‌లు</string>
+    <string name="island_shows">ఏమి చూపుతుంది</string>
+    <string name="island_shows_ringer">రింగర్</string>
+    <string name="island_calls_messages">కాల్‌లు మరియు సందేశాలు</string>
+    <string name="island_photo_first">ముందు ఫోటో</string>
+    <string name="island_photo_first_summary">కాలర్ లేదా పంపినవారి ఫోటో 3 సెకన్లు, తర్వాత యాప్ ఐకాన్</string>
+    <string name="island_messages_popup">పాప్-అప్‌లకు బదులుగా సందేశాలు</string>
+    <string name="island_messages_popup_summary">సంభాషణలు హెడ్స్-అప్‌గా కాకుండా ఐలాండ్‌లో కనిపిస్తాయి</string>
+    <string name="island_message_preview">సందేశ ప్రివ్యూ</string>
+    <string name="island_message_preview_summary">ఎవరు పంపారో మాత్రమే కాకుండా, సందేశం ఏమి చెబుతోందో చూపండి</string>
+    <string name="island_all_popups">అన్ని పాప్-అప్ నోటిఫికేషన్‌లు</string>
+    <string name="island_all_popups_summary">సురక్షిత ఫిల్టర్ ఉపయోగించి హెడ్స్-అప్ హెచ్చరికలను ఐలాండ్‌లోకి మళ్లించండి</string>
+    <string name="island_extras">కార్డు అదనపు అంశాలు</string>
+    <string name="island_music_art_blur">బ్లర్ చేసిన ఆల్బమ్ బ్యాక్‌డ్రాప్</string>
+    <string name="island_music_art_blur_summary">మ్యూజిక్ కార్డ్ వెనుక మృదువైన కవర్ ఆర్ట్ టింట్</string>
+    <string name="island_charging_persistent">ఛార్జ్ అవుతున్నప్పుడు ఉంచు</string>
+    <string name="island_charging_persistent_summary">అన్‌ప్లగ్ చేసే వరకు స్టేటస్‌ బార్‌లో ఉంచు</string>
+    <string name="island_buds_persistent">ఐలాండ్‌లో ఇయర్‌బడ్స్‌ను ఉంచు</string>
+    <string name="island_buds_persistent_summary">ఆఫ్ చేస్తే క్లుప్త కనెక్ట్ టోస్ట్ చూపుతుంది; ఆన్ చేస్తే కనెక్ట్ అయి ఉన్నంత వరకు ఉంటుంది</string>
+    <string name="island_battery">"బ్యాటరీ"</string>
+    <string name="island_calm_bars">ప్రశాంత బార్‌లు</string>
+    <string name="island_calm_bars_summary">మ్యూజిక్ బార్‌లు ఆల్బమ్ రంగులో కదలకుండా ఉంటాయి</string>
+    <string name="island_hide_fullscreen">ఫుల్‌స్క్రీన్ యాప్‌లలో దాచు</string>
+    <string name="island_hide_fullscreen_summary">గేమ్‌లు మరియు వీడియో పూర్తి స్క్రీన్‌ను ఉంచుతాయి</string>
+    <string name="island_fullscreen_mode">ఫుల్‌స్క్రీన్ ప్రవర్తన</string>
+    <string name="island_hide_landscape">ల్యాండ్‌స్కేప్‌లో దాచు</string>
+    <string name="island_footer">మార్పు లేనప్పుడు ఏమీ గీయబడదు. టైమర్లు సెకనుకు ఒకసారి, మీరు చూస్తున్నప్పుడు మాత్రమే నడుస్తాయి.</string>
+    <string-array name="island_looks">
+        <item>హాలో</item>
+        <item>గ్లాస్‌</item>
+        <item>నియాన్‌</item>
+        <item>ఘోస్ట్</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"కార్యకలాపం"</item>
+        <item>యాక్సెంట్</item>
+        <item>"బూడిద రంగు"</item>
+        <item>"ఆఫ్‌లో ఉంది"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>డైనమిక్ మోనెట్ టింట్</item>
+        <item>పిచ్ AMOLED నలుపు</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>కాంపాక్ట్‌</item>
+        <item>ప్రామాణికం</item>
+        <item>విశాలం</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>ఫ్లై-ఇన్</item>
+        <item>లిఫ్ట్</item>
+        <item>అబ్సార్బ్</item>
+        <item>"ఆఫ్‌లో ఉంది"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>స్మార్ట్ (ఒకటైతే తీసివేయి, అనేకమైతే పేజీ)</item>
+        <item>ఎల్లప్పుడూ తీసివేయి</item>
+        <item>కార్డ్‌లను మాత్రమే మార్చు</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"విస్మరించండి"</item>
+        <item>ప్రధాన పిల్‌తో మార్చు</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>కార్డ్‌ను తెరువు</item>
+        <item>"యాప్‌ని తెరవండి"</item>
+        <item>ప్రాథమిక చర్య (ప్లే/పాజ్)</item>
+        <item>రింగ్‌కు కుదించు</item>
+        <item>"విస్మరించండి"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"ఆఫ్‌లో ఉంది"</item>
+        <item>"5 సెకన్లు"</item>
+        <item>8 సెకన్లు</item>
+        <item>"15 సెకన్లు"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>యాక్టివిటీ / ఆల్బమ్ రంగు</item>
+        <item>యాక్సెంట్ రంగు</item>
+        <item>ప్రిజం స్పెక్ట్రమ్</item>
+        <item>స్వచ్ఛమైన తెలుపు</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>క్రిస్ప్ (0.9 సె)</item>
+        <item>సమతుల్య (1.2 సె)</item>
+        <item>సిల్కీ (1.8 సె)</item>
+        <item>డబుల్ ఆర్బిట్</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"కొత్త హెచ్చరికలు"</item>
+        <item>ట్రాక్ మార్పు</item>
+        <item>"ఛార్జ్ అవుతోంది"</item>
+        <item>కార్డ్ తెరవడం</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>అన్నీ దాచు</item>
+        <item>కాల్‌లు &amp; క్రిటికల్ అలర్ట్‌లు మాత్రమే</item>
+        <item>ఘోస్ట్ కెమెరా రింగ్ మాత్రమే</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"మ్యూజిక్"</item>
+        <item>సందేశం పంపు</item>
+        <item>టైమర్</item>
+        <item>కాల్</item>
+        <item>"ఛార్జ్ అవుతోంది"</item>
+        <item>స్కోర్</item>
+        <item>"అన్‌లాక్ చేయండి"</item>
+        <item>డ్యుయో</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"మ్యూజిక్"</item>
+        <item>"మెసేజ్‌లు"</item>
+        <item>"కాల్స్"</item>
+        <item>టైమర్‌లు</item>
+        <item>స్టాప్ వాచ్</item>
+        <item>"స్క్రీన్ రికార్డ్"</item>
+        <item>"ఛార్జ్ అవుతోంది"</item>
+        <item>లైవ్ స్కోర్‌లు</item>
+        <item>నావిగేషన్‌</item>
+        <item>లైవ్ అప్‌డేట్‌లు</item>
+        <item>వాయిస్ రికార్డ్</item>
+        <item>"అన్‌లాక్ చేయండి"</item>
+        <item>అలర్ట్ స్లైడర్</item>
+        <item>"ఫ్లాష్‌లైట్"</item>
+        <item>"డౌన్‌లోడ్‌లు"</item>
+        <item>ఇయర్‌బడ్స్</item>
+        <item>"హాట్‌స్పాట్"</item>
+        <item>VPN</item>
+        <item>ప్రస్తుతం ప్లే అవుతోంది</item>
+        <item>"ప్రసారం చేయండి"</item>
+        <item>"బ్యాటరీ తక్కువ ఉంది"</item>
+        <item>"డిస్టర్బ్ చేయవద్దు"</item>
+        <item>"క్లిప్‌బోర్డ్"</item>
+    </string-array>
+</resources>

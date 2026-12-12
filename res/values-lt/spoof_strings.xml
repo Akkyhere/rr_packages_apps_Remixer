@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Nepasirinkta jokių programų"</string>
     <string name="hide_developer_status_empty">Pasirinkite programas, kurios neveikia, kai įjungtos kūrėjo parinktys ar USB derinimas</string>
     <string name="hide_developer_status_clear">Išvalyti</string>
+    <string name="ts_import_keybox_summary">Importuokite keybox XML failą arba išgaukite jį iš įrašo</string>
+    <string name="ts_keybox_extract_failed">Nepavyko nuskaityti keybox iš šio failo: %s</string>
+    <string name="ts_auto_target">Automatiškai pridėti naujas programas</string>
+    <string name="ts_auto_target_summary">Automatiškai pridėti naujai įdiegtas programas į taikinių sąrašą. Parduotuvės, root ir sistemos įrankiai bei tarpiniai serverių klientai visada praleidžiami.</string>
 </resources>

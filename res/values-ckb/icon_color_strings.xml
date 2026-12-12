@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_default">بنەڕەتی</string>
+    <string name="icon_colors_wallpaper">وێنەی پاشبنەما</string>
+    <string name="icon_colors_lock">قوفڵی ڕوونما</string>
+    <string name="icon_colors_hue">ڕه‌نگ</string>
+    <string name="icon_colors_clock">کاتژمێر</string>
+    <string name="icon_colors_notifications">ئاگادارییەکان</string>
+    <string name="icon_colors_wifi">Wi-Fi</string>
+    <string name="icon_colors_battery">باتری</string>
+</resources>

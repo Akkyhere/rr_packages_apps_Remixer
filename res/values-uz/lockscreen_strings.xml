@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Yaqinlik sensori yopilganda ekran uyg‘onmaydi va teginishlar e’tiborga olinmaydi</string>
     <string name="screen_on_time_title">Ekran yoniq vaqti</string>
     <string name="screen_on_time_summary">Zaryadlash vaqtida va Batareya tejash’da oxirgi to‘liq zaryaddan beri ekran yoniq vaqtini ekran qulfida ko‘rsatish</string>
+    <string name="lockscreen_shortcut_swipe_title">Yorliqlarda yuqoriga suring</string>
+    <string name="lockscreen_shortcut_swipe_summary">Ekran qulfi yorlig‘ini ishlatish uchun yuqoriga torting</string>
+    <string name="lockscreen_tap_ambient_title">Ambientni ko‘rsatish uchun bosing</string>
+    <string name="lockscreen_tap_ambient_summary">Ekran o‘chiq paytida bir marta bosish telefonni uyg‘otmay, ambient displeyni ko‘rsatadi</string>
+    <string name="lock_category_unlock">Qulfni ochish</string>
+    <string name="unlock_to_home_title">Qulf ochilgandan keyin</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Oxirgi ilovaga qaytish</item>
+        <item>PIN, grafik kalit yoki paroldan keyin bosh ekranga o‘tish</item>
+        <item>Doimo bosh ekranga o‘tish</item>
+    </string-array>
 </resources>

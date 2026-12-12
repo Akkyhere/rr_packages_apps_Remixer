@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_default">Rhagosodiad</string>
+    <string name="icon_colors_wallpaper">Papur wal</string>
+    <string name="icon_colors_lock">Sgrin glo</string>
+    <string name="icon_colors_hue">Gwawr</string>
+    <string name="icon_colors_clock">Cloc</string>
+    <string name="icon_colors_notifications">Hysbysiadau</string>
+    <string name="icon_colors_wifi">Wi-Fi</string>
+    <string name="icon_colors_battery">Batri</string>
+</resources>

@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Паказваць надвор\'е на цыферблатах, дзе для яго ёсць месца</string>
     <string name="remixer_weather_service">Служба надвор\'я</string>
     <string name="remixer_weather_page_summary">Надвор\'е на экране блакіроўкі і што яно паказвае</string>
+    <string name="weather_category_source">Крыніца</string>
 </resources>

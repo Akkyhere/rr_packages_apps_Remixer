@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Icône"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel classique</string>
+    <string name="remixer_now_playing_classic_tag">Anciens Pixel</string>
+    <string name="remixer_now_playing_art">Pochette d\'album</string>
+    <string name="remixer_now_playing_art_tag">La pochette du morceau</string>
+    <string name="remixer_now_playing_island">L\'îlot l\'utilise aussi</string>
+    <string name="remixer_now_playing_island_summary">L\'icône de la pastille et l\'image de la carte</string>
+    <string name="remixer_now_playing_note">La pochette apparaît un instant après chaque correspondance. Jusqu\'à son arrivée, ou si un morceau n\'a pas de pochette, l\'icône Pixel 2026 s\'affiche à la place.</string>
+</resources>

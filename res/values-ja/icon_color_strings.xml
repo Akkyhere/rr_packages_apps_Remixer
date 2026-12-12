@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">アイコンの色</string>
+    <string name="icon_colors_default">"デフォルト"</string>
+    <string name="icon_colors_accent">アクセント</string>
+    <string name="icon_colors_custom">カスタム</string>
+    <string name="icon_colors_wallpaper">"壁紙"</string>
+    <string name="icon_colors_app">白いアプリ</string>
+    <string name="icon_colors_lock">"ロック画面"</string>
+    <string name="icon_colors_lock_summary">ロック画面のアイコン、キャリア名、バッテリー</string>
+    <string name="icon_colors_shade">シェードのヘッダー</string>
+    <string name="icon_colors_shade_summary">クイック設定の上の時計、アイコン、バッテリー</string>
+    <string name="icon_colors_warnings">バッテリーの警告</string>
+    <string name="icon_colors_warnings_summary">充電中は緑、残量わずかは赤、セーバーは黄色</string>
+    <string name="icon_colors_hue">"色彩"</string>
+    <string name="icon_colors_pick">任意の色を選択</string>
+    <string name="icon_colors_pick_summary">どの色でも使えます。明るいバーと暗いバーには、その色の読みやすい濃淡が自動で適用されます。</string>
+    <string name="icon_colors_parts">色を付ける</string>
+    <string name="icon_colors_clock">時計</string>
+    <string name="icon_colors_notifications">"通知"</string>
+    <string name="icon_colors_signal">モバイル信号</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"バッテリー"</string>
+    <string name="icon_colors_other">その他のアイコン</string>
+    <string name="icon_colors_traffic">ネットワーク トラフィック</string>
+    <string name="icon_colors_note">すぐに適用されます。システム UI の再起動は不要です。信号とWi-Fiは「信号とWi-Fiアイコン」で選んだスタイルのままです。</string>
+</resources>

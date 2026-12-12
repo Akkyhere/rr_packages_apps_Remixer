@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_apply">Cuir an sàs</string>
+    <string name="charging_off">Dheth</string>
+    <string name="charging_style_bliss_flash">Solas-boillsgidh</string>
+    <string name="charging_source_nothing">Na dèan dad</string>
+    <string name="charging_speed_fast">Luath</string>
+    <string name="charging_label_normal">’Ga theàirrdseadh</string>
+    <string name="charging_effects_off">Dheth</string>
+    <string name="charging_effects_lockscreen">An sgrìn-ghlasaidh</string>
+    <string name="charging_effects_green">Uaine</string>
+</resources>

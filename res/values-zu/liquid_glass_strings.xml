@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Oqinile ngesikhathi sesigcini sebhethri</string>
     <string name="liquid_glass_battery_saver_summary">Ivala ingilasi uma isigcini sebhethri sivuliwe</string>
     <string name="liquid_glass_footer">Ingilasi iphinde ivale uma ifoni ishisa kakhulu.</string>
+    <string name="liquid_glass_island_title">I-RR Island</string>
+    <string name="liquid_glass_island_summary">Ipilisi namakhadi ayo, uma ukubukeka kwe-island kuyi-Glass</string>
+    <string name="liquid_glass_folders_title">Amafolda esikrini sasekhaya</string>
+    <string name="liquid_glass_folders_summary">Amafolda uma evuliwe</string>
+    <string name="liquid_glass_folder_cards_title">Amakhadi amafolda esikrini sasekhaya</string>
+    <string name="liquid_glass_folder_cards_summary">Amafolda avaliwe esikrinini sasekhaya nedokhi</string>
+    <string name="liquid_glass_folder_cards_category">Amakhadi amafolda</string>
+    <string name="liquid_glass_folder_card_opacity_title">Ukungaqondakali</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Amakhadi amboza kangakanani isithombe sangemuva, nge-glass noma ngaphandle kwayo</string>
 </resources>

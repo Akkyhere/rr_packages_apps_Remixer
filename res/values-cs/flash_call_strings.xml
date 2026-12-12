@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Příchozí hovory"</string>
+    <string name="flashlight_on_call_title">Blikat svítilnou při příchozím hovoru</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ignorovat režim Nerušit</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Blikat i tehdy, když je aktivní režim Nerušit</string>
+    <string name="flashlight_on_call_rate_title">Frekvence blikání</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Vypnuto"</item>
+        <item>Při vyzvánění</item>
+        <item>Při tichém vyzvánění</item>
+        <item>Při úplném ztišení (bez zvonění a vibrace)</item>
+        <item>"Vždy"</item>
+    </string-array>
+</resources>

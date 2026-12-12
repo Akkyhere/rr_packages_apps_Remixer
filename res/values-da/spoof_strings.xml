@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Ingen apps er valgt"</string>
     <string name="hide_developer_status_empty">Vælg de apps, der nægter at virke, mens udviklerindstillinger eller USB-fejlretning er slået til</string>
     <string name="hide_developer_status_clear">Ryd</string>
+    <string name="ts_import_keybox_summary">Importér en keybox-XML-fil, eller udtræk en fra en optagelse</string>
+    <string name="ts_keybox_extract_failed">Kunne ikke læse en keybox fra filen: %s</string>
+    <string name="ts_auto_target">Tilføj nye apps automatisk</string>
+    <string name="ts_auto_target_summary">Tilføj automatisk nyinstallerede apps til målslisten. Butikker, root- og systemværktøjer samt proxyklienter springes altid over.</string>
 </resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Значкі сігналу і Wi-Fi</string>
+    <string name="remixer_signal_icon">Сотавы сігнал</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Сігнал</string>
+    <string name="remixer_icon_style_stock">Стандартны</string>
+    <string name="remixer_icon_style_signal_deck">Набор сігналу</string>
+    <string name="remixer_icon_style_wifi_deck">Набор Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Набор %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">Папераджні стыль</string>
+    <string name="remixer_icon_style_next">Наступны стыль</string>
+    <string name="remixer_icon_style_matched">Падобная пара</string>
+    <string name="remixer_icon_style_mixed">Змешванне</string>
+    <string name="remixer_icon_style_link">Захоўваць адпаведнасць сігналу і Wi-Fi</string>
+    <string name="remixer_icon_style_unlink">Змешваць стылі сігналу і Wi-Fi</string>
+    <string name="remixer_icon_style_level">Моцнасць %1$d</string>
+    <string name="remixer_icon_style_weaker">Слабейшы сігнал</string>
+    <string name="remixer_icon_style_stronger">Мацнейшы сігнал</string>
+    <string name="remixer_icon_style_no_internet">Паказваць без інтэрнэту</string>
+    <string name="remixer_icon_style_apply">"Прымяніць"</string>
+    <string name="remixer_icon_style_applied">Прымянёна</string>
+    <string name="remixer_icon_style_restart_title">Перазапусціць SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Панэль стану перазапуcціцца, каб загрузіць новыя значкі.</string>
+    <string name="remixer_icon_style_sims_title">Асобныя значкі SIM</string>
+    <string name="remixer_icon_style_sims_summary">Кожная SIM-картка мае свой значок у вашым стылі, а не агульны складзены значок Android</string>
+    <string name="remixer_icon_style_restart">"Перазапусціць"</string>
+    <string name="remixer_icon_style_failed">Не ўдалося змяніць значкі</string>
+</resources>

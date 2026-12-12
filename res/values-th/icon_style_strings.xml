@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">ไอคอนสัญญาณและ Wi-Fi</string>
+    <string name="remixer_signal_icon">สัญญาณมือถือ</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">สัญญาณ</string>
+    <string name="remixer_icon_style_stock">มาตรฐาน</string>
+    <string name="remixer_icon_style_signal_deck">ชุดสัญญาณ</string>
+    <string name="remixer_icon_style_wifi_deck">ชุด Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">ชุด%1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">สไตล์ก่อนหน้า</string>
+    <string name="remixer_icon_style_next">สไตล์ถัดไป</string>
+    <string name="remixer_icon_style_matched">คู่ที่ตรงกัน</string>
+    <string name="remixer_icon_style_mixed">ผสมและจับคู่</string>
+    <string name="remixer_icon_style_link">ให้สัญญาณและ Wi-Fi ตรงกันเสมอ</string>
+    <string name="remixer_icon_style_unlink">ผสมสไตล์สัญญาณและ Wi-Fi</string>
+    <string name="remixer_icon_style_level">ความแรง %1$d</string>
+    <string name="remixer_icon_style_weaker">สัญญาณอ่อนลง</string>
+    <string name="remixer_icon_style_stronger">สัญญาณแรงขึ้น</string>
+    <string name="remixer_icon_style_no_internet">แสดงว่าไม่มีอินเทอร์เน็ต</string>
+    <string name="remixer_icon_style_apply">"ใช้"</string>
+    <string name="remixer_icon_style_applied">ใช้แล้ว</string>
+    <string name="remixer_icon_style_restart_title">รีสตาร์ต SystemUI ไหม</string>
+    <string name="remixer_icon_style_restart_message">แถบสถานะจะรีสตาร์ตเพื่อโหลดไอคอนใหม่</string>
+    <string name="remixer_icon_style_sims_title">แยกไอคอนซิม</string>
+    <string name="remixer_icon_style_sims_summary">ซิมแต่ละใบจะมีไอคอนของตัวเองตามสไตล์ที่เลือก แทนที่จะเป็นไอคอนซ้อนของ Android</string>
+    <string name="remixer_icon_style_restart">"รีสตาร์ท"</string>
+    <string name="remixer_icon_style_failed">ไม่สามารถเปลี่ยนไอคอนได้</string>
+</resources>

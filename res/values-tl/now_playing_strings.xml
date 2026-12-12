@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">Icon</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel classic</string>
+    <string name="remixer_now_playing_classic_tag">Mga mas lumang Pixel</string>
+    <string name="remixer_now_playing_art">Album art</string>
+    <string name="remixer_now_playing_art_tag">Cover ng kanta</string>
+    <string name="remixer_now_playing_island">Ginagamit din ito ng island</string>
+    <string name="remixer_now_playing_island_summary">Ang simula ng pill at ang larawan ng card</string>
+    <string name="remixer_now_playing_note">Lumalabas ang album art ilang sandali pagkatapos ng bawat match. Hangga\'t wala pa ito, o kapag walang cover ang kanta, ang icon na Pixel 2026 ang ipapakita.</string>
+</resources>

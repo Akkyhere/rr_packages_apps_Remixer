@@ -65,4 +65,8 @@
         <item>Un alt look la fiecare deblocare</item>
         <item>Un alt look în fiecare zi</item>
     </string-array>
+    <string name="looks_rename">"Redenumește"</string>
+    <string name="looks_part_shortcuts">Scurtături pe ecranul de blocare</string>
+    <string name="looks_shortcuts_swipe">Glisează în sus sau apasă lung ca să folosești</string>
+    <string name="looks_shortcuts_hold">Apasă lung ca să folosești</string>
 </resources>

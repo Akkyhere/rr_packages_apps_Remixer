@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Aikoni"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel ya kawaida</string>
+    <string name="remixer_now_playing_classic_tag">Pixel za zamani</string>
+    <string name="remixer_now_playing_art">Picha ya albamu</string>
+    <string name="remixer_now_playing_art_tag">Jalada la wimbo</string>
+    <string name="remixer_now_playing_island">Kisiwa nacho hukitumia</string>
+    <string name="remixer_now_playing_island_summary">Mwanzo wa kidonge na picha ya kadi</string>
+    <string name="remixer_now_playing_note">Picha ya albamu huonekana baada ya kila mechi. Hadi ifike, au wimbo usipokuwa na jalada, ikoni ya Pixel 2026 hutumika badala yake.</string>
+</resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Starta om låsskärmen?</string>
     <string name="clock_faces_restart_message">Byte mellan systemklockan och egna stilar startar om SystemUI. Skärmen blir mörk en sekund.</string>
     <string name="clock_faces_note">Förhandsvisningarna ritas av SystemUI på din låsskärmsbakgrund. Färg, storlek och position ändrar låsskärmen direkt.</string>
+    <string name="clock_faces_grid">Rutnätsklockor</string>
+    <string name="clock_faces_grid_tower">Datumet över en hög rad.</string>
+    <string name="clock_faces_grid_pillar">Timme över minut. Minuten får den andra färgen.</string>
+    <string name="clock_faces_grid_stagger">Fyra siffror, höger par 46 dp högre.</string>
+    <string name="clock_faces_grid_block">Som Tower utan kolon och med kantiga hörn.</string>
+    <string name="clock_faces_grid_gala">Timmar över minuter i breda serifsiffror.</string>
+    <string name="clock_faces_grid_column">Fyra staplade siffror med datumet i mitten.</string>
+    <string name="clock_faces_grid_marquee">Datumet över en stor centrerad tid.</string>
+    <string name="clock_faces_grid_ledger">Datum, infoline och tid, allt på samma kant.</string>
+    <string name="clock_faces_grid_stack">Timme över minut på samma kant.</string>
+    <string name="clock_faces_grid_ticker">En rad: tid, dag och info, ett stort tunt datum.</string>
+    <string name="clock_faces_grid_card">Dag och info, tiden, sedan ett stort datum.</string>
+    <string name="clock_faces_color_hue">"Nyans"</string>
+    <string name="clock_faces_brightness">"Ljusstyrka"</string>
+    <string name="clock_faces_brightness_value">Ljusstyrka · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Text</string>
+    <string name="clock_faces_weight">Tjocklek</string>
+    <string name="clock_faces_weight_value">Tjocklek · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Tjocklek · Typsnittets egen</string>
+    <string name="clock_faces_weight_drawn">Tjockleken styr linjebredden på de ritade siffrorna.</string>
+    <string name="clock_faces_typeface">Typsnitt</string>
+    <string name="clock_faces_grid_size_hint">Kolumner × rader på låsskärmens rutnät</string>
+    <string name="clock_faces_grid_position">Position</string>
+    <string name="clock_faces_grid_left">"Vänster"</string>
+    <string name="clock_faces_grid_center">Mitten</string>
+    <string name="clock_faces_grid_right">"Höger"</string>
+    <string name="clock_faces_info">Infoline</string>
+    <string name="clock_faces_info_off">"Av"</string>
+    <string name="clock_faces_info_own">Din text</string>
+    <string name="clock_faces_info_countdown">Nedräkning</string>
+    <string name="clock_faces_info_text">Text</string>
+    <string name="clock_faces_info_text_empty">Tryck för att skriva en rad under klockan</string>
+    <string name="clock_faces_info_label">Etikett</string>
+    <string name="clock_faces_info_label_empty">"Inga"</string>
+    <string name="clock_faces_info_date">"Datum"</string>
+    <string name="clock_faces_info_date_empty">Välj dagen att räkna ned till</string>
+    <string name="clock_faces_give_way">Gör plats för aviseringar</string>
+    <string name="clock_faces_give_way_summary">Krymper när aviseringar eller mediaspelaren visas, och glider över till alltid-på-skärmen</string>
+    <string name="clock_faces_give_way_size">Storlek med aviseringar</string>
+    <string name="clock_faces_give_way_size_value">Storlek med aviseringar · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Rutnätsklockor går ner till nästa mindre storlek, om en sådan finns.</string>
+    <string name="clock_faces_aod_title">Alltid-på-vy</string>
+    <string name="clock_faces_aod_same">Samma som låsskärmen</string>
+    <string name="clock_faces_aod_same_desc">Din låsskärmsvy, så som alltid-på-skärmen visar den</string>
+    <string name="clock_faces_aod_system">Systemklockan behåller sitt eget alltid-på-utseende. Välj en egen vy under Klockvyer för att använda en här.</string>
+    <string name="clock_faces_aod_note">Varje vy ritas så som alltid-på-skärmen visar den: vit och något dämpad. Storlek, position, tjocklek och infoline kommer från Klockvyer. Vyn byts in när skärmen går till alltid på och tillbaka när den väcks.</string>
 </resources>

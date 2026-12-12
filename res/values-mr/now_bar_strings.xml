@@ -107,4 +107,11 @@
     <string name="now_bar_glance_settings">Google ॲप सेटिंग्ज</string>
     <string name="now_bar_glance_settings_summary">ॲट अ ग्लान्स आणि त्याचे स्पोर्ट्स कुठे सेट करायचे, जेव्हा हे डिव्हाइसवर Google ॲप देते</string>
     <string name="now_bar_footer">Now Bar मध्ये संगीत सुरू असताना, मोठा लॉक स्क्रीन प्लेयर लपवला जातो. बार स्वाइप करून क्रिया बदला, टॅप करून नियंत्रणे उघडा आणि एखादी क्रिया संपेपर्यंत लपवण्यासाठी दाबून धरा. थांबलेले गाणे बारमधून काढण्यासाठी ते स्वाइप करा.\n\nGoogle ॲपमध्ये तुम्ही फॉलो करत असलेल्या संघांचे लाईव्ह स्कोअर दाखवले जातात. Smartspacer सह तिथे स्पोर्ट्स टार्गेट जोडल्यास त्यांचे स्कोअर येथे दिसतील.</string>
+    <string name="now_bar_modes">व्यत्यय आणू नका आणि मोड</string>
+    <string name="now_bar_modes_summary">सुरू असलेला मोड आणि तो कधी संपेल</string>
+    <string name="now_bar_above_fingerprint">फिंगरप्रिंट सेन्सरच्या वर</string>
+    <string name="now_bar_above_fingerprint_summary">बार फिंगरप्रिंट आयकॉनपासून मोकळा ठेवते</string>
+    <string name="now_bar_show_activities">क्रियाकलाप</string>
+    <string name="now_bar_show_live">लाइव्ह</string>
+    <string name="now_bar_show_device">"डिव्हाइस"</string>
 </resources>

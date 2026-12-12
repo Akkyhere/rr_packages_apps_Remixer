@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">चार्जिङ एनिमेसन</string>
+    <string name="charging_animation_summary">प्लग इन गर्दा एकपटक चल्छ</string>
+    <string name="charging_animation_switch">प्लग इन हुँदा एनिमेट गर्नुहोस्</string>
+    <string name="charging_previous">अघिल्लो शैली</string>
+    <string name="charging_next">अर्को शैली</string>
+    <string name="charging_try">लक स्क्रिनमा प्रयास गर्नुहोस्</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">निर्माता कम्पनीहरू</string>
+    <string name="charging_tab_roms">अन्य ROM हरू</string>
+    <string name="charging_apply">"लागू गर्नुहोस्"</string>
+    <string name="charging_applied">लागू भयो</string>
+    <string name="charging_off">"अफ छ"</string>
+    <string name="charging_off_source">प्लग इन गर्दा केही चल्दैन</string>
+    <string name="charging_style_rr_neon">नियन पुनर्जीवन</string>
+    <string name="charging_style_rr_defib">डिफिब्रिलेटर</string>
+    <string name="charging_style_rr_pulse">पल्स रिङ</string>
+    <string name="charging_style_pixel">Pixel रिपल</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">One UI क्यापसुल</string>
+    <string name="charging_style_hyperos">HyperOS बबल</string>
+    <string name="charging_style_originos">OriginOS अर्ब</string>
+    <string name="charging_style_supercharge">सुपरचार्ज</string>
+    <string name="charging_style_moto">टर्बोपावर</string>
+    <string name="charging_style_nothing">ग्लिफ रिपल</string>
+    <string name="charging_style_bliss_flash">"फ्ल्यास"</string>
+    <string name="charging_style_bliss_glow">ग्लो पल्स</string>
+    <string name="charging_style_bliss_battery">ब्याट्री भर्ने</string>
+    <string name="charging_source_rr">RR मूल</string>
+    <string name="charging_source_oneplus">OnePlus · स्टेजमा स्केच देखिन्छ</string>
+    <string name="charging_source_samsung">Samsung शैली</string>
+    <string name="charging_source_xiaomi">Xiaomi शैली</string>
+    <string name="charging_source_vivo">vivo शैली</string>
+    <string name="charging_source_huawei">Huawei शैली</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"केही पनि होइन"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">सामान्य</string>
+    <string name="charging_speed_fast">"छिटो"</string>
+    <string name="charging_speed_super">अति द्रुत</string>
+    <string name="charging_label_normal">"चार्ज हुँदै छ"</string>
+    <string name="charging_label_fast">"फास्ट चार्जिङ"</string>
+    <string name="charging_label_super">सुपर फास्ट चार्जिङ</string>
+    <string name="charging_effects_title">लक स्क्रिन प्रभावहरू</string>
+    <string name="charging_effects_switch">चार्ज हुँदाका प्रभावहरू</string>
+    <string name="charging_effects_off">"अफ छ"</string>
+    <string name="charging_effects_on">सक्रिय · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Lunaris AOSP द्वारा प्रभावहरू · <xliff:g id="number" example="4">%1$d</xliff:g> मध्ये <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">चार्ज हुँदै · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"लक स्क्रिन"</string>
+    <string name="charging_effects_aod">सधैँ खुला</string>
+    <string name="charging_effects_color">रङ</string>
+    <string name="charging_effects_green">"हरियो"</string>
+    <string name="charging_effects_accent">एक्सेन्ट</string>
+    <string name="charging_effects_rainbow">इन्द्रेणी</string>
+    <string name="charging_effects_opacity">अपारदर्शिता</string>
+    <string name="charging_effects_glow">चमक</string>
+    <string name="charging_effects_image_opacity">छविको अपारदर्शिता</string>
+    <string name="charging_effects_image_strength">छविको प्रवाह</string>
+    <string name="charging_effects_image_n">छवि <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">बबल स्ट्रिम</string>
+    <string name="charging_effect_neon">नियन स्प्रे</string>
+    <string name="charging_effect_beams">किरणहरू</string>
+    <string name="charging_effect_plasma">"प्लाज्मा"</string>
+    <string name="charging_effect_sparks">क्वान्टम स्प्याक्स</string>
+    <string name="charging_effect_nebula">नेब्युला</string>
+    <string name="charging_effect_matrix">डिजिटल म्याट्रिक्स</string>
+    <string name="charging_effect_geoflow">जियोफ्लो</string>
+    <string name="charging_effect_image_flow">छविको प्रवाह</string>
+    <string name="charging_effect_image_lines">छविका रेखाहरू</string>
+</resources>

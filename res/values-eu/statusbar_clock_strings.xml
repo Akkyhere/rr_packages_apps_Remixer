@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline ordu ondoan</string>
     <string name="sb_clock_flatline_summary">RR-ren bihotz-taupada lerroa txipan: musikarekin taupadaka, jakinarazpen bat iristean gorantz doa</string>
+    <string name="sb_privacy_indicators_category">Pribatutasun-adierazleak</string>
+    <string name="sb_mic_camera_indicator_title">Mikrofono eta kamera adierazlea</string>
+    <string name="sb_mic_camera_indicator_summary">Erakutsi adierazle bat aplikazio batek mikrofonoa edo kamera erabiltzen duenean</string>
+    <string name="sb_location_indicator_title">Kokapen adierazlea</string>
+    <string name="sb_location_indicator_summary">Erakutsi adierazle bat aplikazio batek kokapena erabiltzen duenean</string>
+    <string name="sb_projection_indicator_title">Pantaila-partekatze adierazlea</string>
+    <string name="sb_projection_indicator_summary">Erakutsi adierazle bat pantaila partekatzen edo grabatzen denean</string>
 </resources>

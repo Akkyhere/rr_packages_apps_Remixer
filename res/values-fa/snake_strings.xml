@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"مار"</string>
+    <string name="snake_new_game">بازی جدید</string>
+    <string name="snake_level">مرحله</string>
+    <string name="snake_maze">پیچ‌وخم</string>
+    <string name="snake_screen">"صفحه‌نمایش"</string>
+    <string name="snake_top_score">بالاترین امتیاز</string>
+    <string name="snake_maze_none">بدون پیچ‌وخم</string>
+    <string name="snake_maze_box">جعبه</string>
+    <string name="snake_maze_tunnel">تونل</string>
+    <string name="snake_screen_classic">کلاسیک</string>
+    <string name="snake_screen_blue">"آبی"</string>
+    <string name="snake_screen_night">شب</string>
+    <string name="snake_paused">"موقتاً متوقف شد"</string>
+    <string name="snake_continue">"ادامه"</string>
+    <string name="snake_game_over">بازی تمام شد!</string>
+    <string name="snake_your_score">امتیاز شما</string>
+    <string name="snake_new_top">امتیاز جدید بالاترین</string>
+    <string name="snake_top">بالاترین <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">دوباره بازی کن</string>
+    <string name="snake_menu">"منو"</string>
+    <string name="snake_info">مرحلهٔ <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">روی صفحه بکشید تا هدایت کنید، یا از ۲ ۴ ۶ ۸ استفاده کنید</string>
+    <string name="snake_back">بازگشت به Ring sync</string>
+    <string name="snake_key_up">بالا</string>
+    <string name="snake_key_down">پایین</string>
+    <string name="snake_key_left">"چپ"</string>
+    <string name="snake_key_right">"راست"</string>
+    <string name="snake_key_ok">"تأیید"</string>
+</resources>

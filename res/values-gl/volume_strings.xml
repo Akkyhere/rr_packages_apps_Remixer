@@ -3,4 +3,23 @@
     <string name="volume_page_title">Panel de volume</string>
     <string name="volume_page_summary">Neón, Vidro, Pastilla ou RR clásico</string>
     <string name="volume_timeout_title">Ocultar despois de</string>
+    <string name="volume_previous">Aspecto anterior</string>
+    <string name="volume_next">Seguinte aspecto</string>
+    <string name="volume_try">Probar</string>
+    <string name="volume_chip_left">"Esquerdo"</string>
+    <string name="volume_chip_ringer">Timbre</string>
+    <string name="volume_chip_ticks">Marcas</string>
+    <string name="volume_chip_percent">Porcentaxe</string>
+    <string-array name="volume_style_descriptions">
+        <item>O panel orixinal</item>
+        <item>Escuro, cun contorno de acento luminoso</item>
+        <item>Esmerilado e transparente</item>
+        <item>Unha píldora ancha que arrastras, sen asa</item>
+        <item>Na parte superior, cunha barra de acento</item>
+        <item>Coincide coa configuración rápida Bento</item>
+        <item>Coincide coa configuración rápida Shapes</item>
+        <item>Contornos finos e iconas de liña</item>
+        <item>Timbre e controis en dúas tonalidades</item>
+        <item>Sólido, con contornos suaves</item>
+    </string-array>
 </resources>

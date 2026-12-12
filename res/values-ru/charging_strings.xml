@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Анимация зарядки</string>
+    <string name="charging_animation_summary">Проигрывается один раз при подключении</string>
+    <string name="charging_animation_switch">Анимация при подключении</string>
+    <string name="charging_previous">Предыдущий стиль</string>
+    <string name="charging_next">Следующий стиль</string>
+    <string name="charging_try">Проверить на заблокированном экране</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Производители</string>
+    <string name="charging_tab_roms">Другие ROM</string>
+    <string name="charging_apply">"Применить"</string>
+    <string name="charging_applied">Применён</string>
+    <string name="charging_off">"Отключено"</string>
+    <string name="charging_off_source">При подключении ничего не воспроизводится</string>
+    <string name="charging_style_rr_neon">Неоновое возрождение</string>
+    <string name="charging_style_rr_defib">Дефибриллятор</string>
+    <string name="charging_style_rr_pulse">Пульсирующее кольцо</string>
+    <string name="charging_style_pixel">Пиксельная рябь</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">Капсула One UI</string>
+    <string name="charging_style_hyperos">Пузыри HyperOS</string>
+    <string name="charging_style_originos">Сфера OriginOS</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Рябь Glyph</string>
+    <string name="charging_style_bliss_flash">"Вспышка"</string>
+    <string name="charging_style_bliss_glow">Свечение пульса</string>
+    <string name="charging_style_bliss_battery">Заливка батареи</string>
+    <string name="charging_source_rr">Оригинал RR</string>
+    <string name="charging_source_oneplus">OnePlus · на экране показан эскиз</string>
+    <string name="charging_source_samsung">Стиль Samsung</string>
+    <string name="charging_source_xiaomi">Стиль Xiaomi</string>
+    <string name="charging_source_vivo">Стиль vivo</string>
+    <string name="charging_source_huawei">Стиль Huawei</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">Ничего</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Обычная</string>
+    <string name="charging_speed_fast">Быстрый</string>
+    <string name="charging_speed_super">Очень быстро</string>
+    <string name="charging_label_normal">"Зарядка"</string>
+    <string name="charging_label_fast">"Быстрая зарядка"</string>
+    <string name="charging_label_super">Быстрая зарядка</string>
+    <string name="charging_effects_title">Эффекты заблокированного экрана</string>
+    <string name="charging_effects_switch">Эффекты при зарядке</string>
+    <string name="charging_effects_off">"Отключено"</string>
+    <string name="charging_effects_on">Вкл · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Эффекты от Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> из <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Зарядка · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Заблокированный экран"</string>
+    <string name="charging_effects_aod">Всегда включён</string>
+    <string name="charging_effects_color">Цвет</string>
+    <string name="charging_effects_green">"Зеленый"</string>
+    <string name="charging_effects_accent">Акцент</string>
+    <string name="charging_effects_rainbow">Радуга</string>
+    <string name="charging_effects_opacity">Непрозрачность</string>
+    <string name="charging_effects_glow">Свечение</string>
+    <string name="charging_effects_image_opacity">Прозрачность изображения</string>
+    <string name="charging_effects_image_strength">Поток изображения</string>
+    <string name="charging_effects_image_n">Изображение <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Поток пузырей</string>
+    <string name="charging_effect_neon">Неоновый спрей</string>
+    <string name="charging_effect_beams">Лучи</string>
+    <string name="charging_effect_plasma">"Плазма"</string>
+    <string name="charging_effect_sparks">Квантовые искры</string>
+    <string name="charging_effect_nebula">Туманность</string>
+    <string name="charging_effect_matrix">Цифровая матрица</string>
+    <string name="charging_effect_geoflow">Геопоток</string>
+    <string name="charging_effect_image_flow">Поток изображения</string>
+    <string name="charging_effect_image_lines">Линии изображения</string>
+</resources>

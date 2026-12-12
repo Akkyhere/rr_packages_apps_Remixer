@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Meldingen van een app toevoegen</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · tik om te wijzigen, houd ingedrukt voor de randkleur</string>
     <string name="haptic_remix_no_contacts">Geen nummer ontvangen van Contacten</string>
+    <string name="haptic_remix_app_edge_color">Randlicht voor <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

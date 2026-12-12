@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">ଲଞ୍ଚର</string>
+    <string name="quick_switch_title">ଦ୍ରୁତ ସୁଇଚ</string>
+    <string name="quick_switch_intro">ଆପଣଙ୍କ ହୋମ ସ୍କ୍ରିନ ଓ ବର୍ତ୍ତମାନର ଆପ ଏକ ସମୟରେ ଗୋଟିଏ ଲଞ୍ଚରରୁ ଆସେ।</string>
+    <string name="quick_switch_rr_launcher">RR ଲଞ୍ଚର</string>
+    <string name="quick_switch_pixel_launcher">Pixel ଲଞ୍ଚର</string>
+    <string name="quick_switch_in_use">"ବ୍ୟବହାରରେ ଅଛି"</string>
+    <string name="quick_switch_selected">"ଚୟନ କରାଯାଇଛି"</string>
+    <string name="quick_switch_double_tap_title">ଡବଲ ଟ୍ୟାପ କରି ସ୍ଲିପ କରନ୍ତୁ</string>
+    <string name="quick_switch_double_tap_summary">ହୋମ ସ୍କ୍ରିନର ଖାଲି ସ୍ଥାନରେ</string>
+    <string name="quick_switch_hide_pill_title">ଜେଶ୍ଚର ପିଲ ଲୁଚାନ୍ତୁ</string>
+    <string name="quick_switch_foot">ପ୍ରତ୍ୟେକ ଲଞ୍ଚର ନିଜର ହୋମ ସ୍କ୍ରିନ ରଖେ। ନିଅନ ଆଇକନ, ସ୍ଲିମ ଏବଂ ସ୍ପିନ ବର୍ତ୍ତମାନର RR ଲଞ୍ଚର ସହିତ ରହିବ।</string>
+    <string name="quick_switch_restart_into">ପୁନରାରମ୍ଭ କରି <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> କୁ ବଦଳାଇବେ?</string>
+    <string name="quick_switch_confirm_message">ବଦଳାଇବା ପାଇଁ ଫୋନ ନିଜର ସିଷ୍ଟମ ପୁନଃ ଆରମ୍ଭ କରିବ। ଖୋଲା ଥିବା ଏପ ବନ୍ଦ ହେବ। ଆପଣ ଫେରିଲେ ଆପଣଙ୍କର <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> ହୋମ ସ୍କ୍ରିନ ସେଭ ହୋଇ ରହିବ।</string>
+    <string name="quick_switch_confirm_restart">"ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ"</string>
+</resources>

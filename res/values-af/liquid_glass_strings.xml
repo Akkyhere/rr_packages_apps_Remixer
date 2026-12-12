@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Solied in Batterybespaarder</string>
     <string name="liquid_glass_battery_saver_summary">Skakel glas af terwyl Batterybespaarder aan is</string>
     <string name="liquid_glass_footer">Glas skakel ook af terwyl die foon baie warm is.</string>
+    <string name="liquid_glass_island_title">RR-eiland</string>
+    <string name="liquid_glass_island_summary">Die pil en sy kaarte, wanneer die eiland se voorkoms Glas is</string>
+    <string name="liquid_glass_folders_title">Tuisskerm-vouers</string>
+    <string name="liquid_glass_folders_summary">Vouers terwyl hulle oop is</string>
+    <string name="liquid_glass_folder_cards_title">Tuisskermmapkaarte</string>
+    <string name="liquid_glass_folder_cards_summary">Toe mappe op die tuisskerm en dok</string>
+    <string name="liquid_glass_folder_cards_category">Mapkaarte</string>
+    <string name="liquid_glass_folder_card_opacity_title">Ondoorsigtigheid</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Hoeveel die kaarte die muurpapier bedek, met of sonder glas</string>
 </resources>

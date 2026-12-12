@@ -3,4 +3,23 @@
     <string name="volume_page_title">Səs paneli</string>
     <string name="volume_page_summary">Neon, Şüşə, Həb və ya Klassik RR</string>
     <string name="volume_timeout_title">Bundan sonra gizlət</string>
+    <string name="volume_previous">Əvvəlki görünüş</string>
+    <string name="volume_next">Növbəti görünüş</string>
+    <string name="volume_try">Sınayın</string>
+    <string name="volume_chip_left">"Sol"</string>
+    <string name="volume_chip_ringer">Zəng səsi</string>
+    <string name="volume_chip_ticks">Onay işarələri</string>
+    <string name="volume_chip_percent">Faiz</string>
+    <string-array name="volume_style_descriptions">
+        <item>Standart panel</item>
+        <item>Qaranlıq, parlayan vurğu konturu ilə</item>
+        <item>Matlaşdırılmış və şəffaf</item>
+        <item>Sürüşdürülən tək geniş düymə, dəstəksiz</item>
+        <item>Yuxarıda, vurğu zolağı ilə</item>
+        <item>Bento sürətli ayarlarına uyğun</item>
+        <item>Shapes sürətli ayarlarına uyğun</item>
+        <item>Nazik konturlar və xətt işarələri</item>
+        <item>Zəng səsi və sürüşdürücülər iki tonda</item>
+        <item>Bərk, yumşaq konturlarla</item>
+    </string-array>
 </resources>

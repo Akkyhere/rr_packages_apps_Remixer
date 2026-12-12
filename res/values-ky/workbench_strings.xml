@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Иш тактасы</string>
+    <string name="workbench_settings_summary">Бир экранда акыркы беш колдонмого чейин</string>
+    <string name="workbench_feature">Иш тактасы</string>
+    <string name="workbench_feature_summary">Акыркы колдонмолорду бир экранда бирге колдонуңуз</string>
+    <string name="workbench_stage_off">Workbench өчүк</string>
+    <string name="workbench_stage_left">Солдогу тилке</string>
+    <string name="workbench_stage_top">Үстүңкү тилке</string>
+    <string name="workbench_stage_flat">Жалпак кичинекей терезелер</string>
+    <string name="workbench_stage_clipped">Кесилген кичинекей терезелер</string>
+    <string name="workbench_stage_tilted">Кыйшайган кичинекей терезелер</string>
+    <string name="workbench_layout">Демейки жайгашуу</string>
+    <string name="workbench_layout_left">Солдо</string>
+    <string name="workbench_layout_left_summary">Мамычада кичинекей терезелер</string>
+    <string name="workbench_layout_top">Үстүндө</string>
+    <string name="workbench_layout_top_summary">Катарда кичинекей терезелер</string>
+    <string name="workbench_windows">Кичинекей терезелер</string>
+    <string name="workbench_windows_flat">Жалпак</string>
+    <string name="workbench_windows_clipped">Кесилген</string>
+    <string name="workbench_windows_tilted">Кыйшайган</string>
+    <string name="workbench_ways_in">Кирүү жолдору</string>
+    <string name="workbench_recents_menu">Акыркылар менюсу</string>
+    <string name="workbench_recents_menu_summary">Колдонмонун менюсунан workbench\'ке жөнөтүү</string>
+    <string name="workbench_tile_title">Ыкчам параметрлердин плиткасы</string>
+    <string name="workbench_tile_summary">Ыкчам параметрлерде Workbench плиткасы</string>
+    <string name="workbench_shortcut_title">Башкы экрандын жарлыгы</string>
+    <string name="workbench_shortcut_summary">Башкы экранда Workbench сүрөтчөсү</string>
+    <string name="workbench_shortcut_unavailable">Бул иштеткич жарлыктарды кадай албайт</string>
+    <string name="workbench_add">Кошуу</string>
+    <string name="workbench_added">Кошулду</string>
+    <string name="workbench_tile_adding">Workbench ыкчам параметрлерге кошулууда</string>
+    <string name="workbench_shortcut_off">Workbench өчүк</string>
+    <string name="workbench_shortcut_request">Workbench жарлыгы кайда коюлсун, тандаңыз</string>
+    <string name="workbench_add_failed">Ал жолду кошуу мүмкүн болгон жок</string>
+    <string name="workbench_save_failed">Workbench жөндөөсүн сактоо мүмкүн болгон жок</string>
+</resources>

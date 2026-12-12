@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Depth wallpaper</string>
+    <string name="depth_summary">Ilagay ang paksa ng iyong larawan sa harap ng orasan</string>
+    <string name="depth_use">Gamitin ang depth wallpaper</string>
+    <string name="depth_stage_description">Preview ng lock screen. I-tap para ulitin ang paggising</string>
+    <string name="depth_remix">I-remix ito</string>
+    <string name="depth_wake">Gising</string>
+    <string name="depth_tilt_stepper">Ikiling <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Mas kaunting ikiling</string>
+    <string name="depth_tilt_more">Mas maraming ikiling</string>
+    <string name="depth_live">Live</string>
+    <string name="depth_legend_clock">"Orasan"</string>
+    <string name="depth_legend_subject">Paksa</string>
+    <string name="depth_legend_wall">Pader</string>
+    <string name="depth_legend_unit">dp sa pinakamalaking ikiling</string>
+    <string name="depth_clock">"Orasan"</string>
+    <string name="depth_clock_summary">Anumang lock screen clock, akma sa iyong paksa</string>
+    <string name="depth_clock_behind">Nasa likod ng paksa</string>
+    <string name="depth_tag_depth">Lalim</string>
+    <string name="depth_tag_yours">Iyo</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · nasa harap</string>
+    <string name="depth_adjust">Ayusin ang orasan</string>
+    <string name="depth_adjust_none">Kung saan karaniwang nakalagay ang mukha</string>
+    <string name="depth_adjust_down">pababa <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">pataas <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">pakanan <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">pakaliwa <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Tapos na"</string>
+    <string name="depth_adjust_size">"Laki"</string>
+    <string name="depth_adjust_fit">Akma sa paksa</string>
+    <string name="depth_adjust_canvas">Lock screen clock. I-drag para ilipat, o i-drag ang kanyang sulok para baguhin ang laki</string>
+    <string name="depth_adjust_move_up">Ilipat pataas ang orasan</string>
+    <string name="depth_adjust_move_down">Ilipat pababa ang orasan</string>
+    <string name="depth_adjust_move_left">Ilipat pakaliwa ang orasan</string>
+    <string name="depth_adjust_move_right">Ilipat pakanan ang orasan</string>
+    <string name="depth_framing_stacked">Nakasalansan</string>
+    <string name="depth_framing_framed">May frame</string>
+    <string name="depth_framing_in_front">Nasa harap</string>
+    <string name="depth_depth">Lalim</string>
+    <string name="depth_tilt">3D tilt</string>
+    <string name="depth_tilt_summary">Ang gyro ay nagpapadulas ng orasan sa likod ng paksa</string>
+    <string name="depth_tilt_value">orasan ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Naka-off"</string>
+    <string name="depth_tilt_subtle">Banayad</string>
+    <string name="depth_tilt_strong">Malakas</string>
+    <string name="depth_fade">Pagkupas sa ibaba</string>
+    <string name="depth_fade_summary">Pinaghahalo ang paksa sa bahagi ng widgets · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Naka-off · tatakbo ang paksa hanggang sa ibaba</string>
+    <string name="depth_opacity">Opacity ng paksa</string>
+    <string name="depth_opacity_summary">Ibaba ito para makita ang orasan · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Galaw</string>
+    <string name="depth_aod_reveal">AOD reveal</string>
+    <string name="depth_aod_reveal_summary">Mananatiling madilim ang paksa na may accent na manipis na linya; ang paggising ay magpapakita ng larawan sa paligid nito</string>
+    <string name="depth_unlock_lift">Unlock lift</string>
+    <string name="depth_unlock_lift_summary">Umaangat at kumukupas ang cut-out habang nagu-unlock</string>
+    <string name="depth_subject">Paksa</string>
+    <string name="depth_subject_ready">Gupitin para sa wallpaper na ito</string>
+    <string name="depth_subject_stale">Gupitin para sa mas lumang wallpaper</string>
+    <string name="depth_subject_none">Pumili ng cut-out na larawan</string>
+    <string name="depth_remove">Alisin ang paksa</string>
+    <string name="depth_remove_summary">Babalik ang lock screen sa payak na larawan</string>
+    <string name="depth_remove_title">Alisin ang paksa?</string>
+    <string name="depth_remove_message">Mao-off ang depth wallpaper hanggang muli kang gumupit ng paksa.</string>
+    <string name="depth_footer">Laging nasa ibabaw ng paksa ang widgets, Now Bar at mga notification. Kumukupas ang paksa kapag hinila mo pababa ang shade.</string>
+    <string name="depth_notice_none_title">Pumili muna ng paksa</string>
+    <string name="depth_notice_none">Gupitin ang paksa sa iyong lock screen na larawan para ilagay ito sa harap ng orasan.</string>
+    <string name="depth_notice_stale_title">Nagbago ang wallpaper.</string>
+    <string name="depth_notice_stale">Gupitin muli ang paksa.</string>
+    <string name="depth_notice_unsupported_title">Hindi available ang depth</string>
+    <string name="depth_notice_service_title">Hindi ma-load ang lock screen</string>
+    <string name="depth_retry">"Subukan ulit"</string>
+    <string name="depth_studio_title">I-edit ang paksa</string>
+    <string name="depth_share_label">Itakda bilang depth subject</string>
+    <string name="depth_studio_canvas">Subject editor. I-drag ang handle para ihambing ang bago at pagkatapos</string>
+    <string name="depth_close">Isara</string>
+    <string name="depth_reset">"I-reset"</string>
+    <string name="depth_before">Bago</string>
+    <string name="depth_after">Pagkatapos</string>
+    <string name="depth_tool_auto">Auto cut</string>
+    <string name="depth_tool_add">Idagdag</string>
+    <string name="depth_tool_erase">"Burahin"</string>
+    <string name="depth_tool_soft">Lambot</string>
+    <string name="depth_tool_move">"Ilipat"</string>
+    <string name="depth_tool_undo">"I-undo"</string>
+    <string name="depth_move_hint">I-drag para iayos</string>
+    <string name="depth_lined_up">Nakaayon sa larawan</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · dumidikit para tumugma</string>
+    <string name="depth_move_empty">Pumili ng cut-out sa ibaba para ilagay ito</string>
+    <string name="depth_smaller">"Mas maliit"</string>
+    <string name="depth_bigger">Mas malaki</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Add brush</string>
+    <string name="depth_erase_brush">Erase brush</string>
+    <string name="depth_softness">Lambot ng gilid</string>
+    <string name="depth_import">Gumamit ng cut-out na larawan</string>
+    <string name="depth_import_none">PNG na may transparent na background</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · may nakitang alpha</string>
+    <string name="depth_import_current">Kasalukuyang paksa</string>
+    <string name="depth_import_image">"Larawan"</string>
+    <string name="depth_pick">Pumili</string>
+    <string name="depth_replace">"Palitan"</string>
+    <string name="depth_apply">"Ilapat"</string>
+    <string name="depth_saving">Sine-save…</string>
+    <string name="depth_saved">Na-save ang paksa</string>
+    <string name="depth_loading">Nilo-load ang wallpaper…</string>
+    <string name="depth_canvas_empty">Pumili ng cut-out na larawan sa ibaba, o ipinta ang paksa gamit ang Add</string>
+    <string name="depth_canvas_empty_auto">I-tap ang Auto cut, o pumili ng cut-out na larawan sa ibaba</string>
+    <string name="depth_auto_working">Hinahanap ang paksa…</string>
+    <string name="depth_auto_none">Walang nakitang paksa. Subukan ang cut-out na larawan.</string>
+    <string name="depth_auto_failed">Hindi gumana ang Auto cut. Subukan ang cut-out na larawan.</string>
+    <string name="depth_no_alpha">Walang transparent na background ang larawang ito. Gumamit ng cut-out: kopyahin ang paksa sa Photos o Gallery, o alisin ang background sa anumang editor</string>
+    <string name="depth_bad_image">Hindi mabuksan ang larawang iyon</string>
+    <string name="depth_empty_image">Ganap na transparent ang larawang iyon</string>
+    <string name="depth_error_invalid">Hindi ma-save ang paksa. Subukan muli</string>
+    <string name="depth_error_empty">Walang napiling bahagi. Magdagdag muna ng ilang bahagi ng larawan</string>
+    <string name="depth_error_stale">Nagbago ang wallpaper habang nag-e-edit ka. Buksan muli ang I-edit ang paksa</string>
+    <string name="depth_error_unsupported">Kailangan ng depth ng larawan bilang lock screen wallpaper</string>
+    <string name="depth_error_service">Hindi sumagot ang System UI. Subukan muli</string>
+</resources>

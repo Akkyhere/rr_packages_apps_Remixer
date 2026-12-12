@@ -3,4 +3,23 @@
     <string name="volume_page_title">Panel glasnoće</string>
     <string name="volume_page_summary">Neon, Staklo, Kapsula ili Classic RR</string>
     <string name="volume_timeout_title">Sakrij nakon</string>
+    <string name="volume_previous">Prethodni look</string>
+    <string name="volume_next">Sljedeći look</string>
+    <string name="volume_try">Isprobaj</string>
+    <string name="volume_chip_left">"Lijevo"</string>
+    <string name="volume_chip_ringer">Zvono</string>
+    <string name="volume_chip_ticks">Oznake</string>
+    <string name="volume_chip_percent">Postotak</string>
+    <string-array name="volume_style_descriptions">
+        <item>Standardni panel</item>
+        <item>Tamno, sa svijetlim obrisom akcenta</item>
+        <item>Mutno i prozirno</item>
+        <item>Jedna široka pilula koju povlačiš, bez ručice</item>
+        <item>Pri vrhu, sa trakom akcenta</item>
+        <item>Odgovara Bento brzim postavkama</item>
+        <item>Odgovara Shapes brzim postavkama</item>
+        <item>Tanki obrisi i linijske ikone</item>
+        <item>Zvono i klizači u dvije nijanse</item>
+        <item>Puno, sa mekim obrisima</item>
+    </string-array>
 </resources>

@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Rreshti i mjeteve</string>
     <string name="sidebar_tools_summary">Pamja e ekranit dhe elektrik i dorës nën aplikacionet e tua</string>
     <string name="sidebar_footer">Doreza është një vijë e hollë me ngjyrën e theksit; tërhiqe për ta zhvendosur përgjatë skajit. Me navigimin me gjeste mbulon vetëm pjesën e vet të skajit, ndërsa prapa funksionon kudo tjetër.</string>
+    <string name="pie_category_where">Ku hapet</string>
+    <string name="pie_category_look">Pamja</string>
+    <string name="three_finger_swipe_title">Rrëshqitje me tre gishta poshtë</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Asnjë veprim</item>
+        <item>"Pamja e ekranit"</item>
+        <item>Pamje e pjesshme e ekranit</item>
+        <item>"Aplikacionet e fundit"</item>
+        <item>Aplikacioni i përdorur së fundmi</item>
+        <item>"Ekrani i ndarë"</item>
+        <item>"Hap kamerën"</item>
+        <item>Luaj ose pauzo muzikën</item>
+        <item>Ndrysho modalitetin e ziles</item>
+        <item>"Çaktivizo ekranin"</item>
+        <item>"Asistenti"</item>
+    </string-array>
 </resources>

@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"שינוי"</string>
     <string name="now_bar_glance_settings">הגדרות אפליקציית Google</string>
     <string name="now_bar_glance_settings_summary">המקום שבו מוגדרים \'במבט מהיר\' והספורט שלו, כשאפליקציית Google מציעה אותם במכשיר הזה</string>
+    <string name="now_bar_modes">נא לא להפריע ומצבים</string>
+    <string name="now_bar_modes_summary">המצב הפעיל ומתי הוא מסתיים</string>
+    <string name="now_bar_above_fingerprint">מעל חיישן טביעות האצבע</string>
+    <string name="now_bar_above_fingerprint_summary">שומר על השורה נקייה מסמל טביעת האצבע</string>
+    <string name="now_bar_show_activities">פעילויות</string>
+    <string name="now_bar_show_live">חי</string>
+    <string name="now_bar_show_device">"מכשיר"</string>
 </resources>

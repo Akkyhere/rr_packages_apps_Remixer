@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Показывать погоду на циферблатах, где для неё есть место</string>
     <string name="remixer_weather_service">Сервис погоды</string>
     <string name="remixer_weather_page_summary">Погода на экране блокировки и что показывать</string>
+    <string name="weather_category_source">Источник</string>
 </resources>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Island</string>
+    <string name="island_summary">Mga live activity sa paligid ng camera</string>
+    <string name="island_show">Ipakita ang island</string>
+    <string name="island_preview">Preview: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Lahat"</string>
+    <string name="island_size">"Laki"</string>
+    <string name="island_pill">Pill</string>
+    <string name="island_pill_summary">Gaano kahaba ang island. Ang 100 ang karaniwan</string>
+    <string name="island_thickness">Kapal</string>
+    <string name="island_thickness_summary">Gaano kataas ang island. Kapag mas mababa, mas payat ito</string>
+    <string name="island_lens">Cutout ng camera</string>
+    <string name="island_lens_summary">Ang bilog sa paligid ng camera cutout. Ang 100 ay tumutugma sa cutout, at nananatili itong natatakpan</string>
+    <string name="island_look">Look</string>
+    <string name="island_rim">Kulay ng gilid</string>
+    <string name="island_apply">"Ilapat"</string>
+    <string name="island_applied">Nailapat</string>
+    <string name="island_sweep">Sweep</string>
+    <string name="island_surface">Surface</string>
+    <string name="island_rim_strength">Lakas ng glow ng gilid</string>
+    <string name="island_rim_strength_summary">Intensity ng outline sa paligid ng pill at nakabukas na card</string>
+    <string name="island_card_density">Density ng card</string>
+    <string name="island_motion">Galaw at mga galaw</string>
+    <string name="island_motion_summary">Kapag bumalik ka sa home mula sa app nito</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Hihiwalay ang pangalawang activity bilang bubble</string>
+    <string name="island_card_swipe">Sideways swipe ng card</string>
+    <string name="island_bubble_swipe">Sideways swipe ng bubble</string>
+    <string name="island_tap_action">Aksyon sa tap</string>
+    <string name="island_hold_action">Aksyon sa long press</string>
+    <string name="island_card_timeout">Awtomatikong pag-collapse ng card</string>
+    <string name="island_sweep_category">Sweep sa gilid</string>
+    <string name="island_sweep_glow">Glow ng sweep sa status</string>
+    <string name="island_sweep_glow_summary">Maikling pag-ikot ng ilaw sa gilid sa mga piling event ng island</string>
+    <string name="island_sweep_color">Kulay ng sweep</string>
+    <string name="island_sweep_style">Estilo ng sweep</string>
+    <string name="island_sweep_events">Mga trigger ng sweep</string>
+    <string name="island_shows">Ano ang ipinapakita</string>
+    <string name="island_shows_ringer">Ringer</string>
+    <string name="island_calls_messages">Mga tawag at mensahe</string>
+    <string name="island_photo_first">Larawan muna</string>
+    <string name="island_photo_first_summary">Larawan ng tumatawag o nagpadala sa loob ng 3 s, saka ang icon ng app</string>
+    <string name="island_messages_popup">Mga mensahe sa halip na pop-up</string>
+    <string name="island_messages_popup_summary">Lalabas ang mga usapan sa island, hindi bilang heads-up</string>
+    <string name="island_message_preview">Preview ng mensahe</string>
+    <string name="island_message_preview_summary">Ipakita kung ano ang sinasabi ng mensahe, hindi lang kung sino ang nagpadala</string>
+    <string name="island_all_popups">Lahat ng pop-up notification</string>
+    <string name="island_all_popups_summary">Ilipat ang heads-up alert sa island gamit ang safe filter</string>
+    <string name="island_extras">Mga dagdag sa card</string>
+    <string name="island_music_art_blur">Malabong album backdrop</string>
+    <string name="island_music_art_blur_summary">Malambot na cover art tint sa likod ng Music card</string>
+    <string name="island_charging_persistent">Manatili habang nagcha-charge</string>
+    <string name="island_charging_persistent_summary">Manatili sa status bar hanggang matanggal sa charger</string>
+    <string name="island_buds_persistent">Panatilihin ang earbuds sa island</string>
+    <string name="island_buds_persistent_summary">Naka-off: maikling toast ng koneksyon ang lalabas; naka-on: mananatili habang nakakonekta</string>
+    <string name="island_battery">"Baterya"</string>
+    <string name="island_calm_bars">Kalmadong bar</string>
+    <string name="island_calm_bars_summary">Hindi gumagalaw ang music bar at may kulay ng album</string>
+    <string name="island_hide_fullscreen">Itago sa fullscreen na app</string>
+    <string name="island_hide_fullscreen_summary">Pinapanatili ng laro at video ang buong screen</string>
+    <string name="island_fullscreen_mode">Kilos sa fullscreen</string>
+    <string name="island_hide_landscape">Itago sa landscape</string>
+    <string name="island_footer">Walang gumuguhit kapag walang nagbabago. Tumitick ang timer kada segundo, at isang beses lang kapag nakikita mo ang mga ito.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Glass</item>
+        <item>Neon</item>
+        <item>Ghost</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Aktibidad"</item>
+        <item>Accent</item>
+        <item>"Gray"</item>
+        <item>"Naka-off"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dynamic Monet Tint</item>
+        <item>Pitch AMOLED Black</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Compact</item>
+        <item>Karaniwan</item>
+        <item>Maluwag</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Fly-in</item>
+        <item>Lift</item>
+        <item>Absorb</item>
+        <item>"Naka-off"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Smart (i-dismiss ang isa, i-page ang marami)</item>
+        <item>Laging i-dismiss</item>
+        <item>Magpalit ng card lang</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"I-dismiss"</item>
+        <item>Palitan ang main pill</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Nakabukas na card</item>
+        <item>"Buksan ang app"</item>
+        <item>Pangunahing aksyon (play/pause)</item>
+        <item>I-minimize sa ring</item>
+        <item>"I-dismiss"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Naka-off"</item>
+        <item>"5 segundo"</item>
+        <item>8 segundo</item>
+        <item>"15 segundo"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Kulay ng activity / album</item>
+        <item>Kulay ng accent</item>
+        <item>Prism spectrum</item>
+        <item>Purong puti</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Crisp (0.9 s)</item>
+        <item>Balanced (1.2 s)</item>
+        <item>Silky (1.8 s)</item>
+        <item>Double orbit</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Mga bagong alerto"</item>
+        <item>Pagpalit ng track</item>
+        <item>"Nagcha-charge"</item>
+        <item>Pagbukas ng card</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Itago lahat</item>
+        <item>Mga tawag at kritikal na alerto lang</item>
+        <item>Ghost camera ring lang</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Musika"</item>
+        <item>Mensahe</item>
+        <item>Timer</item>
+        <item>Tawag</item>
+        <item>"Nagcha-charge"</item>
+        <item>Score</item>
+        <item>"I-unlock"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Musika"</item>
+        <item>"Mga Mensahe"</item>
+        <item>"Mga Tawag"</item>
+        <item>Mga Timer</item>
+        <item>Stopwatch</item>
+        <item>"Pag-record ng screen"</item>
+        <item>"Nagcha-charge"</item>
+        <item>Mga live na iskor</item>
+        <item>Nabigasyon</item>
+        <item>Mga Live Update</item>
+        <item>Voice rec</item>
+        <item>"I-unlock"</item>
+        <item>Alert slider</item>
+        <item>Flashlight</item>
+        <item>"Mga Download"</item>
+        <item>Earbuds</item>
+        <item>"Hotspot"</item>
+        <item>VPN</item>
+        <item>"Nagpi-play Ngayon"</item>
+        <item>"I-cast"</item>
+        <item>"Paubos na ang baterya"</item>
+        <item>"Huwag Istorbohin"</item>
+        <item>Clipboard</item>
+    </string-array>
+</resources>

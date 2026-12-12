@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"နောက်ခံ"</string>
+    <string name="glass_preview_background_light">"နည်း"</string>
+    <string name="glass_preview_background_lines">မျဉ်းများ</string>
+    <string name="glass_preview_buttons">"ခလုတ်များ"</string>
+    <string name="glass_preview_panels">"အကန့်များ"</string>
+    <string name="glass_preview_now_playing">ယခုဖွင့်နေသည်</string>
+    <string name="glass_preview_tile_internet">"အင်တာနက်"</string>
+    <string name="glass_preview_channel">Liquid Glass အစမ်းကြည့်ရှုမှု</string>
+    <string name="glass_preview_sample_text">ဤသည်မှာ နမူနာ အကြောင်းကြားချက် ဖြစ်သည်</string>
+    <string name="glass_melt_try_title">အရည်ပျော်ခြင်း စမ်းကြည့်ပါ</string>
+    <string name="glass_melt_try_hint">အမှတ်များကို တစ်ခုနှင့်တစ်ခု ဆွဲပေါင်းပါ။ ပြီးလျှင် နောက်သို့ ပြန်သွားပါ</string>
+</resources>

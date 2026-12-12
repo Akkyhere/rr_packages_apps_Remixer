@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Màu biểu tượng</string>
+    <string name="icon_colors_default">"Mặc định"</string>
+    <string name="icon_colors_accent">Nhấn mạnh</string>
+    <string name="icon_colors_custom">Tùy chỉnh</string>
+    <string name="icon_colors_wallpaper">"Hình nền"</string>
+    <string name="icon_colors_app">Ứng dụng màu trắng</string>
+    <string name="icon_colors_lock">"Màn hình khóa"</string>
+    <string name="icon_colors_lock_summary">Biểu tượng, tên nhà mạng và pin trên màn hình khóa</string>
+    <string name="icon_colors_shade">Tiêu đề thanh thông báo</string>
+    <string name="icon_colors_shade_summary">Đồng hồ, biểu tượng và pin phía trên Cài đặt nhanh</string>
+    <string name="icon_colors_warnings">Cảnh báo pin</string>
+    <string name="icon_colors_warnings_summary">Xanh khi sạc, đỏ khi yếu, cam khi tiết kiệm</string>
+    <string name="icon_colors_hue">"Màu sắc"</string>
+    <string name="icon_colors_pick">Chọn màu bất kỳ</string>
+    <string name="icon_colors_pick_summary">Màu nào cũng được. Thanh sáng và tối sẽ nhận một sắc thái của màu đó, vẫn dễ đọc.</string>
+    <string name="icon_colors_parts">Tô màu các mục này</string>
+    <string name="icon_colors_clock">Đồng hồ</string>
+    <string name="icon_colors_notifications">"Thông báo"</string>
+    <string name="icon_colors_signal">Tín hiệu di động</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Pin"</string>
+    <string name="icon_colors_other">Biểu tượng khác</string>
+    <string name="icon_colors_traffic">Lưu lượng mạng</string>
+    <string name="icon_colors_note">Áp dụng ngay, không cần khởi động lại System UI. Tín hiệu và Wi-Fi giữ kiểu đã chọn trong Biểu tượng tín hiệu &amp; Wi-Fi.</string>
+</resources>

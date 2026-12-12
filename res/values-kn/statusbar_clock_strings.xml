@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">ಸಮಯದ ಪಕ್ಕ Flatline</string>
     <string name="sb_clock_flatline_summary">ಚಿಪ್ ಒಳಗೆ RR ನ ಹೃದಯ ಬಡಿತದ ರೇಖೆ: ಸಂಗೀತಕ್ಕೆ ಬಡಿಯುತ್ತದೆ, ನೋಟಿಫಿಕೇಶನ್ ಬಂದಾಗ ಏರುತ್ತದೆ</string>
+    <string name="sb_privacy_indicators_category">ಗೌಪ್ಯತೆ ಸೂಚಕಗಳು</string>
+    <string name="sb_mic_camera_indicator_title">ಮೈಕ್ ಮತ್ತು ಕ್ಯಾಮೆರಾ ಸೂಚಕ</string>
+    <string name="sb_mic_camera_indicator_summary">ಆ್ಯಪ್ ಮೈಕ್ ಅಥವಾ ಕ್ಯಾಮೆರಾ ಬಳಸಿದಾಗ ಸೂಚಕ ತೋರಿಸಿ</string>
+    <string name="sb_location_indicator_title">ಸ್ಥಳ ಸೂಚಕ</string>
+    <string name="sb_location_indicator_summary">ಆ್ಯಪ್ ಸ್ಥಳವನ್ನು ಬಳಸಿದಾಗ ಸೂಚಕ ತೋರಿಸಿ</string>
+    <string name="sb_projection_indicator_title">ಸ್ಕ್ರೀನ್ ಹಂಚಿಕೆ ಸೂಚಕ</string>
+    <string name="sb_projection_indicator_summary">ಪರದೆಯನ್ನು ಹಂಚಿಕೊಂಡಾಗ ಅಥವಾ ರೆಕಾರ್ಡ್ ಮಾಡಿದಾಗ ಸೂಚಕ ತೋರಿಸಿ</string>
 </resources>

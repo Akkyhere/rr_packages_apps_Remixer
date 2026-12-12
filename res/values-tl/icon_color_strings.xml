@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Mga kulay ng icon</string>
+    <string name="icon_colors_default">Default</string>
+    <string name="icon_colors_accent">Accent</string>
+    <string name="icon_colors_custom">Custom</string>
+    <string name="icon_colors_wallpaper">Wallpaper</string>
+    <string name="icon_colors_app">Puting app</string>
+    <string name="icon_colors_lock">Lock screen</string>
+    <string name="icon_colors_lock_summary">Mga icon, pangalan ng carrier at baterya sa lock screen</string>
+    <string name="icon_colors_shade">Header ng shade</string>
+    <string name="icon_colors_shade_summary">Orasan, icon at baterya sa itaas ng Mga mabilisang setting</string>
+    <string name="icon_colors_warnings">Mga babala sa baterya</string>
+    <string name="icon_colors_warnings_summary">Berde kapag nagcha-charge, pula kapag mababa, amber kapag saver</string>
+    <string name="icon_colors_hue">Hue</string>
+    <string name="icon_colors_pick">Pumili ng anumang kulay</string>
+    <string name="icon_colors_pick_summary">Gumagana ang anumang kulay. Ang madilim at maliwanag na bar ay may kanya-kanyang shade nito na madaling basahin.</string>
+    <string name="icon_colors_parts">Kulayan ang mga ito</string>
+    <string name="icon_colors_clock">"Orasan"</string>
+    <string name="icon_colors_notifications">"Mga Notification"</string>
+    <string name="icon_colors_signal">Mobile signal</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Baterya"</string>
+    <string name="icon_colors_other">Ibang icon</string>
+    <string name="icon_colors_traffic">Network traffic</string>
+    <string name="icon_colors_note">Agad na ina-apply, walang pag-restart ng System UI. Pinapanatili ng Signal at Wi-Fi ang istilong pinili sa ilalim ng Mga icon ng Signal at Wi-Fi.</string>
+</resources>

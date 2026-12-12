@@ -3,4 +3,23 @@
     <string name="volume_page_title">볼륨 패널</string>
     <string name="volume_page_summary">네온, 글래스, 필 또는 클래식 RR</string>
     <string name="volume_timeout_title">숨김 시간</string>
+    <string name="volume_previous">이전 룩</string>
+    <string name="volume_next">다음 룩</string>
+    <string name="volume_try">사용해 보기</string>
+    <string name="volume_chip_left">"왼쪽"</string>
+    <string name="volume_chip_ringer">벨소리</string>
+    <string name="volume_chip_ticks">눈금</string>
+    <string name="volume_chip_percent">퍼센트</string>
+    <string-array name="volume_style_descriptions">
+        <item>기본 패널</item>
+        <item>어두운 배경에 빛나는 강조 테두리</item>
+        <item>반투명하고 투명하게 비침</item>
+        <item>드래그할 수 있는 하나의 넓은 알약 모양, 손잡이 없음</item>
+        <item>상단에 강조 막대와 함께 표시</item>
+        <item>Bento 빠른 설정과 동일</item>
+        <item>Shapes 빠른 설정과 동일</item>
+        <item>얇은 테두리와 선형 아이콘</item>
+        <item>벨소리와 슬라이더를 두 가지 색조로 표시</item>
+        <item>단색, 부드러운 테두리</item>
+    </string-array>
 </resources>

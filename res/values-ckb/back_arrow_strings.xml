@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="back_arrow_left">لێواری چەپ</string>
+    <string name="back_arrow_right">لێواری ڕاست</string>
+    <string name="back_arrow_slow">هێواش</string>
+    <string name="back_arrow_style">شێواز</string>
+    <string name="back_arrow_size">قەبارە</string>
+    <string name="back_arrow_none">هیچ</string>
+    <string name="back_arrow_tint_auto">خۆکار</string>
+    <string name="back_arrow_tint_theme">وێنەی پاشبنەما</string>
+</resources>

@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">ਬੈਟਰੀ ਸੇਵਰ ਵਿੱਚ ਠੋਸ</string>
     <string name="liquid_glass_battery_saver_summary">ਬੈਟਰੀ ਸੇਵਰ ਚਾਲੂ ਹੋਣ \'ਤੇ ਸ਼ੀਸ਼ਾ ਬੰਦ ਕਰਦਾ ਹੈ</string>
     <string name="liquid_glass_footer">ਬਹੁਤ ਗਰਮ ਹੋਣ \'ਤੇ ਵੀ ਸ਼ੀਸ਼ਾ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="liquid_glass_island_title">RR ਆਈਲੈਂਡ</string>
+    <string name="liquid_glass_island_summary">ਗੋਲੀ ਅਤੇ ਉਸਦੇ ਕਾਰਡ, ਜਦੋਂ ਆਈਲੈਂਡ ਦਾ ਰੂਪ ਸ਼ੀਸ਼ਾ ਹੋਵੇ</string>
+    <string name="liquid_glass_folders_title">ਹੋਮ ਸਕ੍ਰੀਨ ਫੋਲਡਰ</string>
+    <string name="liquid_glass_folders_summary">ਖੁੱਲ੍ਹੇ ਹੋਣ \'ਤੇ ਫੋਲਡਰ</string>
+    <string name="liquid_glass_folder_cards_title">ਹੋਮ ਸਕ੍ਰੀਨ ਫੋਲਡਰ ਕਾਰਡ</string>
+    <string name="liquid_glass_folder_cards_summary">ਹੋਮ ਸਕ੍ਰੀਨ ਅਤੇ ਡੌਕ ਉੱਤੇ ਬੰਦ ਫੋਲਡਰ</string>
+    <string name="liquid_glass_folder_cards_category">ਫੋਲਡਰ ਕਾਰਡ</string>
+    <string name="liquid_glass_folder_card_opacity_title">ਧੁੰਦਲਾਪਨ</string>
+    <string name="liquid_glass_folder_card_opacity_summary">ਕਾਰਡ ਵਾਲਪੇਪਰ ਨੂੰ ਕਿੰਨਾ ਢੱਕਦੇ ਹਨ, ਸ਼ੀਸ਼ੇ ਨਾਲ ਜਾਂ ਬਿਨਾਂ</string>
 </resources>

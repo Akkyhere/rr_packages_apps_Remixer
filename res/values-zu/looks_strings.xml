@@ -65,4 +65,8 @@
         <item>I-Look ehlukile kokhiyo ngalunye</item>
         <item>I-Look ehlukile ngalunye usuku</item>
     </string-array>
+    <string name="looks_rename">"Qamba kabusha"</string>
+    <string name="looks_part_shortcuts">Izinqamuleli zesikrini sokukhiya</string>
+    <string name="looks_shortcuts_swipe">Swayipha phezulu noma bamba ukuze usebenzise</string>
+    <string name="looks_shortcuts_hold">Bamba ukuze usebenzise</string>
 </resources>

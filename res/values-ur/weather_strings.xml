@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">ان گھڑی کے چہروں میں موسم دکھائیں جن میں جگہ ہو</string>
     <string name="remixer_weather_service">موسم کی سروس</string>
     <string name="remixer_weather_page_summary">مقفل اسکرین کا موسم اور اس میں کیا دکھتا ہے</string>
+    <string name="weather_category_source">ماخذ</string>
 </resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">ஐகான் நிறங்கள்</string>
+    <string name="icon_colors_default">"இயல்பு"</string>
+    <string name="icon_colors_accent">உச்சரிப்பு</string>
+    <string name="icon_colors_custom">தனிப்பயன்</string>
+    <string name="icon_colors_wallpaper">"வால்பேப்பர்"</string>
+    <string name="icon_colors_app">வெள்ளை ஆப்</string>
+    <string name="icon_colors_lock">"பூட்டுத் திரை"</string>
+    <string name="icon_colors_lock_summary">பூட்டுத் திரையில் ஐகான்கள், நெட்வொர்க் பெயர் மற்றும் பேட்டரி</string>
+    <string name="icon_colors_shade">நிலைப் பட்டித் தலைப்பு</string>
+    <string name="icon_colors_shade_summary">விரைவு அமைப்புகளுக்கு மேலே கடிகாரம், ஐகான்கள் மற்றும் பேட்டரி</string>
+    <string name="icon_colors_warnings">பேட்டரி எச்சரிக்கைகள்</string>
+    <string name="icon_colors_warnings_summary">சார்ஜ் ஆகும்போது பச்சை, குறைவாக இருக்கும்போது சிவப்பு, சேமிப்பானில் ஆம்பர்</string>
+    <string name="icon_colors_hue">"நிறச்சாயல்"</string>
+    <string name="icon_colors_pick">ஏதேனும் நிறத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="icon_colors_pick_summary">எந்த நிறமும் வேலை செய்யும். இருண்ட மற்றும் வெளிர் பட்டிகளுக்கு அதன் படிக்க எளிதான நிழல் கிடைக்கும்.</string>
+    <string name="icon_colors_parts">இவற்றுக்கு நிறம் கொடுக்கவும்</string>
+    <string name="icon_colors_clock">"கடிகாரம்"</string>
+    <string name="icon_colors_notifications">"அறிவிப்புகள்"</string>
+    <string name="icon_colors_signal">மொபைல் சிக்னல்</string>
+    <string name="icon_colors_wifi">"வைஃபை"</string>
+    <string name="icon_colors_battery">"பேட்டரி"</string>
+    <string name="icon_colors_other">பிற ஐகான்கள்</string>
+    <string name="icon_colors_traffic">நெட்வொர்க் ட்ராஃபிக்</string>
+    <string name="icon_colors_note">உடனடியாகப் பயன்படும், சிஸ்டம் UI மறுதொடக்கம் தேவையில்லை. சிக்னல் மற்றும் Wi-Fi, சிக்னல் &amp; Wi-Fi ஐகான்களில் தேர்ந்தெடுத்த பாணியையே தொடரும்.</string>
+</resources>

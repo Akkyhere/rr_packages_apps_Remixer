@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Simu zinazoingia"</string>
+    <string name="flashlight_on_call_title">Waka tochi simu inapoingia</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Puuza Usinisumbue</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Waka hata Usinisumbue ikiwa imewashwa</string>
+    <string name="flashlight_on_call_rate_title">Kasi ya kupepesa</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Imezimwa"</item>
+        <item>Simu ikilia</item>
+        <item>Simu ikiwa kimya</item>
+        <item>Ikiwa kimya kabisa (bila mlio wala mtetemo)</item>
+        <item>"Kila wakati"</item>
+    </string-array>
+</resources>

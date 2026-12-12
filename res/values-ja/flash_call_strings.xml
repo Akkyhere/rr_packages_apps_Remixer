@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"着信"</string>
+    <string name="flashlight_on_call_title">着信時にライトを点滅</string>
+    <string name="flashlight_on_call_ignore_dnd_title">サイレントモードを無視</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">サイレント モードが有効な場合でも点滅させる</string>
+    <string name="flashlight_on_call_rate_title">点滅率</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"無効"</item>
+        <item>着信時</item>
+        <item>着信音がサイレントの時</item>
+        <item>完全サイレントの時 (着信音やバイブなし)</item>
+        <item>"常時"</item>
+    </string-array>
+</resources>

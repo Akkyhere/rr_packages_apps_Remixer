@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Rząd narzędzi</string>
     <string name="sidebar_tools_summary">Zrzut ekranu i latarka pod aplikacjami</string>
     <string name="sidebar_footer">Uchwyt jest cienką linią w kolorze akcentu; przeciągnij go, aby przesunąć wzdłuż krawędzi. Przy nawigacji gestami obejmuje tylko swoją część krawędzi, a cofanie działa wszędzie indziej.</string>
+    <string name="pie_category_where">Gdzie się otwiera</string>
+    <string name="pie_category_look">Wygląd</string>
+    <string name="three_finger_swipe_title">Przesunięcie w dół trzema palcami</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Brak akcji</item>
+        <item>"Zrzut ekranu"</item>
+        <item>Częściowy zrzut ekranu</item>
+        <item>"Ostatnie aplikacje"</item>
+        <item>Ostatnia aplikacja</item>
+        <item>"Podzielony ekran"</item>
+        <item>"Otwórz kamerę"</item>
+        <item>Odtwórz lub wstrzymaj muzykę</item>
+        <item>Zmień tryb dzwonka</item>
+        <item>Wyłącz ekran</item>
+        <item>"Asystent"</item>
+    </string-array>
 </resources>

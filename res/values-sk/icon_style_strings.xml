@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Ikony signálu a Wi-Fi</string>
+    <string name="remixer_signal_icon">Signál mobilnej siete</string>
+    <string name="remixer_wifi_icon">"Wi‑Fi"</string>
+    <string name="remixer_icon_deck_signal">Signál</string>
+    <string name="remixer_icon_style_stock">Pôvodné</string>
+    <string name="remixer_icon_style_signal_deck">Signálový blok</string>
+    <string name="remixer_icon_style_wifi_deck">Blok Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Blok %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">Predchádzajúci štýl</string>
+    <string name="remixer_icon_style_next">Ďalší štýl</string>
+    <string name="remixer_icon_style_matched">Zhodný pár</string>
+    <string name="remixer_icon_style_mixed">Miešanie a párovanie</string>
+    <string name="remixer_icon_style_link">Udržať signál a Wi-Fi v zhode</string>
+    <string name="remixer_icon_style_unlink">Miešať štýly signálu a Wi-Fi</string>
+    <string name="remixer_icon_style_level">Sila %1$d</string>
+    <string name="remixer_icon_style_weaker">Slabší signál</string>
+    <string name="remixer_icon_style_stronger">Silnejší signál</string>
+    <string name="remixer_icon_style_no_internet">Zobraziť bez internetu</string>
+    <string name="remixer_icon_style_apply">"Použiť"</string>
+    <string name="remixer_icon_style_applied">Použité</string>
+    <string name="remixer_icon_style_restart_title">Reštartovať SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Stavový riadok sa reštartuje, aby načítal nové ikony.</string>
+    <string name="remixer_icon_style_sims_title">Samostatné ikony SIM</string>
+    <string name="remixer_icon_style_sims_summary">Každá SIM karta dostane vlastnú ikonu v zvolenom štýle namiesto zloženej ikony Androidu</string>
+    <string name="remixer_icon_style_restart">"Reštartovať"</string>
+    <string name="remixer_icon_style_failed">Ikony sa nepodarilo zmeniť</string>
+</resources>

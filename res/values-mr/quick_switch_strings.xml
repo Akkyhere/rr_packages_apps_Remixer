@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">लाँचर</string>
+    <string name="quick_switch_title">क्विक स्विच</string>
+    <string name="quick_switch_intro">तुमचा होम स्क्रीन आणि अलीकडील एकावेळी एकाच लाँचरमधून येतात.</string>
+    <string name="quick_switch_rr_launcher">RR लाँचर</string>
+    <string name="quick_switch_pixel_launcher">Pixel लाँचर</string>
+    <string name="quick_switch_in_use">"वापरात आहे"</string>
+    <string name="quick_switch_selected">"निवडले"</string>
+    <string name="quick_switch_double_tap_title">डबल टॅप करून स्लीप करा</string>
+    <string name="quick_switch_double_tap_summary">होम स्क्रीनच्या रिकाम्या जागेवर</string>
+    <string name="quick_switch_hide_pill_title">गेश्चर पिल लपवा</string>
+    <string name="quick_switch_foot">प्रत्येक लाँचर स्वतःचा होम स्क्रीन ठेवतो. निऑन आयकॉन, स्लिम आणि स्पिन अलीकडील RR लाँचरसोबतच राहतात.</string>
+    <string name="quick_switch_restart_into">रीस्टार्ट करून <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> वापरा</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> वर स्विच करायचे?</string>
+    <string name="quick_switch_confirm_message">स्विच करण्यासाठी फोन त्याची सिस्टम रीस्टार्ट करतो. उघडी ॲप्स बंद होतील. तुम्ही परत आल्यावर तुमचा <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> होम स्क्रीन सेव्ह राहील.</string>
+    <string name="quick_switch_confirm_restart">"रीस्टार्ट करा"</string>
+</resources>

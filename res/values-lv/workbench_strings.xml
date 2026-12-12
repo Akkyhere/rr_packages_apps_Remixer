@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Darbgalds</string>
+    <string name="workbench_settings_summary">Līdz pieciem nesenām lietotnēm vienā ekrānā</string>
+    <string name="workbench_feature">Darbgalds</string>
+    <string name="workbench_feature_summary">Izmanto nesenās lietotnes kopā vienā ekrānā</string>
+    <string name="workbench_stage_off">Darbgalds ir izslēgts</string>
+    <string name="workbench_stage_left">Josla kreisajā pusē</string>
+    <string name="workbench_stage_top">Josla augšā</string>
+    <string name="workbench_stage_flat">Plakani mazi logi</string>
+    <string name="workbench_stage_clipped">Apgriezti mazi logi</string>
+    <string name="workbench_stage_tilted">Sašķiebti mazi logi</string>
+    <string name="workbench_layout">Noklusējuma izkārtojums</string>
+    <string name="workbench_layout_left">Kreisajā pusē</string>
+    <string name="workbench_layout_left_summary">Mazi logi kolonnā</string>
+    <string name="workbench_layout_top">Augšā</string>
+    <string name="workbench_layout_top_summary">Mazi logi rindā</string>
+    <string name="workbench_windows">Mazi logi</string>
+    <string name="workbench_windows_flat">Plakans</string>
+    <string name="workbench_windows_clipped">Apgriezti</string>
+    <string name="workbench_windows_tilted">Sašķiebti</string>
+    <string name="workbench_ways_in">Atvēršanas veidi</string>
+    <string name="workbench_recents_menu">Nesenās izvēlne</string>
+    <string name="workbench_recents_menu_summary">Nosūtīt uz darbgaldu lietotnes izvēlnē</string>
+    <string name="workbench_tile_title">Ātrā iestatījumu flīze</string>
+    <string name="workbench_tile_summary">Darbgalda flīze ātrajos iestatījumos</string>
+    <string name="workbench_shortcut_title">Sākuma ekrāna saīsne</string>
+    <string name="workbench_shortcut_summary">Darbgalda ikona sākuma ekrānā</string>
+    <string name="workbench_shortcut_unavailable">Šis launcher nevar piespraust saīsnes</string>
+    <string name="workbench_add">Pievienot</string>
+    <string name="workbench_added">Pievienots</string>
+    <string name="workbench_tile_adding">Darbgalda pievienošana ātrajiem iestatījumiem</string>
+    <string name="workbench_shortcut_off">Darbgalds ir izslēgts</string>
+    <string name="workbench_shortcut_request">Izvēlies, kur novietot darbgalda saīsni</string>
+    <string name="workbench_add_failed">Neizdevās pievienot šādu atvēršanas veidu</string>
+    <string name="workbench_save_failed">Neizdevās saglabāt šo darbgalda iestatījumu</string>
+</resources>

@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Khi cảm biến tiệm cận bị che, màn hình không bật sáng và bỏ qua thao tác chạm</string>
     <string name="screen_on_time_title">Thời gian bật màn hình</string>
     <string name="screen_on_time_summary">Hiển thị thời gian bật màn hình kể từ lần sạc đầy gần nhất trên màn hình khóa khi đang sạc và trên ô Tiết kiệm pin</string>
+    <string name="lockscreen_shortcut_swipe_title">Vuốt lên trên phím tắt</string>
+    <string name="lockscreen_shortcut_swipe_summary">Kéo phím tắt màn hình khóa lên để dùng</string>
+    <string name="lockscreen_tap_ambient_title">Chạm để hiện chế độ nền</string>
+    <string name="lockscreen_tap_ambient_summary">Chạm khi màn hình tắt sẽ hiện chế độ nền thay vì đánh thức điện thoại</string>
+    <string name="lock_category_unlock">Mở khóa</string>
+    <string name="unlock_to_home_title">Sau khi mở khóa</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Quay lại ứng dụng gần nhất</item>
+        <item>Về màn hình chính sau khi nhập PIN, hình mở khóa hoặc mật khẩu</item>
+        <item>Luôn về màn hình chính</item>
+    </string-array>
 </resources>

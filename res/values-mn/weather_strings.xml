@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Зай байгаа цагийн дэлгэцэнд цаг агаарыг харуулах</string>
     <string name="remixer_weather_service">Цаг агаарын үйлчилгээ</string>
     <string name="remixer_weather_page_summary">Түгжээтэй дэлгэцийн цаг агаар ба түүний харуулах зүйлс</string>
+    <string name="weather_category_source">Эх сурвалж</string>
 </resources>

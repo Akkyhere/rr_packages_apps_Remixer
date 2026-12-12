@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline до часа</string>
     <string name="sb_clock_flatline_summary">Линията на сърцебиене на RR в чипа: пулсира с музиката и се извисява при ново известие</string>
+    <string name="sb_privacy_indicators_category">Индикатори за поверителност</string>
+    <string name="sb_mic_camera_indicator_title">Индикатор за микрофон и камера</string>
+    <string name="sb_mic_camera_indicator_summary">Показване на индикатор, когато приложение използва микрофона или камерата</string>
+    <string name="sb_location_indicator_title">Индикатор за местоположение</string>
+    <string name="sb_location_indicator_summary">Показване на индикатор, когато приложение използва местоположението</string>
+    <string name="sb_projection_indicator_title">Индикатор за споделяне на екрана</string>
+    <string name="sb_projection_indicator_summary">Показване на индикатор, когато екранът се споделя или записва</string>
 </resources>

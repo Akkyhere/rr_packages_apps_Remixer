@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">সময়ের পাশে Flatline</string>
     <string name="sb_clock_flatline_summary">চিপের ভেতরে RR-এর হার্টবিট রেখা: গানের সাথে স্পন্দিত হয়, বিজ্ঞপ্তি এলে তীক্ষ্ণ হয়</string>
+    <string name="sb_privacy_indicators_category">গোপনীয়তা নির্দেশক</string>
+    <string name="sb_mic_camera_indicator_title">মাইক ও ক্যামেরা নির্দেশক</string>
+    <string name="sb_mic_camera_indicator_summary">কোনো অ্যাপ মাইক বা ক্যামেরা ব্যবহার করলে নির্দেশক দেখান</string>
+    <string name="sb_location_indicator_title">লোকেশন নির্দেশক</string>
+    <string name="sb_location_indicator_summary">কোনো অ্যাপ লোকেশন ব্যবহার করলে নির্দেশক দেখান</string>
+    <string name="sb_projection_indicator_title">স্ক্রিন শেয়ারিং নির্দেশক</string>
+    <string name="sb_projection_indicator_summary">স্ক্রিন শেয়ার বা রেকর্ড হলে নির্দেশক দেখান</string>
 </resources>

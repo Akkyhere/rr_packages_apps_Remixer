@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Ряд инструментов</string>
     <string name="sidebar_tools_summary">Скриншот и фонарик под приложениями</string>
     <string name="sidebar_footer">Ручка — это тонкая линия цвета акцента; перетаскивайте её вдоль края. При навигации жестами она занимает только свою часть края, а «назад» работает везде в остальном.</string>
+    <string name="pie_category_where">Где открывать</string>
+    <string name="pie_category_look">Вид</string>
+    <string name="three_finger_swipe_title">Свайп тремя пальцами вниз</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Нет действия</item>
+        <item>"Скриншот"</item>
+        <item>Частичный скриншот</item>
+        <item>"Недавние приложения"</item>
+        <item>Предыдущее приложение</item>
+        <item>"Разделение экрана"</item>
+        <item>"Открыть камеру"</item>
+        <item>Воспроизвести или приостановить музыку</item>
+        <item>Изменить режим звонка</item>
+        <item>Отключать экран</item>
+        <item>"Ассистент"</item>
+    </string-array>
 </resources>

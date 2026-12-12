@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">جزیره</string>
+    <string name="island_summary">فعالیت‌های زنده اطراف دوربین</string>
+    <string name="island_show">نمایش جزیره</string>
+    <string name="island_preview">پیش‌نمایش: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"همه"</string>
+    <string name="island_size">"اندازه"</string>
+    <string name="island_pill">قرص</string>
+    <string name="island_pill_summary">طول جزیره. ۱۰۰ استاندارد است</string>
+    <string name="island_thickness">ضخامت</string>
+    <string name="island_thickness_summary">ارتفاع جزیره. مقدار کمتر آن را نازک‌تر می‌کند</string>
+    <string name="island_lens">بریدگی دوربین</string>
+    <string name="island_lens_summary">دایره‌ای اطراف بریدگی دوربین. ۱۰۰ با بریدگی برابر است و همچنان پوشانده می‌ماند</string>
+    <string name="island_look">ظاهر</string>
+    <string name="island_rim">رنگ لبه</string>
+    <string name="island_apply">"اعمال"</string>
+    <string name="island_applied">اعمال شد</string>
+    <string name="island_sweep">جاروب</string>
+    <string name="island_surface">سطح</string>
+    <string name="island_rim_strength">شدت درخشش لبه</string>
+    <string name="island_rim_strength_summary">شدت خط‌دور نوار و کارت باز</string>
+    <string name="island_card_density">تراکم کارت</string>
+    <string name="island_motion">حرکات و اشاره‌ها</string>
+    <string name="island_motion_summary">وقتی از برنامهٔ آن به صفحهٔ اصلی می‌روید</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">فعالیت دوم به‌صورت حباب جدا می‌شود</string>
+    <string name="island_card_swipe">کشیدن کارت به پهلو</string>
+    <string name="island_bubble_swipe">کشیدن حباب به پهلو</string>
+    <string name="island_tap_action">عمل ضربه</string>
+    <string name="island_hold_action">عمل لمس طولانی</string>
+    <string name="island_card_timeout">جمع‌شدن خودکار کارت</string>
+    <string name="island_sweep_category">جاروب لبه</string>
+    <string name="island_sweep_glow">درخشش جاروب وضعیت</string>
+    <string name="island_sweep_glow_summary">چرخش کوتاه نور لبه در رویدادهای انتخابی جزیره</string>
+    <string name="island_sweep_color">رنگ جاروب</string>
+    <string name="island_sweep_style">سبک جاروب</string>
+    <string name="island_sweep_events">محرک‌های جاروب</string>
+    <string name="island_shows">چه چیزی نشان داده شود</string>
+    <string name="island_shows_ringer">زنگ</string>
+    <string name="island_calls_messages">تماس‌ها و پیام‌ها</string>
+    <string name="island_photo_first">اول عکس</string>
+    <string name="island_photo_first_summary">عکس تماس‌گیرنده یا فرستنده به مدت ۳ ثانیه، سپس آیکون برنامه</string>
+    <string name="island_messages_popup">پیام‌ها به‌جای پنجره‌های بازشو</string>
+    <string name="island_messages_popup_summary">گفتگوها در جزیره نمایش داده می‌شوند، نه به‌صورت اعلان شناور</string>
+    <string name="island_message_preview">پیش‌نمایش پیام</string>
+    <string name="island_message_preview_summary">نمایش متن پیام، نه فقط فرستنده</string>
+    <string name="island_all_popups">همهٔ اعلان‌های بازشو</string>
+    <string name="island_all_popups_summary">هدایت اعلان‌های شناور به جزیره با فیلتر ایمن</string>
+    <string name="island_extras">امکانات کارت</string>
+    <string name="island_music_art_blur">پس‌زمینهٔ محو جلد آلبوم</string>
+    <string name="island_music_art_blur_summary">رنگ ملایم جلد آلبوم پشت کارت موسیقی</string>
+    <string name="island_charging_persistent">نگه داشتن هنگام شارژ</string>
+    <string name="island_charging_persistent_summary">تا جدا شدن شارژر در نوار وضعیت بماند</string>
+    <string name="island_buds_persistent">نگه داشتن هندزفری در جزیره</string>
+    <string name="island_buds_persistent_summary">خاموش: پیام کوتاه اتصال نشان داده می‌شود؛ روشن: تا وقتی متصل است، باقی می‌ماند</string>
+    <string name="island_battery">"باتری"</string>
+    <string name="island_calm_bars">میله‌های آرام</string>
+    <string name="island_calm_bars_summary">میله‌های موسیقی با رنگ آلبوم ثابت می‌مانند</string>
+    <string name="island_hide_fullscreen">پنهان در برنامه‌های تمام‌صفحه</string>
+    <string name="island_hide_fullscreen_summary">بازی‌ها و ویدیو کل صفحه را نگه می‌دارند</string>
+    <string name="island_fullscreen_mode">رفتار تمام‌صفحه</string>
+    <string name="island_hide_landscape">پنهان در حالت افقی</string>
+    <string name="island_footer">وقتی چیزی تغییر نمی‌کند، چیزی رسم نمی‌شود. تایمرها هر ثانیه یک‌بار به‌روز می‌شوند و فقط وقتی قابل‌مشاهده‌اند.</string>
+    <string-array name="island_looks">
+        <item>هاله</item>
+        <item>شیشه‌ای</item>
+        <item>نئونی</item>
+        <item>شبح</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"فعالیت"</item>
+        <item>لهجه</item>
+        <item>"خاکستری"</item>
+        <item>"خاموش"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>رنگ پویای Monet</item>
+        <item>مشکی AMOLED خالص</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>فشرده</item>
+        <item>استاندارد</item>
+        <item>گشاده</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>ورود پرنده‌وار</item>
+        <item>بالا رفتن</item>
+        <item>جذب</item>
+        <item>"خاموش"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>هوشمند (تک‌ها بسته، چندتا صفحه‌بندی)</item>
+        <item>همیشه بستن</item>
+        <item>فقط جابه‌جایی کارت‌ها</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"بستن"</item>
+        <item>جابه‌جایی با نوار اصلی</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>کارت باز</item>
+        <item>"باز کردن برنامه"</item>
+        <item>عمل اصلی (پخش/توقف)</item>
+        <item>کوچک‌شدن به حلقه</item>
+        <item>"بستن"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"خاموش"</item>
+        <item>"۵ ثانیه"</item>
+        <item>۸ ثانیه</item>
+        <item>"۱۵ ثانیه"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>رنگ فعالیت / آلبوم</item>
+        <item>رنگ تأکیدی</item>
+        <item>طیف منشور</item>
+        <item>سفید خالص</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>تند (۰٫۹ ثانیه)</item>
+        <item>متعادل (۱٫۲ ثانیه)</item>
+        <item>نرم (۱٫۸ ثانیه)</item>
+        <item>چرخش دوگانه</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"هشدارهای جدید"</item>
+        <item>تغییر آهنگ</item>
+        <item>"در حال شارژ شدن"</item>
+        <item>باز شدن کارت</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>پنهان کردن همه</item>
+        <item>فقط تماس‌ها و هشدارهای حیاتی</item>
+        <item>فقط حلقهٔ شبح دوربین</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"موسیقی"</item>
+        <item>پیام</item>
+        <item>تایمر</item>
+        <item>تماس</item>
+        <item>"در حال شارژ شدن"</item>
+        <item>امتیاز</item>
+        <item>"بازگشایی قفل"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"موسیقی"</item>
+        <item>"پیام‌ها"</item>
+        <item>"تماس‌ها"</item>
+        <item>تایمرها</item>
+        <item>کرونومتر</item>
+        <item>"ضبط صفحه‌نمایش"</item>
+        <item>"در حال شارژ شدن"</item>
+        <item>نتایج زنده</item>
+        <item>پیمایش</item>
+        <item>به‌روزرسانی‌های زنده</item>
+        <item>ضبط صدا</item>
+        <item>"بازگشایی قفل"</item>
+        <item>نوار لغزنده هشدار</item>
+        <item>چراغ قوه</item>
+        <item>"بارگیری‌ها"</item>
+        <item>ایرباد</item>
+        <item>"نقطه اتصال"</item>
+        <item>VPN</item>
+        <item>"درحال پخش"</item>
+        <item>"پخش محتوا"</item>
+        <item>"باتری ضعیف است"</item>
+        <item>"مزاحم نشوید"</item>
+        <item>"بریده‌دان"</item>
+    </string-array>
+</resources>

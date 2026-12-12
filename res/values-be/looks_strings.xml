@@ -65,4 +65,8 @@
         <item>Іншы вобраз пры кожнай разблакіроўцы</item>
         <item>Іншы вобраз кожны дзень</item>
     </string-array>
+    <string name="looks_rename">"Перайменаваць"</string>
+    <string name="looks_part_shortcuts">Ярлыкі экрана блакіроўкі</string>
+    <string name="looks_shortcuts_swipe">Смахніце ўверх або націсніце і ўтрымлівайце, каб выкарыстаць</string>
+    <string name="looks_shortcuts_hold">Націсніце і ўтрымлівайце, каб выкарыстаць</string>
 </resources>

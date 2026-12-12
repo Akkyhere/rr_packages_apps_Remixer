@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"تبدیل کریں"</string>
     <string name="now_bar_glance_settings">Google ایپ کی ترتیبات</string>
     <string name="now_bar_glance_settings_summary">At a Glance اور اس کے Sports کہاں سیٹ ہوتے ہیں، جب Google ایپ اس ڈیوائس پر انہیں پیش کرے</string>
+    <string name="now_bar_modes">ڈسٹرب نہ کریں اور موڈز</string>
+    <string name="now_bar_modes_summary">فعال موڈ اور اس کے ختم ہونے کا وقت</string>
+    <string name="now_bar_above_fingerprint">فنگر پرنٹ سینسر کے اوپر</string>
+    <string name="now_bar_above_fingerprint_summary">بار کو فنگر پرنٹ آئیکن سے صاف رکھتا ہے</string>
+    <string name="now_bar_show_activities">سرگرمیاں</string>
+    <string name="now_bar_show_live">لائیو</string>
+    <string name="now_bar_show_device">"آلہ"</string>
 </resources>

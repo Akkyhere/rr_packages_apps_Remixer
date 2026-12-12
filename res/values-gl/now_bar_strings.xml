@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Cambiar"</string>
     <string name="now_bar_glance_settings">Configuración da aplicación de Google</string>
     <string name="now_bar_glance_settings_summary">Onde se configuran As a simple vista e os seus Deportes, cando a aplicación de Google os ofrece neste dispositivo</string>
+    <string name="now_bar_modes">Non molestar e modos</string>
+    <string name="now_bar_modes_summary">O modo activo e cando remata</string>
+    <string name="now_bar_above_fingerprint">Por riba do sensor de pegadas</string>
+    <string name="now_bar_above_fingerprint_summary">Mantén a barra libre da icona de pegadas</string>
+    <string name="now_bar_show_activities">Actividades</string>
+    <string name="now_bar_show_live">En directo</string>
+    <string name="now_bar_show_device">"Dispositivo"</string>
 </resources>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Island</string>
+    <string name="island_summary">Aktivitas langsung di sekitar kamera</string>
+    <string name="island_show">Tampilkan island</string>
+    <string name="island_preview">Pratinjau: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Semua"</string>
+    <string name="island_size">"Ukuran"</string>
+    <string name="island_pill">Pil</string>
+    <string name="island_pill_summary">Seberapa lebar island. 100 adalah standar</string>
+    <string name="island_thickness">Ketebalan</string>
+    <string name="island_thickness_summary">Seberapa tinggi island. Nilai lebih rendah membuatnya lebih tipis</string>
+    <string name="island_lens">Potongan kamera</string>
+    <string name="island_lens_summary">Lingkaran di sekitar potongan kamera. 100 sesuai dengan potongan, dan tetap tertutup</string>
+    <string name="island_look">Tampilan</string>
+    <string name="island_rim">Warna tepi</string>
+    <string name="island_apply">"Terapkan"</string>
+    <string name="island_applied">Diterapkan</string>
+    <string name="island_sweep">Sapuan</string>
+    <string name="island_surface">Permukaan</string>
+    <string name="island_rim_strength">Kekuatan cahaya tepi</string>
+    <string name="island_rim_strength_summary">Intensitas garis tepi di sekitar pill dan kartu terbuka</string>
+    <string name="island_card_density">Kepadatan kartu</string>
+    <string name="island_motion">Gerakan dan isyarat</string>
+    <string name="island_motion_summary">Saat Anda kembali ke layar utama dari aplikasinya</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Aktivitas kedua terpisah sebagai gelembung</string>
+    <string name="island_card_swipe">Geser kartu ke samping</string>
+    <string name="island_bubble_swipe">Geser gelembung ke samping</string>
+    <string name="island_tap_action">Tindakan ketuk</string>
+    <string name="island_hold_action">Tindakan tekan lama</string>
+    <string name="island_card_timeout">Tutup kartu otomatis</string>
+    <string name="island_sweep_category">Sapuan tepi</string>
+    <string name="island_sweep_glow">Cahaya sapuan status</string>
+    <string name="island_sweep_glow_summary">Orbit cahaya tepi singkat pada peristiwa island tertentu</string>
+    <string name="island_sweep_color">Warna sapuan</string>
+    <string name="island_sweep_style">Gaya sapuan</string>
+    <string name="island_sweep_events">Pemicu sapuan</string>
+    <string name="island_shows">Yang ditampilkan</string>
+    <string name="island_shows_ringer">Dering</string>
+    <string name="island_calls_messages">Panggilan dan pesan</string>
+    <string name="island_photo_first">Foto terlebih dahulu</string>
+    <string name="island_photo_first_summary">Foto penelepon atau pengirim selama 3 dtk, lalu ikon aplikasi</string>
+    <string name="island_messages_popup">Pesan alih-alih pop-up</string>
+    <string name="island_messages_popup_summary">Percakapan ditampilkan di island, bukan sebagai notifikasi melayang</string>
+    <string name="island_message_preview">Pratinjau pesan</string>
+    <string name="island_message_preview_summary">Tampilkan isi pesan, bukan hanya pengirimnya</string>
+    <string name="island_all_popups">Semua notifikasi pop-up</string>
+    <string name="island_all_popups_summary">Alihkan notifikasi melayang ke island menggunakan filter aman</string>
+    <string name="island_extras">Tambahan kartu</string>
+    <string name="island_music_art_blur">Latar album buram</string>
+    <string name="island_music_art_blur_summary">Rona sampul lembut di belakang kartu Musik</string>
+    <string name="island_charging_persistent">Tetap saat mengisi daya</string>
+    <string name="island_charging_persistent_summary">Tetap di bilah status sampai dicabut</string>
+    <string name="island_buds_persistent">Pertahankan earbud di island</string>
+    <string name="island_buds_persistent_summary">Nonaktif menampilkan notifikasi singkat saat terhubung; aktif tetap tampil selama terhubung</string>
+    <string name="island_battery">"Baterai"</string>
+    <string name="island_calm_bars">Batang diam</string>
+    <string name="island_calm_bars_summary">Batang musik tetap diam dengan warna album</string>
+    <string name="island_hide_fullscreen">Sembunyikan di aplikasi layar penuh</string>
+    <string name="island_hide_fullscreen_summary">Game dan video memakai seluruh layar</string>
+    <string name="island_fullscreen_mode">Perilaku layar penuh</string>
+    <string name="island_hide_landscape">Sembunyikan saat mode lanskap</string>
+    <string name="island_footer">Tidak ada yang digambar selama tidak ada perubahan. Pengatur waktu berdetak sekali per detik, dan hanya saat Anda bisa melihatnya.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Kaca</item>
+        <item>Neon</item>
+        <item>Hantu</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Aktivitas"</item>
+        <item>Aksen</item>
+        <item>"Abu-abu"</item>
+        <item>"Nonaktif"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Monet dinamis</item>
+        <item>Hitam AMOLED murni</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Ringkas</item>
+        <item>Standar</item>
+        <item>Lapang</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Terbang masuk</item>
+        <item>Angkat</item>
+        <item>Serap</item>
+        <item>"Nonaktif"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Pintar (tutup satu, halaman beberapa)</item>
+        <item>Selalu tutup</item>
+        <item>Hanya ganti kartu</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Tutup"</item>
+        <item>Tukar dengan pill utama</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Kartu terbuka</item>
+        <item>"Buka aplikasi"</item>
+        <item>Tindakan utama (putar/jeda)</item>
+        <item>Kecilkan menjadi cincin</item>
+        <item>"Tutup"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Nonaktif"</item>
+        <item>"5 detik"</item>
+        <item>8 detik</item>
+        <item>"15 detik"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Warna aktivitas / album</item>
+        <item>Warna aksen</item>
+        <item>Spektrum prisma</item>
+        <item>Putih murni</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Tegas (0,9 dtk)</item>
+        <item>Seimbang (1,2 dtk)</item>
+        <item>Halus (1,8 dtk)</item>
+        <item>Orbit ganda</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Peringatan baru"</item>
+        <item>Perubahan lagu</item>
+        <item>"Mengisi daya"</item>
+        <item>Kartu terbuka</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Sembunyikan semua</item>
+        <item>Hanya panggilan &amp; peringatan penting</item>
+        <item>Hanya cincin kamera hantu</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Musik"</item>
+        <item>Pesan</item>
+        <item>Timer</item>
+        <item>Panggilan</item>
+        <item>"Mengisi daya"</item>
+        <item>Skor</item>
+        <item>"Buka kunci"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Musik"</item>
+        <item>"Pesan"</item>
+        <item>"Panggilan telepon"</item>
+        <item>Timer</item>
+        <item>Stopwatch</item>
+        <item>"Perekam layar"</item>
+        <item>"Mengisi daya"</item>
+        <item>Live score</item>
+        <item>Navigasi</item>
+        <item>Info Terbaru Live</item>
+        <item>Perekam suara</item>
+        <item>"Buka kunci"</item>
+        <item>Slider peringatan</item>
+        <item>Senter</item>
+        <item>"Download"</item>
+        <item>Earbud</item>
+        <item>"Hotspot"</item>
+        <item>VPN</item>
+        <item>Sedang diputar</item>
+        <item>"Transmisi"</item>
+        <item>"Baterai lemah"</item>
+        <item>"Jangan Ganggu"</item>
+        <item>"Papan klip"</item>
+    </string-array>
+</resources>

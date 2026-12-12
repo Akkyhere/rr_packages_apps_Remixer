@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Ikon sinyal &amp; Wi-Fi</string>
+    <string name="remixer_signal_icon">Sinyal seluler</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Sinyal</string>
+    <string name="remixer_icon_style_stock">Bawaan</string>
+    <string name="remixer_icon_style_signal_deck">Set sinyal</string>
+    <string name="remixer_icon_style_wifi_deck">Set Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Set %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">Gaya sebelumnya</string>
+    <string name="remixer_icon_style_next">Gaya berikutnya</string>
+    <string name="remixer_icon_style_matched">Pasangan sesuai</string>
+    <string name="remixer_icon_style_mixed">Campur &amp; padukan</string>
+    <string name="remixer_icon_style_link">Jaga sinyal dan Wi-Fi tetap sesuai</string>
+    <string name="remixer_icon_style_unlink">Campur gaya sinyal dan Wi-Fi</string>
+    <string name="remixer_icon_style_level">Kekuatan %1$d</string>
+    <string name="remixer_icon_style_weaker">Sinyal lebih lemah</string>
+    <string name="remixer_icon_style_stronger">Sinyal lebih kuat</string>
+    <string name="remixer_icon_style_no_internet">Tampilkan tanpa internet</string>
+    <string name="remixer_icon_style_apply">"Terapkan"</string>
+    <string name="remixer_icon_style_applied">Diterapkan</string>
+    <string name="remixer_icon_style_restart_title">Mulai ulang SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Bilah status akan dimulai ulang untuk memuat ikon baru.</string>
+    <string name="remixer_icon_style_sims_title">Ikon SIM terpisah</string>
+    <string name="remixer_icon_style_sims_summary">Setiap SIM mendapat ikonnya sendiri dengan gaya kamu, alih-alih ikon bertumpuk bawaan Android</string>
+    <string name="remixer_icon_style_restart">"Mulai ulang"</string>
+    <string name="remixer_icon_style_failed">Tidak dapat mengubah ikon</string>
+</resources>

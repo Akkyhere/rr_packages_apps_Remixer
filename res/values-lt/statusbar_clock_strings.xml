@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline šalia laiko</string>
     <string name="sb_clock_flatline_summary">RR širdies ritmo linija kapsulėje: pulsuoja su muzika, šokinėja gavus pranešimą</string>
+    <string name="sb_privacy_indicators_category">Privatumo indikatoriai</string>
+    <string name="sb_mic_camera_indicator_title">Mikrofono ir kameros indikatorius</string>
+    <string name="sb_mic_camera_indicator_summary">Rodyti indikatorių, kai programa naudoja mikrofoną ar kamerą</string>
+    <string name="sb_location_indicator_title">Vietos indikatorius</string>
+    <string name="sb_location_indicator_summary">Rodyti indikatorių, kai programa naudoja vietos duomenis</string>
+    <string name="sb_projection_indicator_title">Ekrano bendrinimo indikatorius</string>
+    <string name="sb_projection_indicator_summary">Rodyti indikatorių, kai ekranas bendrinamas ar įrašomas</string>
 </resources>

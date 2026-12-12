@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"नेहमी सुरू असलेला डिस्प्ले"</string>
+    <string name="aod_mode">कधी दिसते</string>
+    <string name="aod_mode_settings">सेटिंग्जमध्ये ठरवल्याप्रमाणे</string>
+    <string name="aod_mode_all_day">सर्व दिवस</string>
+    <string name="aod_mode_scheduled">"शेड्यूल केलेले"</string>
+    <string name="aod_mode_tap_lift">टॅप किंवा उचला</string>
+    <string name="aod_mode_notifications">फक्त नवीन सूचना</string>
+    <string name="aod_mode_scheduled_window">शेड्यूल्ड · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">सुरू</string>
+    <string name="aod_to">संपते</string>
+    <string name="aod_face">"फेस"</string>
+    <string name="aod_minmode_title">किमान नेहमी-चालू मोड</string>
+    <string name="aod_minmode_summary">Google Maps सारख्या समर्थित ॲप्सना नेहमी-चालू डिस्प्लेऐवजी कमी-पॉवरची स्क्रीन दाखवण्याची परवानगी द्या</string>
+    <string name="aod_footer">दिवसभर, टॅप किंवा उचला आणि फक्त नवीन सूचना नेहमी-चालू डिस्प्ले सेटिंग्ज एकदाच बदलतात; नंतर सेटिंग्जमध्ये तुम्ही त्या बदलू शकता. शेड्यूल्ड सुरुवातीला स्क्रीन पुढच्या वेळी बंद झाल्यावर नेहमी-चालू डिस्प्ले चालू करते, आणि शेवटी बंद करते. नाइटस्टँड चालू असताना किंवा बॅटरी सेव्हर नेहमी-चालू डिस्प्ले थांबवत असताना ते थांबते.</string>
+</resources>

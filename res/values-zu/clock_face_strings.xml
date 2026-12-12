@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Qala kabusha isikrini sokukhiya?</string>
     <string name="clock_faces_restart_message">Ukushintsha phakathi kwewashi lesistimu namanye amawashi kuqala kabusha i-SystemUI. Isikrini sizofiphala isikhashana.</string>
     <string name="clock_faces_note">I-SystemUI idweba ukubuka kwangaphambili esithombeni sangemuva sesikrini sokukhiya. Umbala, usayizi nendawo kushintsha isikrini sokukhiya ngokushesha.</string>
+    <string name="clock_faces_grid">Amawotshi egridi</string>
+    <string name="clock_faces_grid_tower">Usuku oluphezu komugqa omude oyodwa.</string>
+    <string name="clock_faces_grid_pillar">Ihora phezu kwemizuzu. Imizuzu ithatha umbala wesibili.</string>
+    <string name="clock_faces_grid_stagger">Izinombolo ezine, ipheya lesokudla libekwe ku-46 dp ephakeme.</string>
+    <string name="clock_faces_grid_block">Njengo-Tower ngaphandle kwecolon namakhoni asikwele.</string>
+    <string name="clock_faces_grid_gala">Amahora phezu kwamaminithi ngamadijithi abanzi e-serif.</string>
+    <string name="clock_faces_grid_column">Izinombolo ezine ezibekiwe nosuku maphakathi.</string>
+    <string name="clock_faces_grid_marquee">Usuku phezu kwesikhathi esikhulu esiphakathi.</string>
+    <string name="clock_faces_grid_ledger">Usuku, umugqa wolwazi nesikhathi, konke ohlangothini olulodwa.</string>
+    <string name="clock_faces_grid_stack">Ihora phezu kwemizuzu ohlangothini olulodwa.</string>
+    <string name="clock_faces_grid_ticker">Umugqa owodwa: isikhathi, usuku nolwazi, usuku olukhulu olukhanyayo.</string>
+    <string name="clock_faces_grid_card">Usuku nolwazi, isikhathi, bese usuku olukhulu.</string>
+    <string name="clock_faces_color_hue">"I-Hue"</string>
+    <string name="clock_faces_brightness">"Ukugqama"</string>
+    <string name="clock_faces_brightness_value">Ukukhanya · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Umbhalo"</string>
+    <string name="clock_faces_weight">Isisindo</string>
+    <string name="clock_faces_weight_value">Isisindo · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Isisindo · Esewotshi</string>
+    <string name="clock_faces_weight_drawn">Isisindo sisetha ububanzi bomugqa wezinombolo ezidweshiwe.</string>
+    <string name="clock_faces_typeface">Uhlobo lombhalo</string>
+    <string name="clock_faces_grid_size_hint">Amakholomu × imigqa egridini yesikrini sokukhiya</string>
+    <string name="clock_faces_grid_position">Indawo</string>
+    <string name="clock_faces_grid_left">"Kwesokunxele"</string>
+    <string name="clock_faces_grid_center">Maphakathi</string>
+    <string name="clock_faces_grid_right">"Kwesokudla"</string>
+    <string name="clock_faces_info">Umugqa wolwazi</string>
+    <string name="clock_faces_info_off">"Valiwe"</string>
+    <string name="clock_faces_info_own">Umbhalo wakho</string>
+    <string name="clock_faces_info_countdown">Ukubalwa kwesikhathi</string>
+    <string name="clock_faces_info_text">"Umbhalo"</string>
+    <string name="clock_faces_info_text_empty">Thinta ukuze ubhale umugqa ngaphansi kwewotshi</string>
+    <string name="clock_faces_info_label">Isilebhuli</string>
+    <string name="clock_faces_info_label_empty">"Lutho"</string>
+    <string name="clock_faces_info_date">"Idethi"</string>
+    <string name="clock_faces_info_date_empty">Khetha usuku okubalwa kulo</string>
+    <string name="clock_faces_give_way">Yenza indawo yezaziso</string>
+    <string name="clock_faces_give_way_summary">Ancipha ngenkathi izaziso noma umdlali wemidiya zibonakala, bese ziya esikrinini esivulekile njalo</string>
+    <string name="clock_faces_give_way_size">Usayizi nezaziso</string>
+    <string name="clock_faces_give_way_size_value">Usayizi nezaziso · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Amawotshi egridi anciphisa ngesayizi elifushane elilandelayo, uma linalo.</string>
+    <string name="clock_faces_aod_title">Ubuso bokuvulekile njalo</string>
+    <string name="clock_faces_aod_same">Njengesikrini sokukhiya</string>
+    <string name="clock_faces_aod_same_desc">Ubuso bakho besikrini sokukhiya, njengoba isibonisi esisha phezu kwakho sikudweba</string>
+    <string name="clock_faces_aod_system">Iwotshi yesistimu igcina ukubukeka kwayo okuvulekile njalo. Khetha ubuso bezifiso kuma-Clock faces ukuze usebenzise elilodwa lapha.</string>
+    <string name="clock_faces_aod_note">Ubuso ngabunye budwetshwa njengoba isikrini esivulekile njalo sibonisa: mhlophe futhi kancane kancane kuncishiwe. Usayizi, indawo, isisindo kanye nomugqa wolwazi kuvela ku-Clock faces. Ubuso buyashintsha isikrini sisiya esikrinini esivulekile njalo nasibuyela uma sivuka.</string>
 </resources>

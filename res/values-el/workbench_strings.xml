@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Workbench</string>
+    <string name="workbench_settings_summary">Έως πέντε πρόσφατες εφαρμογές σε μία οθόνη</string>
+    <string name="workbench_feature">Workbench</string>
+    <string name="workbench_feature_summary">Χρήση πρόσφατων εφαρμογών μαζί σε μία οθόνη</string>
+    <string name="workbench_stage_off">Το workbench είναι ανενεργό</string>
+    <string name="workbench_stage_left">Λωρίδα στα αριστερά</string>
+    <string name="workbench_stage_top">Λωρίδα στο πάνω μέρος</string>
+    <string name="workbench_stage_flat">Επίπεδα μικρά παράθυρα</string>
+    <string name="workbench_stage_clipped">Περικομμένα μικρά παράθυρα</string>
+    <string name="workbench_stage_tilted">Κεκλιμένα μικρά παράθυρα</string>
+    <string name="workbench_layout">Προεπιλεγμένη διάταξη</string>
+    <string name="workbench_layout_left">Αριστερά</string>
+    <string name="workbench_layout_left_summary">Μικρά παράθυρα σε στήλη</string>
+    <string name="workbench_layout_top">Στο πάνω μέρος</string>
+    <string name="workbench_layout_top_summary">Μικρά παράθυρα σε σειρά</string>
+    <string name="workbench_windows">Μικρά παράθυρα</string>
+    <string name="workbench_windows_flat">Επίπεδο</string>
+    <string name="workbench_windows_clipped">Περικομμένο</string>
+    <string name="workbench_windows_tilted">Κεκλιμένο</string>
+    <string name="workbench_ways_in">Τρόποι πρόσβασης</string>
+    <string name="workbench_recents_menu">Μενού Πρόσφατων</string>
+    <string name="workbench_recents_menu_summary">Αποστολή στο πάγκο εργασίας από το μενού εφαρμογής</string>
+    <string name="workbench_tile_title">Πλακίδιο γρήγορων ρυθμίσεων</string>
+    <string name="workbench_tile_summary">Ένα πλακίδιο πάγκου εργασίας στις γρήγορες ρυθμίσεις</string>
+    <string name="workbench_shortcut_title">Συντόμευση αρχικής οθόνης</string>
+    <string name="workbench_shortcut_summary">Ένα εικονίδιο πάγκου εργασίας στην αρχική οθόνη</string>
+    <string name="workbench_shortcut_unavailable">Αυτός ο εκκινητής δεν μπορεί να καρφιτσώσει συντομεύσεις</string>
+    <string name="workbench_add">Προσθήκη</string>
+    <string name="workbench_added">Προστέθηκε</string>
+    <string name="workbench_tile_adding">Προσθήκη πάγκου εργασίας στις γρήγορες ρυθμίσεις</string>
+    <string name="workbench_shortcut_off">Το workbench είναι ανενεργό</string>
+    <string name="workbench_shortcut_request">Επιλέξτε πού θα τοποθετηθεί η συντόμευση πάγκου εργασίας</string>
+    <string name="workbench_add_failed">Δεν ήταν δυνατή η προσθήκη με αυτόν τον τρόπο</string>
+    <string name="workbench_save_failed">Δεν ήταν δυνατή η αποθήκευση της ρύθμισης πάγκου εργασίας</string>
+</resources>

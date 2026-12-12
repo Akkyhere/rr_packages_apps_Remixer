@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Įrankių eilutė</string>
     <string name="sidebar_tools_summary">Ekrano kopija ir žibintuvėlis po programomis</string>
     <string name="sidebar_footer">Rankenėlė – plona akcento spalvos linija; vilkite ją palei kraštą, kad perkeltumėte. Naudojant gestų naršymą, ji užima tik savo kraštų dalį, o atgal veikia visur kitur.</string>
+    <string name="pie_category_where">Kur atsidaro</string>
+    <string name="pie_category_look">Išvaizda</string>
+    <string name="three_finger_swipe_title">Trijų pirštų braukimas žemyn</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Jokio veiksmo</item>
+        <item>"Ekrano kopija"</item>
+        <item>Dalinė ekrano kopija</item>
+        <item>"Naujausios programos"</item>
+        <item>Paskutinė programa</item>
+        <item>"Išskaidyto ekrano režimas"</item>
+        <item>"Atidaryti fotoaparatą"</item>
+        <item>Groti arba pristabdyti muziką</item>
+        <item>Keisti skambėjimo režimą</item>
+        <item>"Išjungti ekraną"</item>
+        <item>"Padėjėjas"</item>
+    </string-array>
 </resources>

@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Gereedskapry</string>
     <string name="sidebar_tools_summary">Skermskoot en flitslig onder jou programme</string>
     <string name="sidebar_footer">Die handvatsel is \'n dun lyn in jou aksentkleur; sleep dit om dit langs die rand te skuif. Met gebaarnavigasie dek dit net sy eie deel van die rand, en terug werk oral anders.</string>
+    <string name="pie_category_where">Waar dit oopmaak</string>
+    <string name="pie_category_look">Voorkoms</string>
+    <string name="three_finger_swipe_title">Drie-vinger af-swaai</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Geen aksie</item>
+        <item>"Skermskoot"</item>
+        <item>Gedeeltelike skermskoot</item>
+        <item>"Onlangse apps"</item>
+        <item>Vorige toepassing</item>
+        <item>"Verdeelde skerm"</item>
+        <item>"Maak kamera oop"</item>
+        <item>Speel of onderbreek musiek</item>
+        <item>Verander luidermodus</item>
+        <item>"Skakel skerm af"</item>
+        <item>"Assistent"</item>
+    </string-array>
 </resources>

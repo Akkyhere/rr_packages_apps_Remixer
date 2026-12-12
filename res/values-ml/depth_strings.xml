@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">ഡെപ്ത് വാൾപേപ്പർ</string>
+    <string name="depth_summary">നിങ്ങളുടെ ഫോട്ടോയിലെ വിഷയം ക്ലോക്കിന് മുന്നിൽ വയ്ക്കുക</string>
+    <string name="depth_use">ഡെപ്ത് വാൾപേപ്പർ ഉപയോഗിക്കുക</string>
+    <string name="depth_stage_description">ലോക്ക് സ്‌ക്രീൻ പ്രിവ്യൂ. വേക്ക് വീണ്ടും കാണാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="depth_remix">റീമിക്സ് ചെയ്യുക</string>
+    <string name="depth_wake">വേക്ക്</string>
+    <string name="depth_tilt_stepper">ചരിവ് <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">കുറച്ച് ചരിവ്</string>
+    <string name="depth_tilt_more">കൂടുതൽ ചരിവ്</string>
+    <string name="depth_live">ലൈവ്</string>
+    <string name="depth_legend_clock">"ക്ലോക്ക്"</string>
+    <string name="depth_legend_subject">വിഷയം</string>
+    <string name="depth_legend_wall">ഭിത്തി</string>
+    <string name="depth_legend_unit">പൂർണ്ണ ചരിവിൽ dp</string>
+    <string name="depth_clock">"ക്ലോക്ക്"</string>
+    <string name="depth_clock_summary">ഏത് ലോക്ക് സ്‌ക്രീൻ ക്ലോക്കും, വിഷയത്തിന് അനുയോജ്യമാക്കി</string>
+    <string name="depth_clock_behind">വിഷയത്തിന് പിന്നിൽ</string>
+    <string name="depth_tag_depth">ആഴം</string>
+    <string name="depth_tag_yours">നിങ്ങളുടേത്</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · മുന്നിൽ</string>
+    <string name="depth_adjust">ക്ലോക്ക് ക്രമീകരിക്കുക</string>
+    <string name="depth_adjust_none">ക്ലോക്ക് സാധാരണ ഇരിക്കുന്ന സ്ഥാനം</string>
+    <string name="depth_adjust_down">താഴേക്ക് <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">മുകളിലേക്ക് <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">വലത്തേക്ക് <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ഇടത്തേക്ക് <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"പൂർത്തിയായി"</string>
+    <string name="depth_adjust_size">"വലുപ്പം"</string>
+    <string name="depth_adjust_fit">വിഷയത്തിന് അനുയോജ്യമാക്കുക</string>
+    <string name="depth_adjust_canvas">ലോക്ക് സ്‌ക്രീൻ ക്ലോക്ക്. നീക്കാൻ വലിച്ചിടുക, അല്ലെങ്കിൽ വലുപ്പം മാറ്റാൻ കോണിലെ നോബ് വലിച്ചിടുക</string>
+    <string name="depth_adjust_move_up">ക്ലോക്ക് മുകളിലേക്ക് നീക്കുക</string>
+    <string name="depth_adjust_move_down">ക്ലോക്ക് താഴേക്ക് നീക്കുക</string>
+    <string name="depth_adjust_move_left">ക്ലോക്ക് ഇടത്തേക്ക് നീക്കുക</string>
+    <string name="depth_adjust_move_right">ക്ലോക്ക് വലത്തേക്ക് നീക്കുക</string>
+    <string name="depth_framing_stacked">അടുക്കിയത്</string>
+    <string name="depth_framing_framed">ഫ്രെയിം ചെയ്‌തത്</string>
+    <string name="depth_framing_in_front">മുന്നിൽ</string>
+    <string name="depth_depth">ആഴം</string>
+    <string name="depth_tilt">3D ചരിവ്</string>
+    <string name="depth_tilt_summary">ഗൈറോ ക്ലോക്കിനെ വിഷയത്തിന് പിന്നിലേക്ക് നീക്കുന്നു</string>
+    <string name="depth_tilt_value">ക്ലോക്ക് ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"ഓഫാണ്"</string>
+    <string name="depth_tilt_subtle">സൂക്ഷ്മം</string>
+    <string name="depth_tilt_strong">ശക്തം</string>
+    <string name="depth_fade">താഴെ മങ്ങൽ</string>
+    <string name="depth_fade_summary">വിഷയത്തെ വിജറ്റ് ഭാഗത്തേക്ക് ലയിപ്പിക്കുന്നു · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">ഓഫ് · വിഷയം താഴേക്ക് നീളുന്നു</string>
+    <string name="depth_opacity">വിഷയത്തിന്റെ അതാര്യത</string>
+    <string name="depth_opacity_summary">ക്ലോക്ക് കാണാൻ ഇത് കുറയ്ക്കുക · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">ചലനം</string>
+    <string name="depth_aod_reveal">AOD വെളിപ്പെടുത്തൽ</string>
+    <string name="depth_aod_reveal_summary">വിഷയം ആക്സന്റ് വരയോടെ മങ്ങിയ മഷിയായി നിൽക്കുന്നു; ഉണർത്തുമ്പോൾ ചുറ്റുമുള്ള ഫോട്ടോ തെളിയുന്നു</string>
+    <string name="depth_unlock_lift">അൺലോക്ക് ലിഫ്റ്റ്</string>
+    <string name="depth_unlock_lift_summary">അൺലോക്ക് ചെയ്യുമ്പോൾ കട്ട്-഼ഔട്ട് ഉയർന്ന് മങ്ങിപ്പോകുന്നു</string>
+    <string name="depth_subject">വിഷയം</string>
+    <string name="depth_subject_ready">ഈ വാൾപേപ്പറിനായുള്ള കട്ട്-ഔട്ട്</string>
+    <string name="depth_subject_stale">പഴയ വാൾപേപ്പറിനായുള്ള കട്ട്</string>
+    <string name="depth_subject_none">ഒരു കട്ട്-ഔട്ട് ചിത്രം തിരഞ്ഞെടുക്കുക</string>
+    <string name="depth_remove">വിഷയം നീക്കം ചെയ്യുക</string>
+    <string name="depth_remove_summary">ലോക്ക് സ്‌ക്രീൻ സാധാരണ ഫോട്ടോയിലേക്ക് തിരികെ പോകും</string>
+    <string name="depth_remove_title">വിഷയം നീക്കം ചെയ്യണോ?</string>
+    <string name="depth_remove_message">വീണ്ടും ഒരു വിഷയം കട്ട് ചെയ്യുന്നതുവരെ ഡെപ്ത് വാൾപേപ്പർ ഓഫാകും.</string>
+    <string name="depth_footer">വിജറ്റുകൾ, Now Bar, അറിയിപ്പുകൾ എന്നിവ എപ്പോഴും വിഷയത്തിന് മുകളിലായിരിക്കും. ഷേഡ് താഴേക്ക് വലിക്കുമ്പോൾ വിഷയം മങ്ങും.</string>
+    <string name="depth_notice_none_title">ആദ്യം ഒരു വിഷയം തിരഞ്ഞെടുക്കുക</string>
+    <string name="depth_notice_none">ക്ലോക്കിന് മുന്നിൽ വയ്ക്കാൻ ലോക്ക് സ്‌ക്രീൻ ഫോട്ടോയിൽ നിന്ന് വിഷയം കട്ട് ചെയ്യുക.</string>
+    <string name="depth_notice_stale_title">വാൾപേപ്പർ മാറി.</string>
+    <string name="depth_notice_stale">വിഷയം വീണ്ടും കട്ട് ചെയ്യുക.</string>
+    <string name="depth_notice_unsupported_title">ഡെപ്ത് ലഭ്യമല്ല</string>
+    <string name="depth_notice_service_title">ലോക്ക് സ്‌ക്രീൻ ലോഡ് ചെയ്യാനായില്ല</string>
+    <string name="depth_retry">"വീണ്ടും ശ്രമിക്കുക"</string>
+    <string name="depth_studio_title">വിഷയം എഡിറ്റ് ചെയ്യുക</string>
+    <string name="depth_share_label">ഡെപ്ത് വിഷയമായി സജ്ജീകരിക്കുക</string>
+    <string name="depth_studio_canvas">വിഷയ എഡിറ്റർ. മുമ്പും ശേഷവും താരതമ്യം ചെയ്യാൻ ഹാൻഡിൽ വലിച്ചിടുക</string>
+    <string name="depth_close">അടയ്ക്കുക</string>
+    <string name="depth_reset">"റീസെറ്റ് ചെയ്യുക"</string>
+    <string name="depth_before">മുമ്പ്</string>
+    <string name="depth_after">ശേഷം</string>
+    <string name="depth_tool_auto">ഓട്ടോ കട്ട്</string>
+    <string name="depth_tool_add">ചേർക്കുക</string>
+    <string name="depth_tool_erase">"മായ്ക്കുക"</string>
+    <string name="depth_tool_soft">മൃദുത്വം</string>
+    <string name="depth_tool_move">"നീക്കുക"</string>
+    <string name="depth_tool_undo">"പഴയപടിയാക്കുക"</string>
+    <string name="depth_move_hint">ശരിയായി വരുത്താൻ വലിച്ചിടുക</string>
+    <string name="depth_lined_up">ഫോട്ടോയോടൊപ്പം ശരിയായി വരച്ചു</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · യോജിക്കാൻ സ്നാപ്പ് ചെയ്യുന്നു</string>
+    <string name="depth_move_empty">സ്ഥാപിക്കാൻ താഴെയുള്ള ഒരു കട്ട്-ഔട്ട് തിരഞ്ഞെടുക്കുക</string>
+    <string name="depth_smaller">"വളരെ ചെറുത്"</string>
+    <string name="depth_bigger">വലുതാക്കുക</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">ബ്രഷ് ചേർക്കുക</string>
+    <string name="depth_erase_brush">ഇറേസ് ബ്രഷ്</string>
+    <string name="depth_softness">എഡ്ജ് മൃദുത്വം</string>
+    <string name="depth_import">ഒരു കട്ട്-ഔട്ട് ചിത്രം ഉപയോഗിക്കുക</string>
+    <string name="depth_import_none">സുതാര്യമായ പശ്ചാത്തലമുള്ള PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · ആൽഫ കണ്ടെത്തി</string>
+    <string name="depth_import_current">നിലവിലെ വിഷയം</string>
+    <string name="depth_import_image">"ഇമേജ്"</string>
+    <string name="depth_pick">തിരഞ്ഞെടുക്കുക</string>
+    <string name="depth_replace">"മാറ്റി മറ്റൊന്ന് നൽകുക"</string>
+    <string name="depth_apply">"ബാധകമാക്കുക"</string>
+    <string name="depth_saving">സേവ് ചെയ്യുന്നു…</string>
+    <string name="depth_saved">വിഷയം സേവ് ചെയ്തു</string>
+    <string name="depth_loading">വാൾപേപ്പർ ലോഡ് ചെയ്യുന്നു…</string>
+    <string name="depth_canvas_empty">താഴെയുള്ള ഒരു കട്ട്-ഔട്ട് ചിത്രം തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ ചേർക്കുക ഉപയോഗിച്ച് വിഷയം വരയ്ക്കുക</string>
+    <string name="depth_canvas_empty_auto">ഓട്ടോ കട്ട് ടാപ്പ് ചെയ്യുക, അല്ലെങ്കിൽ താഴെയുള്ള ഒരു കട്ട്-ഔട്ട് ചിത്രം തിരഞ്ഞെടുക്കുക</string>
+    <string name="depth_auto_working">വിഷയം കണ്ടെത്തുന്നു…</string>
+    <string name="depth_auto_none">വിഷയം കണ്ടെത്തിയില്ല. ഒരു കട്ട്-ഔട്ട് ചിത്രം പരീക്ഷിക്കുക.</string>
+    <string name="depth_auto_failed">ഓട്ടോ കട്ട് പ്രവർത്തിച്ചില്ല. ഒരു കട്ട്-ഔട്ട് ചിത്രം പരീക്ഷിക്കുക.</string>
+    <string name="depth_no_alpha">ഈ ചിത്രത്തിന് സുതാര്യമായ പശ്ചാത്തലമില്ല. ഒരു കട്ട്-ഔട്ട് ഉപയോഗിക്കുക: Photos അല്ലെങ്കിൽ Gallery-യിൽ വിഷയം പകർത്തുക, അല്ലെങ്കിൽ ഏതെങ്കിലും എഡിറ്ററിൽ പശ്ചാത്തലം നീക്കം ചെയ്യുക</string>
+    <string name="depth_bad_image">ആ ചിത്രം തുറക്കാനായില്ല</string>
+    <string name="depth_empty_image">ആ ചിത്രം പൂർണ്ണമായും സുതാര്യമാണ്</string>
+    <string name="depth_error_invalid">വിഷയം സേവ് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="depth_error_empty">ഒന്നും തിരഞ്ഞെടുത്തിട്ടില്ല. ആദ്യം ഫോട്ടോയിൽ നിന്ന് കുറച്ച് ചേർക്കുക</string>
+    <string name="depth_error_stale">എഡിറ്റ് ചെയ്യുമ്പോൾ വാൾപേപ്പർ മാറി. വിഷയം എഡിറ്റ് ചെയ്യുക വീണ്ടും തുറക്കുക</string>
+    <string name="depth_error_unsupported">ഡെപ്ത് പ്രവർത്തിക്കാൻ ലോക്ക് സ്‌ക്രീൻ വാൾപേപ്പറായി ഒരു ഫോട്ടോ വേണം</string>
+    <string name="depth_error_service">System UI പ്രതികരിച്ചില്ല. വീണ്ടും ശ്രമിക്കുക</string>
+</resources>

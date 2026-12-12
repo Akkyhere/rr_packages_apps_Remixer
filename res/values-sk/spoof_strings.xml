@@ -185,4 +185,8 @@
     <string name="hide_developer_status_none">"Žiadne vybrané aplikácie"</string>
     <string name="hide_developer_status_empty">Vyberte aplikácie, ktoré odmietajú fungovať, keď sú zapnuté možnosti pre vývojárov alebo ladenie cez USB</string>
     <string name="hide_developer_status_clear">Vymazať</string>
+    <string name="ts_import_keybox_summary">Importujte súbor keybox XML alebo ho získajte zo záznamu</string>
+    <string name="ts_keybox_extract_failed">Z tohto súboru sa nepodarilo načítať keybox: %s</string>
+    <string name="ts_auto_target">Automaticky pridávať nové aplikácie</string>
+    <string name="ts_auto_target_summary">Novo nainštalované aplikácie sa automaticky pridajú do zoznamu cieľov. Obchody, nástroje root a systémové nástroje a klienti proxy sa vždy preskočia.</string>
 </resources>

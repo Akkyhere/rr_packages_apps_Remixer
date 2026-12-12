@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">সময়ৰ পাশত Flatline</string>
     <string name="sb_clock_flatline_summary">চিপৰ ভিতৰত RR ৰ হৃদস্পন্দন ৰেখা: গীতৰ সৈতে স্পন্দিত হয়, জাননী আহিলে ওপঙে</string>
+    <string name="sb_privacy_indicators_category">গোপনীয়তাৰ সূচক</string>
+    <string name="sb_mic_camera_indicator_title">মাইক আৰু কেমেৰা সূচক</string>
+    <string name="sb_mic_camera_indicator_summary">এপে মাইক অথবা কেমেৰা ব্যৱহাৰ কৰিলে এটা সূচক দেখুৱাওক</string>
+    <string name="sb_location_indicator_title">স্থান সূচক</string>
+    <string name="sb_location_indicator_summary">এপে স্থান ব্যৱহাৰ কৰিলে এটা সূচক দেখুৱাওক</string>
+    <string name="sb_projection_indicator_title">স্ক্ৰীন শ্বেয়াৰ সূচক</string>
+    <string name="sb_projection_indicator_summary">স্ক্ৰীন শ্বেয়াৰ বা ৰেকৰ্ড কৰিলে এটা সূচক দেখুৱাওক</string>
 </resources>

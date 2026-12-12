@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Imagine de fundal cu adâncime</string>
+    <string name="depth_summary">Pune subiectul fotografiei tale în fața ceasului</string>
+    <string name="depth_use">Folosește imaginea de fundal cu adâncime</string>
+    <string name="depth_stage_description">Previzualizare ecran de blocare. Atinge pentru a reda trezirea</string>
+    <string name="depth_remix">Remixează-l</string>
+    <string name="depth_wake">Trezire</string>
+    <string name="depth_tilt_stepper">Înclinare <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Mai puțin înclinat</string>
+    <string name="depth_tilt_more">Mai mult înclinat</string>
+    <string name="depth_live">Live</string>
+    <string name="depth_legend_clock">Ceas</string>
+    <string name="depth_legend_subject">Subiect</string>
+    <string name="depth_legend_wall">Perete</string>
+    <string name="depth_legend_unit">dp la înclinare maximă</string>
+    <string name="depth_clock">Ceas</string>
+    <string name="depth_clock_summary">Orice ceas de pe ecranul de blocare, potrivit subiectului tău</string>
+    <string name="depth_clock_behind">În spatele subiectului</string>
+    <string name="depth_tag_depth">Adâncime</string>
+    <string name="depth_tag_yours">Al tău</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · în față</string>
+    <string name="depth_adjust">Ajustează ceasul</string>
+    <string name="depth_adjust_none">Unde se află de obicei ceasul</string>
+    <string name="depth_adjust_down">jos <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">sus <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">dreapta <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">stânga <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Gata"</string>
+    <string name="depth_adjust_size">"Dimensiune"</string>
+    <string name="depth_adjust_fit">Potrivește pe subiect</string>
+    <string name="depth_adjust_canvas">Ceasul de pe ecranul de blocare. Trage pentru a-l muta sau trage de colțul său pentru a-l redimensiona</string>
+    <string name="depth_adjust_move_up">Mută ceasul sus</string>
+    <string name="depth_adjust_move_down">Mută ceasul jos</string>
+    <string name="depth_adjust_move_left">Mută ceasul la stânga</string>
+    <string name="depth_adjust_move_right">Mută ceasul la dreapta</string>
+    <string name="depth_framing_stacked">Suprapus</string>
+    <string name="depth_framing_framed">Încadrat</string>
+    <string name="depth_framing_in_front">În față</string>
+    <string name="depth_depth">Adâncime</string>
+    <string name="depth_tilt">Înclinare 3D</string>
+    <string name="depth_tilt_summary">Giroscopul mută ceasul în spatele subiectului</string>
+    <string name="depth_tilt_value">ceas ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Dezactivat"</string>
+    <string name="depth_tilt_subtle">Discret</string>
+    <string name="depth_tilt_strong">Puternic</string>
+    <string name="depth_fade">Estompare jos</string>
+    <string name="depth_fade_summary">Îmbină subiectul cu zona widgeturilor · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Dezactivat · subiectul ajunge până jos</string>
+    <string name="depth_opacity">Opacitatea subiectului</string>
+    <string name="depth_opacity_summary">Coboar-o pentru a lăsa ceasul să se vadă · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Mișcare</string>
+    <string name="depth_aod_reveal">Dezvăluire AOD</string>
+    <string name="depth_aod_reveal_summary">Subiectul rămâne ca o siluetă estompată cu un contur de accent; trezirea dezvăluie fotografia din jurul lui</string>
+    <string name="depth_unlock_lift">Ridicare la deblocare</string>
+    <string name="depth_unlock_lift_summary">Decupajul se ridică și se estompează când deblochezi</string>
+    <string name="depth_subject">Subiect</string>
+    <string name="depth_subject_ready">Decupaj pentru această imagine de fundal</string>
+    <string name="depth_subject_stale">Decupaj pentru o imagine de fundal mai veche</string>
+    <string name="depth_subject_none">Alege o imagine decupată</string>
+    <string name="depth_remove">Elimină subiectul</string>
+    <string name="depth_remove_summary">Ecranul de blocare revine la fotografia obișnuită</string>
+    <string name="depth_remove_title">Eliminați subiectul?</string>
+    <string name="depth_remove_message">Imaginea de fundal cu adâncime se dezactivează până decupezi din nou un subiect.</string>
+    <string name="depth_notice_none_title">Alege mai întâi un subiect</string>
+    <string name="depth_notice_none">Decupează subiectul din fotografia ta de blocare pentru a-l plasa în fața ceasului.</string>
+    <string name="depth_notice_stale_title">Imaginea de fundal s-a schimbat.</string>
+    <string name="depth_notice_stale">Decupează din nou subiectul.</string>
+    <string name="depth_notice_unsupported_title">Adâncimea nu este disponibilă</string>
+    <string name="depth_notice_service_title">Ecranul de blocare nu s-a putut încărca</string>
+    <string name="depth_retry">"Încearcă din nou"</string>
+    <string name="depth_studio_title">Editează subiectul</string>
+    <string name="depth_share_label">Setează ca subiect de adâncime</string>
+    <string name="depth_studio_canvas">Editor de subiect. Trage de ghidaj pentru a compara înainte și după</string>
+    <string name="depth_close">Închide</string>
+    <string name="depth_reset">"Resetează"</string>
+    <string name="depth_before">Înainte</string>
+    <string name="depth_after">După</string>
+    <string name="depth_tool_auto">Decupare automată</string>
+    <string name="depth_tool_add">Adaugă</string>
+    <string name="depth_tool_erase">"Șterge"</string>
+    <string name="depth_tool_soft">Moliciune</string>
+    <string name="depth_tool_move">"Mută"</string>
+    <string name="depth_tool_undo">"Anulează"</string>
+    <string name="depth_move_hint">Trage pentru a alinia</string>
+    <string name="depth_lined_up">Aliniat cu fotografia</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · se fixează automat</string>
+    <string name="depth_move_empty">Alege un decupaj de mai jos pentru a-l plasa</string>
+    <string name="depth_smaller">"Mai mic"</string>
+    <string name="depth_bigger">Mai mare</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Pensulă de adăugare</string>
+    <string name="depth_erase_brush">Pensulă de ștergere</string>
+    <string name="depth_softness">Netezimea marginii</string>
+    <string name="depth_import">Folosește o imagine decupată</string>
+    <string name="depth_import_none">Un PNG cu fundal transparent</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · canal alfa găsit</string>
+    <string name="depth_import_current">Subiectul actual</string>
+    <string name="depth_import_image">"Imagine"</string>
+    <string name="depth_pick">Alege</string>
+    <string name="depth_replace">"Înlocuiește"</string>
+    <string name="depth_apply">"Aplică"</string>
+    <string name="depth_saving">Se salvează…</string>
+    <string name="depth_saved">Subiect salvat</string>
+    <string name="depth_loading">Se încarcă imaginea de fundal…</string>
+    <string name="depth_canvas_empty">Alege mai jos o imagine decupată sau pictează subiectul cu Adaugă</string>
+    <string name="depth_canvas_empty_auto">Atinge Decupare automată sau alege mai jos o imagine decupată</string>
+    <string name="depth_auto_working">Se caută subiectul…</string>
+    <string name="depth_auto_none">Nu s-a găsit niciun subiect. Încearcă o imagine decupată.</string>
+    <string name="depth_auto_failed">Decuparea automată nu a funcționat. Încearcă o imagine decupată.</string>
+    <string name="depth_no_alpha">Această imagine nu are fundal transparent. Folosește un decupaj: copiază subiectul din Fotografii sau Galerie ori elimină fundalul într-un editor</string>
+    <string name="depth_bad_image">Imaginea nu s-a putut deschide</string>
+    <string name="depth_empty_image">Imaginea este complet transparentă</string>
+    <string name="depth_error_invalid">Subiectul nu s-a putut salva. Încearcă din nou</string>
+    <string name="depth_error_empty">Nimic nu este selectat. Adaugă mai întâi din fotografie</string>
+    <string name="depth_error_stale">Imaginea de fundal s-a schimbat în timpul editării. Deschide din nou Editează subiectul</string>
+    <string name="depth_error_unsupported">Adâncimea necesită o fotografie ca imagine de fundal pentru ecranul de blocare</string>
+    <string name="depth_error_service">Interfața sistemului nu a răspuns. Încearcă din nou</string>
+</resources>

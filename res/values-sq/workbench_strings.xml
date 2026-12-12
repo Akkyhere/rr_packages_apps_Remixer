@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Tavolina e punës</string>
+    <string name="workbench_settings_summary">Deri në pesë aplikacione të fundit në një ekran</string>
+    <string name="workbench_feature">Tavolina e punës</string>
+    <string name="workbench_feature_summary">Përdor të fundit aplikacione së bashku në një ekran</string>
+    <string name="workbench_stage_off">Workbench është joaktiv</string>
+    <string name="workbench_stage_left">Shirit në të majtë</string>
+    <string name="workbench_stage_top">Shirit lart</string>
+    <string name="workbench_stage_flat">Dritare të vogla të sheshta</string>
+    <string name="workbench_stage_clipped">Dritare të vogla të prera</string>
+    <string name="workbench_stage_tilted">Dritare të vogla të pjerrëta</string>
+    <string name="workbench_layout">Paraqitja e parazgjedhur</string>
+    <string name="workbench_layout_left">Në të majtë</string>
+    <string name="workbench_layout_left_summary">Dritare të vogla në kolonë</string>
+    <string name="workbench_layout_top">Lart</string>
+    <string name="workbench_layout_top_summary">Dritare të vogla në rresht</string>
+    <string name="workbench_windows">Dritare të vogla</string>
+    <string name="workbench_windows_flat">E sheshtë</string>
+    <string name="workbench_windows_clipped">Të prera</string>
+    <string name="workbench_windows_tilted">Të pjerrëta</string>
+    <string name="workbench_ways_in">Mënyrat e hyrjes</string>
+    <string name="workbench_recents_menu">Menyja e të fundit</string>
+    <string name="workbench_recents_menu_summary">Dërgo te workbench nga menyja e një aplikacioni</string>
+    <string name="workbench_tile_title">Pllakëza e cilësimeve të shpejta</string>
+    <string name="workbench_tile_summary">Një pllakëzë Workbench te cilësimet e shpejta</string>
+    <string name="workbench_shortcut_title">Shkurtore në ekranin bazë</string>
+    <string name="workbench_shortcut_summary">Një ikonë Workbench në ekranin bazë</string>
+    <string name="workbench_shortcut_unavailable">Ky launcher nuk mund të fiksojë shkurtore</string>
+    <string name="workbench_add">Shto</string>
+    <string name="workbench_added">Shtuar</string>
+    <string name="workbench_tile_adding">Duke shtuar Workbench te cilësimet e shpejta</string>
+    <string name="workbench_shortcut_off">Workbench është joaktiv</string>
+    <string name="workbench_shortcut_request">Zgjidh ku të vendoset shkurtorja e Workbench</string>
+    <string name="workbench_add_failed">Nuk u shtua ajo mënyrë hyrjeje</string>
+    <string name="workbench_save_failed">Nuk u ruajt ai cilësim i Workbench</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Ikon isyarat &amp; Wi-Fi</string>
+    <string name="remixer_signal_icon">Isyarat mudah alih</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Isyarat</string>
+    <string name="remixer_icon_style_stock">Asal</string>
+    <string name="remixer_icon_style_signal_deck">Dek isyarat</string>
+    <string name="remixer_icon_style_wifi_deck">Dek Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Dek %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">Gaya sebelumnya</string>
+    <string name="remixer_icon_style_next">Gaya seterusnya</string>
+    <string name="remixer_icon_style_matched">Pasangan sepadan</string>
+    <string name="remixer_icon_style_mixed">Campur &amp; padankan</string>
+    <string name="remixer_icon_style_link">Kekalkan isyarat dan Wi-Fi sepadan</string>
+    <string name="remixer_icon_style_unlink">Campurkan gaya isyarat dan Wi-Fi</string>
+    <string name="remixer_icon_style_level">Kekuatan %1$d</string>
+    <string name="remixer_icon_style_weaker">Isyarat lebih lemah</string>
+    <string name="remixer_icon_style_stronger">Isyarat lebih kuat</string>
+    <string name="remixer_icon_style_no_internet">Tunjuk tiada internet</string>
+    <string name="remixer_icon_style_apply">"Gunakan"</string>
+    <string name="remixer_icon_style_applied">Digunakan</string>
+    <string name="remixer_icon_style_restart_title">Mulakan semula SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Bar status dimulakan semula untuk memuatkan ikon baharu.</string>
+    <string name="remixer_icon_style_sims_title">Ikon SIM berasingan</string>
+    <string name="remixer_icon_style_sims_summary">Setiap SIM mendapat ikonnya sendiri dalam gaya anda, bukannya ikon bertindan Android</string>
+    <string name="remixer_icon_style_restart">"Mulakan semula"</string>
+    <string name="remixer_icon_style_failed">Ikon tidak dapat ditukar</string>
+</resources>

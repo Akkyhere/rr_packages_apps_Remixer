@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">وقتی حسگر نزدیکی پوشانده شود، صفحه روشن نمی‌شود و لمس‌ها نادیده گرفته می‌شوند</string>
     <string name="screen_on_time_title">زمان روشن بودن صفحه</string>
     <string name="screen_on_time_summary">نمایش زمان روشن بودن صفحه از آخرین شارژ کامل، در صفحه قفل هنگام شارژ و در کاشی «صرفه‌جویی باتری»</string>
+    <string name="lockscreen_shortcut_swipe_title">به بالا کشیدن روی میان‌برها</string>
+    <string name="lockscreen_shortcut_swipe_summary">یک میان‌بر صفحه قفل را به بالا بکش تا استفاده شود</string>
+    <string name="lockscreen_tap_ambient_title">برای نمایش محیطی ضربه بزن</string>
+    <string name="lockscreen_tap_ambient_summary">ضربه زدن وقتی صفحه خاموش است، به جای بیدار کردن گوشی، نمایش محیطی را نشان می‌دهد</string>
+    <string name="lock_category_unlock">در حال باز کردن قفل</string>
+    <string name="unlock_to_home_title">پس از باز کردن قفل</string>
+    <string-array name="unlock_to_home_entries">
+        <item>برگشت به آخرین برنامه</item>
+        <item>پس از PIN، الگو یا گذرواژه به صفحه اصلی برو</item>
+        <item>همیشه به صفحه اصلی برو</item>
+    </string-array>
 </resources>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Fons de profunditat</string>
+    <string name="depth_summary">Posa el subjecte de la foto davant del rellotge</string>
+    <string name="depth_use">Usa el fons de profunditat</string>
+    <string name="depth_stage_description">Vista prèvia de la pantalla de bloqueig. Toca per tornar a reproduir el despertar</string>
+    <string name="depth_remix">Remescla-ho</string>
+    <string name="depth_wake">Despertar</string>
+    <string name="depth_tilt_stepper">Inclinació <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Menys inclinació</string>
+    <string name="depth_tilt_more">Més inclinació</string>
+    <string name="depth_live">En directe</string>
+    <string name="depth_legend_clock">Rellotge</string>
+    <string name="depth_legend_subject">Subjecte</string>
+    <string name="depth_legend_wall">Paret</string>
+    <string name="depth_legend_unit">dp amb inclinació màxima</string>
+    <string name="depth_clock">Rellotge</string>
+    <string name="depth_clock_summary">Qualsevol rellotge de la pantalla de bloqueig, ajustat al subjecte</string>
+    <string name="depth_clock_behind">Darrere del subjecte</string>
+    <string name="depth_tag_depth">Profunditat</string>
+    <string name="depth_tag_yours">Teu</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · davant</string>
+    <string name="depth_adjust">Ajusta el rellotge</string>
+    <string name="depth_adjust_none">On se situa normalment la cara</string>
+    <string name="depth_adjust_down">avall <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">amunt <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">dreta <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">esquerra <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Fet"</string>
+    <string name="depth_adjust_size">"Mida"</string>
+    <string name="depth_adjust_fit">Ajusta al subjecte</string>
+    <string name="depth_adjust_canvas">Rellotge de la pantalla de bloqueig. Arrossega\'l per moure\'l o arrossega el seu punt de la cantonada per canviar-ne la mida</string>
+    <string name="depth_adjust_move_up">Mou el rellotge amunt</string>
+    <string name="depth_adjust_move_down">Mou el rellotge avall</string>
+    <string name="depth_adjust_move_left">Mou el rellotge a l\'esquerra</string>
+    <string name="depth_adjust_move_right">Mou el rellotge a la dreta</string>
+    <string name="depth_framing_stacked">Apilat</string>
+    <string name="depth_framing_framed">Emmarcat</string>
+    <string name="depth_framing_in_front">Davant</string>
+    <string name="depth_depth">Profunditat</string>
+    <string name="depth_tilt">Inclinació 3D</string>
+    <string name="depth_tilt_summary">El giroscopi fa lliscar el rellotge darrere del subjecte</string>
+    <string name="depth_tilt_value">rellotge ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Desactivat"</string>
+    <string name="depth_tilt_subtle">Subtil</string>
+    <string name="depth_tilt_strong">Intens</string>
+    <string name="depth_fade">Esvaïment inferior</string>
+    <string name="depth_fade_summary">Fon el subjecte amb l\'àrea dels widgets · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Desactivat · el subjecte arriba fins a baix</string>
+    <string name="depth_opacity">Opacitat del subjecte</string>
+    <string name="depth_opacity_summary">Baixa-la perquè el rellotge es vegi a través · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Moviment</string>
+    <string name="depth_aod_reveal">Revelació de AOD</string>
+    <string name="depth_aod_reveal_summary">El subjecte es mostra com a tinta atenuada amb una línia d\'accent; en despertar, la foto es revela al seu voltant</string>
+    <string name="depth_unlock_lift">Aixecament en desbloquejar</string>
+    <string name="depth_unlock_lift_summary">El recorte s\'aixeca i s\'esvaeix mentre desbloquejes</string>
+    <string name="depth_subject">Subjecte</string>
+    <string name="depth_subject_ready">Recorte per a aquest fons de pantalla</string>
+    <string name="depth_subject_stale">Recorte per a un fons de pantalla anterior</string>
+    <string name="depth_subject_none">Tria una imatge retallada</string>
+    <string name="depth_remove">Suprimeix el subjecte</string>
+    <string name="depth_remove_summary">La pantalla de bloqueig torna a ser la foto normal</string>
+    <string name="depth_remove_title">Suprimir el subjecte?</string>
+    <string name="depth_remove_message">El fons de profunditat es desactiva fins que tornis a retallar un subjecte.</string>
+    <string name="depth_footer">Els widgets, la Now Bar i les notificacions sempre se situen per sobre del subjecte. El subjecte s\'esvaeix quan baixes la barra.</string>
+    <string name="depth_notice_none_title">Primer tria un subjecte</string>
+    <string name="depth_notice_none">Retalla el subjecte de la foto de la pantalla de bloqueig per posar-lo davant del rellotge.</string>
+    <string name="depth_notice_stale_title">El fons de pantalla ha canviat.</string>
+    <string name="depth_notice_stale">Torna a retallar el subjecte.</string>
+    <string name="depth_notice_unsupported_title">La profunditat no està disponible</string>
+    <string name="depth_notice_service_title">No s\'ha pogut carregar la pantalla de bloqueig</string>
+    <string name="depth_retry">"Torna-ho a provar"</string>
+    <string name="depth_studio_title">Edita el subjecte</string>
+    <string name="depth_share_label">Defineix com a subjecte de profunditat</string>
+    <string name="depth_studio_canvas">Editor de subjectes. Arrossega el punt per comparar l\'abans i el després</string>
+    <string name="depth_close">Tanca</string>
+    <string name="depth_reset">"Restableix"</string>
+    <string name="depth_before">Abans</string>
+    <string name="depth_after">Després</string>
+    <string name="depth_tool_auto">Retall automàtic</string>
+    <string name="depth_tool_add">Afegeix</string>
+    <string name="depth_tool_erase">"Esborra"</string>
+    <string name="depth_tool_soft">Suavitat</string>
+    <string name="depth_tool_move">"Mou"</string>
+    <string name="depth_tool_undo">"Desfés"</string>
+    <string name="depth_move_hint">Arrossega per alinear-lo</string>
+    <string name="depth_lined_up">Alineat amb la foto</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · s\'ajusta sol</string>
+    <string name="depth_move_empty">Tria un recorte de sota per col·locar-lo</string>
+    <string name="depth_smaller">"Més petit"</string>
+    <string name="depth_bigger">Més gran</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Afegeix pinzell</string>
+    <string name="depth_erase_brush">Pinzell d\'esborrat</string>
+    <string name="depth_softness">Suavitat de la vora</string>
+    <string name="depth_import">Usa una imatge retallada</string>
+    <string name="depth_import_none">Un PNG amb fons transparent</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa trobat</string>
+    <string name="depth_import_current">El subjecte actual</string>
+    <string name="depth_import_image">"Imatge"</string>
+    <string name="depth_pick">Tria</string>
+    <string name="depth_replace">"Substitueix"</string>
+    <string name="depth_apply">"Aplica"</string>
+    <string name="depth_saving">S\'està desant…</string>
+    <string name="depth_saved">Subjecte desat</string>
+    <string name="depth_loading">S\'està carregant el fons de pantalla…</string>
+    <string name="depth_canvas_empty">Tria una imatge retallada a sota o pinta el subjecte amb Afegeix</string>
+    <string name="depth_canvas_empty_auto">Toca Retall automàtic o tria una imatge retallada a sota</string>
+    <string name="depth_auto_working">S\'està trobant el subjecte…</string>
+    <string name="depth_auto_none">No s\'ha trobat cap subjecte. Prova amb una imatge retallada.</string>
+    <string name="depth_auto_failed">El retall automàtic no ha funcionat. Prova amb una imatge retallada.</string>
+    <string name="depth_no_alpha">Aquesta imatge no té fons transparent. Usa un recorte: copia el subjecte a Fotos o Galeria, o elimina el fons en qualsevol editor</string>
+    <string name="depth_bad_image">No s\'ha pogut obrir aquesta imatge</string>
+    <string name="depth_empty_image">Aquesta imatge és totalment transparent</string>
+    <string name="depth_error_invalid">No s\'ha pogut desar el subjecte. Torna-ho a provar</string>
+    <string name="depth_error_empty">No hi ha res seleccionat. Primer afegeix part de la foto</string>
+    <string name="depth_error_stale">El fons de pantalla ha canviat mentre editaves. Torna a obrir Edita el subjecte</string>
+    <string name="depth_error_unsupported">La profunditat necessita una foto com a fons de la pantalla de bloqueig</string>
+    <string name="depth_error_service">La IU del sistema no ha respost. Torna-ho a provar</string>
+</resources>

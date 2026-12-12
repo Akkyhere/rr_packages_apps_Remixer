@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Vrstica orodij</string>
     <string name="sidebar_tools_summary">Posnetek zaslona in svetilka pod vašimi aplikacijami</string>
     <string name="sidebar_footer">Ročaj je tanka črta v barvi poudarka; povlecite ga, da ga premaknete ob robu. Pri krmarjenju s potezami pokriva le svoj del roba, nazaj pa deluje povsod drugje.</string>
+    <string name="pie_category_where">Kje se odpre</string>
+    <string name="pie_category_look">Videz</string>
+    <string name="three_finger_swipe_title">Potegni z tremi prsti navzdol</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Brez dejanja</item>
+        <item>"Posnetek zaslona"</item>
+        <item>Delni posnetek zaslona</item>
+        <item>"Nedavne aplikacije"</item>
+        <item>Zadnja aplikacija</item>
+        <item>"Razdeljen zaslon"</item>
+        <item>"Odpri fotoaparat"</item>
+        <item>Predvajaj ali ustavi glasbo</item>
+        <item>Spremeni način zvonjenja</item>
+        <item>Izklopi zaslon</item>
+        <item>"Pomočnik"</item>
+    </string-array>
 </resources>

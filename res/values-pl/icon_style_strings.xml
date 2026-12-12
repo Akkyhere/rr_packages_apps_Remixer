@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Ikony sygnału i Wi-Fi</string>
+    <string name="remixer_signal_icon">Sygnał komórkowy</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Sygnał</string>
+    <string name="remixer_icon_style_stock">Domyślny</string>
+    <string name="remixer_icon_style_signal_deck">Zestaw sygnału</string>
+    <string name="remixer_icon_style_wifi_deck">Zestaw Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Zestaw %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">Poprzedni styl</string>
+    <string name="remixer_icon_style_next">Następny styl</string>
+    <string name="remixer_icon_style_matched">Dopasowana para</string>
+    <string name="remixer_icon_style_mixed">Mieszaj i dopasowuj</string>
+    <string name="remixer_icon_style_link">Utrzymuj dopasowanie sygnału i Wi-Fi</string>
+    <string name="remixer_icon_style_unlink">Mieszaj style sygnału i Wi-Fi</string>
+    <string name="remixer_icon_style_level">Siła %1$d</string>
+    <string name="remixer_icon_style_weaker">Słabszy sygnał</string>
+    <string name="remixer_icon_style_stronger">Mocniejszy sygnał</string>
+    <string name="remixer_icon_style_no_internet">Pokaż brak internetu</string>
+    <string name="remixer_icon_style_apply">"Zastosuj"</string>
+    <string name="remixer_icon_style_applied">Zastosowano</string>
+    <string name="remixer_icon_style_restart_title">Ponownie uruchomić SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Pasek stanu uruchomi się ponownie, aby wczytać nowe ikony.</string>
+    <string name="remixer_icon_style_sims_title">Osobne ikony kart SIM</string>
+    <string name="remixer_icon_style_sims_summary">Każda karta SIM ma własną ikonę w wybranym stylu, zamiast ułożonej ikony Androida</string>
+    <string name="remixer_icon_style_restart">"Uruchom ponownie"</string>
+    <string name="remixer_icon_style_failed">Nie udało się zmienić ikon</string>
+</resources>

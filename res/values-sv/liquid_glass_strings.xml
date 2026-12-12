@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Fast i batterisparläge</string>
     <string name="liquid_glass_battery_saver_summary">Stänger av glaset när batterisparläget är på</string>
     <string name="liquid_glass_footer">Glaset stängs också av när telefonen är mycket varm.</string>
+    <string name="liquid_glass_island_title">RR-ö</string>
+    <string name="liquid_glass_island_summary">Pillret och dess kort, när öns utseende är Glas</string>
+    <string name="liquid_glass_folders_title">Mappar på startskärmen</string>
+    <string name="liquid_glass_folders_summary">Mappar när de är öppna</string>
+    <string name="liquid_glass_folder_cards_title">Mappkort på startskärmen</string>
+    <string name="liquid_glass_folder_cards_summary">Stängda mappar på startskärmen och i dockan</string>
+    <string name="liquid_glass_folder_cards_category">Mappkort</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opacitet</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Hur mycket korten täcker bakgrunden, med eller utan glas</string>
 </resources>

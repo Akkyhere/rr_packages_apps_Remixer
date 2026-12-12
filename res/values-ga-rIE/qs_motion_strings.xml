@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="qs_motion_speed">Luas</string>
+    <string name="qs_motion_shape">Cruth</string>
+    <string name="qs_motion_eq">Cothromóir</string>
+    <string name="qs_motion_shape_fade">Céimnigh amach</string>
+    <string name="qs_motion_shape_zoom">Súmáil</string>
+</resources>

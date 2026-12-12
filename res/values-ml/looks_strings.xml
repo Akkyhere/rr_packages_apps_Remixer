@@ -65,4 +65,8 @@
         <item>ഓരോ അൺലോക്കിലും വ്യത്യസ്ത ലുക്ക്</item>
         <item>ഓരോ ദിവസവും വ്യത്യസ്ത ലുക്ക്</item>
     </string-array>
+    <string name="looks_rename">"പേര് മാറ്റുക"</string>
+    <string name="looks_part_shortcuts">ലോക്ക് സ്‌ക്രീൻ ഷോർട്ട്കട്ടുകൾ</string>
+    <string name="looks_shortcuts_swipe">ഉപയോഗിക്കാൻ മുകളിലേക്ക് സ്വൈപ്പ് ചെയ്യുക അല്ലെങ്കിൽ അമർത്തിപ്പിടിക്കുക</string>
+    <string name="looks_shortcuts_hold">ഉപയോഗിക്കാൻ ടച്ച് ചെയ്ത് പിടിക്കുക</string>
 </resources>

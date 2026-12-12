@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">Orloi</string>
+    <string name="depth_clock">Orloi</string>
+    <string name="depth_adjust_done">Fat</string>
+    <string name="depth_adjust_size">Dimension</string>
+    <string name="depth_retry">Torne prove</string>
+    <string name="depth_reset">Ristabilìs</string>
+    <string name="depth_tool_erase">Elimine</string>
+    <string name="depth_tool_move">Sposte</string>
+    <string name="depth_tool_undo">Disfe</string>
+    <string name="depth_smaller">Plui piçul</string>
+    <string name="depth_import_image">Imagjin</string>
+    <string name="depth_pick">Picon</string>
+    <string name="depth_replace">Sostituìs</string>
+    <string name="depth_apply">Apliche</string>
+</resources>

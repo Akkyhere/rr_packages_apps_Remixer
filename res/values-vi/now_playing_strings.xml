@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Biểu tượng"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel cổ điển</string>
+    <string name="remixer_now_playing_classic_tag">Các Pixel đời cũ</string>
+    <string name="remixer_now_playing_art">Ảnh bìa album</string>
+    <string name="remixer_now_playing_art_tag">Ảnh bìa của bài hát</string>
+    <string name="remixer_now_playing_island">Island cũng dùng ảnh này</string>
+    <string name="remixer_now_playing_island_summary">Ảnh đầu pill và ảnh của thẻ</string>
+    <string name="remixer_now_playing_note">Ảnh bìa album hiển thị sau mỗi lần khớp một lúc. Trước khi có ảnh, hoặc khi bài hát không có ảnh bìa, biểu tượng Pixel 2026 sẽ thay thế.</string>
+</resources>

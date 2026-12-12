@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">টুলের সারি</string>
     <string name="sidebar_tools_summary">অ্যাপের নিচে স্ক্রিনশট ও ফ্ল্যাশলাইট</string>
     <string name="sidebar_footer">হ্যান্ডেল হলো আপনার অ্যাকসেন্ট রঙের একটি পাতলা রেখা; প্রান্ত বরাবর সরাতে টেনে নিন। জেসচার নেভিগেশনে এটি শুধু নিজের অংশে থাকে, বাকি প্রান্তে পেছনে যাওয়ার কাজ চলে।</string>
+    <string name="pie_category_where">কোথায় খুলবে</string>
+    <string name="pie_category_look">লুক</string>
+    <string name="three_finger_swipe_title">তিন আঙুলে নিচে সোয়াইপ</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>কোনো পদক্ষেপ নয়</item>
+        <item>"স্ক্রিনশট নিন"</item>
+        <item>আংশিক স্ক্রিনশট</item>
+        <item>"সম্প্রতি ব্যবহৃত অ্যাপ"</item>
+        <item>সর্বশেষ অ্যাপ</item>
+        <item>"স্প্লিট স্ক্রিন"</item>
+        <item>"ক্যামেরা খুলুন"</item>
+        <item>গান চালান বা থামান</item>
+        <item>Ringer mode পাল্টান</item>
+        <item>"স্ক্রিন বন্ধ করুন"</item>
+        <item>অ্যাসিস্ট্যান্ট</item>
+    </string-array>
 </resources>

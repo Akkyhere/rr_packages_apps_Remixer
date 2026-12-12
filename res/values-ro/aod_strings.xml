@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Ecran mereu activ"</string>
+    <string name="aod_mode">Când se afișează</string>
+    <string name="aod_mode_settings">Conform setărilor</string>
+    <string name="aod_mode_all_day">"Toată ziua"</string>
+    <string name="aod_mode_scheduled">"Programat"</string>
+    <string name="aod_mode_tap_lift">La atingere sau ridicare</string>
+    <string name="aod_mode_notifications">Doar notificările noi</string>
+    <string name="aod_mode_scheduled_window">Programat · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Începe</string>
+    <string name="aod_to">Se termină</string>
+    <string name="aod_face">"Chip"</string>
+    <string name="aod_minmode_title">Mod minimal permanent activ</string>
+    <string name="aod_minmode_summary">Permite aplicațiilor compatibile, precum Google Maps, să afișeze un ecran cu consum redus în locul afișajului permanent</string>
+    <string name="aod_footer">Toată ziua, Atinge sau ridică și Doar notificări noi modifică setările afișajului permanent o singură dată; le poți schimba ulterior în Setări. Programat activează afișajul permanent la început, începând de la următoarea oprire a ecranului, și îl dezactivează la sfârșit. Așteaptă cât timp rulează Noptieră sau când Economisirea bateriei suspendă afișajul permanent.</string>
+</resources>

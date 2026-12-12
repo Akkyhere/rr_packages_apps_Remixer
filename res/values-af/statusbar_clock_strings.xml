@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline langs die tyd</string>
     <string name="sb_clock_flatline_summary">RR se hartklopslyn binne die skyfie: klop saam met musiek, spring wanneer ’n kennisgewing aankom</string>
+    <string name="sb_privacy_indicators_category">Privaatheidsaanwysers</string>
+    <string name="sb_mic_camera_indicator_title">Mikrofoon- en kameraaanwyser</string>
+    <string name="sb_mic_camera_indicator_summary">Wys \'n aanwyser wanneer \'n app die mikrofoon of kamera gebruik</string>
+    <string name="sb_location_indicator_title">Liggingaanwyser</string>
+    <string name="sb_location_indicator_summary">Wys \'n aanwyser wanneer \'n app ligging gebruik</string>
+    <string name="sb_projection_indicator_title">Skermdeling-aanwyser</string>
+    <string name="sb_projection_indicator_summary">Wys \'n aanwyser wanneer die skerm gedeel of opgeneem word</string>
 </resources>

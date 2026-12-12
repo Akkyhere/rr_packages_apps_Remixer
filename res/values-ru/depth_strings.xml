@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Глубинные обои</string>
+    <string name="depth_summary">Поместите объект с фото перед часами</string>
+    <string name="depth_use">Использовать глубинные обои</string>
+    <string name="depth_stage_description">Предпросмотр экрана блокировки. Нажмите, чтобы повторить пробуждение</string>
+    <string name="depth_remix">Сделать ремикс</string>
+    <string name="depth_wake">Пробуждение</string>
+    <string name="depth_tilt_stepper">Наклон <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Меньше наклона</string>
+    <string name="depth_tilt_more">Больше наклона</string>
+    <string name="depth_live">Живые</string>
+    <string name="depth_legend_clock">Часы</string>
+    <string name="depth_legend_subject">Объект</string>
+    <string name="depth_legend_wall">Стена</string>
+    <string name="depth_legend_unit">dp при полном наклоне</string>
+    <string name="depth_clock">Часы</string>
+    <string name="depth_clock_summary">Любые часы экрана блокировки, подогнанные под объект</string>
+    <string name="depth_clock_behind">За объектом</string>
+    <string name="depth_tag_depth">Глубина</string>
+    <string name="depth_tag_yours">Свои</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · спереди</string>
+    <string name="depth_adjust">Настроить часы</string>
+    <string name="depth_adjust_none">Где обычно находятся часы</string>
+    <string name="depth_adjust_down">вниз на <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">вверх на <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">вправо на <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">влево на <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Готово"</string>
+    <string name="depth_adjust_size">"Размер"</string>
+    <string name="depth_adjust_fit">Подогнать под объект</string>
+    <string name="depth_adjust_canvas">Часы экрана блокировки. Перетащите их, чтобы переместить, или потяните за угловой маркер, чтобы изменить размер</string>
+    <string name="depth_adjust_move_up">Сдвинуть часы вверх</string>
+    <string name="depth_adjust_move_down">Сдвинуть часы вниз</string>
+    <string name="depth_adjust_move_left">Сдвинуть часы влево</string>
+    <string name="depth_adjust_move_right">Сдвинуть часы вправо</string>
+    <string name="depth_framing_stacked">Стопка</string>
+    <string name="depth_framing_framed">В рамке</string>
+    <string name="depth_framing_in_front">Спереди</string>
+    <string name="depth_depth">Глубина</string>
+    <string name="depth_tilt">3D-наклон</string>
+    <string name="depth_tilt_summary">Гироскоп сдвигает часы за объект</string>
+    <string name="depth_tilt_value">часы ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Отключено"</string>
+    <string name="depth_tilt_subtle">Едва заметно</string>
+    <string name="depth_tilt_strong">Сильная</string>
+    <string name="depth_fade">Нижнее затухание</string>
+    <string name="depth_fade_summary">Смешивает объект с областью виджетов · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Выкл. · объект доходит до низа</string>
+    <string name="depth_opacity">Непрозрачность объекта</string>
+    <string name="depth_opacity_summary">Уменьшите, чтобы часы просвечивали · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Движение</string>
+    <string name="depth_aod_reveal">Проявление в режиме AOD</string>
+    <string name="depth_aod_reveal_summary">Объект остаётся тусклым контуром с тонкой линией акцента; при пробуждении фото проявляется вокруг него</string>
+    <string name="depth_unlock_lift">Подъём при разблокировке</string>
+    <string name="depth_unlock_lift_summary">Вырезанный объект поднимается и исчезает при разблокировке</string>
+    <string name="depth_subject">Объект</string>
+    <string name="depth_subject_ready">Вырез для этих обоев</string>
+    <string name="depth_subject_stale">Вырез для более старых обоев</string>
+    <string name="depth_subject_none">Выберите изображение с вырезом</string>
+    <string name="depth_remove">Удалить объект</string>
+    <string name="depth_remove_summary">Экран блокировки вернётся к обычному фото</string>
+    <string name="depth_remove_title">Удалить объект?</string>
+    <string name="depth_remove_message">Глубинные обои отключатся, пока вы снова не вырежете объект.</string>
+    <string name="depth_footer">Виджеты, Now Bar и уведомления всегда остаются над объектом. Объект гаснет, когда вы опускаете шторку.</string>
+    <string name="depth_notice_none_title">Сначала выберите объект</string>
+    <string name="depth_notice_none">Вырежьте объект из фото экрана блокировки, чтобы поместить его перед часами.</string>
+    <string name="depth_notice_stale_title">Обои изменились.</string>
+    <string name="depth_notice_stale">Вырежьте объект заново.</string>
+    <string name="depth_notice_unsupported_title">Глубина недоступна</string>
+    <string name="depth_notice_service_title">Не удалось загрузить экран блокировки</string>
+    <string name="depth_retry">"Повторить"</string>
+    <string name="depth_studio_title">Изменить объект</string>
+    <string name="depth_share_label">Сделать глубинным объектом</string>
+    <string name="depth_studio_canvas">Редактор объекта. Перетащите маркер, чтобы сравнить до и после</string>
+    <string name="depth_close">Закрыть</string>
+    <string name="depth_reset">"Сбросить"</string>
+    <string name="depth_before">До</string>
+    <string name="depth_after">После</string>
+    <string name="depth_tool_auto">Автовырез</string>
+    <string name="depth_tool_add">Добавить</string>
+    <string name="depth_tool_erase">"Стереть"</string>
+    <string name="depth_tool_soft">Мягкость</string>
+    <string name="depth_tool_move">"Переместить"</string>
+    <string name="depth_tool_undo">"Отменить"</string>
+    <string name="depth_move_hint">Перетащите, чтобы выровнять</string>
+    <string name="depth_lined_up">Выровнено по фото</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · привязка к месту</string>
+    <string name="depth_move_empty">Выберите вырез ниже, чтобы разместить его</string>
+    <string name="depth_smaller">"Более мелкий"</string>
+    <string name="depth_bigger">Больше</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Кисть добавления</string>
+    <string name="depth_erase_brush">Кисть стирания</string>
+    <string name="depth_softness">Мягкость краёв</string>
+    <string name="depth_import">Использовать изображение с вырезом</string>
+    <string name="depth_import_none">PNG с прозрачным фоном</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · найден альфа-канал</string>
+    <string name="depth_import_current">Текущий объект</string>
+    <string name="depth_import_image">"Изображение"</string>
+    <string name="depth_pick">Выбрать</string>
+    <string name="depth_replace">"Заменить"</string>
+    <string name="depth_apply">"Применить"</string>
+    <string name="depth_saving">Сохранение…</string>
+    <string name="depth_saved">Объект сохранён</string>
+    <string name="depth_loading">Загрузка обоев…</string>
+    <string name="depth_canvas_empty">Выберите изображение с вырезом ниже или закрасьте объект кистью «Добавить»</string>
+    <string name="depth_canvas_empty_auto">Нажмите «Автовырез» или выберите изображение с вырезом ниже</string>
+    <string name="depth_auto_working">Поиск объекта…</string>
+    <string name="depth_auto_none">Объект не найден. Попробуйте изображение с вырезом.</string>
+    <string name="depth_auto_failed">Автовырез не сработал. Попробуйте изображение с вырезом.</string>
+    <string name="depth_no_alpha">У этого изображения нет прозрачного фона. Используйте вырез: скопируйте объект в «Фото» или «Галерее» либо удалите фон в любом редакторе</string>
+    <string name="depth_bad_image">Не удалось открыть это изображение</string>
+    <string name="depth_empty_image">Это изображение полностью прозрачно</string>
+    <string name="depth_error_invalid">Не удалось сохранить объект. Попробуйте снова</string>
+    <string name="depth_error_empty">Ничего не выделено. Сначала закрасьте часть фото</string>
+    <string name="depth_error_stale">Обои изменились во время редактирования. Откройте «Изменить объект» снова</string>
+    <string name="depth_error_unsupported">Для глубины нужно фото в качестве обоев экрана блокировки</string>
+    <string name="depth_error_service">System UI не ответил. Попробуйте снова</string>
+</resources>

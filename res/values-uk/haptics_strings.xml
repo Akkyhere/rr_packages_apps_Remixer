@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Додати сповіщення застосунку</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · торкніться, щоб змінити, утримуйте для кольору країв</string>
     <string name="haptic_remix_no_contacts">Контакти не повернули номер</string>
+    <string name="haptic_remix_app_edge_color">Світлова смуга краю для <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

@@ -107,4 +107,11 @@
     <string name="now_bar_show_page_summary">Musik dan video, timer, panggilan, dan lainnya</string>
     <string name="now_bar_where">Di mana lagi</string>
     <string name="now_bar_pin_change">"Ubah"</string>
+    <string name="now_bar_modes">Jangan Ganggu dan mode</string>
+    <string name="now_bar_modes_summary">Mode yang aktif dan kapan berakhirnya</string>
+    <string name="now_bar_above_fingerprint">Di atas sensor sidik jari</string>
+    <string name="now_bar_above_fingerprint_summary">Menjaga bilah tetap jauh dari ikon sidik jari</string>
+    <string name="now_bar_show_activities">Aktivitas</string>
+    <string name="now_bar_show_live">Langsung</string>
+    <string name="now_bar_show_device">"Perangkat"</string>
 </resources>

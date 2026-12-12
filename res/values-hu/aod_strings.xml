@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Mindig bekapcsolt kijelző"</string>
+    <string name="aod_mode">Mikor jelenik meg</string>
+    <string name="aod_mode_settings">A beállításokban megadottak szerint</string>
+    <string name="aod_mode_all_day">Egész napos</string>
+    <string name="aod_mode_scheduled">"Ütemezve"</string>
+    <string name="aod_mode_tap_lift">Érintésre vagy emelésre</string>
+    <string name="aod_mode_notifications">Csak az új értesítések</string>
+    <string name="aod_mode_scheduled_window">Ütemezve · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Kezdés</string>
+    <string name="aod_to">Vége</string>
+    <string name="aod_face">"Arc"</string>
+    <string name="aod_minmode_title">Minimális mindig bekapcsolt mód</string>
+    <string name="aod_minmode_summary">Támogatott alkalmazások, például a Google Térkép, megjeleníthetnek alacsony fogyasztású képernyőt az állandó kijelző helyett</string>
+    <string name="aod_footer">Az egész nap, az Érintésre vagy emelésre és a Csak az új értesítések csak egyszer módosítják az állandó kijelző beállításait; később a Beállításokban megváltoztathatod őket. Az Ütemezve az állandó kijelzőt a kezdéskor bekapcsolja, a kijelző legközelebbi kikapcsolásakor, a végén pedig kikapcsolja. Várakozik, amíg az Éjjeliszekrény fut, vagy amíg az Akkumulátorkímélő szünetelteti az állandó kijelzőt.</string>
+</resources>

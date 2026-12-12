@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">ロック画面を再起動しますか？</string>
     <string name="clock_faces_restart_message">システム時計とカスタムデザインを切り替えると SystemUI が再起動し、画面が 1 秒間暗くなります。</string>
     <string name="clock_faces_note">プレビューは、ロック画面の壁紙上に SystemUI で描画されます。色、サイズ、位置の変更はすぐにロック画面に反映されます。</string>
+    <string name="clock_faces_grid">グリッド時計</string>
+    <string name="clock_faces_grid_tower">日付を一本の縦長の行の上に表示します。</string>
+    <string name="clock_faces_grid_pillar">時間の下に分。分は秒と同じ色になります。</string>
+    <string name="clock_faces_grid_stagger">4 桁の数字。右側の組は 46 dp 高く配置されます。</string>
+    <string name="clock_faces_grid_block">コロンなし、角ばった形の Tower のような表示です。</string>
+    <string name="clock_faces_grid_gala">ワイドなセリフ数字で、時と分を上下に配置します。</string>
+    <string name="clock_faces_grid_column">4 桁の数字を重ね、中央に日付を表示します。</string>
+    <string name="clock_faces_grid_marquee">大きく中央に表示された時刻の上に日付を表示します。</string>
+    <string name="clock_faces_grid_ledger">日付、情報行、時刻をすべて一つの端に揃えます。</string>
+    <string name="clock_faces_grid_stack">時と分を一つの端に配置します。</string>
+    <string name="clock_faces_grid_ticker">一行に時刻、曜日、情報を並べ、大きく軽い日付を表示します。</string>
+    <string name="clock_faces_grid_card">曜日と情報、時刻、その後に大きな日付を表示します。</string>
+    <string name="clock_faces_color_hue">"色彩"</string>
+    <string name="clock_faces_brightness">"明るさ"</string>
+    <string name="clock_faces_brightness_value">明るさ · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">テキスト</string>
+    <string name="clock_faces_weight">太さ</string>
+    <string name="clock_faces_weight_value">太さ · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">太さ · フェイス既定</string>
+    <string name="clock_faces_weight_drawn">太さは描かれる数字の線の幅を決めます。</string>
+    <string name="clock_faces_typeface">書体</string>
+    <string name="clock_faces_grid_size_hint">ロック画面グリッドの列 × 行</string>
+    <string name="clock_faces_grid_position">位置</string>
+    <string name="clock_faces_grid_left">"左"</string>
+    <string name="clock_faces_grid_center">中央</string>
+    <string name="clock_faces_grid_right">"右"</string>
+    <string name="clock_faces_info">情報行</string>
+    <string name="clock_faces_info_off">"OFF"</string>
+    <string name="clock_faces_info_own">自分のテキスト</string>
+    <string name="clock_faces_info_countdown">カウントダウン</string>
+    <string name="clock_faces_info_text">テキスト</string>
+    <string name="clock_faces_info_text_empty">タップして時計の下に一行を入力</string>
+    <string name="clock_faces_info_label">ラベル</string>
+    <string name="clock_faces_info_label_empty">"なし"</string>
+    <string name="clock_faces_info_date">"日付"</string>
+    <string name="clock_faces_info_date_empty">数えて目指す日を選択</string>
+    <string name="clock_faces_give_way">通知のためのスペースを確保</string>
+    <string name="clock_faces_give_way_summary">通知やメディア プレーヤーの表示中は縮小し、常時表示にスライドします</string>
+    <string name="clock_faces_give_way_size">通知時のサイズ</string>
+    <string name="clock_faces_give_way_size_value">通知時のサイズ · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">グリッド時計は、より短いサイズがある場合は次の短いサイズに縮小します。</string>
+    <string name="clock_faces_aod_title">常時表示のフェイス</string>
+    <string name="clock_faces_aod_same">ロック画面と同じ</string>
+    <string name="clock_faces_aod_same_desc">常時表示で描画されるロック画面のフェイス</string>
+    <string name="clock_faces_aod_system">システム時計は独自の常時表示スタイルを保ちます。ここで使うには、時計のフェイスでカスタムフェイスを選んでください。</string>
+    <string name="clock_faces_aod_note">各フェイスは常時表示と同様に、白く少し暗くして描画されます。サイズ、位置、太さ、情報行は時計のフェイスから設定されます。画面が常時表示に切り替わるときにフェイスが入れ替わり、起動時に戻ります。</string>
 </resources>

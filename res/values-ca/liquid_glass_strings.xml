@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Opac amb l\'estalvi de bateria</string>
     <string name="liquid_glass_battery_saver_summary">Desactiva el vidre mentre l\'estalvi de bateria està activat</string>
     <string name="liquid_glass_footer">El vidre també es desactiva quan el telèfon està molt calent.</string>
+    <string name="liquid_glass_island_title">Illa RR</string>
+    <string name="liquid_glass_island_summary">La píndola i les seves targetes, quan l\'aspecte de l\'illa és Vidre</string>
+    <string name="liquid_glass_folders_title">Carpetes de la pantalla d\'inici</string>
+    <string name="liquid_glass_folders_summary">Carpetes mentre són obertes</string>
+    <string name="liquid_glass_folder_cards_title">Targetes de carpetes a la pantalla d\'inici</string>
+    <string name="liquid_glass_folder_cards_summary">Carpetes tancades a la pantalla d\'inici i al moll</string>
+    <string name="liquid_glass_folder_cards_category">Targetes de carpetes</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opacitat</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Quant cobreixen les targetes el fons de pantalla, amb o sense vidre</string>
 </resources>

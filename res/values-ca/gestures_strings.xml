@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Fila d\'eines</string>
     <string name="sidebar_tools_summary">Captura de pantalla i llanterna sota les teves aplicacions</string>
     <string name="sidebar_footer">L\'anella és una línia fina de l\'accent; arrossega-la per moure-la al llarg de la vora. Amb la navegació per gestos només cobreix la seva part de la vora, i enrere funciona a la resta.</string>
+    <string name="pie_category_where">On s\'obre</string>
+    <string name="pie_category_look">Aspecte</string>
+    <string name="three_finger_swipe_title">Lliscament de tres dits cap avall</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Cap acció</item>
+        <item>"Captura de pantalla"</item>
+        <item>Captura parcial de pantalla</item>
+        <item>"Aplicacions recents"</item>
+        <item>Darrera aplicació</item>
+        <item>"Pantalla dividida"</item>
+        <item>"Obre la càmera"</item>
+        <item>Reprodueix o pausa la música</item>
+        <item>Canvia el mode del timbre</item>
+        <item>Apaga la pantalla</item>
+        <item>"Assistent"</item>
+    </string-array>
 </resources>

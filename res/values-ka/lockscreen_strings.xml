@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">სენსორის დაფარვისას ეკრანი არ ჩაირთვება და შეხებებს არ აღიქვამს</string>
     <string name="screen_on_time_title">ეკრანზე ყოფნის დრო</string>
     <string name="screen_on_time_summary">აჩვენოს ეკრანზე ყოფნის დრო ბოლო სრულად დატენვიდან ჩაკეტილ ეკრანზე დატენვისას და ბატარეის დაზოგვის ფილაზე</string>
+    <string name="lockscreen_shortcut_swipe_title">გადაფურცლეთ მალსახმობებზე ზემოთ</string>
+    <string name="lockscreen_shortcut_swipe_summary">ჩაკეტილი ეკრანის მალსახმობი ზემოთ გადაიტანეთ გამოსაყენებლად</string>
+    <string name="lockscreen_tap_ambient_title">შეეხეთ ფონური ჩვენებისთვის</string>
+    <string name="lockscreen_tap_ambient_summary">ეკრანის ჩაქრობისას შეხება აჩვენებს ფონურ ეკრანს და არა ტელეფონს აღძრავს</string>
+    <string name="lock_category_unlock">განბლოკვა</string>
+    <string name="unlock_to_home_title">განბლოკვის შემდეგ</string>
+    <string-array name="unlock_to_home_entries">
+        <item>დაბრუნება ბოლო აპზე</item>
+        <item>PIN-კოდის, გასაღების ან პაროლის შემდეგ მთავარ ეკრანზე გადასვლა</item>
+        <item>ყოველთვის მთავარ ეკრანზე გადასვლა</item>
+    </string-array>
 </resources>

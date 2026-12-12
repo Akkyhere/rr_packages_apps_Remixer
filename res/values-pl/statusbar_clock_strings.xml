@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Linia Flatline obok czasu</string>
     <string name="sb_clock_flatline_summary">Linia tętna RR wewnątrz chipa: bije w rytm muzyki, skacze, gdy przyjdzie powiadomienie</string>
+    <string name="sb_privacy_indicators_category">Wskaźniki prywatności</string>
+    <string name="sb_mic_camera_indicator_title">Wskaźnik mikrofonu i aparatu</string>
+    <string name="sb_mic_camera_indicator_summary">Pokaż wskaźnik, gdy aplikacja używa mikrofonu lub aparatu</string>
+    <string name="sb_location_indicator_title">Wskaźnik lokalizacji</string>
+    <string name="sb_location_indicator_summary">Pokaż wskaźnik, gdy aplikacja używa lokalizacji</string>
+    <string name="sb_projection_indicator_title">Wskaźnik udostępniania ekranu</string>
+    <string name="sb_projection_indicator_summary">Pokaż wskaźnik, gdy ekran jest udostępniany lub nagrywany</string>
 </resources>

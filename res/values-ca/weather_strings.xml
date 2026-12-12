@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Mostra el temps dins dels rellotges que hi tinguin espai</string>
     <string name="remixer_weather_service">Servei del temps</string>
     <string name="remixer_weather_page_summary">El temps de la pantalla de bloqueig i què mostra</string>
+    <string name="weather_category_source">Font</string>
 </resources>

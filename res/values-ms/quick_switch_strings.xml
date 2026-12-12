@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Pelancar</string>
+    <string name="quick_switch_title">Tukar pantas</string>
+    <string name="quick_switch_intro">Skrin utama dan terbaharu anda datang daripada satu pelancar pada satu masa.</string>
+    <string name="quick_switch_rr_launcher">Pelancar RR</string>
+    <string name="quick_switch_pixel_launcher">Pelancar Pixel</string>
+    <string name="quick_switch_in_use">"Sedang digunakan"</string>
+    <string name="quick_switch_selected">"Dipilih"</string>
+    <string name="quick_switch_double_tap_title">Ketik dua kali untuk tidur</string>
+    <string name="quick_switch_double_tap_summary">Pada ruang kosong skrin utama</string>
+    <string name="quick_switch_hide_pill_title">Sembunyikan pil gerak isyarat</string>
+    <string name="quick_switch_foot">Setiap pelancar mengekalkan skrin utamanya sendiri. Ikon neon, terbaharu Slim dan Spin kekal bersama Pelancar RR.</string>
+    <string name="quick_switch_restart_into">Mulakan semula dan guna <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Tukar kepada <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Telefon akan memulakan semula sistemnya untuk bertukar. Aplikasi yang terbuka akan ditutup. Skrin utama <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> anda disimpan untuk apabila anda kembali.</string>
+    <string name="quick_switch_confirm_restart">"Mulakan semula"</string>
+</resources>

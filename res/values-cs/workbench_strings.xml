@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Pracovní plocha</string>
+    <string name="workbench_settings_summary">Až pět nedávných aplikací na jedné obrazovce</string>
+    <string name="workbench_feature">Pracovní plocha</string>
+    <string name="workbench_feature_summary">Používejte nedávné aplikace společně na jedné obrazovce</string>
+    <string name="workbench_stage_off">Pracovní plocha je vypnutá</string>
+    <string name="workbench_stage_left">Lišta vlevo</string>
+    <string name="workbench_stage_top">Lišta nahoře</string>
+    <string name="workbench_stage_flat">Ploché malé okno</string>
+    <string name="workbench_stage_clipped">Oříznutá malá okna</string>
+    <string name="workbench_stage_tilted">Nakloněná malá okna</string>
+    <string name="workbench_layout">Výchozí rozložení</string>
+    <string name="workbench_layout_left">Vlevo</string>
+    <string name="workbench_layout_left_summary">Malá okna ve sloupci</string>
+    <string name="workbench_layout_top">Nahoře</string>
+    <string name="workbench_layout_top_summary">Malá okna v řadě</string>
+    <string name="workbench_windows">Malá okna</string>
+    <string name="workbench_windows_flat">Ploché</string>
+    <string name="workbench_windows_clipped">Oříznutá</string>
+    <string name="workbench_windows_tilted">Nakloněná</string>
+    <string name="workbench_ways_in">Způsoby vstupu</string>
+    <string name="workbench_recents_menu">Nabídka Poslední</string>
+    <string name="workbench_recents_menu_summary">Odeslat na pracovní plochu z nabídky aplikace</string>
+    <string name="workbench_tile_title">Dlaždice rychlého nastavení</string>
+    <string name="workbench_tile_summary">Dlaždice Pracovní plochy v rychlém nastavení</string>
+    <string name="workbench_shortcut_title">Zkratka na ploše</string>
+    <string name="workbench_shortcut_summary">Ikona Pracovní plochy na ploše</string>
+    <string name="workbench_shortcut_unavailable">Tento spouštěč nemůže připínat zkratky</string>
+    <string name="workbench_add">Přidat</string>
+    <string name="workbench_added">Přidáno</string>
+    <string name="workbench_tile_adding">Přidávám Pracovní plochu do rychlého nastavení</string>
+    <string name="workbench_shortcut_off">Pracovní plocha je vypnutá</string>
+    <string name="workbench_shortcut_request">Vyberte, kam umístit zkratku Pracovní plochy</string>
+    <string name="workbench_add_failed">Tento způsob vstupu nelze nastavit</string>
+    <string name="workbench_save_failed">Toto nastavení Pracovní plochy nelze uložit</string>
+</resources>

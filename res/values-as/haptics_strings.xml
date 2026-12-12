@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">এপৰ জাননী যোগ কৰক</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · সলনি কৰিবলৈ টিপক, কিনাৰাৰ ৰঙৰ বাবে দীঘলীয়াকৈ টিপক</string>
     <string name="haptic_remix_no_contacts">সম্পৰ্কৰ পৰা কোনো নম্বৰ পোৱা নগ\'ল</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g>ৰ বাবে কিনাৰ পোহৰ</string>
 </resources>

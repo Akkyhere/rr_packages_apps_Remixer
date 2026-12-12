@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">সঁজুলি শাৰী</string>
     <string name="sidebar_tools_summary">আপোনাৰ এপৰ তলত স্ক্ৰীনশ্বট আৰু ফ্লেশলাইট</string>
     <string name="sidebar_footer">হেণ্ডলটো আপোনাৰ উচ্চাৰণ ৰঙৰ এটা পাতল ৰেখা; edge-ৰ ওপৰেৰে টানি স্থান সলনি কৰক। ভঙ্গিমা নেভিগেশ্বন থাকিলে ই নিজৰ অংশতহে থাকে, আনখিনিত উভতি যোৱা কাম কৰে।</string>
+    <string name="pie_category_where">ইয়াক ক\'ত খোলে</string>
+    <string name="pie_category_look">ৰূপ</string>
+    <string name="three_finger_swipe_title">তিনি আঙুলিৰে তললৈ ছোৱাইপ</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>কোনো ক্ৰিয়া নাই</item>
+        <item>"স্ক্ৰীনশ্বট"</item>
+        <item>আংশিক স্ক্ৰীনশ্বট</item>
+        <item>"শেহতীয়া এপ্‌সমূহ"</item>
+        <item>শেহতীয়া এপ</item>
+        <item>"বিভাজিত স্ক্ৰীন"</item>
+        <item>"কেমেৰা খোলক"</item>
+        <item>সংগীত চলাওক বা থমকাওক</item>
+        <item>ৰিংগাৰ ম’ড সলনি কৰক</item>
+        <item>"স্ক্ৰীন অফ কৰক"</item>
+        <item>সহায়ক</item>
+    </string-array>
 </resources>

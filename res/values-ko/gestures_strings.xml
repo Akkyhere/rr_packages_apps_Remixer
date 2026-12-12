@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">도구 줄</string>
     <string name="sidebar_tools_summary">앱 아래에 스크린샷과 손전등 표시</string>
     <string name="sidebar_footer">핸들은 강조색의 얇은 선입니다. 드래그하면 가장자리를 따라 이동합니다. 제스처 탐색을 사용하면 핸들은 자기 영역의 가장자리만 차지하고, 나머지 가장자리에서는 뒤로 가기가 동작합니다.</string>
+    <string name="pie_category_where">열리는 위치</string>
+    <string name="pie_category_look">룩</string>
+    <string name="three_finger_swipe_title">세 손가락으로 아래로 스와이프</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>동작 없음</item>
+        <item>"스크린샷"</item>
+        <item>부분 스크린샷</item>
+        <item>"최근 앱"</item>
+        <item>마지막으로 사용한 앱</item>
+        <item>"화면 분할"</item>
+        <item>"카메라 열기"</item>
+        <item>음악 재생 또는 일시정지</item>
+        <item>무음 모드 변경</item>
+        <item>"화면 사용 중지"</item>
+        <item>"어시스턴트"</item>
+    </string-array>
 </resources>

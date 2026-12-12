@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"වෙනස් කරන්න"</string>
     <string name="now_bar_glance_settings">Google යෙදුම් සැකසීම්</string>
     <string name="now_bar_glance_settings_summary">මෙම උපාංගයේ Google යෙදුම එය ඉදිරිපත් කරන විට, At a Glance සහ එහි Sports සකසන ස්ථානය</string>
+    <string name="now_bar_modes">බාධා නොකරන්න සහ මාදිලි</string>
+    <string name="now_bar_modes_summary">සක්‍රිය මාදිලිය සහ එය අවසන් වන වේලාව</string>
+    <string name="now_bar_above_fingerprint">ඇඟිලි සලකුණු සංවේදකයට ඉහලින්</string>
+    <string name="now_bar_above_fingerprint_summary">තත්ත්ව තීරුව ඇඟිලි සලකුණු නිරූපකයෙන් පිරිසිදුව තබයි</string>
+    <string name="now_bar_show_activities">ක්‍රියාකාරකම්</string>
+    <string name="now_bar_show_live">සජීවී</string>
+    <string name="now_bar_show_device">"උපාංගය"</string>
 </resources>

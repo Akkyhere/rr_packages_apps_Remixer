@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Riadok nástrojov</string>
     <string name="sidebar_tools_summary">Snímka obrazovky a baterka pod aplikáciami</string>
     <string name="sidebar_footer">Úchyt je tenká čiara vo vašej farbe zvýraznenia; potiahnutím ju môžete posúvať po okraji. Pri navigácii gestami pokrýva iba svoju časť okraja a spätný krok funguje všade inde.</string>
+    <string name="pie_category_where">Kde sa otvorí</string>
+    <string name="pie_category_look">Vzhľad</string>
+    <string name="three_finger_swipe_title">Potiahnutie tromi prstami nadol</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Žiadna akcia</item>
+        <item>"Snímka obrazovky"</item>
+        <item>Čiastočná snímka obrazovky</item>
+        <item>"Nedávne aplikácie"</item>
+        <item>Posledná aplikácia</item>
+        <item>"Rozdelená obrazovka"</item>
+        <item>"Otvoriť kameru"</item>
+        <item>Prehrať alebo pozastaviť hudbu</item>
+        <item>Režimy vyzváňania</item>
+        <item>"Vypnúť obrazovku"</item>
+        <item>"Asistent"</item>
+    </string-array>
 </resources>

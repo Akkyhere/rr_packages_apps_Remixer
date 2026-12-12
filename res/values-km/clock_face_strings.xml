@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">ចាប់ផ្តើមអេក្រង់ចាក់សោឡើងវិញឬ?</string>
     <string name="clock_faces_restart_message">ការប្តូររវាងនាឡិកាប្រព័ន្ធ និងមុខផ្ទាល់ខ្លួន នឹងចាប់ផ្តើម SystemUI ឡើងវិញ។ អេក្រង់នឹងងងឹតមួយវិនាទី។</string>
     <string name="clock_faces_note">រូបមើលជាមុនត្រូវបានគូរដោយ SystemUI នៅលើផ្ទាំងរូបភាពអេក្រង់ចាក់សោរបស់អ្នក។ ពណ៌ ទំហំ និងទីតាំងផ្លាស់ប្តូរអេក្រង់ចាក់សោភ្លាមៗ។</string>
+    <string name="clock_faces_grid">នាឡិកាក្រឡាចត្រង្គ</string>
+    <string name="clock_faces_grid_tower">កាលបរិច្ឆេទនៅលើបន្ទាត់ខ្ពស់មួយ។</string>
+    <string name="clock_faces_grid_pillar">ម៉ោងលើនាទី។ នាទីយកពណ៌ទីពីរ។</string>
+    <string name="clock_faces_grid_stagger">លេខបួនខ្ទង់ គូខាងស្តាំត្រូវបានដាក់ខ្ពស់ជាង 46 dp។</string>
+    <string name="clock_faces_grid_block">ដូច Tower ដោយគ្មានចុចពីរ និងជ្រុងការ៉េ។</string>
+    <string name="clock_faces_grid_gala">ម៉ោងលើនាទីជាលេខ serif ធំទូលាយ។</string>
+    <string name="clock_faces_grid_column">លេខបួនខ្ទង់ដាក់ឡើង ជាមួយកាលបរិច្ឆេទនៅកណ្តាល។</string>
+    <string name="clock_faces_grid_marquee">កាលបរិច្ឆេទនៅលើពេលវេលាធំកណ្តាល។</string>
+    <string name="clock_faces_grid_ledger">កាលបរិច្ឆេទ បន្ទាត់ព័ត៌មាន និងម៉ោង ទាំងអស់នៅលើគែមមួយ។</string>
+    <string name="clock_faces_grid_stack">ម៉ោងលើនាទីនៅមួយគែម</string>
+    <string name="clock_faces_grid_ticker">ជួរមួយ៖ ពេលវេលា ថ្ងៃ និងព័ត៌មាន កាលបរិច្ឆេទធំស្រាល</string>
+    <string name="clock_faces_grid_card">ថ្ងៃ និងព័ត៌មាន ពេលវេលា បន្ទាប់មកកាលបរិច្ឆេទធំ</string>
+    <string name="clock_faces_color_hue">"ពណ៌​លាំៗ"</string>
+    <string name="clock_faces_brightness">"ពន្លឺ"</string>
+    <string name="clock_faces_brightness_value">ពន្លឺ · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"ផ្ញើសារជាអក្សរ"</string>
+    <string name="clock_faces_weight">ទម្ងន់</string>
+    <string name="clock_faces_weight_value">ទម្ងន់ · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">ទម្ងន់ · របស់ពុម្ពខ្លួនឯង</string>
+    <string name="clock_faces_weight_drawn">ទម្ងន់កំណត់ទទឹងបន្ទាត់នៃលេខដែលបានគូរ។</string>
+    <string name="clock_faces_typeface">ពុម្ពអក្សរ</string>
+    <string name="clock_faces_grid_size_hint">ជួរឈរ × ជួរដេកនៅលើក្រឡាចាក់សោអេក្រង់</string>
+    <string name="clock_faces_grid_position">ទីតាំង</string>
+    <string name="clock_faces_grid_left">"ឆ្វេង"</string>
+    <string name="clock_faces_grid_center">កណ្តាល</string>
+    <string name="clock_faces_grid_right">"ស្ដាំ"</string>
+    <string name="clock_faces_info">បន្ទាត់ព័ត៌មាន</string>
+    <string name="clock_faces_info_off">"បិទ"</string>
+    <string name="clock_faces_info_own">អត្ថបទរបស់អ្នក</string>
+    <string name="clock_faces_info_countdown">ការរាប់ថយក្រោយ</string>
+    <string name="clock_faces_info_text">"ផ្ញើសារជាអក្សរ"</string>
+    <string name="clock_faces_info_text_empty">ចុចដើម្បីសរសេរបន្ទាត់នៅក្រោមនាឡិកា</string>
+    <string name="clock_faces_info_label">ស្លាក</string>
+    <string name="clock_faces_info_label_empty">"គ្មាន"</string>
+    <string name="clock_faces_info_date">"កាលបរិច្ឆេទ"</string>
+    <string name="clock_faces_info_date_empty">ជ្រើសថ្ងៃដែលត្រូវរាប់ដល់</string>
+    <string name="clock_faces_give_way">ទុកកន្លែងសម្រាប់ការជូនដំណឹង</string>
+    <string name="clock_faces_give_way_summary">បង្រួមនៅពេលមានការជូនដំណឹង ឬកម្មវិធីចាក់មេឌៀបង្ហាញ ហើយរអិលទៅអេក្រង់បង្ហាញជានិច្ច</string>
+    <string name="clock_faces_give_way_size">ទំហំជាមួយការជូនដំណឹង</string>
+    <string name="clock_faces_give_way_size_value">ទំហំជាមួយការជូនដំណឹង · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">នាឡិកាក្រឡាចាក់នឹងថយទៅទំហំខ្លីជាងបន្ទាប់ ប្រសិនបើមាន។</string>
+    <string name="clock_faces_aod_title">ពុម្ពអេក្រង់បង្ហាញជានិច្ច</string>
+    <string name="clock_faces_aod_same">ដូចអេក្រង់ចាក់សោ</string>
+    <string name="clock_faces_aod_same_desc">ពុម្ពអេក្រង់ចាក់សោរបស់អ្នក ដូចដែលអេក្រង់បង្ហាញជានិច្ចបង្ហាញ</string>
+    <string name="clock_faces_aod_system">នាឡិកាប្រព័ន្ធរក្សាទម្រង់បង្ហាញជានិច្ចរបស់ខ្លួន។ ជ្រើសពុម្ពផ្ទាល់ខ្លួននៅក្នុងពុម្ពនាឡិកា ដើម្បីប្រើនៅទីនេះ។</string>
+    <string name="clock_faces_aod_note">ពុម្ពនីមួយៗត្រូវបានគូរដូចអេក្រង់បង្ហាញជានិច្ចបង្ហាញ៖ ពណ៌ស និងធ្លាក់ពន្លឺបន្តិច។ ទំហំ ទីតាំង ទម្ងន់ និងបន្ទាត់ព័ត៌មានមកពីពុម្ពនាឡិកា។ ពុម្ពនឹងប្ដូរចូលនៅពេលអេក្រង់ទៅអេក្រង់បង្ហាញជានិច្ច ហើយប្ដូរត្រឡប់នៅពេលភ្ញាក់។</string>
 </resources>

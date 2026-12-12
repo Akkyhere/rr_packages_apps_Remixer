@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Лаунчър</string>
+    <string name="quick_switch_title">Бърза смяна</string>
+    <string name="quick_switch_intro">Началният екран и скорошните се зареждат от един лаунчър наведнъж.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Използва се"</string>
+    <string name="quick_switch_selected">"Избрано"</string>
+    <string name="quick_switch_double_tap_title">Двойно докосване за заспиване</string>
+    <string name="quick_switch_double_tap_summary">На празно място в началния екран</string>
+    <string name="quick_switch_hide_pill_title">Скриване на лентата за жестове</string>
+    <string name="quick_switch_foot">Всеки лаунчър има собствен начален екран. Неонови икони и Slim и Spin скорошни остават с RR Launcher.</string>
+    <string name="quick_switch_restart_into">Рестартиране и използване на <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Да се превключи ли към <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Телефонът ще рестартира системата си, за да превключи. Отворените приложения ще се затворят. Началният ти екран <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> остава запазен за връщане.</string>
+    <string name="quick_switch_confirm_restart">"Рестартиране"</string>
+</resources>

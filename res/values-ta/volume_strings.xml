@@ -3,4 +3,23 @@
     <string name="volume_page_title">ஒலி பலகம்</string>
     <string name="volume_page_summary">நியான், கண்ணாடி, பில் அல்லது கிளாசிக் RR</string>
     <string name="volume_timeout_title">இதற்குப் பிறகு மறை</string>
+    <string name="volume_previous">முந்தைய தோற்றம்</string>
+    <string name="volume_next">அடுத்த தோற்றம்</string>
+    <string name="volume_try">முயன்று பாருங்கள்</string>
+    <string name="volume_chip_left">"இடது"</string>
+    <string name="volume_chip_ringer">ரிங்கர்</string>
+    <string name="volume_chip_ticks">டிக்குகள்</string>
+    <string name="volume_chip_percent">சதவீதம்</string>
+    <string-array name="volume_style_descriptions">
+        <item>நிலையான பலகம்</item>
+        <item>இருட்டு, ஒளிரும் உச்சரிப்பு வெளிக்கோடு</item>
+        <item>உறைபனி போல் மங்கலாகவும் ஊடுருவக்கூடியதாகவும்</item>
+        <item>இழுக்கக்கூடிய ஒரே அகலமான பில், கைப்பிடி இல்லை</item>
+        <item>மேலே, உச்சரிப்புப் பட்டியுடன்</item>
+        <item>Bento விரைவு அமைப்புகளுடன் பொருந்தும்</item>
+        <item>Shapes விரைவு அமைப்புகளுடன் பொருந்தும்</item>
+        <item>மெல்லிய வெளிக்கோடுகளும் கோட்டு ஐகான்களும்</item>
+        <item>ஒலி அளவும் ஸ்லைடர்களும் இரண்டு நிழல்களில்</item>
+        <item>திடமாக, மென்மையான வெளிக்கோடுகளுடன்</item>
+    </string-array>
 </resources>

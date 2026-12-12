@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Oʻzgartirish"</string>
     <string name="now_bar_glance_settings">Google ilovasi sozlamalari</string>
     <string name="now_bar_glance_settings_summary">At a Glance va uning Sport yangiliklari qayerda sozlanadi, Google ilovasi ularni ushbu qurilmada taklif qilganda</string>
+    <string name="now_bar_modes">Bezovta qilinmasin va rejimlar</string>
+    <string name="now_bar_modes_summary">Yoqilgan rejim va uning tugash vaqti</string>
+    <string name="now_bar_above_fingerprint">Barmoq izi sensori ustida</string>
+    <string name="now_bar_above_fingerprint_summary">Qatorni barmoq izi belgisidan xoli tutadi</string>
+    <string name="now_bar_show_activities">Faoliyatlar</string>
+    <string name="now_bar_show_live">Jonli</string>
+    <string name="now_bar_show_device">"Qurilma"</string>
 </resources>

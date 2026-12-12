@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Bir uygulamanın bildirimlerini ekle</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · değiştirmek için dokunun, kenar rengi için basılı tutun</string>
     <string name="haptic_remix_no_contacts">Kişiler\'den numara gelmedi</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g> için kenar ışığı</string>
 </resources>

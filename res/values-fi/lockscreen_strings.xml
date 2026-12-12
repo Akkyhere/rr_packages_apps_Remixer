@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Kun läheisyysanturi on peitettynä, näyttö ei herää eikä reagoi kosketuksiin</string>
     <string name="screen_on_time_title">Näytön päällä oloaika</string>
     <string name="screen_on_time_summary">Näytä näytön päällä oloaika viimeisestä täydestä latauksesta lukitusnäytöllä latauksen aikana ja Akkusäästö-pikaasetuksessa</string>
+    <string name="lockscreen_shortcut_swipe_title">Pyyhkäise ylös pikavalinnoista</string>
+    <string name="lockscreen_shortcut_swipe_summary">Vedä lukitusnäytön pikavalinta ylös käyttääksesi sitä</string>
+    <string name="lockscreen_tap_ambient_title">Napauta näyttääksesi ympäristönäytön</string>
+    <string name="lockscreen_tap_ambient_summary">Napautus näytön ollessa pois päältä näyttää ympäristönäytön herättämättä puhelinta</string>
+    <string name="lock_category_unlock">Lukituksen avaus</string>
+    <string name="unlock_to_home_title">Lukituksen avauksen jälkeen</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Palaa viimeisimpään sovellukseen</item>
+        <item>Siirry aloitusnäyttöön PIN-koodin, kuvion tai salasanan jälkeen</item>
+        <item>Mene aina aloitusnäyttöön</item>
+    </string-array>
 </resources>

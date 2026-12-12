@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"આઇકન"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel ક્લાસિક</string>
+    <string name="remixer_now_playing_classic_tag">જૂના Pixel</string>
+    <string name="remixer_now_playing_art">આલ્બમ આર્ટ</string>
+    <string name="remixer_now_playing_art_tag">ગીતનું કવર</string>
+    <string name="remixer_now_playing_island">આઇલૅન્ડ પણ તેનો ઉપયોગ કરે છે</string>
+    <string name="remixer_now_playing_island_summary">પિલનો આગળનો ભાગ અને કાર્ડનું ચિત્ર</string>
+    <string name="remixer_now_playing_note">દરેક મૅચ પછી આલ્બમ આર્ટ થોડી ક્ષણ પછી દેખાય છે. ત્યાં સુધી, અથવા ગીતમાં કવર ન હોય ત્યારે, Pixel 2026 આઇકન તેની જગ્યાએ રહે છે.</string>
+</resources>

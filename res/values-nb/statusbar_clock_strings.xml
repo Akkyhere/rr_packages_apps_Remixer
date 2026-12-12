@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline ved siden av klokken</string>
     <string name="sb_clock_flatline_summary">RRs hjerteslag-linje inni brikken: slår med musikk, og topper seg når et varsel kommer</string>
+    <string name="sb_privacy_indicators_category">Personverindikatorer</string>
+    <string name="sb_mic_camera_indicator_title">Indikator for mikrofon og kamera</string>
+    <string name="sb_mic_camera_indicator_summary">Vis en indikator når en app bruker mikrofonen eller kameraet</string>
+    <string name="sb_location_indicator_title">Posisjonsindikator</string>
+    <string name="sb_location_indicator_summary">Vis en indikator når en app bruker posisjon</string>
+    <string name="sb_projection_indicator_title">Indikator for skjermdeling</string>
+    <string name="sb_projection_indicator_summary">Vis en indikator når skjermen deles eller tas opp</string>
 </resources>

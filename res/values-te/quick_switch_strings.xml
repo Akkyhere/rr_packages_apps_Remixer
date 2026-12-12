@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">లాంచర్</string>
+    <string name="quick_switch_title">త్వరిత మార్పు</string>
+    <string name="quick_switch_intro">మీ మొదటి స్క్రీన్ మరియు ఇటీవలివి ఒకేసారి ఒక లాంచర్ నుండి వస్తాయి.</string>
+    <string name="quick_switch_rr_launcher">RR లాంచర్</string>
+    <string name="quick_switch_pixel_launcher">Pixel లాంచర్</string>
+    <string name="quick_switch_in_use">"ఉపయోగంలో ఉంది"</string>
+    <string name="quick_switch_selected">"ఎంచుకోబడింది"</string>
+    <string name="quick_switch_double_tap_title">డబుల్ ట్యాప్‌తో స్లీప్</string>
+    <string name="quick_switch_double_tap_summary">మొదటి స్క్రీన్ ఖాళీ స్థలంలో</string>
+    <string name="quick_switch_hide_pill_title">జెస్చర్ పిల్‌ను దాచు</string>
+    <string name="quick_switch_foot">ప్రతి లాంచర్‌కు దాని స్వంత మొదటి స్క్రీన్ ఉంటుంది. నియాన్ ఐకాన్‌లు, Slim మరియు Spin ఇటీవలివి RR లాంచర్‌తోనే ఉంటాయి.</string>
+    <string name="quick_switch_restart_into">పునఃప్రారంభించి <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>ను ఉపయోగించండి</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>కి మారాలా?</string>
+    <string name="quick_switch_confirm_message">మారడానికి ఫోన్ తన సిస్టమ్‌ను పునఃప్రారంభిస్తుంది. తెరిచిన యాప్‌లు మూసివేయబడతాయి. మీరు తిరిగి వచ్చినప్పుడు కోసం మీ <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> మొదటి స్క్రీన్ సేవ్ చేయబడి ఉంటుంది.</string>
+    <string name="quick_switch_confirm_restart">"రీస్టార్ట్ చేయండి"</string>
+</resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">లాక్ స్క్రీన్‌ను పునఃప్రారంభించాలా?</string>
     <string name="clock_faces_restart_message">సిస్టమ్ క్లాక్, కస్టమ్ ఫేస్‌ల మధ్య మారితే SystemUI పునఃప్రారంభమవుతుంది. స్క్రీన్ ఒక సెకను నల్లగా మారుతుంది.</string>
     <string name="clock_faces_note">ప్రివ్యూలను మీ లాక్ స్క్రీన్ వాల్‌పేపర్‌పై SystemUI గీస్తుంది. రంగు, పరిమాణం, స్థానం వెంటనే లాక్ స్క్రీన్‌ను మారుస్తాయి.</string>
+    <string name="clock_faces_grid">గ్రిడ్ క్లాక్‌లు</string>
+    <string name="clock_faces_grid_tower">ఒకే పొడవైన గీతపై తేదీ.</string>
+    <string name="clock_faces_grid_pillar">గంట, నిమిషం పైన. నిమిషానికి రెండవ రంగు వస్తుంది.</string>
+    <string name="clock_faces_grid_stagger">నాలుగు అంకెలు, కుడి జత 46 dp ఎత్తులో ఉంటుంది.</string>
+    <string name="clock_faces_grid_block">కోలన్ లేకుండా, చతురస్రాకార మూలలతో టవర్ లాంటిది.</string>
+    <string name="clock_faces_grid_gala">వెడల్పాటి సెరిఫ్ అంకెలలో గంటలు పైన నిమిషాలు.</string>
+    <string name="clock_faces_grid_column">తేదీ మధ్యలో ఉన్న నాలుగు అంకెలు పేర్చినవి.</string>
+    <string name="clock_faces_grid_marquee">పెద్ద మధ్య సమయం పైన తేదీ.</string>
+    <string name="clock_faces_grid_ledger">తేదీ, సమాచార వరుస, సమయం అన్నీ ఒకే అంచున.</string>
+    <string name="clock_faces_grid_stack">ఒకే అంచున గంట, నిమిషం పైన.</string>
+    <string name="clock_faces_grid_ticker">ఒకే వరుస: సమయం, రోజు, సమాచారం, పెద్ద లైట్ తేదీ.</string>
+    <string name="clock_faces_grid_card">రోజు మరియు సమాచారం, సమయం, తర్వాత పెద్ద తేదీ.</string>
+    <string name="clock_faces_color_hue">"వర్ణ సంబంధం"</string>
+    <string name="clock_faces_brightness">"ప్రకాశం"</string>
+    <string name="clock_faces_brightness_value">ప్రకాశం · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"వచనం పంపండి"</string>
+    <string name="clock_faces_weight">బరువు</string>
+    <string name="clock_faces_weight_value">బరువు · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">బరువు · ఫేస్ స్వంతది</string>
+    <string name="clock_faces_weight_drawn">బరువు గీసిన అంకెల స్ట్రోక్ వెడల్పును సెట్ చేస్తుంది.</string>
+    <string name="clock_faces_typeface">టైప్‌ఫేస్</string>
+    <string name="clock_faces_grid_size_hint">లాక్ స్క్రీన్ గ్రిడ్‌లో కాలమ్స్ × వరుసలు</string>
+    <string name="clock_faces_grid_position">స్థానం</string>
+    <string name="clock_faces_grid_left">"ఎడమ"</string>
+    <string name="clock_faces_grid_center">మధ్య</string>
+    <string name="clock_faces_grid_right">"కుడి"</string>
+    <string name="clock_faces_info">సమాచార వరుస</string>
+    <string name="clock_faces_info_off">"ఆఫ్‌లో ఉంది"</string>
+    <string name="clock_faces_info_own">మీ టెక్స్ట్</string>
+    <string name="clock_faces_info_countdown">కౌంట్‌డౌన్</string>
+    <string name="clock_faces_info_text">"వచనం పంపండి"</string>
+    <string name="clock_faces_info_text_empty">క్లాక్ కింద ఒక వరుస రాయడానికి నొక్కండి</string>
+    <string name="clock_faces_info_label">లేబుల్</string>
+    <string name="clock_faces_info_label_empty">"ఏదీ వద్దు"</string>
+    <string name="clock_faces_info_date">"తేదీ"</string>
+    <string name="clock_faces_info_date_empty">లెక్కించడానికి రోజును ఎంచుకోండి</string>
+    <string name="clock_faces_give_way">నోటిఫికేషన్‌లకు స్థలం ఇవ్వు</string>
+    <string name="clock_faces_give_way_summary">నోటిఫికేషన్‌లు లేదా మీడియా ప్లేయర్ కనిపించినప్పుడు కుంచించుకుపోతుంది, ఎల్లప్పుడూ ఆన్ డిస్‌ప్లేలోకి సాఫీగా జారుతుంది</string>
+    <string name="clock_faces_give_way_size">నోటిఫికేషన్‌లతో పరిమాణం</string>
+    <string name="clock_faces_give_way_size_value">నోటిఫికేషన్‌లతో పరిమాణం · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">గ్రిడ్ క్లాక్‌లు తక్కువ పరిమాణం ఉంటే, తదుపరి చిన్న పరిమాణానికి తగ్గుతాయి.</string>
+    <string name="clock_faces_aod_title">ఎల్లప్పుడూ ఆన్ ఫేస్</string>
+    <string name="clock_faces_aod_same">లాక్ స్క్రీన్ లాగే</string>
+    <string name="clock_faces_aod_same_desc">ఎల్లప్పుడూ ఆన్ డిస్‌ప్లే గీసే విధంగా మీ లాక్ స్క్రీన్ ఫేస్</string>
+    <string name="clock_faces_aod_system">సిస్టమ్ క్లాక్ తన సొంత ఎల్లప్పుడూ-ఆన్ రూపాన్ని చూపిస్తుంది. ఇక్కడ అనుకూల ముఖాన్ని ఉపయోగించాలంటే క్లాక్ ఫేస్‌లలో ఎంచుకోండి.</string>
+    <string name="clock_faces_aod_note">ప్రతి ఫేస్ ఎల్లప్పుడూ-ఆన్ డిస్ప్లే చూపినట్లుగా, కొద్దిగా మసకబారిన తెలుపు రంగులో కనిపిస్తుంది. పరిమాణం, స్థానం, బరువు మరియు సమాచార లైన్ క్లాక్ ఫేస్‌ల నుండి తీసుకోబడతాయి. స్క్రీన్ ఎల్లప్పుడూ-ఆన్ డిస్ప్లేకి వెళ్లినప్పుడు ఫేస్ మారుతుంది, మేల్కొన్నప్పుడు తిరిగి మారుతుంది.</string>
 </resources>

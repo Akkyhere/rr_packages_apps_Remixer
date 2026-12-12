@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"رمز"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel الكلاسيكي</string>
+    <string name="remixer_now_playing_classic_tag">أجهزة Pixel القديمة</string>
+    <string name="remixer_now_playing_art">غلاف الألبوم</string>
+    <string name="remixer_now_playing_art_tag">صورة غلاف الأغنية</string>
+    <string name="remixer_now_playing_island">تستخدمها الجزيرة أيضًا</string>
+    <string name="remixer_now_playing_island_summary">صورة المتصل أو المرسل وبداية الحبة</string>
+    <string name="remixer_now_playing_note">تظهر صورة الألبوم بعد لحظة من كل تطابق. حتى تصل، أو عندما لا يملك المقطع غلافًا، يظهر رمز Pixel 2026 بدلًا منها.</string>
+</resources>

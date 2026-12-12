@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"ஐகான்"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel கிளாசிக்</string>
+    <string name="remixer_now_playing_classic_tag">பழைய Pixel சாதனங்கள்</string>
+    <string name="remixer_now_playing_art">ஆல்பம் கலை</string>
+    <string name="remixer_now_playing_art_tag">பாடலின் அட்டைப்படம்</string>
+    <string name="remixer_now_playing_island">Island இதையும் பயன்படுத்துகிறது</string>
+    <string name="remixer_now_playing_island_summary">pill இன் தொடக்கம் மற்றும் அட்டையின் படம்</string>
+    <string name="remixer_now_playing_note">ஒவ்வொரு பொருத்தத்திற்குப் பிறகும் ஆல்பம் படம் சிறிது நேரத்தில் காட்டப்படும். அது வரும் வரை, அல்லது பாடலில் அட்டைப்படம் இல்லாதபோது, Pixel 2026 ஐகான் இடம்பெறும்.</string>
+</resources>

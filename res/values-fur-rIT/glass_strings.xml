@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_color_frosted">Blanc</string>
+    <string name="glass_color_theme">Teme</string>
+    <string name="glass_smoke_none">Nissun</string>
+    <string name="glass_smoke_color_black">Neri</string>
+    <string name="glass_switch_point_later">Plui indenant</string>
+    <string name="glass_rim_light_none">Nissun</string>
+    <string name="glass_rainbow_none">Nissun</string>
+    <string name="glass_shadow_none">Nissun</string>
+    <string name="glass_tilt_amount_more">Altri</string>
+    <string name="glass_touch_glow_color_white">Blanc</string>
+    <string name="glass_touch_glow_size_small">Piçul</string>
+    <string name="glass_touch_glow_size_large">Grant</string>
+    <string name="glass_tap_buzz_light">Clâr</string>
+    <string name="glass_tap_buzz_medium">Medie</string>
+    <string name="glass_morph_style_title">Stîl</string>
+    <string name="glass_morph_speed_title">Velocitât</string>
+    <string name="glass_morph_speed_slow">Lente</string>
+    <string name="glass_morph_speed_fast">Svelte</string>
+    <string name="glass_morph_power_menu_title">Menù di impiament</string>
+    <string name="glass_morph_notifications_title">Notifichis</string>
+    <string name="glass_morph_heads_up_title">Notifichis a comparse</string>
+    <string name="glass_section_notifications">Notifichis</string>
+    <string name="glass_clock_weight_heavy">Pesant</string>
+    <string name="glass_clock_weight_black">Neri</string>
+    <string name="glass_clock_roundness_crisp">Net</string>
+    <string name="glass_clock_layout_title">Disposizion</string>
+    <string name="glass_tab_places">Lûcs</string>
+    <string name="glass_stage_ok">Va ben</string>
+    <string name="glass_style_title">Stîl</string>
+    <string name="glass_section_color">Colôr</string>
+    <string name="glass_clock_section_numbers">Numars</string>
+</resources>

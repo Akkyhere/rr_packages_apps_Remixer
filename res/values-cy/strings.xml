@@ -75,4 +75,17 @@
     <string name="wallpaper_apply_lock">Sgrin glo</string>
     <string name="remixer_settings_style_original">Gwreiddiol</string>
     <string name="remixer_navbar_category">Bar llywio</string>
+    <string name="sb_category_general">Cyffredinol</string>
+    <string name="notification_category_alerts">Rhybuddion</string>
+    <string name="notification_category_sounds">Seiniau</string>
+    <string name="theme_category_style">Arddull</string>
+    <string name="lock_category_clock">Cloc</string>
+    <string name="lock_category_fingerprint">Ôl bys</string>
+    <string name="lock_category_media">Cyfryngau</string>
+    <string name="lock_category_shortcuts">Llwybrau Byr</string>
+    <string name="lock_category_charging">Yn gwefru</string>
+    <string name="nav_category_gestures">Ystumiau</string>
+    <string name="nav_category_multitasking">Amldasgio</string>
+    <string name="misc_category_screenshots">Sgrinluniau</string>
+    <string name="navbar_category_buttons">Botymau</string>
 </resources>

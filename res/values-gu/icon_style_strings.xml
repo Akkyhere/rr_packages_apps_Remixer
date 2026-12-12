@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">સિગ્નલ અને Wi-Fi આઇકન</string>
+    <string name="remixer_signal_icon">મોબાઇલ સિગ્નલ</string>
+    <string name="remixer_wifi_icon">"વાઇ-ફાઇ"</string>
+    <string name="remixer_icon_deck_signal">સિગ્નલ</string>
+    <string name="remixer_icon_style_stock">સ્ટૉક</string>
+    <string name="remixer_icon_style_signal_deck">સિગ્નલ ડેક</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi ડેક</string>
+    <string name="remixer_icon_style_deck_description">%1$s ડેક: %2$s</string>
+    <string name="remixer_icon_style_previous">પાછલી શૈલી</string>
+    <string name="remixer_icon_style_next">આગલી શૈલી</string>
+    <string name="remixer_icon_style_matched">મેળ ખાતી જોડી</string>
+    <string name="remixer_icon_style_mixed">મિક્સ અને મેચ</string>
+    <string name="remixer_icon_style_link">સિગ્નલ અને Wi-Fi મેળ ખાતા રાખો</string>
+    <string name="remixer_icon_style_unlink">સિગ્નલ અને Wi-Fi શૈલીઓ મિક્સ કરો</string>
+    <string name="remixer_icon_style_level">સ્ટ્રેન્થ %1$d</string>
+    <string name="remixer_icon_style_weaker">નબળું સિગ્નલ</string>
+    <string name="remixer_icon_style_stronger">મજબૂત સિગ્નલ</string>
+    <string name="remixer_icon_style_no_internet">ઇન્ટરનેટ ન હોય ત્યારે પણ બતાવો</string>
+    <string name="remixer_icon_style_apply">"લાગુ કરો"</string>
+    <string name="remixer_icon_style_applied">લાગુ થયો</string>
+    <string name="remixer_icon_style_restart_title">સિસ્ટમ UI ફરી શરૂ કરીએ?</string>
+    <string name="remixer_icon_style_restart_message">નવા આઇકન લોડ કરવા માટે સ્ટેટસ બાર ફરી શરૂ થશે.</string>
+    <string name="remixer_icon_style_sims_title">અલગ SIM આઇકન</string>
+    <string name="remixer_icon_style_sims_summary">દરેક SIM તમારી શૈલીમાં પોતાનો આઇકન મેળવશે, Android ના એકત્રિત આઇકનને બદલે</string>
+    <string name="remixer_icon_style_restart">"ફરી શરૂ કરો"</string>
+    <string name="remixer_icon_style_failed">આઇકન બદલી શકાયા નથી</string>
+</resources>

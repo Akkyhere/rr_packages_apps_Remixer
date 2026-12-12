@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">نمادهای آنتن و Wi-Fi</string>
+    <string name="remixer_signal_icon">آنتن موبایل</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">آنتن</string>
+    <string name="remixer_icon_style_stock">پیش‌فرض</string>
+    <string name="remixer_icon_style_signal_deck">دسته آنتن</string>
+    <string name="remixer_icon_style_wifi_deck">دسته Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">دستهٔ %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">سبک قبلی</string>
+    <string name="remixer_icon_style_next">سبک بعدی</string>
+    <string name="remixer_icon_style_matched">جفت منطبق</string>
+    <string name="remixer_icon_style_mixed">ترکیب آزاد</string>
+    <string name="remixer_icon_style_link">آنتن و Wi-Fi را هم‌سبک نگه دار</string>
+    <string name="remixer_icon_style_unlink">ترکیب سبک‌های آنتن و Wi-Fi</string>
+    <string name="remixer_icon_style_level">قدرت %1$d</string>
+    <string name="remixer_icon_style_weaker">آنتن ضعیف‌تر</string>
+    <string name="remixer_icon_style_stronger">آنتن قوی‌تر</string>
+    <string name="remixer_icon_style_no_internet">نمایش نبود اینترنت</string>
+    <string name="remixer_icon_style_apply">"اعمال"</string>
+    <string name="remixer_icon_style_applied">اعمال شد</string>
+    <string name="remixer_icon_style_restart_title">رابط سیستم بازراه‌اندازی شود؟</string>
+    <string name="remixer_icon_style_restart_message">نوار وضعیت برای بارگذاری نمادهای جدید بازراه‌اندازی می‌شود.</string>
+    <string name="remixer_icon_style_sims_title">نمادهای جدا برای سیم‌کارت‌ها</string>
+    <string name="remixer_icon_style_sims_summary">هر سیم‌کارت نماد خاص سبک خودتان را می‌گیرد، نه نماد روی‌هم اندروید</string>
+    <string name="remixer_icon_style_restart">"بازراه‌اندازی"</string>
+    <string name="remixer_icon_style_failed">تغییر نمادها انجام نشد</string>
+</resources>

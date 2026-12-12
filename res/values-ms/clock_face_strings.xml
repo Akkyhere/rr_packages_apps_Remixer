@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Mulakan semula skrin kunci?</string>
     <string name="clock_faces_restart_message">Menukar antara jam sistem dan muka tersuai memulakan semula SystemUI. Skrin akan gelap selama sesaat.</string>
     <string name="clock_faces_note">Pratonton dilukis oleh SystemUI pada hiasan latar skrin kunci anda. Warna, saiz dan kedudukan akan menukar skrin kunci serta-merta.</string>
+    <string name="clock_faces_grid">Jam grid</string>
+    <string name="clock_faces_grid_tower">Tarikh di atas satu baris tinggi.</string>
+    <string name="clock_faces_grid_pillar">Jam di atas minit. Minit mengambil warna kedua.</string>
+    <string name="clock_faces_grid_stagger">Empat digit, pasangan kanan diletakkan 46 dp lebih tinggi.</string>
+    <string name="clock_faces_grid_block">Seperti Tower tanpa titik dua dan bucu segi empat.</string>
+    <string name="clock_faces_grid_gala">Jam di atas minit dalam digit serif lebar.</string>
+    <string name="clock_faces_grid_column">Empat digit bertindih dengan tarikh di tengah.</string>
+    <string name="clock_faces_grid_marquee">Tarikh di atas jam besar di tengah.</string>
+    <string name="clock_faces_grid_ledger">Tarikh, baris maklumat dan masa, semuanya di satu tepi.</string>
+    <string name="clock_faces_grid_stack">Jam di atas minit di satu tepi.</string>
+    <string name="clock_faces_grid_ticker">Satu baris: masa, hari dan maklumat, tarikh besar yang ringan.</string>
+    <string name="clock_faces_grid_card">Hari dan maklumat, masa, kemudian tarikh besar.</string>
+    <string name="clock_faces_color_hue">"Rona"</string>
+    <string name="clock_faces_brightness">"Kecerahan"</string>
+    <string name="clock_faces_brightness_value">Kecerahan · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Teks"</string>
+    <string name="clock_faces_weight">Ketebalan</string>
+    <string name="clock_faces_weight_value">Ketebalan · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Ketebalan · Asal fon</string>
+    <string name="clock_faces_weight_drawn">Ketebalan menentukan lebar garisan digit yang dilukis.</string>
+    <string name="clock_faces_typeface">Jenis taip</string>
+    <string name="clock_faces_grid_size_hint">Lajur × baris pada grid skrin kunci</string>
+    <string name="clock_faces_grid_position">Kedudukan</string>
+    <string name="clock_faces_grid_left">"Kiri"</string>
+    <string name="clock_faces_grid_center">Tengah</string>
+    <string name="clock_faces_grid_right">"Kanan"</string>
+    <string name="clock_faces_info">Baris maklumat</string>
+    <string name="clock_faces_info_off">"Mati"</string>
+    <string name="clock_faces_info_own">Teks anda</string>
+    <string name="clock_faces_info_countdown">Kiraan detik</string>
+    <string name="clock_faces_info_text">"Teks"</string>
+    <string name="clock_faces_info_text_empty">Ketik untuk menulis baris di bawah jam</string>
+    <string name="clock_faces_info_label">Label</string>
+    <string name="clock_faces_info_label_empty">"Tiada"</string>
+    <string name="clock_faces_info_date">"Tarikh"</string>
+    <string name="clock_faces_info_date_empty">Pilih hari untuk dikira sehingga</string>
+    <string name="clock_faces_give_way">Beri ruang untuk pemberitahuan</string>
+    <string name="clock_faces_give_way_summary">Mengecil semasa pemberitahuan atau pemain media dipaparkan, dan meluncur ke paparan sentiasa hidup</string>
+    <string name="clock_faces_give_way_size">Saiz dengan pemberitahuan</string>
+    <string name="clock_faces_give_way_size_value">Saiz dengan pemberitahuan · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Jam grid akan turun ke saiz lebih kecil seterusnya, jika ada.</string>
+    <string name="clock_faces_aod_title">Muka sentiasa hidup</string>
+    <string name="clock_faces_aod_same">Sama seperti skrin kunci</string>
+    <string name="clock_faces_aod_same_desc">Muka skrin kunci anda, seperti yang dipaparkan oleh paparan sentiasa hidup</string>
+    <string name="clock_faces_aod_system">Jam sistem mengekalkan rupa paparan sentiasa hidup sendiri. Pilih muka tersuai dalam Muka jam untuk menggunakannya di sini.</string>
+    <string name="clock_faces_aod_note">Setiap muka dilukis seperti yang dipaparkan oleh paparan sentiasa hidup: putih dan sedikit malap. Saiz, kedudukan, ketebalan dan baris maklumat diambil daripada Muka jam. Muka ditukar masuk apabila skrin beralih ke paparan sentiasa hidup dan keluar apabila skrin bangun.</string>
 </resources>

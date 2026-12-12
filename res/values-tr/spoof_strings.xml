@@ -182,4 +182,9 @@
     <string name="hide_developer_status_none">"Hiçbir uygulama seçilmedi"</string>
     <string name="hide_developer_status_empty">Geliştirici seçenekleri veya USB hata ayıklama açıkken çalışmayı reddeden uygulamaları seç</string>
     <string name="hide_developer_status_clear">Temizle</string>
+    <string name="ts_footer_body">Anahtar kutusu otomatik olarak alınır ve geçerli tutulur. İptal durumu her 24 saatte bir denetlenir; mevcut anahtar iptal edilmiş veya askıya alınmışsa resmi kaynaktan yeni bir anahtar kutusu alınır.\n\nElle kurulum için:\n1. Otomatik indirmek için \"Resmi anahtar kutusunu al\"a dokunun ya da güvenilir bir kaynaktan kendi anahtar kutunuzu içe aktarın.\n2. \"Hedef uygulamaları yönet\"i açın ve bütünlük denetimi gereken uygulamaları seçin.\n3. Cihazınızda çalışan bir TEE varsa hedef modunu \"Leaf\" olarak ayarlayın; yoksa Otomatik olarak bırakın.\n4. Play Integrity durumunuzu yeniden denetleyin.\n\nNot: Geçerli bir resmi anahtar kutusu yoksa, yeniden denemeden önce otomatik alma 24 saat duraklatılır. Yeni bir anahtar kutusu içe aktarmadan önce mevcut olanı mutlaka silin.</string>
+    <string name="ts_import_keybox_summary">Bir keybox XML dosyasını içe aktarın veya bir yakalamadan çıkarın</string>
+    <string name="ts_keybox_extract_failed">Bu dosyadan keybox okunamadı: %s</string>
+    <string name="ts_auto_target">Yeni uygulamaları otomatik ekle</string>
+    <string name="ts_auto_target_summary">Yeni yüklenen uygulamaları otomatik olarak hedef listesine ekler. Mağazalar, root ve sistem araçları ile proxy istemcileri her zaman atlanır.</string>
 </resources>

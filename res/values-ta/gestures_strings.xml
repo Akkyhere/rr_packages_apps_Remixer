@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">கருவிகள் வரிசை</string>
     <string name="sidebar_tools_summary">உங்கள் பயன்பாடுகளுக்குக் கீழே ஸ்கிரீன்ஷாட்டும் ஒளிவிளக்கும்</string>
     <string name="sidebar_footer">கைப்பிடி உங்கள் உச்சரிப்பு நிறத்தில் ஒரு மெல்லிய கோடு; அதை விளிம்பில் நகர்த்த இழுக்கவும். சைகை வழிசெலுத்தலுடன் அது விளிம்பின் தனது பகுதியை மட்டுமே உள்ளடக்கும், மற்ற இடங்களில் பின்செல்லும் சைகை வேலை செய்யும்.</string>
+    <string name="pie_category_where">எங்கே திறக்கும்</string>
+    <string name="pie_category_look">தோற்றம்</string>
+    <string name="three_finger_swipe_title">மூன்று விரல் கீழ் ஸ்வைப்</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>செய்கை இல்லை</item>
+        <item>"ஸ்கிரீன்ஷாட்"</item>
+        <item>பகுதி ஸ்கிரீன்ஷாட்</item>
+        <item>"சமீபத்திய ஆப்ஸ்"</item>
+        <item>இறுதிச் செயலி</item>
+        <item>"திரைப் பிரிப்பு"</item>
+        <item>"கேமராவைத் திறக்கும்"</item>
+        <item>இசையை இயக்கு அல்லது இடைநிறுத்து</item>
+        <item>ரிங்கர் பயன்முறையை மாற்றவும்</item>
+        <item>திரையை அணைக்க</item>
+        <item>உதவியாளர்</item>
+    </string-array>
 </resources>

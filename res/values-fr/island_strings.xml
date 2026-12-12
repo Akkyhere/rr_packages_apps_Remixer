@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Îlot</string>
+    <string name="island_summary">Activités en direct autour de l\'appareil photo</string>
+    <string name="island_show">Afficher l\'îlot</string>
+    <string name="island_preview">Aperçu : <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Tous"</string>
+    <string name="island_size">"Taille"</string>
+    <string name="island_pill">Pilule</string>
+    <string name="island_pill_summary">Largeur de l\'îlot. 100 est la valeur standard</string>
+    <string name="island_thickness">Épaisseur</string>
+    <string name="island_thickness_summary">Hauteur de l\'îlot. Une valeur plus basse le rend plus fin</string>
+    <string name="island_lens">Encoche de l\'appareil photo</string>
+    <string name="island_lens_summary">Le cercle autour de l\'encoche de l\'appareil photo. 100 correspond à l\'encoche, qui reste couverte</string>
+    <string name="island_look">Aspect</string>
+    <string name="island_rim">Couleur du contour</string>
+    <string name="island_apply">"Appliquer"</string>
+    <string name="island_applied">Appliquée</string>
+    <string name="island_sweep">Balayage</string>
+    <string name="island_surface">Surface</string>
+    <string name="island_rim_strength">Intensité de la lueur du contour</string>
+    <string name="island_rim_strength_summary">Intensité du contour autour de la pastille et de la carte ouverte</string>
+    <string name="island_card_density">Densité de la carte</string>
+    <string name="island_motion">Mouvements et gestes</string>
+    <string name="island_motion_summary">Lorsque vous revenez à l\'accueil depuis son application</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Une deuxième activité se détache sous forme de bulle</string>
+    <string name="island_card_swipe">Balayage latéral de la carte</string>
+    <string name="island_bubble_swipe">Balayage latéral de la bulle</string>
+    <string name="island_tap_action">Action au toucher</string>
+    <string name="island_hold_action">Action à l\'appui prolongé</string>
+    <string name="island_card_timeout">Réduction automatique de la carte</string>
+    <string name="island_sweep_category">Balayage des bords</string>
+    <string name="island_sweep_glow">Lueur du balayage de la barre d\'état</string>
+    <string name="island_sweep_glow_summary">Brève orbite lumineuse sur les bords lors d\'événements choisis de l\'îlot</string>
+    <string name="island_sweep_color">Couleur du balayage</string>
+    <string name="island_sweep_style">Style du balayage</string>
+    <string name="island_sweep_events">Déclencheurs du balayage</string>
+    <string name="island_shows">Ce qui s\'affiche</string>
+    <string name="island_shows_ringer">Sonnerie</string>
+    <string name="island_calls_messages">Appels et messages</string>
+    <string name="island_photo_first">Photo d\'abord</string>
+    <string name="island_photo_first_summary">La photo de l\'appelant ou de l\'expéditeur pendant 3 s, puis l\'icône de l\'application</string>
+    <string name="island_messages_popup">Messages au lieu des notifications flottantes</string>
+    <string name="island_messages_popup_summary">Les conversations s\'affichent dans l\'îlot, et non en notification flottante</string>
+    <string name="island_message_preview">Aperçu du message</string>
+    <string name="island_message_preview_summary">Afficher le contenu du message, et pas seulement l\'expéditeur</string>
+    <string name="island_all_popups">Toutes les notifications flottantes</string>
+    <string name="island_all_popups_summary">Envoyer les alertes flottantes dans l\'îlot selon le filtre de sécurité</string>
+    <string name="island_extras">Options de la carte</string>
+    <string name="island_music_art_blur">Fond flouté de la pochette</string>
+    <string name="island_music_art_blur_summary">Teinte douce de la pochette derrière la carte Musique</string>
+    <string name="island_charging_persistent">Garder pendant la charge</string>
+    <string name="island_charging_persistent_summary">Rester dans la barre d\'état jusqu\'au débranchement</string>
+    <string name="island_buds_persistent">Garder les écouteurs dans l\'îlot</string>
+    <string name="island_buds_persistent_summary">Désactivé : un bref message de connexion s\'affiche ; activé : reste affiché tant que c\'est connecté</string>
+    <string name="island_battery">"Batterie"</string>
+    <string name="island_calm_bars">Barres calmes</string>
+    <string name="island_calm_bars_summary">Les barres de musique restent immobiles dans la couleur de la pochette</string>
+    <string name="island_hide_fullscreen">Masquer dans les applications plein écran</string>
+    <string name="island_hide_fullscreen_summary">Les jeux et vidéos gardent tout l\'écran</string>
+    <string name="island_fullscreen_mode">Comportement en plein écran</string>
+    <string name="island_hide_landscape">Masquer en mode paysage</string>
+    <string name="island_footer">Rien ne se dessine tant que rien ne change. Les minuteries avancent une fois par seconde, et seulement lorsqu\'elles sont visibles.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Verre</item>
+        <item>Néon</item>
+        <item>Fantôme</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Activité"</item>
+        <item>Accent</item>
+        <item>"Gris"</item>
+        <item>"Désactivé"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Teinte Monet dynamique</item>
+        <item>AMOLED noir pur</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Compact</item>
+        <item>Standard</item>
+        <item>Spacieux</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Entrée en vol</item>
+        <item>Soulèvement</item>
+        <item>Absorption</item>
+        <item>"Désactivé"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Intelligent (fermer une seule, ouvrir une page pour plusieurs)</item>
+        <item>Toujours fermer</item>
+        <item>Changer de carte uniquement</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Ignorer"</item>
+        <item>Échanger avec la pastille principale</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Carte ouverte</item>
+        <item>"Ouvrir l\'appli"</item>
+        <item>Action principale (lecture/pause)</item>
+        <item>Réduire en anneau</item>
+        <item>"Ignorer"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Désactivé"</item>
+        <item>"5 secondes"</item>
+        <item>8 secondes</item>
+        <item>"15 secondes"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Couleur de l\'activité / de la pochette</item>
+        <item>Couleur d\'accentuation</item>
+        <item>Spectre prisme</item>
+        <item>Blanc pur</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Net (0,9 s)</item>
+        <item>Équilibré (1,2 s)</item>
+        <item>Soyeux (1,8 s)</item>
+        <item>Double orbite</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Nouvelles alertes"</item>
+        <item>Changement de morceau</item>
+        <item>"En charge"</item>
+        <item>Carte ouverte</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Tout masquer</item>
+        <item>Appels et alertes critiques uniquement</item>
+        <item>Anneau fantôme de l\'appareil photo uniquement</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Musique"</item>
+        <item>Message</item>
+        <item>Minuteur</item>
+        <item>Appel</item>
+        <item>"En charge"</item>
+        <item>Score</item>
+        <item>"Déverrouiller"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Musique"</item>
+        <item>Messages</item>
+        <item>"Appels"</item>
+        <item>Minuteurs</item>
+        <item>Chronomètre</item>
+        <item>"Enregistr. écran"</item>
+        <item>"En charge"</item>
+        <item>Scores en direct</item>
+        <item>Navigation</item>
+        <item>Actus en direct</item>
+        <item>Reconnaissance vocale</item>
+        <item>"Déverrouiller"</item>
+        <item>Curseur d\'alerte</item>
+        <item>"Lampe de poche"</item>
+        <item>"Téléchargements"</item>
+        <item>Écouteurs</item>
+        <item>"Point d\'accès"</item>
+        <item>VPN</item>
+        <item>"En écoute"</item>
+        <item>"Caster"</item>
+        <item>"Batterie faible"</item>
+        <item>"Ne pas déranger"</item>
+        <item>"Presse-papiers"</item>
+    </string-array>
+</resources>

@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">प्रोक्सिमिटी सेन्सर ढाकिँदा स्क्रिन बल्दैन र टच बेवास्ता गरिन्छ</string>
     <string name="screen_on_time_title">स्क्रिन-अन समय</string>
     <string name="screen_on_time_summary">चार्ज हुँदा र Battery Saver टाइलमा लक स्क्रिनमा अन्तिम पूर्ण चार्जपछिको स्क्रिन-अन समय देखाउनुहोस्</string>
+    <string name="lockscreen_shortcut_swipe_title">सर्टकटहरूमा माथि स्वाइप गर्नुहोस्</string>
+    <string name="lockscreen_shortcut_swipe_summary">प्रयोग गर्न लक स्क्रिन सर्टकट माथि तान्नुहोस्</string>
+    <string name="lockscreen_tap_ambient_title">एम्बियन्ट देखाउन ट्याप गर्नुहोस्</string>
+    <string name="lockscreen_tap_ambient_summary">स्क्रिन बन्द हुँदा ट्याप गर्दा फोन नउठाई एम्बियन्ट डिस्प्ले देखाइन्छ</string>
+    <string name="lock_category_unlock">अनलक गर्दै</string>
+    <string name="unlock_to_home_title">अनलक गरेपछि</string>
+    <string-array name="unlock_to_home_entries">
+        <item>अन्तिम एपमा फर्कनुहोस्</item>
+        <item>PIN, ढाँचा वा पासवर्ड पछि होममा जानुहोस्</item>
+        <item>सधैँ होममा जानुहोस्</item>
+    </string-array>
 </resources>

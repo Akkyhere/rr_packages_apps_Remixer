@@ -3,4 +3,23 @@
     <string name="volume_page_title">Bảng âm lượng</string>
     <string name="volume_page_summary">Neon, Kính, Viên thuốc hoặc RR cổ điển</string>
     <string name="volume_timeout_title">Ẩn sau</string>
+    <string name="volume_previous">Giao diện trước</string>
+    <string name="volume_next">Giao diện tiếp theo</string>
+    <string name="volume_try">Thử nghiệm</string>
+    <string name="volume_chip_left">"Trái"</string>
+    <string name="volume_chip_ringer">Chuông</string>
+    <string name="volume_chip_ticks">Vạch chia</string>
+    <string name="volume_chip_percent">Phần trăm</string>
+    <string-array name="volume_style_descriptions">
+        <item>Bảng gốc</item>
+        <item>Tối, với viền nhấn phát sáng</item>
+        <item>Mờ đục và trong suốt</item>
+        <item>Một thanh dài để kéo, không có tay cầm</item>
+        <item>Ở trên cùng, có thanh màu nhấn</item>
+        <item>Khớp với cài đặt nhanh Bento</item>
+        <item>Khớp với cài đặt nhanh Shapes</item>
+        <item>Viền mảnh và biểu tượng nét</item>
+        <item>Chuông và thanh trượt hai tông màu</item>
+        <item>Đặc, với viền mềm</item>
+    </string-array>
 </resources>

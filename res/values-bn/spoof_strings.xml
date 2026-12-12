@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"কোনও অ্যাপ বেছে নেওয়া হয়নি"</string>
     <string name="hide_developer_status_empty">যে অ্যাপগুলো ডেভেলপার অপশন বা USB ডিবাগিং চালু থাকলে কাজ করতে চায় না, সেগুলো বেছে নিন</string>
     <string name="hide_developer_status_clear">মুছুন</string>
+    <string name="ts_import_keybox_summary">একটি keybox XML ফাইল আমদানি করুন, অথবা একটি ক্যাপচার থেকে বের করুন</string>
+    <string name="ts_keybox_extract_failed">ফাইলটি থেকে keybox পড়া যায়নি: %s</string>
+    <string name="ts_auto_target">নতুন অ্যাপ স্বয়ংক্রিয়ভাবে যোগ করুন</string>
+    <string name="ts_auto_target_summary">নতুন ইনস্টল করা অ্যাপ স্বয়ংক্রিয়ভাবে টার্গেট তালিকায় যোগ হবে। স্টোর, রুট ও সিস্টেম টুল এবং প্রক্সি ক্লায়েন্ট সবসময় বাদ যাবে।</string>
 </resources>

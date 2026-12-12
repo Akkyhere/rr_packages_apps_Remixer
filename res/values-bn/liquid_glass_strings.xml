@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">ব্যাটারি সেভার চালু থাকলে কঠিন রূপ</string>
     <string name="liquid_glass_battery_saver_summary">ব্যাটারি সেভার চালু থাকলে কাচের প্রভাব বন্ধ থাকবে</string>
     <string name="liquid_glass_footer">ফোন খুব গরম হলেও কাচের প্রভাব বন্ধ হয়ে যায়।</string>
+    <string name="liquid_glass_island_title">RR আইল্যান্ড</string>
+    <string name="liquid_glass_island_summary">পিল ও তার কার্ড, আইল্যান্ডের রূপ Glass হলে</string>
+    <string name="liquid_glass_folders_title">হোম স্ক্রিনের ফোল্ডার</string>
+    <string name="liquid_glass_folders_summary">খোলা থাকা অবস্থায় ফোল্ডার</string>
+    <string name="liquid_glass_folder_cards_title">হোম স্ক্রিন ফোল্ডার কার্ড</string>
+    <string name="liquid_glass_folder_cards_summary">হোম স্ক্রিন ও ডকের বন্ধ ফোল্ডার</string>
+    <string name="liquid_glass_folder_cards_category">ফোল্ডার কার্ড</string>
+    <string name="liquid_glass_folder_card_opacity_title">স্বচ্ছতা</string>
+    <string name="liquid_glass_folder_card_opacity_summary">কার্ড ওয়ালপেপারের কতটা ঢাকবে, কাচসহ বা কাচ ছাড়া</string>
 </resources>

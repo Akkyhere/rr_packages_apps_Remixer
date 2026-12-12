@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">خلفية العمق</string>
+    <string name="depth_summary">ضع موضوع صورتك أمام الساعة</string>
+    <string name="depth_use">استخدام خلفية العمق</string>
+    <string name="depth_stage_description">معاينة شاشة القفل. انقر لإعادة تشغيل الاستيقاظ</string>
+    <string name="depth_remix">أعِد الصياغة</string>
+    <string name="depth_wake">استيقاظ</string>
+    <string name="depth_tilt_stepper">إمالة <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">إمالة أقل</string>
+    <string name="depth_tilt_more">إمالة أكثر</string>
+    <string name="depth_live">مباشر</string>
+    <string name="depth_legend_clock">الساعة</string>
+    <string name="depth_legend_subject">الموضوع</string>
+    <string name="depth_legend_wall">الجدار</string>
+    <string name="depth_legend_unit">dp عند أقصى إمالة</string>
+    <string name="depth_clock">الساعة</string>
+    <string name="depth_clock_summary">أي ساعة لشاشة القفل، مُلائمة لموضوعك</string>
+    <string name="depth_clock_behind">خلف الموضوع</string>
+    <string name="depth_tag_depth">العمق</string>
+    <string name="depth_tag_yours">خاصتك</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · أمام</string>
+    <string name="depth_adjust">ضبط الساعة</string>
+    <string name="depth_adjust_none">المكان المعتاد للساعة</string>
+    <string name="depth_adjust_down">للأسفل <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">للأعلى <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">لليمين <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">لليسار <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"تم"</string>
+    <string name="depth_adjust_size">"الحجم"</string>
+    <string name="depth_adjust_fit">ملاءمة للموضوع</string>
+    <string name="depth_adjust_canvas">ساعة شاشة القفل. اسحبها لتحريكها، أو اسحب مقبض زاويتها لتغيير حجمها</string>
+    <string name="depth_adjust_move_up">حرّك الساعة لأعلى</string>
+    <string name="depth_adjust_move_down">حرّك الساعة لأسفل</string>
+    <string name="depth_adjust_move_left">حرّك الساعة لليسار</string>
+    <string name="depth_adjust_move_right">حرّك الساعة لليمين</string>
+    <string name="depth_framing_stacked">مكدّس</string>
+    <string name="depth_framing_framed">ضمن إطار</string>
+    <string name="depth_framing_in_front">أمام</string>
+    <string name="depth_depth">العمق</string>
+    <string name="depth_tilt">إمالة ثلاثية الأبعاد</string>
+    <string name="depth_tilt_summary">يُخفي الجيروسكوب الساعة خلف الموضوع</string>
+    <string name="depth_tilt_value">الساعة ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"الميزة غير مفعّلة"</string>
+    <string name="depth_tilt_subtle">خفيف</string>
+    <string name="depth_tilt_strong">قوي</string>
+    <string name="depth_fade">تلاشي سفلي</string>
+    <string name="depth_fade_summary">يدمج الموضوع في منطقة الأدوات · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">معطّل · يمتد الموضوع إلى الأسفل</string>
+    <string name="depth_opacity">عتامة الموضوع</string>
+    <string name="depth_opacity_summary">اخفضها لتظهر الساعة من خلفه · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">الحركة</string>
+    <string name="depth_aod_reveal">كشف شاشة العرض الدائم</string>
+    <string name="depth_aod_reveal_summary">يبقى الموضوع بلون خافت مع خط لون التمييز؛ عند الاستيقاظ تظهر الصورة حوله</string>
+    <string name="depth_unlock_lift">رفع القفل</string>
+    <string name="depth_unlock_lift_summary">يرتفع القص ويتلاشى عند فتح القفل</string>
+    <string name="depth_subject">الموضوع</string>
+    <string name="depth_subject_ready">قص لهذه الخلفية</string>
+    <string name="depth_subject_stale">قص لخلفية أقدم</string>
+    <string name="depth_subject_none">اختر صورة قص</string>
+    <string name="depth_remove">إزالة الموضوع</string>
+    <string name="depth_remove_summary">تعود شاشة القفل إلى الصورة العادية</string>
+    <string name="depth_remove_title">إزالة الموضوع؟</string>
+    <string name="depth_remove_message">تتوقف خلفية العمق حتى تقص موضوعاً مجدداً.</string>
+    <string name="depth_footer">تبقى الأدوات و«Now Bar» والإشعارات دائماً فوق الموضوع. يتلاشى الموضوع عند سحب الشريط.</string>
+    <string name="depth_notice_none_title">اختر موضوعاً أولاً</string>
+    <string name="depth_notice_none">اقطع الموضوع من صورة شاشة القفل لوضعه أمام الساعة.</string>
+    <string name="depth_notice_stale_title">تغيّرت الخلفية.</string>
+    <string name="depth_notice_stale">اقطع الموضوع مجدداً.</string>
+    <string name="depth_notice_unsupported_title">العمق غير متاح</string>
+    <string name="depth_notice_service_title">تعذّر تحميل شاشة القفل</string>
+    <string name="depth_retry">"إعادة المحاولة"</string>
+    <string name="depth_studio_title">تحرير الموضوع</string>
+    <string name="depth_share_label">تعيين كموضوع عمق</string>
+    <string name="depth_studio_canvas">محرر الموضوع. اسحب المقبض للمقارنة قبل وبعد</string>
+    <string name="depth_close">إغلاق</string>
+    <string name="depth_reset">"إعادة الضبط"</string>
+    <string name="depth_before">قبل</string>
+    <string name="depth_after">بعد</string>
+    <string name="depth_tool_auto">قص تلقائي</string>
+    <string name="depth_tool_add">إضافة</string>
+    <string name="depth_tool_erase">"محو البيانات"</string>
+    <string name="depth_tool_soft">النعومة</string>
+    <string name="depth_tool_move">"نقل"</string>
+    <string name="depth_tool_undo">"تراجع"</string>
+    <string name="depth_move_hint">اسحب للمحاذاة</string>
+    <string name="depth_lined_up">تمت المحاذاة مع الصورة</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · يلتصق للملاءمة</string>
+    <string name="depth_move_empty">اختر قصاً بالأسفل لوضعه</string>
+    <string name="depth_smaller">"أصغر"</string>
+    <string name="depth_bigger">أكبر</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">فرشاة إضافة</string>
+    <string name="depth_erase_brush">فرشاة ممحاة</string>
+    <string name="depth_softness">نعومة الحافة</string>
+    <string name="depth_import">استخدم صورة قص</string>
+    <string name="depth_import_none">ملف PNG بخلفية شفافة</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · تم العثور على القناة ألفا</string>
+    <string name="depth_import_current">الموضوع الحالي</string>
+    <string name="depth_import_image">"صورة"</string>
+    <string name="depth_pick">اختيار</string>
+    <string name="depth_replace">"استبدال"</string>
+    <string name="depth_apply">"تطبيق"</string>
+    <string name="depth_saving">جارٍ الحفظ…</string>
+    <string name="depth_saved">تم حفظ الموضوع</string>
+    <string name="depth_loading">جارٍ تحميل الخلفية…</string>
+    <string name="depth_canvas_empty">اختر صورة قص بالأسفل، أو ارسم الموضوع بالإضافة</string>
+    <string name="depth_canvas_empty_auto">انقر على القص التلقائي، أو اختر صورة قص بالأسفل</string>
+    <string name="depth_auto_working">جارٍ البحث عن الموضوع…</string>
+    <string name="depth_auto_none">لم يُعثر على موضوع. جرّب صورة قص.</string>
+    <string name="depth_auto_failed">لم ينجح القص التلقائي. جرّب صورة قص.</string>
+    <string name="depth_no_alpha">هذه الصورة لا تحتوي على خلفية شفافة. استخدم قصاً: انسخ الموضوع من «الصور» أو «المعرض»، أو أزل الخلفية في أي محرر</string>
+    <string name="depth_bad_image">تعذّر فتح تلك الصورة</string>
+    <string name="depth_empty_image">تلك الصورة شفافة تماماً</string>
+    <string name="depth_error_invalid">تعذّر حفظ الموضوع. حاول مرة أخرى</string>
+    <string name="depth_error_empty">لا شيء محدد. أضف بعض أجزاء الصورة أولاً</string>
+    <string name="depth_error_stale">تغيّرت الخلفية أثناء التحرير. افتح «تحرير الموضوع» مجدداً</string>
+    <string name="depth_error_unsupported">يتطلب العمق صورة كخلفية لشاشة القفل</string>
+    <string name="depth_error_service">لم يستجب SystemUI. حاول مرة أخرى</string>
+</resources>

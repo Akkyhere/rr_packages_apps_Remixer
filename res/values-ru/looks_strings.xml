@@ -77,4 +77,8 @@
         <item>Новый образ при каждой разблокировке</item>
         <item>Новый образ каждый день</item>
     </string-array>
+    <string name="looks_rename">"Переименовать"</string>
+    <string name="looks_part_shortcuts">Ярлыки заблокированного экрана</string>
+    <string name="looks_shortcuts_swipe">Проведите вверх или нажмите и удерживайте, чтобы использовать</string>
+    <string name="looks_shortcuts_hold">Нажмите и удерживайте, чтобы использовать</string>
 </resources>

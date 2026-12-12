@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Joyi bor soat ciferblatlarida ob-havoni ko\'rsatish</string>
     <string name="remixer_weather_service">Ob-havo xizmati</string>
     <string name="remixer_weather_page_summary">Qulf ekranidagi ob-havo va uning ko\'rsatkichlari</string>
+    <string name="weather_category_source">Manba</string>
 </resources>

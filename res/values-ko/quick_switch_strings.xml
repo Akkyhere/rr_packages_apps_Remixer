@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">런처</string>
+    <string name="quick_switch_title">빠른 전환</string>
+    <string name="quick_switch_intro">홈 화면과 최근 앱은 한 번에 하나의 런처에서 제공됩니다.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"사용 중"</string>
+    <string name="quick_switch_selected">"선택됨"</string>
+    <string name="quick_switch_double_tap_title">두 번 탭하여 절전</string>
+    <string name="quick_switch_double_tap_summary">홈 화면의 빈 공간에서</string>
+    <string name="quick_switch_hide_pill_title">제스처 알약 숨기기</string>
+    <string name="quick_switch_foot">각 런처는 자체 홈 화면을 유지합니다. 네온 아이콘, Slim 및 Spin 최근 앱은 RR Launcher에 그대로 남습니다.</string>
+    <string name="quick_switch_restart_into">다시 시작하여 <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g> 사용</string>
+    <string name="quick_switch_confirm_title"><xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>(으)로 전환할까요?</string>
+    <string name="quick_switch_confirm_message">전환하려면 휴대전화의 시스템이 다시 시작됩니다. 열려 있는 앱은 닫힙니다. <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> 홈 화면은 돌아왔을 때를 위해 저장됩니다.</string>
+    <string name="quick_switch_confirm_restart">"다시 시작"</string>
+</resources>

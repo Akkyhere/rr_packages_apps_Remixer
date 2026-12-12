@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"ပြောင်းရန်"</string>
     <string name="now_bar_glance_settings">Google အက်ပ် ဆက်တင်များ</string>
     <string name="now_bar_glance_settings_summary">ဤစက်တွင် Google အက်ပ်က ပေးသည့်အခါ At a Glance နှင့် ၎င်း၏ Sports ကို စနစ်ထည့်သွင်းရာနေရာ</string>
+    <string name="now_bar_modes">မနှောင့်ယှက်ရနှင့် မုဒ်များ</string>
+    <string name="now_bar_modes_summary">ဖွင့်ထားသောမုဒ်နှင့် ၎င်းပြီးဆုံးမည့်အချိန်</string>
+    <string name="now_bar_above_fingerprint">လက်ဗွေအာရုံခံကိရိယာ အပေါ်တွင်</string>
+    <string name="now_bar_above_fingerprint_summary">ဘားကို လက်ဗွေအိုင်ကွန်နှင့် မထိစေရန် ရှင်းထားပေးသည်</string>
+    <string name="now_bar_show_activities">လုပ်ဆောင်ချက်များ</string>
+    <string name="now_bar_show_live">တိုက်ရိုက်</string>
+    <string name="now_bar_show_device">"ကိရိယာ"</string>
 </resources>

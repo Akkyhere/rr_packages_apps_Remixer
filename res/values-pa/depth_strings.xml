@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">ਡੈਪਥ ਵਾਲਪੇਪਰ</string>
+    <string name="depth_summary">ਆਪਣੀ ਫੋਟੋ ਦਾ ਮੁੱਖ ਵਿਸ਼ਾ ਘੜੀ ਦੇ ਸਾਹਮਣੇ ਰੱਖੋ</string>
+    <string name="depth_use">ਡੈਪਥ ਵਾਲਪੇਪਰ ਵਰਤੋ</string>
+    <string name="depth_stage_description">ਲਾਕ ਸਕ੍ਰੀਨ ਝਲਕ। ਜਾਗਣ ਨੂੰ ਦੁਬਾਰਾ ਚਲਾਉਣ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="depth_remix">Remix ਕਰੋ</string>
+    <string name="depth_wake">ਜਾਗੋ</string>
+    <string name="depth_tilt_stepper">ਝੁਕਾਅ <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">ਘੱਟ ਝੁਕਾਅ</string>
+    <string name="depth_tilt_more">ਵੱਧ ਝੁਕਾਅ</string>
+    <string name="depth_live">ਲਾਈਵ</string>
+    <string name="depth_legend_clock">"ਘੜੀ"</string>
+    <string name="depth_legend_subject">ਵਿਸ਼ਾ</string>
+    <string name="depth_legend_wall">ਕੰਧ</string>
+    <string name="depth_legend_unit">dp ਪੂਰੇ ਝੁਕਾਅ ’ਤੇ</string>
+    <string name="depth_clock">"ਘੜੀ"</string>
+    <string name="depth_clock_summary">ਕੋਈ ਵੀ ਲਾਕ ਸਕ੍ਰੀਨ ਘੜੀ, ਤੁਹਾਡੇ ਵਿਸ਼ੇ ਮੁਤਾਬਕ ਫਿੱਟ</string>
+    <string name="depth_clock_behind">ਵਿਸ਼ੇ ਦੇ ਪਿੱਛੇ</string>
+    <string name="depth_tag_depth">ਗਹਿਰਾਈ</string>
+    <string name="depth_tag_yours">ਤੁਹਾਡੀ</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · ਸਾਹਮਣੇ</string>
+    <string name="depth_adjust">ਘੜੀ ਵਿਵਸਥਿਤ ਕਰੋ</string>
+    <string name="depth_adjust_none">ਜਿੱਥੇ ਚਿਹਰਾ ਆਮ ਤੌਰ ’ਤੇ ਬੈਠਦਾ ਹੈ</string>
+    <string name="depth_adjust_down">ਹੇਠਾਂ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ਉੱਪਰ <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">ਸੱਜੇ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ਖੱਬੇ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"ਹੋ ਗਿਆ"</string>
+    <string name="depth_adjust_size">"ਆਕਾਰ"</string>
+    <string name="depth_adjust_fit">ਵਿਸ਼ੇ ਮੁਤਾਬਕ ਫਿੱਟ ਕਰੋ</string>
+    <string name="depth_adjust_canvas">ਲਾਕ ਸਕ੍ਰੀਨ ਘੜੀ। ਹਿਲਾਉਣ ਲਈ ਖਿੱਚੋ, ਜਾਂ ਆਕਾਰ ਬਦਲਣ ਲਈ ਕੋਨੇ ਦਾ ਨੌਬ ਖਿੱਚੋ</string>
+    <string name="depth_adjust_move_up">ਘੜੀ ਉੱਪਰ ਲੈ ਜਾਓ</string>
+    <string name="depth_adjust_move_down">ਘੜੀ ਹੇਠਾਂ ਲੈ ਜਾਓ</string>
+    <string name="depth_adjust_move_left">ਘੜੀ ਖੱਬੇ ਲੈ ਜਾਓ</string>
+    <string name="depth_adjust_move_right">ਘੜੀ ਸੱਜੇ ਲੈ ਜਾਓ</string>
+    <string name="depth_framing_stacked">ਇੱਕ ਦੇ ਉੱਪਰ ਇੱਕ</string>
+    <string name="depth_framing_framed">ਫਰੇਮ ਵਾਲਾ</string>
+    <string name="depth_framing_in_front">ਸਾਹਮਣੇ</string>
+    <string name="depth_depth">ਗਹਿਰਾਈ</string>
+    <string name="depth_tilt">3D ਝੁਕਾਅ</string>
+    <string name="depth_tilt_summary">ਜਾਇਰੋ ਘੜੀ ਨੂੰ ਵਿਸ਼ੇ ਦੇ ਪਿੱਛੇ ਖਿਸਕਾਉਂਦਾ ਹੈ</string>
+    <string name="depth_tilt_value">ਘੜੀ ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"ਬੰਦ"</string>
+    <string name="depth_tilt_subtle">ਹਲਕਾ</string>
+    <string name="depth_tilt_strong">ਤੇਜ਼</string>
+    <string name="depth_fade">ਹੇਠਲਾ ਫੇਡ</string>
+    <string name="depth_fade_summary">ਵਿਸ਼ੇ ਨੂੰ ਵਿਜੇਟ ਖੇਤਰ ਵਿੱਚ ਮਿਲਾਉਂਦਾ ਹੈ · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">ਬੰਦ · ਵਿਸ਼ਾ ਹੇਠਾਂ ਤੱਕ ਜਾਂਦਾ ਹੈ</string>
+    <string name="depth_opacity">ਵਿਸ਼ੇ ਦੀ ਧੁੰਦਲਾਪਣ</string>
+    <string name="depth_opacity_summary">ਘੱਟ ਕਰੋ ਤਾਂ ਘੜੀ ਦਿਖੇ · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">ਗਤੀ</string>
+    <string name="depth_aod_reveal">AOD ਖੁਲਾਸਾ</string>
+    <string name="depth_aod_reveal_summary">ਵਿਸ਼ਾ ਲਕੀਰ ਵਾਲੇ ਐਕਸੈਂਟ ਨਾਲ ਮੱਧਮ ਸਿਆਹੀ ਵਜੋਂ ਰਹਿੰਦਾ ਹੈ; ਜਾਗਣ ’ਤੇ ਆਲੇ-ਦੁਆਲੇ ਦੀ ਫੋਟੋ ਦਿਖਦੀ ਹੈ</string>
+    <string name="depth_unlock_lift">ਅਨਲੌਕ ਲਿਫਟ</string>
+    <string name="depth_unlock_lift_summary">ਅਨਲੌਕ ਕਰਦੇ ਸਮੇਂ ਕੱਟਿਆ ਹਿੱਸਾ ਉੱਪਰ ਉੱਠ ਕੇ ਫਿੱਕਾ ਹੁੰਦਾ ਹੈ</string>
+    <string name="depth_subject">ਵਿਸ਼ਾ</string>
+    <string name="depth_subject_ready">ਇਸ ਵਾਲਪੇਪਰ ਲਈ ਕੱਟਿਆ ਗਿਆ</string>
+    <string name="depth_subject_stale">ਪੁਰਾਣੇ ਵਾਲਪੇਪਰ ਲਈ ਕੱਟਿਆ ਗਿਆ</string>
+    <string name="depth_subject_none">ਕੱਟਿਆ ਚਿੱਤਰ ਚੁਣੋ</string>
+    <string name="depth_remove">ਵਿਸ਼ਾ ਹਟਾਓ</string>
+    <string name="depth_remove_summary">ਲਾਕ ਸਕ੍ਰੀਨ ਸਾਦੀ ਫੋਟੋ ’ਤੇ ਵਾਪਸ ਚਲੀ ਜਾਂਦੀ ਹੈ</string>
+    <string name="depth_remove_title">ਵਿਸ਼ਾ ਹਟਾਉਣਾ ਹੈ?</string>
+    <string name="depth_remove_message">ਜਦ ਤੱਕ ਮੁੜ ਵਿਸ਼ਾ ਕੱਟਿਆ ਨਹੀਂ ਜਾਂਦਾ, ਡੈਪਥ ਵਾਲਪੇਪਰ ਬੰਦ ਰਹੇਗਾ।</string>
+    <string name="depth_footer">ਵਿਜੇਟ, Now Bar ਅਤੇ ਸੂਚਨਾਵਾਂ ਹਮੇਸ਼ਾ ਵਿਸ਼ੇ ਦੇ ਉੱਪਰ ਰਹਿੰਦੀਆਂ ਹਨ। ਸ਼ੇਡ ਖਿੱਚਣ ’ਤੇ ਵਿਸ਼ਾ ਫਿੱਕਾ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="depth_notice_none_title">ਪਹਿਲਾਂ ਵਿਸ਼ਾ ਚੁਣੋ</string>
+    <string name="depth_notice_none">ਘੜੀ ਦੇ ਸਾਹਮਣੇ ਰੱਖਣ ਲਈ ਲਾਕ ਸਕ੍ਰੀਨ ਫੋਟੋ ਵਿੱਚੋਂ ਵਿਸ਼ਾ ਕੱਟੋ।</string>
+    <string name="depth_notice_stale_title">ਵਾਲਪੇਪਰ ਬਦਲ ਗਿਆ ਹੈ।</string>
+    <string name="depth_notice_stale">ਵਿਸ਼ਾ ਮੁੜ ਕੱਟੋ।</string>
+    <string name="depth_notice_unsupported_title">ਡੈਪਥ ਉਪਲਬਧ ਨਹੀਂ ਹੈ</string>
+    <string name="depth_notice_service_title">ਲਾਕ ਸਕ੍ਰੀਨ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕੀ</string>
+    <string name="depth_retry">"ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ"</string>
+    <string name="depth_studio_title">ਵਿਸ਼ਾ ਸੰਪਾਦਿਤ ਕਰੋ</string>
+    <string name="depth_share_label">ਡੈਪਥ ਵਿਸ਼ਾ ਵਜੋਂ ਸੈੱਟ ਕਰੋ</string>
+    <string name="depth_studio_canvas">ਵਿਸ਼ਾ ਸੰਪਾਦਕ। ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਦੀ ਤੁਲਨਾ ਲਈ ਹੈਂਡਲ ਖਿੱਚੋ</string>
+    <string name="depth_close">ਬੰਦ ਕਰੋ</string>
+    <string name="depth_reset">"ਰੀਸੈੱਟ ਕਰੋ"</string>
+    <string name="depth_before">ਪਹਿਲਾਂ</string>
+    <string name="depth_after">ਬਾਅਦ</string>
+    <string name="depth_tool_auto">ਆਟੋ ਕੱਟ</string>
+    <string name="depth_tool_add">ਜੋੜੋ</string>
+    <string name="depth_tool_erase">"ਮਿਟਾਓ"</string>
+    <string name="depth_tool_soft">ਨਰਮਾਈ</string>
+    <string name="depth_tool_move">"ਲਿਜਾਓ"</string>
+    <string name="depth_tool_undo">"ਅਣਕੀਤਾ ਕਰੋ"</string>
+    <string name="depth_move_hint">ਇਕਸਾਰ ਕਰਨ ਲਈ ਖਿੱਚੋ</string>
+    <string name="depth_lined_up">ਫੋਟੋ ਨਾਲ ਇਕਸਾਰ ਹੈ</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · ਫਿੱਟ ਹੋਣ ਲਈ ਸਨੈਪ ਕਰਦਾ ਹੈ</string>
+    <string name="depth_move_empty">ਰੱਖਣ ਲਈ ਹੇਠਾਂ ਕੋਈ ਕੱਟਿਆ ਚਿੱਤਰ ਚੁਣੋ</string>
+    <string name="depth_smaller">"ਜ਼ਿਆਦਾ ਛੋਟਾ"</string>
+    <string name="depth_bigger">ਵੱਡਾ</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">ਬੁਰਸ਼ ਜੋੜੋ</string>
+    <string name="depth_erase_brush">ਬੁਰਸ਼ ਮਿਟਾਓ</string>
+    <string name="depth_softness">ਕਿਨਾਰੇ ਦੀ ਨਰਮਾਈ</string>
+    <string name="depth_import">ਕੱਟਿਆ ਚਿੱਤਰ ਵਰਤੋ</string>
+    <string name="depth_import_none">ਪਾਰਦਰਸ਼ੀ ਪਿਛੋਕੜ ਵਾਲੀ PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · ਅਲਫ਼ਾ ਮਿਲਿਆ</string>
+    <string name="depth_import_current">ਮੌਜੂਦਾ ਵਿਸ਼ਾ</string>
+    <string name="depth_import_image">"ਚਿੱਤਰ"</string>
+    <string name="depth_pick">ਚੁਣੋ</string>
+    <string name="depth_replace">"ਤਬਦੀਲ ਕਰੋ"</string>
+    <string name="depth_apply">"ਲਾਗੂ ਕਰੋ"</string>
+    <string name="depth_saving">ਸੰਭਾਲਿਆ ਜਾ ਰਿਹਾ ਹੈ…</string>
+    <string name="depth_saved">ਵਿਸ਼ਾ ਸੰਭਾਲਿਆ ਗਿਆ</string>
+    <string name="depth_loading">ਵਾਲਪੇਪਰ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…</string>
+    <string name="depth_canvas_empty">ਹੇਠਾਂ ਕੱਟਿਆ ਚਿੱਤਰ ਚੁਣੋ, ਜਾਂ ਜੋੜੋ ਨਾਲ ਵਿਸ਼ੇ ’ਤੇ ਬੁਰਸ਼ ਕਰੋ</string>
+    <string name="depth_canvas_empty_auto">ਆਟੋ ਕੱਟ ਟੈਪ ਕਰੋ, ਜਾਂ ਹੇਠਾਂ ਕੱਟਿਆ ਚਿੱਤਰ ਚੁਣੋ</string>
+    <string name="depth_auto_working">ਵਿਸ਼ਾ ਲੱਭਿਆ ਜਾ ਰਿਹਾ ਹੈ…</string>
+    <string name="depth_auto_none">ਕੋਈ ਵਿਸ਼ਾ ਨਹੀਂ ਮਿਲਿਆ। ਕੱਟਿਆ ਚਿੱਤਰ ਅਜ਼ਮਾਓ।</string>
+    <string name="depth_auto_failed">ਆਟੋ ਕੱਟ ਕੰਮ ਨਹੀਂ ਕੀਤਾ। ਕੱਟਿਆ ਚਿੱਤਰ ਅਜ਼ਮਾਓ।</string>
+    <string name="depth_no_alpha">ਇਸ ਚਿੱਤਰ ਦਾ ਪਾਰਦਰਸ਼ੀ ਪਿਛੋਕੜ ਨਹੀਂ ਹੈ। ਕੱਟਿਆ ਹੋਇਆ ਵਰਤੋ: Photos ਜਾਂ Gallery ਵਿੱਚ ਵਿਸ਼ਾ ਕਾਪੀ ਕਰੋ, ਜਾਂ ਕਿਸੇ ਵੀ ਐਡੀਟਰ ਵਿੱਚ ਪਿਛੋਕੜ ਹਟਾਓ</string>
+    <string name="depth_bad_image">ਉਹ ਚਿੱਤਰ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
+    <string name="depth_empty_image">ਉਹ ਚਿੱਤਰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਪਾਰਦਰਸ਼ੀ ਹੈ</string>
+    <string name="depth_error_invalid">ਵਿਸ਼ਾ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
+    <string name="depth_error_empty">ਕੁਝ ਨਹੀਂ ਚੁਣਿਆ ਗਿਆ। ਪਹਿਲਾਂ ਫੋਟੋ ਦਾ ਕੁਝ ਹਿੱਸਾ ਜੋੜੋ</string>
+    <string name="depth_error_stale">ਸੰਪਾਦਨ ਦੌਰਾਨ ਵਾਲਪੇਪਰ ਬਦਲ ਗਿਆ। ਵਿਸ਼ਾ ਸੰਪਾਦਿਤ ਕਰੋ ਮੁੜ ਖੋਲ੍ਹੋ</string>
+    <string name="depth_error_unsupported">ਡੈਪਥ ਲਈ ਲਾਕ ਸਕ੍ਰੀਨ ਵਾਲਪੇਪਰ ਵਜੋਂ ਫੋਟੋ ਚਾਹੀਦੀ ਹੈ</string>
+    <string name="depth_error_service">System UI ਨੇ ਜਵਾਬ ਨਹੀਂ ਦਿੱਤਾ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
+</resources>

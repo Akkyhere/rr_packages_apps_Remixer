@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">ਜਿਨ੍ਹਾਂ ਘੜੀ ਦੇ ਚਿਹਰਿਆਂ ਵਿੱਚ ਥਾਂ ਹੈ, ਉਨ੍ਹਾਂ ਵਿੱਚ ਮੌਸਮ ਦਿਖਾਓ</string>
     <string name="remixer_weather_service">ਮੌਸਮ ਸੇਵਾ</string>
     <string name="remixer_weather_page_summary">ਅਨਲਾਕ ਸਕ੍ਰੀਨ ਦਾ ਮੌਸਮ ਅਤੇ ਉਸ ਵਿੱਚ ਕੀ ਦਿਖਦਾ ਹੈ</string>
+    <string name="weather_category_source">ਸਰੋਤ</string>
 </resources>

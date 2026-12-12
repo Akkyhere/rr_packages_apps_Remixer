@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Fila de herramientas</string>
     <string name="sidebar_tools_summary">Captura de pantalla y linterna bajo tus apps</string>
     <string name="sidebar_footer">El asa es una línea fina de tu color de acento; arrástrala para moverla por el borde. Con la navegación por gestos solo cubre su parte del borde, y atrás funciona en todo lo demás.</string>
+    <string name="pie_category_where">Dónde se abre</string>
+    <string name="pie_category_look">Aspecto</string>
+    <string name="three_finger_swipe_title">Deslizar tres dedos hacia abajo</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Sin acción</item>
+        <item>"Captura de pantalla"</item>
+        <item>Captura parcial</item>
+        <item>"Aplicaciones recientes"</item>
+        <item>Última aplicación</item>
+        <item>"Pantalla dividida"</item>
+        <item>"Abrir cámara"</item>
+        <item>Reproducir o pausar música</item>
+        <item>Cambiar modo de timbre</item>
+        <item>Apagar la pantalla</item>
+        <item>"Asistente"</item>
+    </string-array>
 </resources>

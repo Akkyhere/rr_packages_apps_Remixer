@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Når nærhetssensoren er dekket, våkner ikke skjermen og berøring ignoreres</string>
     <string name="screen_on_time_title">Skjermpåslagstid</string>
     <string name="screen_on_time_summary">Vis skjermpåslagstid siden forrige fulle lading på låseskjermen under lading og på Batterisparing-brikken</string>
+    <string name="lockscreen_shortcut_swipe_title">Sveip opp på snarveier</string>
+    <string name="lockscreen_shortcut_swipe_summary">Dra en snarvei på låseskjermen opp for å bruke den</string>
+    <string name="lockscreen_tap_ambient_title">Trykk for å vise omgivelsesskjerm</string>
+    <string name="lockscreen_tap_ambient_summary">Et trykk når skjermen er av viser omgivelsesskjermen i stedet for å vekke telefonen</string>
+    <string name="lock_category_unlock">Låser opp</string>
+    <string name="unlock_to_home_title">Etter opplåsing</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Gå tilbake til forrige app</item>
+        <item>Gå til startskjermen etter PIN, mønster eller passord</item>
+        <item>Gå alltid til startskjermen</item>
+    </string-array>
 </resources>

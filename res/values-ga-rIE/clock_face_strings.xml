@@ -5,4 +5,14 @@
     <string name="clock_faces_color_default">Réamhshocrú</string>
     <string name="clock_faces_size">Méid</string>
     <string name="clock_faces_restart">Atosaigh</string>
+    <string name="clock_faces_color_hue">Lí</string>
+    <string name="clock_faces_brightness">Gile</string>
+    <string name="clock_faces_text">Téacs</string>
+    <string name="clock_faces_grid_position">Seasamh</string>
+    <string name="clock_faces_grid_left">Ar chlé</string>
+    <string name="clock_faces_grid_right">Ar dheis</string>
+    <string name="clock_faces_info_off">As</string>
+    <string name="clock_faces_info_text">Téacs</string>
+    <string name="clock_faces_info_label_empty">Dada</string>
+    <string name="clock_faces_info_date">Dáta</string>
 </resources>

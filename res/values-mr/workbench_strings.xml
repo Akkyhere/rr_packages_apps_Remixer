@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">वर्कबेंच</string>
+    <string name="workbench_settings_summary">एका स्क्रीनवर पाच अलीकडील ॲप्सपर्यंत</string>
+    <string name="workbench_feature">वर्कबेंच</string>
+    <string name="workbench_feature_summary">अलीकडील ॲप्स एकाच स्क्रीनवर एकत्र वापरा</string>
+    <string name="workbench_stage_off">Workbench बंद आहे</string>
+    <string name="workbench_stage_left">डावीकडे पट्टी</string>
+    <string name="workbench_stage_top">वर पट्टी</string>
+    <string name="workbench_stage_flat">सपाट लहान विंडो</string>
+    <string name="workbench_stage_clipped">कापलेल्या लहान विंडो</string>
+    <string name="workbench_stage_tilted">तिरक्या लहान विंडो</string>
+    <string name="workbench_layout">डीफॉल्ट लेआउट</string>
+    <string name="workbench_layout_left">डावीकडे</string>
+    <string name="workbench_layout_left_summary">स्तंभात लहान विंडो</string>
+    <string name="workbench_layout_top">वर</string>
+    <string name="workbench_layout_top_summary">ओळीत लहान विंडो</string>
+    <string name="workbench_windows">लहान विंडो</string>
+    <string name="workbench_windows_flat">फ्लॅट</string>
+    <string name="workbench_windows_clipped">कापलेले</string>
+    <string name="workbench_windows_tilted">तिरके</string>
+    <string name="workbench_ways_in">प्रवेशमार्ग</string>
+    <string name="workbench_recents_menu">अलीकडील मेनू</string>
+    <string name="workbench_recents_menu_summary">ॲपच्या मेनूमधून workbench वर पाठवा</string>
+    <string name="workbench_tile_title">क्विक सेटिंग्ज टाइल</string>
+    <string name="workbench_tile_summary">क्विक सेटिंग्जमध्ये Workbench टाइल</string>
+    <string name="workbench_shortcut_title">होम स्क्रीन शॉर्टकट</string>
+    <string name="workbench_shortcut_summary">होम स्क्रीनवर Workbench आयकॉन</string>
+    <string name="workbench_shortcut_unavailable">हा लाँचर शॉर्टकट पिन करू शकत नाही</string>
+    <string name="workbench_add">जोडा</string>
+    <string name="workbench_added">जोडले</string>
+    <string name="workbench_tile_adding">Workbench क्विक सेटिंग्जमध्ये जोडत आहे</string>
+    <string name="workbench_shortcut_off">Workbench बंद आहे</string>
+    <string name="workbench_shortcut_request">Workbench शॉर्टकट कुठे ठेवायचा ते निवडा</string>
+    <string name="workbench_add_failed">तो प्रवेशमार्ग जोडता आला नाही</string>
+    <string name="workbench_save_failed">ती Workbench सेटिंग सेव्ह करता आली नाही</string>
+</resources>

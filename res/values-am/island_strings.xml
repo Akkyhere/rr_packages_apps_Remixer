@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">ደሴት</string>
+    <string name="island_summary">በካሜራው ዙሪያ ያሉ ቀጥታ እንቅስቃሴዎች</string>
+    <string name="island_show">ደሴቱን አሳይ</string>
+    <string name="island_preview">ቅድመ-እይታ፦ <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"ሁሉም"</string>
+    <string name="island_size">"መጠን"</string>
+    <string name="island_pill">ክኒን</string>
+    <string name="island_pill_summary">ደሴቱ ምን ያህል ረጅም እንደሆነ። 100 መደበኛ ነው</string>
+    <string name="island_thickness">ውፍረት</string>
+    <string name="island_thickness_summary">ደሴቱ ምን ያህል ከፍ እንደሚል። ዝቅ ማድረግ ቀጭን ያደርገዋል</string>
+    <string name="island_lens">የካሜራ መቁረጫ</string>
+    <string name="island_lens_summary">በካሜራ መቁረጫው ዙሪያ ያለው ክብ። 100 ከመቁረጫው ጋር ይገጥማል፣ እና ሁልጊዜ ይሸፈናል</string>
+    <string name="island_look">ቅንብር</string>
+    <string name="island_rim">የጠርዝ ቀለም</string>
+    <string name="island_apply">"ተግብር"</string>
+    <string name="island_applied">ተተግብሯል</string>
+    <string name="island_sweep">መጥረግ</string>
+    <string name="island_surface">ወለል</string>
+    <string name="island_rim_strength">የጠርዝ ብርሃን ጥንካሬ</string>
+    <string name="island_rim_strength_summary">በፒሉ እና በተከፈተው ካርድ ዙሪያ ያለው የመስመር ጥንካሬ</string>
+    <string name="island_card_density">የካርድ ጥግግት</string>
+    <string name="island_motion">እንቅስቃሴ እና የእጅ ምልክቶች</string>
+    <string name="island_motion_summary">ከመተግበሪያው ወደ መነሻ ሲሄዱ</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">ሁለተኛ እንቅስቃሴ እንደ አረፋ ይለያል</string>
+    <string name="island_card_swipe">የካርድ በጎን መንሸራተት</string>
+    <string name="island_bubble_swipe">የአረፋ በጎን መንሸራተት</string>
+    <string name="island_tap_action">የመንካት ድርጊት</string>
+    <string name="island_hold_action">ረጅም መጫን ድርጊት</string>
+    <string name="island_card_timeout">ካርድ በራስ-ሰር መሰብሰብ</string>
+    <string name="island_sweep_category">የጠርዝ መጥረግ</string>
+    <string name="island_sweep_glow">የሁኔታ መጥረግ ብርሃን</string>
+    <string name="island_sweep_glow_summary">በተመረጡ የደሴት ክስተቶች ላይ አጭር የጠርዝ ብርሃን ዙር</string>
+    <string name="island_sweep_color">የመጥረግ ቀለም</string>
+    <string name="island_sweep_style">የመጥረግ ዘይቤ</string>
+    <string name="island_sweep_events">የመጥረግ ቀስቅሴዎች</string>
+    <string name="island_shows">የሚታየው</string>
+    <string name="island_shows_ringer">ደዋይ</string>
+    <string name="island_calls_messages">ጥሪዎች እና መልዕክቶች</string>
+    <string name="island_photo_first">መጀመሪያ ፎቶ</string>
+    <string name="island_photo_first_summary">የደዋዩ ወይም የላኪው ፎቶ ለ3 ሰከንድ፣ ከዚያ የመተግበሪያው አዶ</string>
+    <string name="island_messages_popup">ከብቅ-ባዮች ይልቅ መልዕክቶች</string>
+    <string name="island_messages_popup_summary">ውይይቶች በደሴቱ ውስጥ ይታያሉ፣ እንደ ጭንቅላት ማሳወቂያ አይደሉም</string>
+    <string name="island_message_preview">የመልዕክት ቅድመ-እይታ</string>
+    <string name="island_message_preview_summary">ከማን እንደመጣ ብቻ ሳይሆን መልዕክቱ ምን እንደሚል አሳይ</string>
+    <string name="island_all_popups">ሁሉም ብቅ-ባይ ማሳወቂያዎች</string>
+    <string name="island_all_popups_summary">የጭንቅላት ማንቂያዎችን በደህንነት ማጣሪያ በመጠቀም ወደ ደሴቱ ላክ</string>
+    <string name="island_extras">ተጨማሪ የካርድ ነገሮች</string>
+    <string name="island_music_art_blur">የደበዘዘ የአልበም ዳራ</string>
+    <string name="island_music_art_blur_summary">ኃይል በሚሞላበት ጊዜ አቆይ</string>
+    <string name="island_charging_persistent">እስከሚነቀል ድረስ በሁኔታ አሞሌው ውስጥ ይቆይ</string>
+    <string name="island_charging_persistent_summary">የጆሮ ማዳመጫዎችን በደሴቱ ውስጥ አቆይ</string>
+    <string name="island_buds_persistent">ጠፍቷል አጭር የግንኙነት መልዕክት ያሳያል፤ በርቶ ሳለ ተገናኝቶ እስካለ ድረስ ይቆያል</string>
+    <string name="island_buds_persistent_summary">ጠፍቶ ከሆነ ለአጭር ጊዜ የግንኙነት መልዕክት ያሳያል፤ በርቶ ከሆነ ተገናኝቶ እስካለ ድረስ ይቆያል</string>
+    <string name="island_battery">"ባትሪ"</string>
+    <string name="island_calm_bars">የሙዚቃ አሞሌዎች በአልበሙ ቀለም ቦታቸውን ይዘው ይቆያሉ</string>
+    <string name="island_calm_bars_summary">ሙሉ ማያ ገጽ መተግበሪያዎች ውስጥ ደብቅ</string>
+    <string name="island_hide_fullscreen">ጨዋታዎች እና ቪዲዮ ሙሉውን ማያ ገጽ ይይዛሉ</string>
+    <string name="island_hide_fullscreen_summary">ሙሉ ማያ ገጽ ባህሪ</string>
+    <string name="island_fullscreen_mode">በአግድም ሲሆን ደብቅ</string>
+    <string name="island_hide_landscape">ምንም ካልተቀየረ ምንም አይሳልም። ሰዓት ቆጣሪዎች በሰከንድ አንድ ጊዜ ይንቀሳቀሳሉ፣ እና እስከሚታዩ ድረስ ብቻ።</string>
+    <string name="island_footer">ምንም ሳይቀየር ምንም አይሳልም። ሰዓት ቆጣሪዎች በሰከንድ አንድ ጊዜ ይመታሉ፣ እና እነርሱ በሚታዩበት ጊዜ ብቻ።</string>
+    <string-array name="island_looks">
+        <item>ጋስት</item>
+        <item>ብርጭቆ</item>
+        <item>ኒዮን</item>
+        <item>ተለዋዋጭ የሞኔት ቀለም</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"እንቅስቃሴ"</item>
+        <item>ማድመቂያ</item>
+        <item>"ግራጫ"</item>
+        <item>"ጠፍቷል"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>ንጹህ AMOLED ጥቁር</item>
+        <item>ሰፊ</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>የታመቀ</item>
+        <item>መደበኛ</item>
+        <item>በረራ-ውስጥ</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>ማንሳት</item>
+        <item>መምጠጥ</item>
+        <item>ብልህ (ነጠላ ያሰናብቱ፣ ብዙ ገጾች)</item>
+        <item>"ጠፍቷል"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>ብልህ (አንድን ሲያሰናብት፣ ብዙን ገጽ ያደርጋል)</item>
+        <item>ካርዶችን ብቻ ቀይር</item>
+        <item>ከዋናው ፒል ጋር ቀይር</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"አሰናብት"</item>
+        <item>ካርድ ክፈት</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>ዋና ድርጊት (ማጫወት/ቆም)</item>
+        <item>"መተግበሪያን ክፈት"</item>
+        <item>ወደ ቀለበት አሳንስ</item>
+        <item>8 ሰከንዶች</item>
+        <item>"አሰናብት"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"ጠፍቷል"</item>
+        <item>"5 ሰከንዶች"</item>
+        <item>እንቅስቃሴ / የአልበም ቀለም</item>
+        <item>"15 ሰከንዶች"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>የፕሪዝም ስፔክትረም</item>
+        <item>የአክሰንት ቀለም</item>
+        <item>ንጹህ ነጭ</item>
+        <item>ሹል (0.9 ሰከንድ)</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>ሚዛናዊ (1.2 ሰከንድ)</item>
+        <item>ለስላሳ (1.8 ሰከንድ)</item>
+        <item>ድርብ ዙር</item>
+        <item>የትራክ ለውጥ</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"አዲስ ማንቂያዎች"</item>
+        <item>ካርድ መከፈት</item>
+        <item>"ኃይል በመሙላት ላይ"</item>
+        <item>ሁሉንም ደብቅ</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>ጥሪዎች እና ወሳኝ ማንቂያዎች ብቻ</item>
+        <item>ጋስት ካሜራ ቀለበት ብቻ</item>
+        <item>ነጥብ</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"ሙዚቃ"</item>
+        <item>መልዕክት</item>
+        <item>ሰዓት ቆጣሪ</item>
+        <item>ጥሪ</item>
+        <item>"ኃይል በመሙላት ላይ"</item>
+        <item>የድምጽ መቅጃ</item>
+        <item>"ክፈት"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"ሙዚቃ"</item>
+        <item>"መልዕክቶች"</item>
+        <item>"ጥሪዎች"</item>
+        <item>የሰዓት ቆጣሪዎች</item>
+        <item>የሩጫ ሰዓት</item>
+        <item>"የማያ ቀረጻ"</item>
+        <item>"ኃይል በመሙላት ላይ"</item>
+        <item>ቀጥታ ውጤቶች</item>
+        <item>አሰሳ</item>
+        <item>ቀጥታ ዝማኔዎች</item>
+        <item>ሲታይ</item>
+        <item>"ክፈት"</item>
+        <item>የማንቂያ ተንሸራታች</item>
+        <item>"የባትሪ ብርሃን"</item>
+        <item>"የወረዱ"</item>
+        <item>ጆሮ ማዳመጫዎች</item>
+        <item>"መገናኛ ነጥብ"</item>
+        <item>VPN</item>
+        <item>"አሁን በመጫወት ላይ"</item>
+        <item>ቀረጻ</item>
+        <item>"ዝቅተኛ ባትሪ"</item>
+        <item>"አትረብሽ"</item>
+        <item>"የቅንጥብ ሰሌዳ"</item>
+    </string-array>
+</resources>

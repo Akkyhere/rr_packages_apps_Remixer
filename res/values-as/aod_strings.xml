@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"সদায় সক্ৰিয় ডিছপ্লে’"</string>
+    <string name="aod_mode">দেখুওৱা হ\'লে</string>
+    <string name="aod_mode_settings">ছেটিঙত যেনেকৈ ঠিক কৰা আছে</string>
+    <string name="aod_mode_all_day">সম্পূৰ্ণ দিন</string>
+    <string name="aod_mode_scheduled">"সময়সূচী নিৰ্ধাৰণ কৰা হৈছে"</string>
+    <string name="aod_mode_tap_lift">টেপ বা উঠাওক</string>
+    <string name="aod_mode_notifications">কেৱল নতুন জাননী</string>
+    <string name="aod_mode_scheduled_window">নিৰ্ধাৰিত · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">আৰম্ভ</string>
+    <string name="aod_to">সমাপ্ত</string>
+    <string name="aod_face">"মুখাৱয়ব"</string>
+    <string name="aod_minmode_title">নূন্যতম সদায়-অন মোড</string>
+    <string name="aod_minmode_summary">Google Maps৷ৰ d似 সমৰ্থিত এপ্‌সমূহক সদায়-অন ডিছপ্লে’ৰ সলনি কম শক্তিৰ স্ক্ৰীন দেখুৱাবলৈ অনুমতি দিয়ক</string>
+    <string name="aod_footer">সকলো দিন, টেপ বা উঠাওক আৰু কেৱল নতুন জাননী সদায়-অন ডিছপ্লে’ৰ ছেটিং এবাৰ সলনি কৰে; পিছত ছেটিঙত সলনি কৰিব পাৰে। নিৰ্ধাৰিত আৰম্ভৰ সময়ত সদায়-অন ডিছপ্লে অন কৰে, পৰৱৰ্তী স্ক্ৰীন বন্ধ হোৱাৰ পৰা, আৰু সমাপ্তৰ সময়ত বন্ধ কৰে। নিশ্চেতন মোড চলি থাকিলে বা বেটাৰী সঞ্চয়ে সদায়-অন ডিছপ্লে বিৰতি দিলে ই অপেক্ষা কৰে।</string>
+</resources>

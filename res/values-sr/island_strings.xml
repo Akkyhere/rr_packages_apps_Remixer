@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Острво</string>
+    <string name="island_summary">Активности уживо око камере</string>
+    <string name="island_show">Прикажи острво</string>
+    <string name="island_preview">Преглед: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Све"</string>
+    <string name="island_size">"Величина"</string>
+    <string name="island_pill">Пилула</string>
+    <string name="island_pill_summary">Колико је острво дугачко. 100 је стандардно</string>
+    <string name="island_thickness">Дебљина</string>
+    <string name="island_thickness_summary">Колико је острво високо. Мања вредност га чини тањим</string>
+    <string name="island_lens">Изрез за камеру</string>
+    <string name="island_lens_summary">Круг око изреза за камеру. 100 се поклапа са изрезом и остаје прекривен</string>
+    <string name="island_look">Изглед</string>
+    <string name="island_rim">Боја ивице</string>
+    <string name="island_apply">"Примени"</string>
+    <string name="island_applied">Примењено</string>
+    <string name="island_sweep">Прелив</string>
+    <string name="island_surface">Површина</string>
+    <string name="island_rim_strength">Јачина сјаја ивице</string>
+    <string name="island_rim_strength_summary">Интензитет обриса око пилуле и отворене картице</string>
+    <string name="island_card_density">Густина картица</string>
+    <string name="island_motion">Покрети и гестови</string>
+    <string name="island_motion_summary">Када се вратите на почетни екран из његове апликације</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Друга активност се издваја као балон</string>
+    <string name="island_card_swipe">Бочно превлачење картице</string>
+    <string name="island_bubble_swipe">Бочно превлачење балона</string>
+    <string name="island_tap_action">Радња при додиру</string>
+    <string name="island_hold_action">Радња при дугом притиску</string>
+    <string name="island_card_timeout">Аутоматско скупљање картице</string>
+    <string name="island_sweep_category">Прелив ивицом</string>
+    <string name="island_sweep_glow">Сјај прелива у статусној траци</string>
+    <string name="island_sweep_glow_summary">Кратко кружно светло на ивици за одабране догађаје острва</string>
+    <string name="island_sweep_color">Боја прелива</string>
+    <string name="island_sweep_style">Стил прелива</string>
+    <string name="island_sweep_events">Окидачи прелива</string>
+    <string name="island_shows">Шта се приказује</string>
+    <string name="island_shows_ringer">Звоно</string>
+    <string name="island_calls_messages">Позиви и поруке</string>
+    <string name="island_photo_first">Прво фотографија</string>
+    <string name="island_photo_first_summary">Фотографија позиваоца или пошиљаоца 3 s, па икона апликације</string>
+    <string name="island_messages_popup">Поруке уместо искачућих прозора</string>
+    <string name="island_messages_popup_summary">Разговори се приказују на острву, а не као обавештење при врху</string>
+    <string name="island_message_preview">Преглед поруке</string>
+    <string name="island_message_preview_summary">Прикажи шта порука каже, а не само ко је послао</string>
+    <string name="island_all_popups">Сва искачућа обавештења</string>
+    <string name="island_all_popups_summary">Пошаљи обавештења при врху на острво користећи безбедан филтер</string>
+    <string name="island_extras">Додатни садржај картица</string>
+    <string name="island_music_art_blur">Замућена позадина албума</string>
+    <string name="island_music_art_blur_summary">Меки тон омота иза картице Музике</string>
+    <string name="island_charging_persistent">Задржи док се пуни</string>
+    <string name="island_charging_persistent_summary">Остаје у статусној траци док се не искључи</string>
+    <string name="island_buds_persistent">Задржи слушалице на острву</string>
+    <string name="island_buds_persistent_summary">Искључено приказује кратку поруку о повезивању; укључено остаје док је повезано</string>
+    <string name="island_battery">"Батерија"</string>
+    <string name="island_calm_bars">Мирне траке</string>
+    <string name="island_calm_bars_summary">Траке музике стоје мирно у боји албума</string>
+    <string name="island_hide_fullscreen">Сакриј у апликацијама на целом екрану</string>
+    <string name="island_hide_fullscreen_summary">Игре и видео задржавају цео екран</string>
+    <string name="island_fullscreen_mode">Понашање на целом екрану</string>
+    <string name="island_hide_landscape">Сакриј у пејзажу</string>
+    <string name="island_footer">Ништа се не црта док се ништа не мења. Тајмери откуцавају једном у секунди и само док их видите.</string>
+    <string-array name="island_looks">
+        <item>Хало</item>
+        <item>Стакло</item>
+        <item>Неон</item>
+        <item>Дух</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Активности"</item>
+        <item>Акценат</item>
+        <item>"Сива"</item>
+        <item>"Искључено"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Динамична Monet нијанса</item>
+        <item>Чисто црна AMOLED</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Компактно</item>
+        <item>Стандардна</item>
+        <item>Простран</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Улет</item>
+        <item>Подизање</item>
+        <item>Упијање</item>
+        <item>"Искључено"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Паметно (одбаци једно, листај више)</item>
+        <item>Увек одбаци</item>
+        <item>Само промени картице</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Одбаци"</item>
+        <item>Замени са главном траком</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Отвори картицу</item>
+        <item>"Отвори апликацију"</item>
+        <item>Основна радња (пусти/паузирај)</item>
+        <item>Минимизуј у прстен</item>
+        <item>"Одбаци"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Искључено"</item>
+        <item>"5 секунди"</item>
+        <item>8 секунди</item>
+        <item>"15 секунди"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Боја активности / албума</item>
+        <item>Боја акцента</item>
+        <item>Призматични спектар</item>
+        <item>Чисто бела</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Оштро (0,9 с)</item>
+        <item>Уравнотежено (1,2 с)</item>
+        <item>Свилено (1,8 с)</item>
+        <item>Двострука орбита</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Нова упозорења"</item>
+        <item>Промена нумере</item>
+        <item>"Пуни се"</item>
+        <item>Отварање картице</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Сакриј све</item>
+        <item>Само позиви и критична упозорења</item>
+        <item>Само прстен камере (дух)</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Музика"</item>
+        <item>Пошаљи SMS</item>
+        <item>Тајмер</item>
+        <item>Позив</item>
+        <item>"Пуни се"</item>
+        <item>Резултат</item>
+        <item>"Откључај"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Музика"</item>
+        <item>"Поруке"</item>
+        <item>"Позиви"</item>
+        <item>Тајмери</item>
+        <item>Штоперица</item>
+        <item>"Снимање екрана"</item>
+        <item>"Пуни се"</item>
+        <item>Живи резултати</item>
+        <item>Navigaciona traka</item>
+        <item>Живе исправке</item>
+        <item>Снимак гласа</item>
+        <item>"Откључај"</item>
+        <item>Клизач за упозорења</item>
+        <item>"Лампа"</item>
+        <item>"Преузимања"</item>
+        <item>Слушалице</item>
+        <item>"Хотспот"</item>
+        <item>VPN</item>
+        <item>"Тренутно свира"</item>
+        <item>"Пребацивање"</item>
+        <item>"Низак ниво батерије"</item>
+        <item>"Не узнемиравај"</item>
+        <item>"Привремена меморија"</item>
+    </string-array>
+</resources>

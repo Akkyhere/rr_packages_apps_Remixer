@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"পরিবর্তন করুন"</string>
     <string name="now_bar_glance_settings">Google অ্যাপের সেটিংস</string>
     <string name="now_bar_glance_settings_summary">At a Glance ও এর Sports কোথায় সেট আপ হবে, Google অ্যাপ এই ডিভাইসে যখন এগুলো দেয়</string>
+    <string name="now_bar_modes">বিরক্ত করবে না এবং মোড</string>
+    <string name="now_bar_modes_summary">চালু থাকা মোড এবং কখন শেষ হবে</string>
+    <string name="now_bar_above_fingerprint">ফিঙ্গারপ্রিন্ট সেন্সরের উপরে</string>
+    <string name="now_bar_above_fingerprint_summary">ফিঙ্গারপ্রিন্ট আইকন থেকে বার পরিষ্কার রাখে</string>
+    <string name="now_bar_show_activities">কার্যকলাপ</string>
+    <string name="now_bar_show_live">লাইভ</string>
+    <string name="now_bar_show_device">"ডিভাইস"</string>
 </resources>

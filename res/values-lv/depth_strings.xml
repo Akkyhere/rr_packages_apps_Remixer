@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Dziļuma tapete</string>
+    <string name="depth_summary">Novietojiet fotogrāfijas objektu priekšā pulkstenim</string>
+    <string name="depth_use">Izmantot dziļuma fona tapeti</string>
+    <string name="depth_stage_description">Bloķēšanas ekrāna priekšskatījums. Pieskarieties, lai atkārtotu pamodināšanu</string>
+    <string name="depth_remix">Pārveido</string>
+    <string name="depth_wake">Pamošanās</string>
+    <string name="depth_tilt_stepper">Sasvēršana <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Mazāk sasvēršanas</string>
+    <string name="depth_tilt_more">Vairāk sasvēršanas</string>
+    <string name="depth_live">Tiešraide</string>
+    <string name="depth_legend_clock">"Pulkstenis"</string>
+    <string name="depth_legend_subject">Objekts</string>
+    <string name="depth_legend_wall">Siena</string>
+    <string name="depth_legend_unit">dp pilnā sasvēršanā</string>
+    <string name="depth_clock">"Pulkstenis"</string>
+    <string name="depth_clock_summary">Jebkurš bloķēšanas ekrāna pulkstenis, pielāgots jūsu objektam</string>
+    <string name="depth_clock_behind">Aiz objekta</string>
+    <string name="depth_tag_depth">Dziļums</string>
+    <string name="depth_tag_yours">Jūsu</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · priekšā</string>
+    <string name="depth_adjust">Pielāgot pulksteni</string>
+    <string name="depth_adjust_none">Kur parasti atrodas sejas</string>
+    <string name="depth_adjust_down">uz leju <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">uz augšu <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">pa labi <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">pa kreisi <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Gatavs"</string>
+    <string name="depth_adjust_size">"Lielums"</string>
+    <string name="depth_adjust_fit">Pielāgot objektam</string>
+    <string name="depth_adjust_canvas">Bloķēšanas ekrāna pulkstenis. Velciet, lai pārvietotu, vai velciet stūra rokturi, lai mainītu izmēru</string>
+    <string name="depth_adjust_move_up">Pārvietot pulksteni uz augšu</string>
+    <string name="depth_adjust_move_down">Pārvietot pulksteni uz leju</string>
+    <string name="depth_adjust_move_left">Pārvietot pulksteni pa kreisi</string>
+    <string name="depth_adjust_move_right">Pārvietot pulksteni pa labi</string>
+    <string name="depth_framing_stacked">Sakrauts</string>
+    <string name="depth_framing_framed">Ar rāmi</string>
+    <string name="depth_framing_in_front">Priekšā</string>
+    <string name="depth_depth">Dziļums</string>
+    <string name="depth_tilt">3D sasvēršana</string>
+    <string name="depth_tilt_summary">Žiroskops pārvieto pulksteni aiz objekta</string>
+    <string name="depth_tilt_value">pulkstenis ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Izslēgts"</string>
+    <string name="depth_tilt_subtle">Smalki</string>
+    <string name="depth_tilt_strong">Stipri</string>
+    <string name="depth_fade">Apakšējā izbalēšana</string>
+    <string name="depth_fade_summary">Saplūst objekts ar logrīku zonu · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Izslēgts · objekts stiepjas līdz apakšai</string>
+    <string name="depth_opacity">Objekta necaurspīdīgums</string>
+    <string name="depth_opacity_summary">Samaziniet, lai pulkstenis būtu redzams caur objektu · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Kustība</string>
+    <string name="depth_aod_reveal">AOD atklāšana</string>
+    <string name="depth_aod_reveal_summary">Objekts paliek kā blāvs tinte ar akcenta līniju; pamošanās atklāj fotogrāfiju ap to</string>
+    <string name="depth_unlock_lift">Atbloķēšanas pacelšana</string>
+    <string name="depth_unlock_lift_summary">Izgriezums paceļas un izbalē, kad atbloķējat</string>
+    <string name="depth_subject">Objekts</string>
+    <string name="depth_subject_ready">Izgriezums šai fona tapetei</string>
+    <string name="depth_subject_stale">Izgriezums vecākai fona tapetei</string>
+    <string name="depth_subject_none">Izvēlies izgrieztu attēlu</string>
+    <string name="depth_remove">Noņemt objektu</string>
+    <string name="depth_remove_summary">Bloķēšanas ekrāns atgriežas pie parastā attēla</string>
+    <string name="depth_remove_title">Noņemt objektu?</string>
+    <string name="depth_remove_message">Dziļuma fons izslēdzas, līdz vēlreiz izgriezīsi objektu.</string>
+    <string name="depth_footer">Logrīki, Now Bar un paziņojumi vienmēr paliek virs objekta. Objekts izbalē, kad nolaid statusa joslu.</string>
+    <string name="depth_notice_none_title">Vispirms izvēlies objektu</string>
+    <string name="depth_notice_none">Izgriez objektu no bloķēšanas ekrāna attēla, lai tas atrastos pulksteņa priekšā.</string>
+    <string name="depth_notice_stale_title">Fons ir mainījies.</string>
+    <string name="depth_notice_stale">Vēlreiz izgriez objektu.</string>
+    <string name="depth_notice_unsupported_title">Dziļums nav pieejams</string>
+    <string name="depth_notice_service_title">Neizdevās ielādēt bloķēšanas ekrānu</string>
+    <string name="depth_retry">"Mēģināt vēlreiz"</string>
+    <string name="depth_studio_title">Rediģēt objektu</string>
+    <string name="depth_share_label">Iestatīt kā dziļuma objektu</string>
+    <string name="depth_studio_canvas">Objekta redaktors. Velc turi, lai salīdzinātu pirms un pēc</string>
+    <string name="depth_close">Aizvērt</string>
+    <string name="depth_reset">"Atiestatīt"</string>
+    <string name="depth_before">Pirms</string>
+    <string name="depth_after">Pēc</string>
+    <string name="depth_tool_auto">Automātiska izgriešana</string>
+    <string name="depth_tool_add">Pievienot</string>
+    <string name="depth_tool_erase">"Dzēst"</string>
+    <string name="depth_tool_soft">Mīkstums</string>
+    <string name="depth_tool_move">"Pārvietot"</string>
+    <string name="depth_tool_undo">"Atsaukt"</string>
+    <string name="depth_move_hint">Velc, lai izlīdzinātu</string>
+    <string name="depth_lined_up">Izlīdzināts ar attēlu</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · pielāgojas automātiski</string>
+    <string name="depth_move_empty">Zemāk izvēlies izgriezumu, lai to novietotu</string>
+    <string name="depth_smaller">"Mazāks"</string>
+    <string name="depth_bigger">Lielāks</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Pievienot otu</string>
+    <string name="depth_erase_brush">Dzēst otu</string>
+    <string name="depth_softness">Malu mīkstums</string>
+    <string name="depth_import">Izmantot izgrieztu attēlu</string>
+    <string name="depth_import_none">PNG ar caurspīdīgu fonu</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · atrasts caurspīdīgums</string>
+    <string name="depth_import_current">Pašreizējais objekts</string>
+    <string name="depth_import_image">"Attēls"</string>
+    <string name="depth_pick">Izvēlēties</string>
+    <string name="depth_replace">"Aizstāt"</string>
+    <string name="depth_apply">"Lietot"</string>
+    <string name="depth_saving">Notiek saglabāšana…</string>
+    <string name="depth_saved">Objekts saglabāts</string>
+    <string name="depth_loading">Ielādē fonu…</string>
+    <string name="depth_canvas_empty">Zemāk izvēlies izgrieztu attēlu vai nokrāso objektu ar Pievienot</string>
+    <string name="depth_canvas_empty_auto">Pieskaries Automātiska izgriešana vai izvēlies izgrieztu attēlu zemāk</string>
+    <string name="depth_auto_working">Meklē objektu…</string>
+    <string name="depth_auto_none">Objekts nav atrasts. Pamēģini izgrieztu attēlu.</string>
+    <string name="depth_auto_failed">Automātiska izgriešana nedarbojās. Pamēģini izgrieztu attēlu.</string>
+    <string name="depth_no_alpha">Šim attēlam nav caurspīdīga fona. Izmanto izgriezumu: nokopē objektu lietotnē Fotogrāfijas vai Galerija vai noņem fonu jebkurā redaktorā</string>
+    <string name="depth_bad_image">Neizdevās atvērt šo attēlu</string>
+    <string name="depth_empty_image">Šis attēls ir pilnībā caurspīdīgs</string>
+    <string name="depth_error_invalid">Neizdevās saglabāt objektu. Mēģini vēlreiz</string>
+    <string name="depth_error_empty">Nekas nav izvēlēts. Vispirms iekrāso daļu no attēla</string>
+    <string name="depth_error_stale">Fons mainījās rediģēšanas laikā. Atver Rediģēt objektu vēlreiz</string>
+    <string name="depth_error_unsupported">Dziļumam bloķēšanas ekrāna fonam nepieciešams attēls</string>
+    <string name="depth_error_service">Sistēmas UI neatbildēja. Mēģini vēlreiz</string>
+</resources>

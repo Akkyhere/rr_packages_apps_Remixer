@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Vollton im Energiesparmodus</string>
     <string name="liquid_glass_battery_saver_summary">Schaltet Glas aus, solange der Energiesparmodus an ist</string>
     <string name="liquid_glass_footer">Glas schaltet sich auch aus, wenn das Smartphone sehr heiß ist.</string>
+    <string name="liquid_glass_island_title">RR-Insel</string>
+    <string name="liquid_glass_island_summary">Die Pille und ihre Karten, wenn das Aussehen der Insel Glas ist</string>
+    <string name="liquid_glass_folders_title">Ordner auf dem Startbildschirm</string>
+    <string name="liquid_glass_folders_summary">Ordner, während sie geöffnet sind</string>
+    <string name="liquid_glass_folder_cards_title">Ordnerkarten auf dem Startbildschirm</string>
+    <string name="liquid_glass_folder_cards_summary">Geschlossene Ordner auf dem Startbildschirm und im Dock</string>
+    <string name="liquid_glass_folder_cards_category">Ordnerkarten</string>
+    <string name="liquid_glass_folder_card_opacity_title">Deckkraft</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Wie stark die Karten den Hintergrund abdecken, mit oder ohne Glas</string>
 </resources>

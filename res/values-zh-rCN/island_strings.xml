@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">灵动岛</string>
+    <string name="island_summary">相机周围的实时活动</string>
+    <string name="island_show">显示灵动岛</string>
+    <string name="island_preview">预览：<xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"全部"</string>
+    <string name="island_size">"大小"</string>
+    <string name="island_pill">横条</string>
+    <string name="island_pill_summary">灵动岛的长度。100 为标准值</string>
+    <string name="island_thickness">粗细</string>
+    <string name="island_thickness_summary">灵动岛的高度。数值越小越薄</string>
+    <string name="island_lens">相机挖孔</string>
+    <string name="island_lens_summary">相机挖孔周围的圆环。100 与挖孔一致，且始终被覆盖</string>
+    <string name="island_look">外观</string>
+    <string name="island_rim">边缘颜色</string>
+    <string name="island_apply">"应用"</string>
+    <string name="island_applied">已应用</string>
+    <string name="island_sweep">扫光</string>
+    <string name="island_surface">表面</string>
+    <string name="island_rim_strength">边缘光晕强度</string>
+    <string name="island_rim_strength_summary">胶囊和展开卡片周围轮廓的强度</string>
+    <string name="island_card_density">卡片密度</string>
+    <string name="island_motion">动作与手势</string>
+    <string name="island_motion_summary">从其应用返回主屏幕时</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">第二个活动会分离为气泡</string>
+    <string name="island_card_swipe">卡片左右滑动</string>
+    <string name="island_bubble_swipe">气泡左右滑动</string>
+    <string name="island_tap_action">点按操作</string>
+    <string name="island_hold_action">长按操作</string>
+    <string name="island_card_timeout">卡片自动收起</string>
+    <string name="island_sweep_category">边缘扫光</string>
+    <string name="island_sweep_glow">状态栏扫光光晕</string>
+    <string name="island_sweep_glow_summary">在所选灵动岛事件发生时，边缘光环短暂环绕</string>
+    <string name="island_sweep_color">扫光颜色</string>
+    <string name="island_sweep_style">扫光样式</string>
+    <string name="island_sweep_events">扫光触发条件</string>
+    <string name="island_shows">显示内容</string>
+    <string name="island_shows_ringer">铃声</string>
+    <string name="island_calls_messages">通话与消息</string>
+    <string name="island_photo_first">优先显示照片</string>
+    <string name="island_photo_first_summary">来电人或发信人的照片显示 3 秒，然后显示应用图标</string>
+    <string name="island_messages_popup">消息代替弹出提示</string>
+    <string name="island_messages_popup_summary">对话显示在灵动岛中，而非悬浮通知</string>
+    <string name="island_message_preview">消息预览</string>
+    <string name="island_message_preview_summary">显示消息内容，而不仅是发信人</string>
+    <string name="island_all_popups">所有弹出通知</string>
+    <string name="island_all_popups_summary">使用安全过滤器，将悬浮通知转至灵动岛</string>
+    <string name="island_extras">卡片附加功能</string>
+    <string name="island_music_art_blur">模糊专辑背景</string>
+    <string name="island_music_art_blur_summary">音乐卡片后方的柔和封面色调</string>
+    <string name="island_charging_persistent">充电时保持显示</string>
+    <string name="island_charging_persistent_summary">拔掉电源前保持在状态栏中</string>
+    <string name="island_buds_persistent">在灵动岛中保留耳机</string>
+    <string name="island_buds_persistent_summary">关闭时显示一次简短的连接提示；开启时连接期间持续显示</string>
+    <string name="island_battery">"电池"</string>
+    <string name="island_calm_bars">平稳条形</string>
+    <string name="island_calm_bars_summary">音乐条保持静止，使用专辑颜色</string>
+    <string name="island_hide_fullscreen">全屏应用中隐藏</string>
+    <string name="island_hide_fullscreen_summary">游戏和视频全屏显示</string>
+    <string name="island_fullscreen_mode">全屏行为</string>
+    <string name="island_hide_landscape">横屏时隐藏</string>
+    <string name="island_footer">没有变化时不绘制。计时器每秒刷新一次，且仅在可见时刷新。</string>
+    <string-array name="island_looks">
+        <item>光环</item>
+        <item>玻璃</item>
+        <item>霓虹</item>
+        <item>幽灵</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"活动"</item>
+        <item>强调色</item>
+        <item>"灰色"</item>
+        <item>"已关闭"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>动态 Monet 色调</item>
+        <item>纯黑 AMOLED</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>紧凑</item>
+        <item>标准</item>
+        <item>宽松</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>飞入</item>
+        <item>上浮</item>
+        <item>吸收</item>
+        <item>"已关闭"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>智能（单个则关闭，多个则分页）</item>
+        <item>始终关闭</item>
+        <item>仅切换卡片</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"关闭"</item>
+        <item>与主胶囊互换</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>展开卡片</item>
+        <item>"打开应用"</item>
+        <item>主要操作（播放/暂停）</item>
+        <item>最小化为圆环</item>
+        <item>"关闭"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"已关闭"</item>
+        <item>"5 秒"</item>
+        <item>8 秒</item>
+        <item>"15 秒"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>活动 / 专辑颜色</item>
+        <item>强调色</item>
+        <item>棱镜光谱</item>
+        <item>纯白</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>利落（0.9 秒）</item>
+        <item>平衡（1.2 秒）</item>
+        <item>柔滑（1.8 秒）</item>
+        <item>双环绕</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"新警报"</item>
+        <item>切歌时</item>
+        <item>"正在充电"</item>
+        <item>展开卡片时</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>全部隐藏</item>
+        <item>仅通话和紧急提醒</item>
+        <item>仅幽灵相机圆环</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"音乐"</item>
+        <item>发短信</item>
+        <item>定时器</item>
+        <item>通话</item>
+        <item>"正在充电"</item>
+        <item>分数</item>
+        <item>"解锁"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"音乐"</item>
+        <item>"消息"</item>
+        <item>"通话"</item>
+        <item>定时器</item>
+        <item>秒表</item>
+        <item>"屏幕录制"</item>
+        <item>"正在充电"</item>
+        <item>实时比分</item>
+        <item>导航栏</item>
+        <item>实时动态</item>
+        <item>语音识别</item>
+        <item>"解锁"</item>
+        <item>警报滑块</item>
+        <item>手电筒</item>
+        <item>"下载内容"</item>
+        <item>耳机</item>
+        <item>"热点"</item>
+        <item>VPN</item>
+        <item>"闻曲知音"</item>
+        <item>"投放"</item>
+        <item>"电池电量低"</item>
+        <item>"勿扰"</item>
+        <item>"剪贴板"</item>
+    </string-array>
+</resources>

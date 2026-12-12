@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Kas taaskäivitada lukustuskuva?</string>
     <string name="clock_faces_restart_message">Süsteemi kella ja kohandatud näo vahetamisel SystemUI taaskäivitatakse. Ekraan läheb sekundiks tumedaks.</string>
     <string name="clock_faces_note">Eelvaated joonistab SystemUI lukustuskuva taustapildile. Värv, suurus ja asukoht muutuvad lukustuskuval kohe.</string>
+    <string name="clock_faces_grid">Ruudustiku kellad</string>
+    <string name="clock_faces_grid_tower">Kuupäev ühe kõrge rea kohal.</string>
+    <string name="clock_faces_grid_pillar">Tund minuti kohal. Minutid saavad teise värvi.</string>
+    <string name="clock_faces_grid_stagger">Neli numbrit, õige paar 46 dp kõrgemal.</string>
+    <string name="clock_faces_grid_block">Nagu Tower, ilma koolonita ja ruudukujuliste nurkadega.</string>
+    <string name="clock_faces_grid_gala">Tunnid minutite kohal laiades serifnumbrites.</string>
+    <string name="clock_faces_grid_column">Neli üksteise peal numbrit, kuupäev keskel.</string>
+    <string name="clock_faces_grid_marquee">Kuupäev suure keskse kellaaja kohal.</string>
+    <string name="clock_faces_grid_ledger">Kuupäev, inforida ja kellaaeg, kõik ühel servas.</string>
+    <string name="clock_faces_grid_stack">Tund minuti kohal ühel servas.</string>
+    <string name="clock_faces_grid_ticker">Üks rida: kellaaeg, päev ja info ning suur kerge kuupäev.</string>
+    <string name="clock_faces_grid_card">Päev ja info, seejärel kellaaeg ja suur kuupäev.</string>
+    <string name="clock_faces_color_hue">"Värvitoon"</string>
+    <string name="clock_faces_brightness">"Heledus"</string>
+    <string name="clock_faces_brightness_value">Heledus · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Tekst</string>
+    <string name="clock_faces_weight">Paksus</string>
+    <string name="clock_faces_weight_value">Paksus · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Paksus · näo oma</string>
+    <string name="clock_faces_weight_drawn">Paksus määrab joonistatud numbrite joone laiuse.</string>
+    <string name="clock_faces_typeface">Kirjatüüp</string>
+    <string name="clock_faces_grid_size_hint">Veerud × read lukustuskuva ruudustikus</string>
+    <string name="clock_faces_grid_position">Asukoht</string>
+    <string name="clock_faces_grid_left">"Vasak"</string>
+    <string name="clock_faces_grid_center">Keskel</string>
+    <string name="clock_faces_grid_right">"Parem"</string>
+    <string name="clock_faces_info">Inforida</string>
+    <string name="clock_faces_info_off">"Väljas"</string>
+    <string name="clock_faces_info_own">Sinu tekst</string>
+    <string name="clock_faces_info_countdown">Loend</string>
+    <string name="clock_faces_info_text">Tekst</string>
+    <string name="clock_faces_info_text_empty">Puuduta, et kella alla kirjutada rida</string>
+    <string name="clock_faces_info_label">Silt</string>
+    <string name="clock_faces_info_label_empty">"Puudub"</string>
+    <string name="clock_faces_info_date">"Kuupäev"</string>
+    <string name="clock_faces_info_date_empty">Vali päev, mille poole lugeda</string>
+    <string name="clock_faces_give_way">Jäta ruumi märguannetele</string>
+    <string name="clock_faces_give_way_summary">Kahaneb, kui märguanded või meediamängija on nähtaval, ja libiseb alati sees ekraanile</string>
+    <string name="clock_faces_give_way_size">Suurus märguannetega</string>
+    <string name="clock_faces_give_way_size_value">Suurus märguannetega · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Ruudustiku kellad vähenevad järgmisele lühemale suurusele, kui see on olemas.</string>
+    <string name="clock_faces_aod_title">Alati sees nägu</string>
+    <string name="clock_faces_aod_same">Sama mis lukustuskuva</string>
+    <string name="clock_faces_aod_same_desc">Sinu lukustuskuva nägu, nagu alati sees ekraan seda joonistab</string>
+    <string name="clock_faces_aod_system">Süsteemikell säilitab oma alati sees välimuse. Vali kohandatud nägu jaotises Kellanäod, et seda siin kasutada.</string>
+    <string name="clock_faces_aod_note">Iga nägu kuvatakse nii, nagu see püsivalt sisselülitatud ekraanil välja näeb: valge ja veidi tuhmistatud. Suurus, asend, paksus ja infoliin tulevad jaotisest Kellanäod. Nägu vahetub, kui ekraan läheb püsivalt sisselülitatud režiimi, ja tagasi, kui ekraan ärkab.</string>
 </resources>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Dieptemuurpapier</string>
+    <string name="depth_summary">Plaas jou foto se onderwerp voor die horlosie</string>
+    <string name="depth_use">Gebruik dieptemuurpapier</string>
+    <string name="depth_stage_description">Voorskou van sluitskerm. Tik om die ontwaking te herhaal</string>
+    <string name="depth_remix">Remix dit</string>
+    <string name="depth_wake">Ontwaak</string>
+    <string name="depth_tilt_stepper">Kantel <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Minder kantel</string>
+    <string name="depth_tilt_more">Meer kantel</string>
+    <string name="depth_live">Lewendig</string>
+    <string name="depth_legend_clock">"Horlosie"</string>
+    <string name="depth_legend_subject">Onderwerp</string>
+    <string name="depth_legend_wall">Muur</string>
+    <string name="depth_legend_unit">dp by volle kantel</string>
+    <string name="depth_clock">"Horlosie"</string>
+    <string name="depth_clock_summary">Enige sluitskerm-horlosie, aangepas by jou onderwerp</string>
+    <string name="depth_clock_behind">Agter onderwerp</string>
+    <string name="depth_tag_depth">Diepte</string>
+    <string name="depth_tag_yours">Joune</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · voor</string>
+    <string name="depth_adjust">Pas horlosie aan</string>
+    <string name="depth_adjust_none">Waar die gesig gewoonlik sit</string>
+    <string name="depth_adjust_down">af <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">op <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">regs <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">links <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Klaar"</string>
+    <string name="depth_adjust_size">"Grootte"</string>
+    <string name="depth_adjust_fit">Pas by onderwerp</string>
+    <string name="depth_adjust_canvas">Sluitskerm-horlosie. Sleep om dit te skuif, of sleep die hoekknop om die grootte te verander</string>
+    <string name="depth_adjust_move_up">Skuif die horlosie op</string>
+    <string name="depth_adjust_move_down">Skuif die horlosie af</string>
+    <string name="depth_adjust_move_left">Skuif die horlosie links</string>
+    <string name="depth_adjust_move_right">Skuif die horlosie regs</string>
+    <string name="depth_framing_stacked">Gestapel</string>
+    <string name="depth_framing_framed">Ingeraam</string>
+    <string name="depth_framing_in_front">Voor</string>
+    <string name="depth_depth">Diepte</string>
+    <string name="depth_tilt">3D-kantel</string>
+    <string name="depth_tilt_summary">Die gyroskoop skuif die horlosie agter die onderwerp</string>
+    <string name="depth_tilt_value">horlosie ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Af"</string>
+    <string name="depth_tilt_subtle">Subtiel</string>
+    <string name="depth_tilt_strong">Sterk</string>
+    <string name="depth_fade">Onderste verdowwing</string>
+    <string name="depth_fade_summary">Laat die onderwerp in die wigetgebied oorvloei · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Af · die onderwerp loop na onder</string>
+    <string name="depth_opacity">Onderwerp-ondeursigtigheid</string>
+    <string name="depth_opacity_summary">Verlaag om die horlosie deur te laat skyn · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Beweging</string>
+    <string name="depth_aod_reveal">AOD-onthulling</string>
+    <string name="depth_aod_reveal_summary">Onderwerp bly as gedempte ink met \'n aksentlyntjie; ontwaking onthul die foto rondom dit</string>
+    <string name="depth_unlock_lift">Ontsluit-lig</string>
+    <string name="depth_unlock_lift_summary">Die uitgesnyde deel lig op en verdwyn terwyl jy ontsluit</string>
+    <string name="depth_subject">Onderwerp</string>
+    <string name="depth_subject_ready">Sny uit vir hierdie muurpapier</string>
+    <string name="depth_subject_stale">Uitgesny vir \'n ouer muurpapier</string>
+    <string name="depth_subject_none">Kies \'n uitsnybeeld</string>
+    <string name="depth_remove">Verwyder onderwerp</string>
+    <string name="depth_remove_summary">Die sluitskerm keer terug na die gewone foto</string>
+    <string name="depth_remove_title">Verwyder die onderwerp?</string>
+    <string name="depth_remove_message">Dieptemuurpapier skakel af totdat jy weer \'n onderwerp uitsny.</string>
+    <string name="depth_footer">Wigets, Now Bar en kennisgewings bly altyd bo die onderwerp. Die onderwerp verdwyn wanneer jy die skadukop afrol.</string>
+    <string name="depth_notice_none_title">Kies eers \'n onderwerp</string>
+    <string name="depth_notice_none">Sny die onderwerp uit jou sluitskermfoto om dit voor die horlosie te plaas.</string>
+    <string name="depth_notice_stale_title">Die muurpapier is verander.</string>
+    <string name="depth_notice_stale">Sny die onderwerp weer uit.</string>
+    <string name="depth_notice_unsupported_title">Diepte is nie beskikbaar nie</string>
+    <string name="depth_notice_service_title">Kon nie die sluitskerm laai nie</string>
+    <string name="depth_retry">"Probeer weer"</string>
+    <string name="depth_studio_title">Wysig onderwerp</string>
+    <string name="depth_share_label">Stel as diepteonderwerp</string>
+    <string name="depth_studio_canvas">Onderwerp-redigeerder. Sleep die handvatsel om voor en na te vergelyk</string>
+    <string name="depth_close">Sluit</string>
+    <string name="depth_reset">"Stel terug"</string>
+    <string name="depth_before">Voor</string>
+    <string name="depth_after">Na</string>
+    <string name="depth_tool_auto">Outo-sny</string>
+    <string name="depth_tool_add">Voeg by</string>
+    <string name="depth_tool_erase">"Vee uit"</string>
+    <string name="depth_tool_soft">Sagtheid</string>
+    <string name="depth_tool_move">"Skuif"</string>
+    <string name="depth_tool_undo">"Ontdoen"</string>
+    <string name="depth_move_hint">Sleep om dit in lyn te bring</string>
+    <string name="depth_lined_up">In lyn met die foto</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · pas outomaties in</string>
+    <string name="depth_move_empty">Kies \'n uitsnit hieronder om dit te plaas</string>
+    <string name="depth_smaller">"Kleiner"</string>
+    <string name="depth_bigger">Groter</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Voeg kwas by</string>
+    <string name="depth_erase_brush">Uitveegkwas</string>
+    <string name="depth_softness">Randsagtheid</string>
+    <string name="depth_import">Gebruik \'n uitsnybeeld</string>
+    <string name="depth_import_none">\'n PNG met \'n deursigtige agtergrond</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa gevind</string>
+    <string name="depth_import_current">Die huidige onderwerp</string>
+    <string name="depth_import_image">"Prent"</string>
+    <string name="depth_pick">Kies</string>
+    <string name="depth_replace">"Vervang"</string>
+    <string name="depth_apply">"Pas toe"</string>
+    <string name="depth_saving">Stoor tans…</string>
+    <string name="depth_saved">Onderwerp gestoor</string>
+    <string name="depth_loading">Laai tans die muurpapier…</string>
+    <string name="depth_canvas_empty">Kies hieronder \'n uitsnybeeld, of verf die onderwerp met Voeg by</string>
+    <string name="depth_canvas_empty_auto">Tik Outo-sny, of kies hieronder \'n uitsnybeeld</string>
+    <string name="depth_auto_working">Soek tans na die onderwerp…</string>
+    <string name="depth_auto_none">Geen onderwerp gevind nie. Probeer \'n uitsnybeeld.</string>
+    <string name="depth_auto_failed">Outo-sny het nie gewerk nie. Probeer \'n uitsnybeeld.</string>
+    <string name="depth_no_alpha">Hierdie beeld het geen deursigtige agtergrond nie. Gebruik \'n uitsnit: kopieer die onderwerp in Foto\'s of Galery, of verwyder die agtergrond in enige redigeerder</string>
+    <string name="depth_bad_image">Kon nie daardie beeld oopmaak nie</string>
+    <string name="depth_empty_image">Daardie beeld is heeltemal deursigtig</string>
+    <string name="depth_error_invalid">Kon nie die onderwerp stoor nie. Probeer weer</string>
+    <string name="depth_error_empty">Niks is uitgesny nie. Voeg eers \'n deel van die foto by</string>
+    <string name="depth_error_stale">Die muurpapier is verander terwyl jy redigeer het. Maak Wysig onderwerp weer oop</string>
+    <string name="depth_error_unsupported">Diepte benodig \'n foto as die sluitskermmuurpapier</string>
+    <string name="depth_error_service">Stelselgebruikerkoppelvlak het nie geantwoord nie. Probeer weer</string>
+</resources>

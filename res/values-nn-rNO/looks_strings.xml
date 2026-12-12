@@ -15,4 +15,5 @@
     <string name="looks_save_look">Lagra</string>
     <string name="looks_custom_color">Eigen farge</string>
     <string name="looks_part_clock_color">Klokkefarge</string>
+    <string name="looks_rename">Gje nytt namn</string>
 </resources>

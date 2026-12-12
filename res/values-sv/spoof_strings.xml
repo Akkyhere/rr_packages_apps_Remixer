@@ -183,4 +183,8 @@
     <string name="hide_developer_status_none">"Inga appar har valts"</string>
     <string name="hide_developer_status_empty">Välj de appar som inte fungerar när utvecklaralternativ eller USB-felsökning är på</string>
     <string name="hide_developer_status_clear">Rensa</string>
+    <string name="ts_import_keybox_summary">Importera en keybox-XML-fil eller extrahera en från en inspelning</string>
+    <string name="ts_keybox_extract_failed">Det gick inte att läsa en keybox från filen: %s</string>
+    <string name="ts_auto_target">Lägg till nya appar automatiskt</string>
+    <string name="ts_auto_target_summary">Lägg automatiskt till nyinstallerade appar i målistan. Butiker, root- och systemverktyg samt proxyklienter hoppas alltid över.</string>
 </resources>

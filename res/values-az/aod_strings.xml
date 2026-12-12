@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Həmişə aktiv displey"</string>
+    <string name="aod_mode">Nə vaxt göstərilir</string>
+    <string name="aod_mode_settings">Ayarlarda necə təyin olunubsa</string>
+    <string name="aod_mode_all_day">Bütün gün</string>
+    <string name="aod_mode_scheduled">"Planlaşdırılıb"</string>
+    <string name="aod_mode_tap_lift">Toxunun və ya qaldırın</string>
+    <string name="aod_mode_notifications">Yalnız yeni bildirişlər</string>
+    <string name="aod_mode_scheduled_window">Planlaşdırılıb · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Başlayır</string>
+    <string name="aod_to">Bitir</string>
+    <string name="aod_face">"Üz"</string>
+    <string name="aod_minmode_title">Minimal həmişə açıq rejim</string>
+    <string name="aod_minmode_summary">Google Xəritələr kimi dəstəklənən tətbiqlərə həmişə açıq ekran əvəzinə az enerjili ekran göstərməyə icazə verin</string>
+    <string name="aod_footer">Bütün gün, Toxunun və ya qaldırın və Yalnız yeni bildirişlər həmişə açıq ekran ayarlarını yalnız bir dəfə dəyişir; sonra Ayarlardan dəyişə bilərsiniz. Planlaşdırılmış rejim başlanğıcda həmişə açıq ekranı, ekran növbəti dəfə söndükdə yandırır və sonunda söndürür. Gecə masası işləyəndə və ya Batareya qənaəti həmişə açıq ekranı dayandıranda gözləyir.</string>
+</resources>

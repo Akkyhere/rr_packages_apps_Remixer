@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Rīku rinda</string>
     <string name="sidebar_tools_summary">Ekrānuzņēmums un lukturītis zem jūsu lietotnēm</string>
     <string name="sidebar_footer">Rokturis ir plāna akcenta krāsas līnija; velciet to, lai pārvietotu pa malu. Ar žestu navigāciju tas aptver tikai savu malas daļu, un atpakaļ darbojas visur citur.</string>
+    <string name="pie_category_where">Kur atvērt</string>
+    <string name="pie_category_look">Izskats</string>
+    <string name="three_finger_swipe_title">Trīs pirkstu velkiens uz leju</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Nav darbības</item>
+        <item>"Ekrānuzņēmums"</item>
+        <item>Daļējs ekrānuzņēmums</item>
+        <item>"Pēdējās izmantotās lietotnes"</item>
+        <item>Pēdējā lietotne</item>
+        <item>"Ekrāna sadalīšana"</item>
+        <item>"Atvērt kameru"</item>
+        <item>Atskaņot vai pauzēt mūziku</item>
+        <item>Mainīt zvana režīmu</item>
+        <item>"Ekrāna izslēgšana"</item>
+        <item>"Asistents"</item>
+    </string-array>
 </resources>

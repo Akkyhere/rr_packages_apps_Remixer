@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">ከሰዓቱ ጎን ያለ Flatline</string>
     <string name="sb_clock_flatline_summary">የRR የልብ ምት መስመር በቺፑ ውስጥ፦ ከሙዚቃ ጋር ይመታል፣ ማሳወቂያ ሲደርስ ይነሳል</string>
+    <string name="sb_privacy_indicators_category">የግላዊነት አመልካቾች</string>
+    <string name="sb_mic_camera_indicator_title">ማይክ እና ካሜራ አመልካች</string>
+    <string name="sb_mic_camera_indicator_summary">መተግበሪያ ማይክ ወይም ካሜራ ሲጠቀም አመልካች አሳይ</string>
+    <string name="sb_location_indicator_title">የአካባቢ አመልካች</string>
+    <string name="sb_location_indicator_summary">መተግበሪያ አካባቢን ሲጠቀም አመልካች አሳይ</string>
+    <string name="sb_projection_indicator_title">የማያ ገጽ ማጋሪያ አመልካች</string>
+    <string name="sb_projection_indicator_summary">ማያ ገጹ ሲጋራ ወይም ሲቀዳ አመልካች አሳይ</string>
 </resources>

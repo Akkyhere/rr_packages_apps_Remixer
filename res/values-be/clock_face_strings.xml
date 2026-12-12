@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Перазапусціць экран блакіроўкі?</string>
     <string name="clock_faces_restart_message">Пераключэнне паміж сістэмным гадзіннікам і свае цыферблаты перазапускае SystemUI. Экран на секунду гасне.</string>
     <string name="clock_faces_note">Перадпрагляд малюе SystemUI на шпалерах экрана блакіроўкі. Колер, памер і становішча мяняюць экран блакіроўкі адразу.</string>
+    <string name="clock_faces_grid">Сеткавыя гадзіннікі</string>
+    <string name="clock_faces_grid_tower">Дата над адной высокай лініяй.</string>
+    <string name="clock_faces_grid_pillar">Гадзіна над хвілінай. Хвіліны ў колеры секунд.</string>
+    <string name="clock_faces_grid_stagger">Чатыры лічбы, правая пара на 46 dp вышэй.</string>
+    <string name="clock_faces_grid_block">Як Tower, без двукроп\'я і з квадратнымі вугламі.</string>
+    <string name="clock_faces_grid_gala">Гадзіны над хвілінамі ў шырокіх засечных лічбах.</string>
+    <string name="clock_faces_grid_column">Чатыры лічбы ў слупок з датай пасярэдзіне.</string>
+    <string name="clock_faces_grid_marquee">Дата над вялікім цэнтраваным часам.</string>
+    <string name="clock_faces_grid_ledger">Дата, інфармацыйны радок і час, усё па адным краі.</string>
+    <string name="clock_faces_grid_stack">Гадзіна над хвілінай па адным краі.</string>
+    <string name="clock_faces_grid_ticker">Адзін радок: час, дзень і інфа, вялікая светлая дата.</string>
+    <string name="clock_faces_grid_card">Дзень і інфа, час, потым вялікая дата.</string>
+    <string name="clock_faces_color_hue">Адценне</string>
+    <string name="clock_faces_brightness">"Яркасць"</string>
+    <string name="clock_faces_brightness_value">Яркасць · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Тэкст"</string>
+    <string name="clock_faces_weight">Тоўшчыня</string>
+    <string name="clock_faces_weight_value">Тоўшчыня · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Тоўшчыня · Уласная цыферблата</string>
+    <string name="clock_faces_weight_drawn">Тоўшчыня задае шырыню штрыха намаляваных лічбаў.</string>
+    <string name="clock_faces_typeface">Шрыфт</string>
+    <string name="clock_faces_grid_size_hint">Слупкі × радкі на сетцы экрана блакіроўкі</string>
+    <string name="clock_faces_grid_position">Пазіцыя</string>
+    <string name="clock_faces_grid_left">Злева</string>
+    <string name="clock_faces_grid_center">Па цэнтры</string>
+    <string name="clock_faces_grid_right">Справа</string>
+    <string name="clock_faces_info">Інфармацыйны радок</string>
+    <string name="clock_faces_info_off">"Выключана"</string>
+    <string name="clock_faces_info_own">Ваш тэкст</string>
+    <string name="clock_faces_info_countdown">Зваротны адлік</string>
+    <string name="clock_faces_info_text">"Тэкст"</string>
+    <string name="clock_faces_info_text_empty">Націсніце, каб напісаць радок пад гадзінамі</string>
+    <string name="clock_faces_info_label">Надпіс</string>
+    <string name="clock_faces_info_label_empty">"Няма"</string>
+    <string name="clock_faces_info_date">"Дата"</string>
+    <string name="clock_faces_info_date_empty">Абярыце дзень, да якога лічыць</string>
+    <string name="clock_faces_give_way">Пакінуць месца для апавяшчэнняў</string>
+    <string name="clock_faces_give_way_summary">Звужаецца, пакуль паказваюцца апавяшчэнні або медыяплэер, і плаўна пераходзіць у рэжым «заўсёды ўключаны»</string>
+    <string name="clock_faces_give_way_size">Памер пры апавяшчэннях</string>
+    <string name="clock_faces_give_way_size_value">Памер пры апавяшчэннях · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Сеткавыя гадзіннікі пераходзяць да наступнага меншага памеру, калі ён ёсць.</string>
+    <string name="clock_faces_aod_title">Цыферблат «заўсёды ўключаны»</string>
+    <string name="clock_faces_aod_same">Як на экране блакіроўкі</string>
+    <string name="clock_faces_aod_same_desc">Ваш цыферблат экрана блакіроўкі, так як яго малюе рэжым «заўсёды ўключаны»</string>
+    <string name="clock_faces_aod_system">Сістэмны гадзіннік захоўвае свой уласны выгляд у рэжыме «заўсёды ўключаны». Абярыце свой цыферблат у Цыферблатах, каб выкарыстоўваць тут.</string>
+    <string name="clock_faces_aod_note">Кожны цыферблат малюецца так, як яго паказвае рэжым «заўсёды ўключаны»: белым і трохі прыглушаным. Памер, размяшчэнне, тоўшчыня і інфармацыйны радок бяруцца з Цыферблатаў. Цыферблат мяняецца пры пераходзе экрана ў рэжым «заўсёды ўключаны» і назад пры прабуджэнні.</string>
 </resources>

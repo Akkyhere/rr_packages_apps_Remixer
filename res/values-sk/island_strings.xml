@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Ostrovček</string>
+    <string name="island_summary">Aktivity v reálnom čase okolo fotoaparátu</string>
+    <string name="island_show">Zobraziť ostrovček</string>
+    <string name="island_preview">Ukážka: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Všetko"</string>
+    <string name="island_size">"Veľkosť"</string>
+    <string name="island_pill">Pilulka</string>
+    <string name="island_pill_summary">Ako dlhý ostrovček je. 100 je štandard</string>
+    <string name="island_thickness">Hrúbka</string>
+    <string name="island_thickness_summary">Ako vysoký ostrovček je. Nižšia hodnota ho zoštíhli</string>
+    <string name="island_lens">Výrez fotoaparátu</string>
+    <string name="island_lens_summary">Kruh okolo výrezu fotoaparátu. 100 zodpovedá výrezu a zostáva prekrytý</string>
+    <string name="island_look">Vzhľad</string>
+    <string name="island_rim">Farba okraja</string>
+    <string name="island_apply">"Použiť"</string>
+    <string name="island_applied">Použité</string>
+    <string name="island_sweep">Prechod</string>
+    <string name="island_surface">Povrch</string>
+    <string name="island_rim_strength">Sila žiary okraja</string>
+    <string name="island_rim_strength_summary">Intenzita obrysu okolo pilulky a otvorenej karty</string>
+    <string name="island_card_density">Hustota karty</string>
+    <string name="island_motion">Pohyb a gestá</string>
+    <string name="island_motion_summary">Keď prejdete domov zo svojej aplikácie</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Druhá aktivita sa oddelí ako bublina</string>
+    <string name="island_card_swipe">Gesto potiahnutia karty do strany</string>
+    <string name="island_bubble_swipe">Gesto potiahnutia bubliny do strany</string>
+    <string name="island_tap_action">Akcia klepnutia</string>
+    <string name="island_hold_action">Akcia dlhého stlačenia</string>
+    <string name="island_card_timeout">Automatické zbalenie karty</string>
+    <string name="island_sweep_category">Prechod po okraji</string>
+    <string name="island_sweep_glow">Žiara prechodu stavového riadku</string>
+    <string name="island_sweep_glow_summary">Krátke obiehanie svetla okolo okraja pri zvolených udalostiach ostrovčeka</string>
+    <string name="island_sweep_color">Farba prechodu</string>
+    <string name="island_sweep_style">Štýl prechodu</string>
+    <string name="island_sweep_events">Spúšťače prechodu</string>
+    <string name="island_shows">Čo sa zobrazuje</string>
+    <string name="island_shows_ringer">Zvonenie</string>
+    <string name="island_calls_messages">Hovory a správy</string>
+    <string name="island_photo_first">Najprv fotka</string>
+    <string name="island_photo_first_summary">Fotka volajúceho alebo odosielateľa na 3 s, potom ikona aplikácie</string>
+    <string name="island_messages_popup">Správy namiesto vyskakovacích okien</string>
+    <string name="island_messages_popup_summary">Konverzácie sa zobrazujú v ostrovčeku, nie ako upozornenie na vrchu</string>
+    <string name="island_message_preview">Náhľad správy</string>
+    <string name="island_message_preview_summary">Zobraziť, čo správa hovorí, nie len kto ju poslal</string>
+    <string name="island_all_popups">Všetky vyskakovacie upozornenia</string>
+    <string name="island_all_popups_summary">Presmerovať upozornenia na vrchu do ostrovčeka podľa bezpečného filtra</string>
+    <string name="island_extras">Doplnky karty</string>
+    <string name="island_music_art_blur">Rozmazané pozadie albumu</string>
+    <string name="island_music_art_blur_summary">Jemné zafarbenie obalu za kartou Hudba</string>
+    <string name="island_charging_persistent">Ponechať pri nabíjaní</string>
+    <string name="island_charging_persistent_summary">Zostať v stavovom riadku, kým nebude odpojené</string>
+    <string name="island_buds_persistent">Ponechať slúchadlá v ostrovčeku</string>
+    <string name="island_buds_persistent_summary">Vypnuté zobrazí krátke oznámenie o pripojení; zapnuté zostane, kým je pripojené</string>
+    <string name="island_battery">"Batéria"</string>
+    <string name="island_calm_bars">Pokojné pruhy</string>
+    <string name="island_calm_bars_summary">Hudobné pruhy zostanú nehybné vo farbe albumu</string>
+    <string name="island_hide_fullscreen">Skryť v aplikáciách na celú obrazovku</string>
+    <string name="island_hide_fullscreen_summary">Hry a videá používajú celú obrazovku</string>
+    <string name="island_fullscreen_mode">Správanie na celú obrazovku</string>
+    <string name="island_hide_landscape">Skryť na šírku</string>
+    <string name="island_footer">Nič sa nekreslí, keď sa nič nemení. Časovače bežia raz za sekundu a len vtedy, keď ich vidíte.</string>
+    <string-array name="island_looks">
+        <item>Hálo</item>
+        <item>Sklo</item>
+        <item>Neón</item>
+        <item>Duch</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Aktivita"</item>
+        <item>Zvýraznenie</item>
+        <item>"Sivá"</item>
+        <item>"Vypnuté"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dynamický Monet odtieň</item>
+        <item>Čierna AMOLED</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Kompaktný</item>
+        <item>Štandardná</item>
+        <item>Priestranný</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Vlietnutie</item>
+        <item>Zdvihnutie</item>
+        <item>Pohltenie</item>
+        <item>"Vypnuté"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Inteligentné (zavrieť jednu, stránkovať viac)</item>
+        <item>Vždy zavrieť</item>
+        <item>Prepínať iba karty</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Zavrieť"</item>
+        <item>Vymeniť s hlavnou pilulkou</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Otvorená karta</item>
+        <item>"Otvoriť aplikáciu"</item>
+        <item>Hlavná akcia (prehrať/pozastaviť)</item>
+        <item>Zmenšiť na krúžok</item>
+        <item>"Zavrieť"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Vypnuté"</item>
+        <item>"5 sekúnd"</item>
+        <item>8 sekúnd</item>
+        <item>"15 sekúnd"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Farba aktivity / albumu</item>
+        <item>Farba zvýraznenia (základné)</item>
+        <item>Spektrum hranola</item>
+        <item>Čisto biela</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Crisp (0,9 s)</item>
+        <item>Vyvážené (1,2 s)</item>
+        <item>Hodvábne (1,8 s)</item>
+        <item>Dvojitá obežná dráha</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Nové upozornenia"</item>
+        <item>Zmena skladby</item>
+        <item>"Nabíja sa"</item>
+        <item>Otvorenie karty</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Skryť všetko</item>
+        <item>Iba hovory a kritické upozornenia</item>
+        <item>Iba prstenec ghost fotoaparátu</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Hudba"</item>
+        <item>Správa</item>
+        <item>Časovač</item>
+        <item>Hovor</item>
+        <item>"Nabíja sa"</item>
+        <item>Skóre</item>
+        <item>"Odomknúť"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Hudba"</item>
+        <item>"Správy"</item>
+        <item>"Hovory"</item>
+        <item>Časovače</item>
+        <item>Stopky</item>
+        <item>"Nahrávanie obrazovky"</item>
+        <item>"Nabíja sa"</item>
+        <item>Živé výsledky</item>
+        <item>Navigácia</item>
+        <item>Aktualizácie v reálnom čase</item>
+        <item>Hlasový záznam</item>
+        <item>"Odomknúť"</item>
+        <item>Posúvač upozornení</item>
+        <item>Baterka</item>
+        <item>"Stiahnuté"</item>
+        <item>Slúchadlá</item>
+        <item>"Hotspot"</item>
+        <item>VPN</item>
+        <item>"Čo to hrá"</item>
+        <item>"Prenos"</item>
+        <item>"Nízky stav batérie"</item>
+        <item>"Režim bez vyrušení"</item>
+        <item>"Schránka"</item>
+    </string-array>
+</resources>

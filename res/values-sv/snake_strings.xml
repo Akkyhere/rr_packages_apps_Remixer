@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Orm"</string>
+    <string name="snake_new_game">Nytt spel</string>
+    <string name="snake_level">Nivå</string>
+    <string name="snake_maze">Labyrint</string>
+    <string name="snake_screen">"Skärm"</string>
+    <string name="snake_top_score">Bästa poäng</string>
+    <string name="snake_maze_none">Ingen labyrint</string>
+    <string name="snake_maze_box">Låda</string>
+    <string name="snake_maze_tunnel">Tunnel</string>
+    <string name="snake_screen_classic">Klassisk</string>
+    <string name="snake_screen_blue">"Blå"</string>
+    <string name="snake_screen_night">Natt</string>
+    <string name="snake_paused">Pausad</string>
+    <string name="snake_continue">"Fortsätt"</string>
+    <string name="snake_game_over">Spelet är slut!</string>
+    <string name="snake_your_score">Din poäng</string>
+    <string name="snake_new_top">Nytt rekord</string>
+    <string name="snake_top">Topp <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Spela igen</string>
+    <string name="snake_menu">"Meny"</string>
+    <string name="snake_info">Nivå <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Svep på skärmen för att styra, eller använd 2 4 6 8</string>
+    <string name="snake_back">Tillbaka till Ring sync</string>
+    <string name="snake_key_up">Upp</string>
+    <string name="snake_key_down">Ner</string>
+    <string name="snake_key_left">"Vänster"</string>
+    <string name="snake_key_right">"Höger"</string>
+    <string name="snake_key_ok">OK</string>
+</resources>

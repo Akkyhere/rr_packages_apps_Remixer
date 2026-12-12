@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Zaryadlash animatsiyasi</string>
+    <string name="charging_animation_summary">Ulanganda bir marta ijro etiladi</string>
+    <string name="charging_animation_switch">Ulanganda animatsiya qilish</string>
+    <string name="charging_previous">Oldingi uslub</string>
+    <string name="charging_next">Keyingi uslub</string>
+    <string name="charging_try">Ekran qulfida sinab ko‘rish</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Ishlab chiqaruvchilar</string>
+    <string name="charging_tab_roms">Boshqa ROMlar</string>
+    <string name="charging_apply">"Tatbiq etish"</string>
+    <string name="charging_applied">Qo‘llangan</string>
+    <string name="charging_off">"Oʻchiq"</string>
+    <string name="charging_off_source">Ulanganda hech narsa ijro etilmaydi</string>
+    <string name="charging_style_rr_neon">Neon uyg‘onishi</string>
+    <string name="charging_style_rr_defib">Defibrillyator</string>
+    <string name="charging_style_rr_pulse">Pulse halqasi</string>
+    <string name="charging_style_pixel">Pixel to‘lqini</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">One UI kapsulasi</string>
+    <string name="charging_style_hyperos">HyperOS pufakchalari</string>
+    <string name="charging_style_originos">OriginOS sferasi</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Glyph to‘lqini</string>
+    <string name="charging_style_bliss_flash">"Chaqnoq"</string>
+    <string name="charging_style_bliss_glow">Yorug‘lik pulsi</string>
+    <string name="charging_style_bliss_battery">Batareya to‘lishi</string>
+    <string name="charging_source_rr">RR asl nusxasi</string>
+    <string name="charging_source_oneplus">OnePlus · sahnada eskiz ko‘rsatiladi</string>
+    <string name="charging_source_samsung">Samsung uslubi</string>
+    <string name="charging_source_xiaomi">Xiaomi uslubi</string>
+    <string name="charging_source_vivo">vivo uslubi</string>
+    <string name="charging_source_huawei">Huawei uslubi</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"Hech narsa"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Oddiy</string>
+    <string name="charging_speed_fast">"Tez"</string>
+    <string name="charging_speed_super">Juda tez</string>
+    <string name="charging_label_normal">"Quvvat olmoqda"</string>
+    <string name="charging_label_fast">"Tezkor quvvatlash"</string>
+    <string name="charging_label_super">Tez zaryadlash</string>
+    <string name="charging_effects_title">Ekran qulfi effektlari</string>
+    <string name="charging_effects_switch">Zaryadlashda effektlar</string>
+    <string name="charging_effects_off">"Oʻchiq"</string>
+    <string name="charging_effects_on">Yoqilgan · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Lunaris AOSP effektlari · <xliff:g id="number" example="4">%1$d</xliff:g> / <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Zaryadlanmoqda · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Ekran qulfi"</string>
+    <string name="charging_effects_aod">Doimo yoniq</string>
+    <string name="charging_effects_color">Rang</string>
+    <string name="charging_effects_green">"Yashil"</string>
+    <string name="charging_effects_accent">Aksent</string>
+    <string name="charging_effects_rainbow">Kamalak</string>
+    <string name="charging_effects_opacity">Shaffoflik</string>
+    <string name="charging_effects_glow">Yorqinlik</string>
+    <string name="charging_effects_image_opacity">Rasm shaffofligi</string>
+    <string name="charging_effects_image_strength">Rasm oqimi</string>
+    <string name="charging_effects_image_n">Rasm <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Pufakchalar oqimi</string>
+    <string name="charging_effect_neon">Neon purkagich</string>
+    <string name="charging_effect_beams">Nurlar</string>
+    <string name="charging_effect_plasma">"Plazma"</string>
+    <string name="charging_effect_sparks">Kvant uchqunlari</string>
+    <string name="charging_effect_nebula">Tumanlik</string>
+    <string name="charging_effect_matrix">Raqamli matritsa</string>
+    <string name="charging_effect_geoflow">Geooqim</string>
+    <string name="charging_effect_image_flow">Rasm oqimi</string>
+    <string name="charging_effect_image_lines">Rasm chiziqlari</string>
+</resources>

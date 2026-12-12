@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Aikoni za mawimbi na Wi-Fi</string>
+    <string name="remixer_signal_icon">Mawimbi ya simu</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Mawimbi</string>
+    <string name="remixer_icon_style_stock">Kawaida</string>
+    <string name="remixer_icon_style_signal_deck">Staha ya mawimbi</string>
+    <string name="remixer_icon_style_wifi_deck">Staha ya Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Staha ya %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">Mtindo uliopita</string>
+    <string name="remixer_icon_style_next">Mtindo unaofuata</string>
+    <string name="remixer_icon_style_matched">Jozi inayolingana</string>
+    <string name="remixer_icon_style_mixed">Changanya na ulinganishe</string>
+    <string name="remixer_icon_style_link">Weka mawimbi na Wi-Fi vikilingana</string>
+    <string name="remixer_icon_style_unlink">Changanya mitindo ya mawimbi na Wi-Fi</string>
+    <string name="remixer_icon_style_level">Nguvu %1$d</string>
+    <string name="remixer_icon_style_weaker">Mawimbi dhaifu zaidi</string>
+    <string name="remixer_icon_style_stronger">Mawimbi yenye nguvu zaidi</string>
+    <string name="remixer_icon_style_no_internet">Onyesha hakuna intaneti</string>
+    <string name="remixer_icon_style_apply">"Tumia"</string>
+    <string name="remixer_icon_style_applied">Imetumika</string>
+    <string name="remixer_icon_style_restart_title">Anzisha upya UI ya Mfumo?</string>
+    <string name="remixer_icon_style_restart_message">Sehemu ya kuonyesha hali itaanza upya ili kupakia aikoni mpya.</string>
+    <string name="remixer_icon_style_sims_title">Aikoni tofauti za SIM</string>
+    <string name="remixer_icon_style_sims_summary">Kila SIM itapata aikoni yake katika mtindo wako, badala ya ile iliyorundikwa ya Android</string>
+    <string name="remixer_icon_style_restart">"Zima kisha uwashe"</string>
+    <string name="remixer_icon_style_failed">Imeshindwa kubadilisha aikoni</string>
+</resources>

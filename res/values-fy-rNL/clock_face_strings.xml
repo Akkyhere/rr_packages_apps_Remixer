@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="clock_faces_color_default">Standert</string>
+    <string name="clock_faces_color_hue">Skakearring</string>
+    <string name="clock_faces_brightness">Helderheid</string>
+    <string name="clock_faces_text">Tekst</string>
+    <string name="clock_faces_grid_left">Linkerkant</string>
+    <string name="clock_faces_grid_right">Rjochterkant</string>
+    <string name="clock_faces_info_off">Ut</string>
+    <string name="clock_faces_info_text">Tekst</string>
+    <string name="clock_faces_info_label_empty">Gjin</string>
 </resources>

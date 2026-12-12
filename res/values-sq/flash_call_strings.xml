@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Telefonatat hyrëse"</string>
+    <string name="flashlight_on_call_title">Ndrit elektrikun e dorës kur vjen thirrja</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Injoro Mos shqetëso</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Ndrit edhe kur Mos shqetëso është aktiv</string>
+    <string name="flashlight_on_call_rate_title">Shkalla e pulsimit</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Çaktivizuar"</item>
+        <item>Kur bie zilja</item>
+        <item>Kur zilja është e heshtur</item>
+        <item>Kur është krejt në heshtje (pa zile apo dridhje)</item>
+        <item>"Gjithmonë"</item>
+    </string-array>
+</resources>

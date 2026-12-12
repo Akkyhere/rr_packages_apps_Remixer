@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">ជួរឧបករណ៍</string>
     <string name="sidebar_tools_summary">រូបថតអេក្រង់ និងពិល នៅក្រោមកម្មវិធីរបស់អ្នក</string>
     <string name="sidebar_footer">ដៃចាប់ជាបន្ទាត់ស្តើងពណ៌សំខាន់របស់អ្នក អូសវាដើម្បីផ្លាស់ទីតាមគែម។ ជាមួយចលនារុករក វាគ្របតែផ្នែកខ្លួនវាប៉ុណ្ណោះ ហើយត្រឡប់ក្រោយដំណើរការនៅកន្លែងផ្សេងទៀត។</string>
+    <string name="pie_category_where">កន្លែងដែលវាបើក</string>
+    <string name="pie_category_look">រូបរាង</string>
+    <string name="three_finger_swipe_title">អូសចុះដោយម្រាមដៃបី</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>គ្មានសកម្មភាព</item>
+        <item>"រូបថតអេក្រង់"</item>
+        <item>រូបថតអេក្រង់ដោយផ្នែក</item>
+        <item>"កម្មវិធី​ថ្មីៗ"</item>
+        <item>កម្មវិធីចុងក្រោយ</item>
+        <item>"មុខងារ​បំបែកអេក្រង់"</item>
+        <item>"បើក​កាមេរ៉ា"</item>
+        <item>លេង ឬផ្អាកតន្ត្រី</item>
+        <item>ប្ដូររបៀបរោទ៍</item>
+        <item>"បិទអេក្រង់"</item>
+        <item>"Google Assistant"</item>
+    </string-array>
 </resources>

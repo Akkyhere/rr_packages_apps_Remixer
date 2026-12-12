@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"งู"</string>
+    <string name="snake_new_game">เกมใหม่</string>
+    <string name="snake_level">ระดับ</string>
+    <string name="snake_maze">เขาวงกต</string>
+    <string name="snake_screen">"หน้าจอ"</string>
+    <string name="snake_top_score">คะแนนสูงสุด</string>
+    <string name="snake_maze_none">ไม่มีเขาวงกต</string>
+    <string name="snake_maze_box">กล่อง</string>
+    <string name="snake_maze_tunnel">อุโมงค์</string>
+    <string name="snake_screen_classic">คลาสสิก</string>
+    <string name="snake_screen_blue">"น้ำเงิน"</string>
+    <string name="snake_screen_night">กลางคืน</string>
+    <string name="snake_paused">หยุดชั่วคราว</string>
+    <string name="snake_continue">"ต่อไป"</string>
+    <string name="snake_game_over">เกมจบแล้ว!</string>
+    <string name="snake_your_score">คะแนนของคุณ</string>
+    <string name="snake_new_top">คะแนนสูงสุดใหม่</string>
+    <string name="snake_top">สูงสุด <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">เล่นอีกครั้ง</string>
+    <string name="snake_menu">"เมนู"</string>
+    <string name="snake_info">ระดับ <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">ปัดบนหน้าจอเพื่อบังคับทิศทาง หรือใช้ 2 4 6 8</string>
+    <string name="snake_back">กลับไป Ring sync</string>
+    <string name="snake_key_up">ขึ้น</string>
+    <string name="snake_key_down">ลง</string>
+    <string name="snake_key_left">"ซ้าย"</string>
+    <string name="snake_key_right">"ขวา"</string>
+    <string name="snake_key_ok">"ตกลง"</string>
+</resources>

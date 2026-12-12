@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Scherm dat altijd actief is"</string>
+    <string name="aod_mode">Wanneer het wordt getoond</string>
+    <string name="aod_mode_settings">Zoals ingesteld in Instellingen</string>
+    <string name="aod_mode_all_day">Hele dag</string>
+    <string name="aod_mode_scheduled">"Gepland"</string>
+    <string name="aod_mode_tap_lift">Tikken of optillen</string>
+    <string name="aod_mode_notifications">Alleen nieuwe meldingen</string>
+    <string name="aod_mode_scheduled_window">Gepland · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Begint</string>
+    <string name="aod_to">Eindigt</string>
+    <string name="aod_face">"Gezicht"</string>
+    <string name="aod_minmode_title">Minimale modus altijd aan</string>
+    <string name="aod_minmode_summary">Sta ondersteunde apps zoals Google Maps toe om een schermpje met weinig stroomverbruik te tonen in plaats van het always-on display</string>
+    <string name="aod_footer">Hele dag, Tikken of optillen en Alleen nieuwe meldingen wijzigen de always-on-displayinstellingen eenmalig; je kunt ze later in Instellingen aanpassen. Gepland zet het always-on display aan bij de start, vanaf de eerstvolgende keer dat het scherm uitgaat, en uit bij het einde. Het wacht als Nachtkastje actief is of Batterijbesparing het always-on display pauzeert.</string>
+</resources>

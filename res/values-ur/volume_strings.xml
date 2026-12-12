@@ -3,4 +3,23 @@
     <string name="volume_page_title">آواز کا پینل</string>
     <string name="volume_page_summary">نیین، شیشہ، پِل یا کلاسک RR</string>
     <string name="volume_timeout_title">اس کے بعد چھپائیں</string>
+    <string name="volume_previous">پچھلا لک</string>
+    <string name="volume_next">اگلا لک</string>
+    <string name="volume_try">آزمائیں</string>
+    <string name="volume_chip_left">"بائیں"</string>
+    <string name="volume_chip_ringer">رنگر</string>
+    <string name="volume_chip_ticks">ٹکس</string>
+    <string name="volume_chip_percent">فیصد</string>
+    <string-array name="volume_style_descriptions">
+        <item>اسٹاک پینل</item>
+        <item>گہرا، چمکتے لہجے کے خاکے کے ساتھ</item>
+        <item>دھندلا اور آر پار نظر آنے والا</item>
+        <item>ایک چوڑی پل جسے آپ گھسیٹیں، کوئی ہینڈل نہیں</item>
+        <item>اوپر کی طرف، لہجے کی پٹی کے ساتھ</item>
+        <item>Bento فوری ترتیبات جیسا</item>
+        <item>Shapes فوری ترتیبات جیسا</item>
+        <item>باریک خاکے اور لائن آئیکنز</item>
+        <item>رنگر اور سلائیڈرز دو شیڈز میں</item>
+        <item>ٹھوس، نرم خاکوں کے ساتھ</item>
+    </string-array>
 </resources>

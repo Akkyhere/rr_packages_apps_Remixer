@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Siqnal və Wi-Fi işarələri</string>
+    <string name="remixer_signal_icon">Mobil siqnal</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Siqnal</string>
+    <string name="remixer_icon_style_stock">Standart</string>
+    <string name="remixer_icon_style_signal_deck">Siqnal dəsti</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi dəsti</string>
+    <string name="remixer_icon_style_deck_description">%1$s dəsti: %2$s</string>
+    <string name="remixer_icon_style_previous">Əvvəlki üslub</string>
+    <string name="remixer_icon_style_next">Növbəti üslub</string>
+    <string name="remixer_icon_style_matched">Uyğun cüt</string>
+    <string name="remixer_icon_style_mixed">Qarışdır və uyğunlaşdır</string>
+    <string name="remixer_icon_style_link">Siqnal və Wi-Fi-ı uyğun saxla</string>
+    <string name="remixer_icon_style_unlink">Siqnal və Wi-Fi üslublarını qarışdır</string>
+    <string name="remixer_icon_style_level">Güc %1$d</string>
+    <string name="remixer_icon_style_weaker">Zəif siqnal</string>
+    <string name="remixer_icon_style_stronger">Güclü siqnal</string>
+    <string name="remixer_icon_style_no_internet">İnternet olmadığını göstər</string>
+    <string name="remixer_icon_style_apply">"Tətbiq edin"</string>
+    <string name="remixer_icon_style_applied">Tətbiq edildi</string>
+    <string name="remixer_icon_style_restart_title">SystemUI yenidən başladılsın?</string>
+    <string name="remixer_icon_style_restart_message">Yeni işarələrin yüklənməsi üçün status paneli yenidən başlayacaq.</string>
+    <string name="remixer_icon_style_sims_title">SIM işarələrini ayrı göstər</string>
+    <string name="remixer_icon_style_sims_summary">Hər SIM öz üslubunda ayrı işarə alır, Android-in birləşdirilmiş işarəsi əvəzinə</string>
+    <string name="remixer_icon_style_restart">"Yenidən başladın"</string>
+    <string name="remixer_icon_style_failed">İşarələri dəyişmək olmadı</string>
+</resources>

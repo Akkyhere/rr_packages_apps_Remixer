@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">सिग्नल आणि वाय-फाय आयकॉन</string>
+    <string name="remixer_signal_icon">मोबाइल सिग्नल</string>
+    <string name="remixer_wifi_icon">"वाय-फाय"</string>
+    <string name="remixer_icon_deck_signal">सिग्नल</string>
+    <string name="remixer_icon_style_stock">स्टॉक</string>
+    <string name="remixer_icon_style_signal_deck">सिग्नल डेक</string>
+    <string name="remixer_icon_style_wifi_deck">वाय-फाय डेक</string>
+    <string name="remixer_icon_style_deck_description">%1$s डेक: %2$s</string>
+    <string name="remixer_icon_style_previous">मागील शैली</string>
+    <string name="remixer_icon_style_next">पुढील शैली</string>
+    <string name="remixer_icon_style_matched">जुळणारी जोडी</string>
+    <string name="remixer_icon_style_mixed">मिक्स आणि मॅच</string>
+    <string name="remixer_icon_style_link">सिग्नल आणि वाय-फाय जुळलेले ठेवा</string>
+    <string name="remixer_icon_style_unlink">सिग्नल आणि वाय-फाय शैली मिसळा</string>
+    <string name="remixer_icon_style_level">सामर्थ्य %1$d</string>
+    <string name="remixer_icon_style_weaker">कमी सिग्नल</string>
+    <string name="remixer_icon_style_stronger">जास्त सिग्नल</string>
+    <string name="remixer_icon_style_no_internet">इंटरनेट नाही दाखवा</string>
+    <string name="remixer_icon_style_apply">"लागू करा"</string>
+    <string name="remixer_icon_style_applied">लागू केले</string>
+    <string name="remixer_icon_style_restart_title">सिस्टम UI रीस्टार्ट करायचा?</string>
+    <string name="remixer_icon_style_restart_message">नवीन आयकॉन लोड करण्यासाठी स्टेटस बार रीस्टार्ट होतो.</string>
+    <string name="remixer_icon_style_sims_title">वेगळे सिम आयकॉन</string>
+    <string name="remixer_icon_style_sims_summary">प्रत्येक सिमला Android च्या स्टॅक केलेल्या आयकॉनऐवजी तुमच्या शैलीतील स्वतःचा आयकॉन मिळतो</string>
+    <string name="remixer_icon_style_restart">"रीस्टार्ट करा"</string>
+    <string name="remixer_icon_style_failed">आयकॉन बदलता आले नाहीत</string>
+</resources>

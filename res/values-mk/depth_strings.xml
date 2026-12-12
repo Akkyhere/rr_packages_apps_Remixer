@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Длабински тапет</string>
+    <string name="depth_summary">Стави го субјектот на твојата фотографија пред часовникот</string>
+    <string name="depth_use">Користи длабински тапет</string>
+    <string name="depth_stage_description">Преглед на заклучен екран. Допри за да ја повториш појавата</string>
+    <string name="depth_remix">Приспособете</string>
+    <string name="depth_wake">Буди</string>
+    <string name="depth_tilt_stepper">Наклон <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Помалку наклон</string>
+    <string name="depth_tilt_more">Повеќе наклон</string>
+    <string name="depth_live">Во живо</string>
+    <string name="depth_legend_clock">"Часовник"</string>
+    <string name="depth_legend_subject">Субјект</string>
+    <string name="depth_legend_wall">Ѕид</string>
+    <string name="depth_legend_unit">dp при полн наклон</string>
+    <string name="depth_clock">"Часовник"</string>
+    <string name="depth_clock_summary">Кој било часовник за заклучен екран, прилагоден на субјектот</string>
+    <string name="depth_clock_behind">Зад субјектот</string>
+    <string name="depth_tag_depth">Длабочина</string>
+    <string name="depth_tag_yours">Твој</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · пред субјектот</string>
+    <string name="depth_adjust">Приспособи часовник</string>
+    <string name="depth_adjust_none">Каде обично е лицето на часовникот</string>
+    <string name="depth_adjust_down">долу <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">горе <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">десно <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">лево <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Готово"</string>
+    <string name="depth_adjust_size">"Големина"</string>
+    <string name="depth_adjust_fit">Прилагоди на субјектот</string>
+    <string name="depth_adjust_canvas">Часовник на заклучен екран. Повлечи за да го преместиш или повлечи го неговото рачка во аголот за да ја промениш големината</string>
+    <string name="depth_adjust_move_up">Помести го часовникот нагоре</string>
+    <string name="depth_adjust_move_down">Помести го часовникот надолу</string>
+    <string name="depth_adjust_move_left">Помести го часовникот лево</string>
+    <string name="depth_adjust_move_right">Помести го часовникот десно</string>
+    <string name="depth_framing_stacked">Наредено</string>
+    <string name="depth_framing_framed">Врамено</string>
+    <string name="depth_framing_in_front">Пред субјектот</string>
+    <string name="depth_depth">Длабочина</string>
+    <string name="depth_tilt">3D наклон</string>
+    <string name="depth_tilt_summary">Жироскопот го поместува часовникот зад субјектот</string>
+    <string name="depth_tilt_value">часовник ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Исклучено"</string>
+    <string name="depth_tilt_subtle">Суптилно</string>
+    <string name="depth_tilt_strong">Силно</string>
+    <string name="depth_fade">Долно префрлање</string>
+    <string name="depth_fade_summary">Го спојува субјектот со областа на виџетите · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Исклучено · субјектот оди до дното</string>
+    <string name="depth_opacity">Непроѕирност на субјектот</string>
+    <string name="depth_opacity_summary">Намали ја за часовникот да се провидува · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Движење</string>
+    <string name="depth_aod_reveal">Откривање на AOD</string>
+    <string name="depth_aod_reveal_summary">Субјектот останува како приглушено мастило со акцентна линија; будењето ја открива фотографијата околу него</string>
+    <string name="depth_unlock_lift">Подигање при отклучување</string>
+    <string name="depth_unlock_lift_summary">Исечениот субјект се подига и исчезнува додека отклучуваш</string>
+    <string name="depth_subject">Субјект</string>
+    <string name="depth_subject_ready">Исечи за овој тапет</string>
+    <string name="depth_subject_stale">Исечи за постар тапет</string>
+    <string name="depth_subject_none">Избери слика со исечок</string>
+    <string name="depth_remove">Отстрани субјект</string>
+    <string name="depth_remove_summary">Заклучениот екран се враќа на обична фотографија</string>
+    <string name="depth_remove_title">Да се отстрани субјектот?</string>
+    <string name="depth_remove_message">Длабинскиот тапет се исклучува додека не исечеш нов субјект.</string>
+    <string name="depth_footer">Виџетите, Now Bar и известувањата секогаш остануваат над субјектот. Субјектот исчезнува кога ќе ја повлечеш лентата.</string>
+    <string name="depth_notice_none_title">Прво избери субјект</string>
+    <string name="depth_notice_none">Исечи го субјектот од фотографијата за заклучен екран за да го ставиш пред часовникот.</string>
+    <string name="depth_notice_stale_title">Тапетот се промени.</string>
+    <string name="depth_notice_stale">Исечи го субјектот повторно.</string>
+    <string name="depth_notice_unsupported_title">Длабината не е достапна</string>
+    <string name="depth_notice_service_title">Не можеше да се вчита заклучениот екран</string>
+    <string name="depth_retry">"Обидете се повторно"</string>
+    <string name="depth_studio_title">Уреди субјект</string>
+    <string name="depth_share_label">Постави како длабински субјект</string>
+    <string name="depth_studio_canvas">Уредувач на субјект. Повлечи ја рачката за да споредиш пред и после</string>
+    <string name="depth_close">Затвори</string>
+    <string name="depth_reset">"Ресетирај"</string>
+    <string name="depth_before">Пред</string>
+    <string name="depth_after">После</string>
+    <string name="depth_tool_auto">Автоматско исечување</string>
+    <string name="depth_tool_add">Додај</string>
+    <string name="depth_tool_erase">"Избриши"</string>
+    <string name="depth_tool_soft">Мекост</string>
+    <string name="depth_tool_move">"Премести"</string>
+    <string name="depth_tool_undo">"Врати"</string>
+    <string name="depth_move_hint">Повлечи за порамнување</string>
+    <string name="depth_lined_up">Порамнето со фотографијата</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · се прилагодува</string>
+    <string name="depth_move_empty">Избери исечок подолу за да го поставиш</string>
+    <string name="depth_smaller">"Помало"</string>
+    <string name="depth_bigger">Поголемо</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Четка за додавање</string>
+    <string name="depth_erase_brush">Четка за бришење</string>
+    <string name="depth_softness">Мекост на работ</string>
+    <string name="depth_import">Користи слика со исечок</string>
+    <string name="depth_import_none">PNG со провидна позадина</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · најдена алфа</string>
+    <string name="depth_import_current">Тековниот субјект</string>
+    <string name="depth_import_image">"Слика"</string>
+    <string name="depth_pick">Избери</string>
+    <string name="depth_replace">"Замени"</string>
+    <string name="depth_apply">"Примени"</string>
+    <string name="depth_saving">Зачувување…</string>
+    <string name="depth_saved">Субјектот е зачуван</string>
+    <string name="depth_loading">Се вчитува тапетот…</string>
+    <string name="depth_canvas_empty">Избери слика со исечок подолу или наслика го субјектот со Додај</string>
+    <string name="depth_canvas_empty_auto">Допри Автоматско исечување или избери слика со исечок подолу</string>
+    <string name="depth_auto_working">Се наоѓа субјектот…</string>
+    <string name="depth_auto_none">Субјектот не е најден. Обиди се со слика со исечок.</string>
+    <string name="depth_auto_failed">Автоматското исечување не успеа. Обиди се со слика со исечок.</string>
+    <string name="depth_no_alpha">Оваа слика нема провидна позадина. Користи исечок: копирај го субјектот во Photos или Gallery или отстрани ја позадината во кој било уредувач</string>
+    <string name="depth_bad_image">Не можеше да се отвори таа слика</string>
+    <string name="depth_empty_image">Таа слика е целосно провидна</string>
+    <string name="depth_error_invalid">Не можеше да се зачува субјектот. Обиди се повторно</string>
+    <string name="depth_error_empty">Ништо не е избрано. Прво додај дел од фотографијата</string>
+    <string name="depth_error_stale">Тапетот се промени додека уредуваше. Отвори Уреди субјект повторно</string>
+    <string name="depth_error_unsupported">Длабината бара фотографија како тапет за заклучен екран</string>
+    <string name="depth_error_service">SystemUI не одговори. Обиди се повторно</string>
+</resources>

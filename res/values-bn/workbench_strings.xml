@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Workbench</string>
+    <string name="workbench_settings_summary">এক স্ক্রিনে সর্বোচ্চ পাঁচটি সাম্প্রতিক অ্যাপ</string>
+    <string name="workbench_feature">Workbench</string>
+    <string name="workbench_feature_summary">এক স্ক্রিনে একসাথে সাম্প্রতিক অ্যাপ ব্যবহার করুন</string>
+    <string name="workbench_stage_off">ওয়ার্কবেঞ্চ বন্ধ আছে</string>
+    <string name="workbench_stage_left">বাম দিকে স্ট্রিপ</string>
+    <string name="workbench_stage_top">উপরে স্ট্রিপ</string>
+    <string name="workbench_stage_flat">সমতল ছোট উইন্ডো</string>
+    <string name="workbench_stage_clipped">কাটা ছোট উইন্ডো</string>
+    <string name="workbench_stage_tilted">কাত করা ছোট উইন্ডো</string>
+    <string name="workbench_layout">ডিফল্ট লেআউট</string>
+    <string name="workbench_layout_left">বাম দিকে</string>
+    <string name="workbench_layout_left_summary">কলামে ছোট উইন্ডো</string>
+    <string name="workbench_layout_top">উপরে</string>
+    <string name="workbench_layout_top_summary">সারিতে ছোট উইন্ডো</string>
+    <string name="workbench_windows">ছোট উইন্ডো</string>
+    <string name="workbench_windows_flat">সমতল</string>
+    <string name="workbench_windows_clipped">কাটা</string>
+    <string name="workbench_windows_tilted">কাত</string>
+    <string name="workbench_ways_in">প্রবেশের উপায়</string>
+    <string name="workbench_recents_menu">সাম্প্রতিক মেনু</string>
+    <string name="workbench_recents_menu_summary">অ্যাপের মেনুতে ওয়ার্কবেঞ্চে পাঠান</string>
+    <string name="workbench_tile_title">দ্রুত সেটিংস টাইল</string>
+    <string name="workbench_tile_summary">দ্রুত সেটিংসে একটি ওয়ার্কবেঞ্চ টাইল</string>
+    <string name="workbench_shortcut_title">হোম স্ক্রিন শর্টকাট</string>
+    <string name="workbench_shortcut_summary">হোম স্ক্রিনে একটি ওয়ার্কবেঞ্চ আইকন</string>
+    <string name="workbench_shortcut_unavailable">এই লঞ্চার শর্টকাট পিন করতে পারে না</string>
+    <string name="workbench_add">যোগ করুন</string>
+    <string name="workbench_added">যোগ হয়েছে</string>
+    <string name="workbench_tile_adding">দ্রুত সেটিংসে ওয়ার্কবেঞ্চ যোগ করা হচ্ছে</string>
+    <string name="workbench_shortcut_off">ওয়ার্কবেঞ্চ বন্ধ আছে</string>
+    <string name="workbench_shortcut_request">ওয়ার্কবেঞ্চ শর্টকাট কোথায় রাখবেন বেছে নিন</string>
+    <string name="workbench_add_failed">সেই উপায় যোগ করা যায়নি</string>
+    <string name="workbench_save_failed">ওয়ার্কবেঞ্চের সেই সেটিং সংরক্ষণ করা যায়নি</string>
+</resources>

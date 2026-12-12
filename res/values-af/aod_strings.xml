@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Altyd-aan-skerm"</string>
+    <string name="aod_mode">Wanneer dit wys</string>
+    <string name="aod_mode_settings">Soos in Instellings gestel</string>
+    <string name="aod_mode_all_day">"Heeldag"</string>
+    <string name="aod_mode_scheduled">"Geskeduleer"</string>
+    <string name="aod_mode_tap_lift">Tik of lig op</string>
+    <string name="aod_mode_notifications">Slegs nuwe kennisgewings</string>
+    <string name="aod_mode_scheduled_window">Geskeduleer · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Begin</string>
+    <string name="aod_to">Eindig</string>
+    <string name="aod_face">"Gesig"</string>
+    <string name="aod_minmode_title">Minimale altyd-aan-modus</string>
+    <string name="aod_minmode_summary">Laat ondersteunde programme soos Google Maps toe om \'n laekrag-skerm te wys in plaas van die altyd-aan-skerm</string>
+    <string name="aod_footer">Heeldag, Tik of lig op en Slegs nuwe kennisgewings verander die altyd-aan-skerm-instellings eenmalig; jy kan dit later in Instellings verander. Geskeduleer skakel die altyd-aan-skerm aan by die begin, vanaf die volgende keer wat die skerm afgaan, en af by die einde. Dit wag terwyl Nightstand loop of Batterybesparing die altyd-aan-skerm pouseer.</string>
+</resources>

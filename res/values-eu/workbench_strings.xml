@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Lan-mahaia</string>
+    <string name="workbench_settings_summary">Azken aplikazio bost arte pantaila batean</string>
+    <string name="workbench_feature">Lan-mahaia</string>
+    <string name="workbench_feature_summary">Azken aplikazioak batera erabili pantaila batean</string>
+    <string name="workbench_stage_off">Lan-mahaia itzalita dago</string>
+    <string name="workbench_stage_left">Zerrenda ezkerrean</string>
+    <string name="workbench_stage_top">Zerrenda goian</string>
+    <string name="workbench_stage_flat">Leiho txiki lauak</string>
+    <string name="workbench_stage_clipped">Ebaki diren leiho txikiak</string>
+    <string name="workbench_stage_tilted">Okertutako leiho txikiak</string>
+    <string name="workbench_layout">Diseinu lehenetsia</string>
+    <string name="workbench_layout_left">Ezkerrean</string>
+    <string name="workbench_layout_left_summary">Leiho txikiak zutabean</string>
+    <string name="workbench_layout_top">Goian</string>
+    <string name="workbench_layout_top_summary">Leiho txikiak errenkadan</string>
+    <string name="workbench_windows">Leiho txikiak</string>
+    <string name="workbench_windows_flat">Laua</string>
+    <string name="workbench_windows_clipped">Ebakita</string>
+    <string name="workbench_windows_tilted">Okertuta</string>
+    <string name="workbench_ways_in">Sarbideak</string>
+    <string name="workbench_recents_menu">Azkenaldikoen menua</string>
+    <string name="workbench_recents_menu_summary">Bidali lan-mahaira aplikazio baten menutik</string>
+    <string name="workbench_tile_title">Ezarpen bizkorren lauza</string>
+    <string name="workbench_tile_summary">Lan-mahaiaren lauza ezarpen bizkorretan</string>
+    <string name="workbench_shortcut_title">Orri nagusiko lasterbidea</string>
+    <string name="workbench_shortcut_summary">Lan-mahaiaren ikonoa orri nagusian</string>
+    <string name="workbench_shortcut_unavailable">Abiarazle honek ezin ditu lasterbideak finkatu</string>
+    <string name="workbench_add">Gehitu</string>
+    <string name="workbench_added">Gehituta</string>
+    <string name="workbench_tile_adding">Lan-mahaia ezarpen bizkorretara gehitzen</string>
+    <string name="workbench_shortcut_off">Lan-mahaia itzalita dago</string>
+    <string name="workbench_shortcut_request">Aukeratu non jarri Workbench lasterbidea</string>
+    <string name="workbench_add_failed">Ezin izan da modu hori gehitu</string>
+    <string name="workbench_save_failed">Ezin izan da Workbench ezarpen hori gorde</string>
+</resources>

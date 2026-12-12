@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">ເລີ່ມໜ້າຈໍລັອກໃໝ່ບໍ?</string>
     <string name="clock_faces_restart_message">ການສະຫຼັບລະຫວ່າງໂມງລະບົບ ແລະ ຮູບແບບໂມງກຳນົດເອງຈະເລີ່ມ SystemUI ໃໝ່. ໜ້າຈໍຈະມືດໄປໜຶ່ງວິນາທີ.</string>
     <string name="clock_faces_note">ຕົວຢ່າງຖືກວາດໂດຍ SystemUI ເທິງຮູບພື້ນຫຼັງໜ້າຈໍລັອກຂອງທ່ານ. ສີ, ຂະໜາດ ແລະ ຕຳແໜ່ງຈະປ່ຽນໜ້າຈໍລັອກທັນທີ.</string>
+    <string name="clock_faces_grid">ໂມງຕາຕະລາງ</string>
+    <string name="clock_faces_grid_tower">ວັນທີຢູ່ເໜືອເສັ້ນສູງດຽວ.</string>
+    <string name="clock_faces_grid_pillar">ຊົ່ວໂມງເທິງນາທີ. ນາທີໃຊ້ສີວິນາທີ.</string>
+    <string name="clock_faces_grid_stagger">ສີ່ຕົວເລກ, ຄູ່ຂວາຍ້າຍຂຶ້ນ 46 dp.</string>
+    <string name="clock_faces_grid_block">ຄືກັບ Tower ແຕ່ບໍ່ມີຈຸດສອງ ແລະມຸມສີ່ຫຼ່ຽມ.</string>
+    <string name="clock_faces_grid_gala">ຊົ່ວໂມງເທິງນາທີເປັນຕົວເລກ serif ກວ້າງ.</string>
+    <string name="clock_faces_grid_column">ສີ່ຕົວເລກຊ້ອນກັນ ມີວັນທີຢູ່ກາງ.</string>
+    <string name="clock_faces_grid_marquee">ວັນທີເທິງເວລາໃຫຍ່ຈັດກາງ.</string>
+    <string name="clock_faces_grid_ledger">ວັນທີ, ແຖວຂໍ້ມູນ ແລະເວລາ ທັງໝົດຊິດຂອບດຽວກັນ.</string>
+    <string name="clock_faces_grid_stack">ຊົ່ວໂມງເທິງນາທີຊິດຂອບດຽວ.</string>
+    <string name="clock_faces_grid_ticker">ແຖວດຽວ: ເວລາ, ມື້ ແລະຂໍ້ມູນ, ວັນທີໃຫຍ່ບາງ.</string>
+    <string name="clock_faces_grid_card">ມື້ ແລະຂໍ້ມູນ, ເວລາ, ແລ້ວວັນທີໃຫຍ່.</string>
+    <string name="clock_faces_color_hue">"ໂທນສີ"</string>
+    <string name="clock_faces_brightness">"ຄວາມສະຫວ່າງ"</string>
+    <string name="clock_faces_brightness_value">ຄວາມສະຫວ່າງ · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"ສົ່ງຂໍ້ຄວາມ"</string>
+    <string name="clock_faces_weight">ນ້ຳໜັກ</string>
+    <string name="clock_faces_weight_value">ນ້ຳໜັກ · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">ນ້ຳໜັກ · ຕາມຟອນຕົວມັນເອງ</string>
+    <string name="clock_faces_weight_drawn">ນ້ຳໜັກກຳນົດຄວາມໜາຂອງເສັ້ນຕົວເລກທີ່ແຕ້ມ.</string>
+    <string name="clock_faces_typeface">ແບບຕົວອັກສອນ</string>
+    <string name="clock_faces_grid_size_hint">ຖັນ × ແຖວ ໃນຕາຕະລາງໜ້າຈໍລັອກ</string>
+    <string name="clock_faces_grid_position">ຕຳແໜ່ງ</string>
+    <string name="clock_faces_grid_left">"ຊ້າຍ"</string>
+    <string name="clock_faces_grid_center">ກາງ</string>
+    <string name="clock_faces_grid_right">"ຂວາ"</string>
+    <string name="clock_faces_info">ແຖວຂໍ້ມູນ</string>
+    <string name="clock_faces_info_off">"ປິດ"</string>
+    <string name="clock_faces_info_own">ຂໍ້ຄວາມຂອງທ່ານ</string>
+    <string name="clock_faces_info_countdown">ນັບຖອຍຫຼັງ</string>
+    <string name="clock_faces_info_text">"ສົ່ງຂໍ້ຄວາມ"</string>
+    <string name="clock_faces_info_text_empty">ແຕະເພື່ອຂຽນຂໍ້ຄວາມໃຕ້ໂມງ</string>
+    <string name="clock_faces_info_label">ປ້າຍຊື່</string>
+    <string name="clock_faces_info_label_empty">"ບໍ່ມີ"</string>
+    <string name="clock_faces_info_date">"ວັນທີ"</string>
+    <string name="clock_faces_info_date_empty">ເລືອກມື້ທີ່ຈະນັບຖອຍຫຼັງໄປ</string>
+    <string name="clock_faces_give_way">ເວັ້ນທີ່ໃຫ້ການແຈ້ງເຕືອນ</string>
+    <string name="clock_faces_give_way_summary">ຫຍໍ້ລົງຂະນະມີການແຈ້ງເຕືອນ ຫຼືຕົວຫຼິ້ນສື່ປາກົດ ແລະເລື່ອນໄປໜ້າຈໍເປີດຕະຫຼອດ</string>
+    <string name="clock_faces_give_way_size">ຂະໜາດເມື່ອມີການແຈ້ງເຕືອນ</string>
+    <string name="clock_faces_give_way_size_value">ຂະໜາດເມື່ອມີການແຈ້ງເຕືອນ · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ໂມງຕາຕະລາງຈະຫຼຸດລົງເປັນຂະໜາດສັ້ນຖັດໄປ ຖ້າມີ.</string>
+    <string name="clock_faces_aod_title">ໜ້າຈໍເປີດຕະຫຼອດ</string>
+    <string name="clock_faces_aod_same">ເໝືອນໜ້າຈໍລັອກ</string>
+    <string name="clock_faces_aod_same_desc">ໜ້າຈໍລັອກຂອງທ່ານ ຕາມທີ່ໜ້າຈໍເປີດຕະຫຼອດສະແດງ</string>
+    <string name="clock_faces_aod_system">ໂມງລະບົບຮັກສາຮູບແບບເປີດຕະຫຼອດຂອງມັນເອງ. ເລືອກໜ້າປັດຈຸບັນໃນໜ້າໂມງເພື່ອໃຊ້ທີ່ນີ້.</string>
+    <string name="clock_faces_aod_note">ແຕ່ລະໜ້າຈະສະແດງຕາມທີ່ໜ້າຈໍເປີດຕະຫຼອດສະແດງ: ສີຂາວ ແລະຫຼຸດຄວາມສະຫວ່າງເລັກນ້ອຍ. ຂະໜາດ, ຕຳແໜ່ງ, ນ້ຳໜັກ ແລະແຖວຂໍ້ມູນມາຈາກໜ້າໂມງ. ໜ້າຈະສະຫຼັບເຂົ້າມາເມື່ອໜ້າຈໍໄປເປີດຕະຫຼອດ ແລະກັບຄືນເມື່ອຕື່ນ.</string>
 </resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Chiamate in arrivo"</string>
+    <string name="flashlight_on_call_title">Fai lampeggiare la torcia per le chiamate in arrivo</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ignora Non disturbare</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Fai lampeggiare la torcia anche quando Non disturbare è attivo</string>
+    <string name="flashlight_on_call_rate_title">Frequenza di lampeggio</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Disattivato"</item>
+        <item>Quando squilla</item>
+        <item>Quando la suoneria è silenziosa</item>
+        <item>Quando completamente silenzioso (senza suoneria né vibrazione)</item>
+        <item>"Sempre"</item>
+    </string-array>
+</resources>

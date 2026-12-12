@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Panggilan masuk"</string>
+    <string name="flashlight_on_call_title">Kedipkan senter untuk panggilan masuk</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Abaikan Jangan Ganggu</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Berkedip meskipun mode Jangan Ganggu aktif</string>
+    <string name="flashlight_on_call_rate_title">Tingkat kedipan</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Nonaktif"</item>
+        <item>Saat berdering</item>
+        <item>Saat dering disenyapkan</item>
+        <item>Saat benar-benar senyap (tidak ada dering atau getar)</item>
+        <item>"Selalu"</item>
+    </string-array>
+</resources>

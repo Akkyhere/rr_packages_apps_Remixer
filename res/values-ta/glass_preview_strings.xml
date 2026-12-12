@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"வால்பேப்பர்"</string>
+    <string name="glass_preview_background_light">வெளிர்</string>
+    <string name="glass_preview_background_lines">கோடுகள்</string>
+    <string name="glass_preview_buttons">பொத்தான்கள்</string>
+    <string name="glass_preview_panels">"பேனல்கள்"</string>
+    <string name="glass_preview_now_playing">இப்போது ஒலிப்பது</string>
+    <string name="glass_preview_tile_internet">"இணையம்"</string>
+    <string name="glass_preview_channel">Liquid Glass முன்னோட்டம்</string>
+    <string name="glass_preview_sample_text">இது ஒரு மாதிரி அறிவிப்பு</string>
+    <string name="glass_melt_try_title">உருகுவதை முயற்சி செய்</string>
+    <string name="glass_melt_try_hint">துளிகளை ஒன்றோடொன்று இழு. முடிந்ததும் பின் செல்</string>
+</resources>

@@ -46,4 +46,15 @@
     <string name="wallpaper_apply_home">Agdil agejdan</string>
     <string name="wallpaper_apply_lock">Agdil usewḥel</string>
     <string name="remixer_navbar_category">Afeggag n tunigin</string>
+    <string name="sb_category_general">Amatu</string>
+    <string name="notification_category_alerts">Ilɣuten</string>
+    <string name="theme_category_style">Aɣanib</string>
+    <string name="lock_category_clock">Tamrint</string>
+    <string name="lock_category_fingerprint">Adsil umḍin</string>
+    <string name="lock_category_media">Amidya</string>
+    <string name="lock_category_shortcuts">Iberdan igezmen</string>
+    <string name="lock_category_charging">Ittɛemmiṛ</string>
+    <string name="nav_category_gestures">Imussuten</string>
+    <string name="misc_category_screenshots">Tuṭṭfiwin n ugdil</string>
+    <string name="navbar_category_buttons">Tiqeffalin</string>
 </resources>

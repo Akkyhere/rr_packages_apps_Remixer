@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">ઍપના નોટિફિકેશન ઉમેરો</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · બદલવા માટે ટૅપ કરો, ધારનો રંગ માટે દબાવી રાખો</string>
     <string name="haptic_remix_no_contacts">સંપર્કોમાંથી કોઈ નંબર મળ્યો નહીં</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g> માટે એજ લાઇટ</string>
 </resources>

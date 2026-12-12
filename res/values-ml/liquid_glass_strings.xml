@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">ബാറ്ററി സേവറിൽ സോളിഡ്</string>
     <string name="liquid_glass_battery_saver_summary">ബാറ്ററി സേവർ ഓണായിരിക്കുമ്പോൾ ഗ്ലാസ് ഓഫാക്കുന്നു</string>
     <string name="liquid_glass_footer">ഫോൺ വളരെ ചൂടാകുമ്പോഴും ഗ്ലാസ് ഓഫാകും.</string>
+    <string name="liquid_glass_island_title">RR ഐലൻഡ്</string>
+    <string name="liquid_glass_island_summary">ഐലൻഡിന്റെ രൂപം ഗ്ലാസ് ആകുമ്പോൾ പിൽും അതിന്റെ കാർഡുകളും</string>
+    <string name="liquid_glass_folders_title">ഹോം സ്‌ക്രീൻ ഫോൾഡറുകൾ</string>
+    <string name="liquid_glass_folders_summary">തുറന്നിരിക്കുമ്പോഴുള്ള ഫോൾഡറുകൾ</string>
+    <string name="liquid_glass_folder_cards_title">ഹോം സ്‌ക്രീൻ ഫോൾഡർ കാർഡുകൾ</string>
+    <string name="liquid_glass_folder_cards_summary">ഹോം സ്‌ക്രീനിലും ഡോക്കിലും അടച്ച ഫോൾഡറുകൾ</string>
+    <string name="liquid_glass_folder_cards_category">ഫോൾഡർ കാർഡുകൾ</string>
+    <string name="liquid_glass_folder_card_opacity_title">അതാര്യത</string>
+    <string name="liquid_glass_folder_card_opacity_summary">ഗ്ലാസോടെയോ അല്ലാതെയോ, കാർഡുകൾ വാൾപേപ്പറിന്റെ എത്ര ഭാഗം മൂടുന്നു</string>
 </resources>

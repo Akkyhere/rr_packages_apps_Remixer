@@ -3,4 +3,23 @@
     <string name="volume_page_title">የድምጽ ፓነል</string>
     <string name="volume_page_summary">ኒዮን፣ መስታወት፣ ክኒን ወይም ክላሲክ RR</string>
     <string name="volume_timeout_title">ከዚህ በኋላ ደብቅ</string>
+    <string name="volume_previous">ቀዳሚ ዕይታ</string>
+    <string name="volume_next">ቀጣይ ዕይታ</string>
+    <string name="volume_try">ሞክረው</string>
+    <string name="volume_chip_left">"ግራ"</string>
+    <string name="volume_chip_ringer">ደዋይ</string>
+    <string name="volume_chip_ticks">ምልክቶች</string>
+    <string name="volume_chip_percent">መቶኛ</string>
+    <string-array name="volume_style_descriptions">
+        <item>መደበኛው ፓናል</item>
+        <item>ጨለማ፣ በሚያበራ የአክሰንት ዝርዝር</item>
+        <item>ደብዘዝ ያለ እና የሚያሳይ</item>
+        <item>አንድ ሰፊ ጡባዊ፣ ለመጎተት፣ መያዣ የሌለው</item>
+        <item>ከላይ፣ ከአክሰንት አሞሌ ጋር</item>
+        <item>ከBento ፈጣን ቅንብሮች ጋር ይመሳሰላል</item>
+        <item>ከShapes ፈጣን ቅንብሮች ጋር ይመሳሰላል</item>
+        <item>ቀጭን ዝርዝሮች እና የመስመር አዶዎች</item>
+        <item>ደዋይ እና ተንሸራታቾች በሁለት ጥላዎች</item>
+        <item>ጠንካራ፣ ለስላሳ ዝርዝሮች ያሉት</item>
+    </string-array>
 </resources>

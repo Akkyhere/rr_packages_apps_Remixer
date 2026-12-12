@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">아일랜드</string>
+    <string name="island_summary">카메라 주변의 실시간 활동</string>
+    <string name="island_show">아일랜드 표시</string>
+    <string name="island_preview">미리보기: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"전체"</string>
+    <string name="island_size">"크기"</string>
+    <string name="island_pill">알약</string>
+    <string name="island_pill_summary">아일랜드의 길이입니다. 표준은 100입니다</string>
+    <string name="island_thickness">두께</string>
+    <string name="island_thickness_summary">아일랜드의 높이입니다. 낮을수록 얇아집니다</string>
+    <string name="island_lens">카메라 컷아웃</string>
+    <string name="island_lens_summary">카메라 컷아웃 주변의 원입니다. 100은 컷아웃과 같으며 항상 가려집니다</string>
+    <string name="island_look">룩</string>
+    <string name="island_rim">테두리 색상</string>
+    <string name="island_apply">"적용"</string>
+    <string name="island_applied">적용됨</string>
+    <string name="island_sweep">스윕</string>
+    <string name="island_surface">표면</string>
+    <string name="island_rim_strength">테두리 빛 강도</string>
+    <string name="island_rim_strength_summary">필과 펼쳐진 카드 주변 윤곽선의 강도</string>
+    <string name="island_card_density">카드 밀도</string>
+    <string name="island_motion">모션 및 제스처</string>
+    <string name="island_motion_summary">해당 앱에서 홈으로 나갈 때</string>
+    <string name="island_duo">듀오</string>
+    <string name="island_duo_summary">두 번째 활동이 버블로 분리됩니다</string>
+    <string name="island_card_swipe">카드 좌우 스와이프</string>
+    <string name="island_bubble_swipe">버블 좌우 스와이프</string>
+    <string name="island_tap_action">탭 동작</string>
+    <string name="island_hold_action">길게 누르기 동작</string>
+    <string name="island_card_timeout">카드 자동 접기</string>
+    <string name="island_sweep_category">가장자리 스윕</string>
+    <string name="island_sweep_glow">상태 스윕 빛</string>
+    <string name="island_sweep_glow_summary">선택한 아일랜드 이벤트 때 가장자리 빛이 잠깐 돌아갑니다</string>
+    <string name="island_sweep_color">스윕 색상</string>
+    <string name="island_sweep_style">스윕 스타일</string>
+    <string name="island_sweep_events">스윕 트리거</string>
+    <string name="island_shows">표시 항목</string>
+    <string name="island_shows_ringer">벨소리</string>
+    <string name="island_calls_messages">통화 및 메시지</string>
+    <string name="island_photo_first">사진 우선</string>
+    <string name="island_photo_first_summary">발신자 또는 보낸 사람의 사진을 3초 동안 보여준 뒤 앱 아이콘을 표시합니다</string>
+    <string name="island_messages_popup">팝업 대신 메시지</string>
+    <string name="island_messages_popup_summary">대화는 헤드업 알림이 아니라 아일랜드에 표시됩니다</string>
+    <string name="island_message_preview">메시지 미리보기</string>
+    <string name="island_message_preview_summary">누가 보냈는지뿐 아니라 메시지 내용도 표시합니다</string>
+    <string name="island_all_popups">모든 팝업 알림</string>
+    <string name="island_all_popups_summary">안전 필터를 사용해 헤드업 알림을 아일랜드로 보냅니다</string>
+    <string name="island_extras">카드 추가 기능</string>
+    <string name="island_music_art_blur">흐린 앨범 배경</string>
+    <string name="island_music_art_blur_summary">음악 카드 뒤의 부드러운 표지 색조</string>
+    <string name="island_charging_persistent">충전 중 유지</string>
+    <string name="island_charging_persistent_summary">뽑을 때까지 상태 표시줄에 머물기</string>
+    <string name="island_buds_persistent">아일랜드에 이어폰 유지</string>
+    <string name="island_buds_persistent_summary">끄면 연결 시 잠깐 토스트 표시, 켜면 연결된 동안 계속 표시</string>
+    <string name="island_battery">"배터리"</string>
+    <string name="island_calm_bars">차분한 막대</string>
+    <string name="island_calm_bars_summary">음악 막대가 앨범 색상으로 움직이지 않고 고정됨</string>
+    <string name="island_hide_fullscreen">전체 화면 앱에서 숨기기</string>
+    <string name="island_hide_fullscreen_summary">전체 화면 동작</string>
+    <string name="island_fullscreen_mode">가로 방향에서 숨기기</string>
+    <string name="island_hide_landscape">변화가 없으면 아무것도 그리지 않습니다. 타이머는 1초마다 갱신되며, 보이는 동안에만 작동합니다.</string>
+    <string name="island_footer">변화가 없으면 아무것도 그려지지 않습니다. 타이머는 1초마다 갱신되며, 보이는 동안에만 작동합니다.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>글래스</item>
+        <item>네온</item>
+        <item>Ghost</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"활동"</item>
+        <item>강조</item>
+        <item>"회색"</item>
+        <item>"사용 안함"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dynamic Monet 틴트</item>
+        <item>Pitch AMOLED 검정</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>컴팩트</item>
+        <item>표준</item>
+        <item>여유</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>날아오기</item>
+        <item>들어올리기</item>
+        <item>흡수</item>
+        <item>"사용 안함"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>스마트 (단일은 닫기, 여러 개는 넘기기)</item>
+        <item>항상 닫기</item>
+        <item>카드 전환만</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"닫기"</item>
+        <item>메인 Pill과 바꾸기</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>카드 열기</item>
+        <item>"앱 열기"</item>
+        <item>기본 동작 (재생/일시정지)</item>
+        <item>반지로 최소화</item>
+        <item>"닫기"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"사용 안함"</item>
+        <item>"5초"</item>
+        <item>8초</item>
+        <item>"15초"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>활동 / 앨범 색상</item>
+        <item>강조 색상</item>
+        <item>Prism 스펙트럼</item>
+        <item>순백</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>선명 (0.9초)</item>
+        <item>균형 (1.2초)</item>
+        <item>부드러움 (1.8초)</item>
+        <item>이중 궤도</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"새 경보"</item>
+        <item>트랙 변경</item>
+        <item>"충전"</item>
+        <item>카드 열림</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>모두 숨기기</item>
+        <item>통화 및 중요 알림만</item>
+        <item>Ghost 카메라 링만</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"음악"</item>
+        <item>메시지</item>
+        <item>타이머</item>
+        <item>통화</item>
+        <item>"충전"</item>
+        <item>점수</item>
+        <item>"잠금해제"</item>
+        <item>듀오</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"음악"</item>
+        <item>"메시지"</item>
+        <item>"전화"</item>
+        <item>타이머</item>
+        <item>스톱워치</item>
+        <item>"화면 녹화"</item>
+        <item>"충전"</item>
+        <item>실시간 점수</item>
+        <item>탐색</item>
+        <item>실시간 업데이트</item>
+        <item>음성 녹음</item>
+        <item>"잠금해제"</item>
+        <item>알림 슬라이더</item>
+        <item>손전등</item>
+        <item>"다운로드"</item>
+        <item>이어폰</item>
+        <item>"핫스팟"</item>
+        <item>VPN</item>
+        <item>"나우 플레잉"</item>
+        <item>"전송"</item>
+        <item>"배터리 잔량 부족"</item>
+        <item>"방해 금지 모드"</item>
+        <item>"클립보드"</item>
+    </string-array>
+</resources>

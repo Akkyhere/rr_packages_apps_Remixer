@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Iconos de señal y Wi-Fi</string>
+    <string name="remixer_signal_icon">Señal móvil</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Señal</string>
+    <string name="remixer_icon_style_stock">Original</string>
+    <string name="remixer_icon_style_signal_deck">Conjunto de señal</string>
+    <string name="remixer_icon_style_wifi_deck">Conjunto de Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">%1$s conjunto: %2$s</string>
+    <string name="remixer_icon_style_previous">Estilo anterior</string>
+    <string name="remixer_icon_style_next">Estilo siguiente</string>
+    <string name="remixer_icon_style_matched">Par emparejado</string>
+    <string name="remixer_icon_style_mixed">Combinar libremente</string>
+    <string name="remixer_icon_style_link">Mantener emparejadas la señal y el Wi-Fi</string>
+    <string name="remixer_icon_style_unlink">Combinar estilos de señal y Wi-Fi</string>
+    <string name="remixer_icon_style_level">Intensidad %1$d</string>
+    <string name="remixer_icon_style_weaker">Señal más débil</string>
+    <string name="remixer_icon_style_stronger">Señal más fuerte</string>
+    <string name="remixer_icon_style_no_internet">Mostrar sin internet</string>
+    <string name="remixer_icon_style_apply">"Aplicar"</string>
+    <string name="remixer_icon_style_applied">Aplicada</string>
+    <string name="remixer_icon_style_restart_title">¿Reiniciar la interfaz del sistema?</string>
+    <string name="remixer_icon_style_restart_message">La barra de estado se reinicia para cargar los nuevos iconos.</string>
+    <string name="remixer_icon_style_sims_title">Iconos de SIM separados</string>
+    <string name="remixer_icon_style_sims_summary">Cada SIM tiene su propio icono con tu estilo, en lugar del icono apilado de Android</string>
+    <string name="remixer_icon_style_restart">"Reiniciar"</string>
+    <string name="remixer_icon_style_failed">No se pudieron cambiar los iconos</string>
+</resources>

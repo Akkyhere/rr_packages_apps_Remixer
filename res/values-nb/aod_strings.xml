@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Alltid-på-skjerm"</string>
+    <string name="aod_mode">Når den vises</string>
+    <string name="aod_mode_settings">Som angitt i Innstillinger</string>
+    <string name="aod_mode_all_day">"Hele dagen"</string>
+    <string name="aod_mode_scheduled">"Planlagt"</string>
+    <string name="aod_mode_tap_lift">Trykk eller løft</string>
+    <string name="aod_mode_notifications">Bare nye varsler</string>
+    <string name="aod_mode_scheduled_window">Planlagt · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Starter</string>
+    <string name="aod_to">Slutter</string>
+    <string name="aod_face">"Ansikt"</string>
+    <string name="aod_minmode_title">Minimal alltid-på-modus</string>
+    <string name="aod_minmode_summary">La støttede apper som Google Maps vise en lavstrømskjerm i stedet for alltid-på-skjermen</string>
+    <string name="aod_footer">Alle dager, Trykk eller løft og Bare nye varsler endrer alltid-på-innstillingene én gang. Du kan endre dem i Innstillinger senere. Planlagt slår alltid-på-skjermen på ved starttidspunktet, fra neste gang skjermen slår seg av, og av ved sluttidspunktet. Den venter mens Nattbord kjører, eller når Batterisparing pauser alltid-på-skjermen.</string>
+</resources>

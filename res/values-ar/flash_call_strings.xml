@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"المكالمات الواردة"</string>
+    <string name="flashlight_on_call_title">وميض المصباح عند ورود مكالمة</string>
+    <string name="flashlight_on_call_ignore_dnd_title">تجاهل «عدم الإزعاج»</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">الوميض حتى عندما يكون وضع «عدم الإزعاج» نشطًا</string>
+    <string name="flashlight_on_call_rate_title">معدل الوميض</string>
+    <string name="flashlight_on_call_rate_value">%1$d هرتز</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"غير مفعّل"</item>
+        <item>عند الرنين</item>
+        <item>عندما يكون الرنين صامتا</item>
+        <item>عند الصمت الكامل (دون رنين أو اهتزاز)</item>
+        <item>"دائمًا"</item>
+    </string-array>
+</resources>

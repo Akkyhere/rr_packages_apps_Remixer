@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline დროის გვერდით</string>
     <string name="sb_clock_flatline_summary">RR-ის გულისცემის ხაზი ჩიპში: მუსიკასთან ერთად ცემს, შეტყობინების მოსვლისას იწევს</string>
+    <string name="sb_privacy_indicators_category">კონფიდენციალურობის ინდიკატორები</string>
+    <string name="sb_mic_camera_indicator_title">მიკროფონისა და კამერის ინდიკატორი</string>
+    <string name="sb_mic_camera_indicator_summary">ინდიკატორის ჩვენება, როცა აპი იყენებს მიკროფონს ან კამერას</string>
+    <string name="sb_location_indicator_title">ადგილმდებარეობის ინდიკატორი</string>
+    <string name="sb_location_indicator_summary">ინდიკატორის ჩვენება, როცა აპი იყენებს ადგილმდებარეობას</string>
+    <string name="sb_projection_indicator_title">ეკრანის გაზიარების ინდიკატორი</string>
+    <string name="sb_projection_indicator_summary">ინდიკატორის ჩვენება, როცა ეკრანი ზიარდება ან ჩაიწერება</string>
 </resources>

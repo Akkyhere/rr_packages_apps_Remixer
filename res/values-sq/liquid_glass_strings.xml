@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Ngurtë në Kursyesin e baterisë</string>
     <string name="liquid_glass_battery_saver_summary">Fik xhamin kur Kursyesi i baterisë është i ndezur</string>
     <string name="liquid_glass_footer">Xhami fiket gjithashtu kur telefoni është shumë i nxehtë.</string>
+    <string name="liquid_glass_island_title">Ishulli RR</string>
+    <string name="liquid_glass_island_summary">Shiriti dhe kartat e tij, kur pamja e ishullit është Glass</string>
+    <string name="liquid_glass_folders_title">Dosjet në ekranin bazë</string>
+    <string name="liquid_glass_folders_summary">Dosjet ndërsa janë të hapura</string>
+    <string name="liquid_glass_folder_cards_title">Kartat e dosjeve në ekranin bazë</string>
+    <string name="liquid_glass_folder_cards_summary">Dosjet e mbyllura në ekranin bazë dhe në dock</string>
+    <string name="liquid_glass_folder_cards_category">Kartat e dosjeve</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opacitet</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Sa mbulojnë kartat sfondin, me ose pa xham</string>
 </resources>

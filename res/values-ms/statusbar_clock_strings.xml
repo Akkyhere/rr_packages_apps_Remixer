@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline di sebelah masa</string>
     <string name="sb_clock_flatline_summary">Garisan degup jantung RR dalam cip: berdenyut mengikut muzik, melonjak apabila pemberitahuan tiba</string>
+    <string name="sb_privacy_indicators_category">Penunjuk privasi</string>
+    <string name="sb_mic_camera_indicator_title">Penunjuk mikrofon dan kamera</string>
+    <string name="sb_mic_camera_indicator_summary">Tunjukkan penunjuk apabila apl menggunakan mikrofon atau kamera</string>
+    <string name="sb_location_indicator_title">Penunjuk lokasi</string>
+    <string name="sb_location_indicator_summary">Tunjukkan penunjuk apabila apl menggunakan lokasi</string>
+    <string name="sb_projection_indicator_title">Penunjuk perkongsian skrin</string>
+    <string name="sb_projection_indicator_summary">Tunjukkan penunjuk apabila skrin dikongsi atau dirakam</string>
 </resources>

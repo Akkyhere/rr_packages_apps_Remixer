@@ -3,4 +3,23 @@
     <string name="volume_page_title">හඬ පැනලය</string>
     <string name="volume_page_summary">නියොන්, වීදුරු, පිල්ල හෝ සම්භාව්‍ය RR</string>
     <string name="volume_timeout_title">පසුව සඟවන්න</string>
+    <string name="volume_previous">පෙර ස්වරූපය</string>
+    <string name="volume_next">ඊළඟ ස්වරූපය</string>
+    <string name="volume_try">උත්සාහ කරන්න</string>
+    <string name="volume_chip_left">"වම"</string>
+    <string name="volume_chip_ringer">රින්ගරය</string>
+    <string name="volume_chip_ticks">ටික් ලකුණු</string>
+    <string name="volume_chip_percent">ප්‍රතිශතය</string>
+    <string-array name="volume_style_descriptions">
+        <item>සම්මත පැනලය</item>
+        <item>අඳුරු, දිලිසෙන උච්චාරණ රේඛාවක් සහිතව</item>
+        <item>තෙත් සහ පාරදෘශ්‍ය</item>
+        <item>ඇදගෙන යා හැකි එක් පළල පිල්ල, අතුල් ගෙඩියක් නැත</item>
+        <item>මුදුනේ හරහට, උච්චාරණ තීරුවක් සහිතව</item>
+        <item>Bento ක්ෂණික සැකසීම් හා සමානයි</item>
+        <item>Shapes ක්ෂණික සැකසීම් හා සමානයි</item>
+        <item>තුනී රූප රේඛා සහ රේඛා නිරූපක</item>
+        <item>නාදය සහ ස්ලයිඩර දෙකක් වර්ණ දෙකකින්</item>
+        <item>ඝන, මෘදු රූප රේඛා සහිතව</item>
+    </string-array>
 </resources>

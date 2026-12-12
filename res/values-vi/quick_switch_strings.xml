@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Trình khởi chạy</string>
+    <string name="quick_switch_title">Chuyển nhanh</string>
+    <string name="quick_switch_intro">Màn hình chính và Gần đây chỉ dùng một trình khởi chạy tại một thời điểm.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Đang được sử dụng"</string>
+    <string name="quick_switch_selected">"Đã chọn"</string>
+    <string name="quick_switch_double_tap_title">Nhấn đúp để tắt màn hình</string>
+    <string name="quick_switch_double_tap_summary">Trên vùng trống của màn hình chính</string>
+    <string name="quick_switch_hide_pill_title">Ẩn thanh cử chỉ</string>
+    <string name="quick_switch_foot">Mỗi trình khởi chạy giữ màn hình chính riêng. Biểu tượng Neon, Slim và Spin trong Gần đây được giữ với RR Launcher.</string>
+    <string name="quick_switch_restart_into">Khởi động lại và dùng <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Chuyển sang <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Điện thoại sẽ khởi động lại hệ thống để chuyển. Các ứng dụng đang mở sẽ đóng. Màn hình chính <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> của bạn được lưu để dùng khi bạn quay lại.</string>
+    <string name="quick_switch_confirm_restart">"Khởi động lại"</string>
+</resources>

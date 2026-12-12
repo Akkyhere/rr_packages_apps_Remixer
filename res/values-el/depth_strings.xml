@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Ταπετσαρία βάθους</string>
+    <string name="depth_summary">Τοποθετήστε το θέμα της φωτογραφίας σας μπροστά από το ρολόι</string>
+    <string name="depth_use">Χρήση ταπετσαρίας βάθους</string>
+    <string name="depth_stage_description">Προεπισκόπηση οθόνης κλειδώματος. Πατήστε για να επαναλάβετε την ενεργοποίηση</string>
+    <string name="depth_remix">Remix το</string>
+    <string name="depth_wake">Ενεργοποίηση</string>
+    <string name="depth_tilt_stepper">Κλίση <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Λιγότερη κλίση</string>
+    <string name="depth_tilt_more">Περισσότερη κλίση</string>
+    <string name="depth_live">Ζωντανά</string>
+    <string name="depth_legend_clock">Ρολόι</string>
+    <string name="depth_legend_subject">Υποκείμενο</string>
+    <string name="depth_legend_wall">Τοίχος</string>
+    <string name="depth_legend_unit">dp στη μέγιστη κλίση</string>
+    <string name="depth_clock">Ρολόι</string>
+    <string name="depth_clock_summary">Οποιοδήποτε ρολόι οθόνης κλειδώματος, προσαρμοσμένο στο υποκείμενο</string>
+    <string name="depth_clock_behind">Πίσω από το υποκείμενο</string>
+    <string name="depth_tag_depth">Βάθος</string>
+    <string name="depth_tag_yours">Δικό σας</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · μπροστά</string>
+    <string name="depth_adjust">Προσαρμογή ρολογιού</string>
+    <string name="depth_adjust_none">Όπου βρίσκεται κανονικά το ρολόι</string>
+    <string name="depth_adjust_down">κάτω <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">πάνω <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">δεξιά <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">αριστερά <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Τέλος"</string>
+    <string name="depth_adjust_size">"Μέγεθος"</string>
+    <string name="depth_adjust_fit">Προσαρμογή στο υποκείμενο</string>
+    <string name="depth_adjust_canvas">Ρολόι οθόνης κλειδώματος. Σύρετε για μετακίνηση ή σύρετε το πόμολο γωνίας για αλλαγή μεγέθους</string>
+    <string name="depth_adjust_move_up">Μετακίνηση ρολογιού πάνω</string>
+    <string name="depth_adjust_move_down">Μετακίνηση ρολογιού κάτω</string>
+    <string name="depth_adjust_move_left">Μετακίνηση ρολογιού αριστερά</string>
+    <string name="depth_adjust_move_right">Μετακίνηση ρολογιού δεξιά</string>
+    <string name="depth_framing_stacked">Στοιβαγμένο</string>
+    <string name="depth_framing_framed">Με πλαίσιο</string>
+    <string name="depth_framing_in_front">Μπροστά</string>
+    <string name="depth_depth">Βάθος</string>
+    <string name="depth_tilt">Κλίση 3D</string>
+    <string name="depth_tilt_summary">Ο γυροσκόπος μετακινεί το ρολόι πίσω από το υποκείμενο</string>
+    <string name="depth_tilt_value">ρολόι ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Ανενεργό"</string>
+    <string name="depth_tilt_subtle">Διακριτικό</string>
+    <string name="depth_tilt_strong">Έντονο</string>
+    <string name="depth_fade">Σβήσιμο κάτω μέρους</string>
+    <string name="depth_fade_summary">Ενώνει το υποκείμενο με την περιοχή των widgets · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Ανενεργό · το υποκείμενο φτάνει μέχρι κάτω</string>
+    <string name="depth_opacity">Αδιαφάνεια υποκειμένου</string>
+    <string name="depth_opacity_summary">Μειώστε την για να φαίνεται το ρολόι · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Κίνηση</string>
+    <string name="depth_aod_reveal">Αποκάλυψη AOD</string>
+    <string name="depth_aod_reveal_summary">Το υποκείμενο παραμένει ως αμυδρό περίγραμμα με λεπτή γραμμή τονικού χρώματος· η ενεργοποίηση αποκαλύπτει τη φωτογραφία γύρω του</string>
+    <string name="depth_unlock_lift">Ανύψωση ξεκλειδώματος</string>
+    <string name="depth_unlock_lift_summary">Η αποκοπή σηκώνεται και εξαφανίζεται κατά το ξεκλείδωμα</string>
+    <string name="depth_subject">Υποκείμενο</string>
+    <string name="depth_subject_ready">Αποκοπή για αυτήν την ταπετσαρία</string>
+    <string name="depth_subject_stale">Αποκοπή για παλαιότερη ταπετσαρία</string>
+    <string name="depth_subject_none">Επιλέξτε εικόνα αποκοπής</string>
+    <string name="depth_remove">Αφαίρεση υποκειμένου</string>
+    <string name="depth_remove_summary">Η οθόνη κλειδώματος επιστρέφει στην απλή φωτογραφία</string>
+    <string name="depth_remove_title">Αφαίρεση του υποκειμένου;</string>
+    <string name="depth_remove_message">Η ταπετσαρία βάθους απενεργοποιείται έως ότου αποκόψετε ξανά ένα υποκείμενο.</string>
+    <string name="depth_footer">Τα widgets, η Now Bar και οι ειδοποιήσεις παραμένουν πάντα πάνω από το υποκείμενο. Το υποκείμενο εξαφανίζεται όταν κατεβάζετε τη σκιά ειδοποιήσεων.</string>
+    <string name="depth_notice_none_title">Επιλέξτε πρώτα ένα υποκείμενο</string>
+    <string name="depth_notice_none">Αποκόψτε το υποκείμενο από τη φωτογραφία της οθόνης κλειδώματος για να το τοποθετήσετε μπροστά από το ρολόι.</string>
+    <string name="depth_notice_stale_title">Η ταπετσαρία άλλαξε.</string>
+    <string name="depth_notice_stale">Αποκόψτε ξανά το υποκείμενο.</string>
+    <string name="depth_notice_unsupported_title">Το βάθος δεν είναι διαθέσιμο</string>
+    <string name="depth_notice_service_title">Δεν ήταν δυνατή η φόρτωση της οθόνης κλειδώματος</string>
+    <string name="depth_retry">"Δοκιμάστε ξανά"</string>
+    <string name="depth_studio_title">Επεξεργασία υποκειμένου</string>
+    <string name="depth_share_label">Ορισμός ως υποκείμενο βάθους</string>
+    <string name="depth_studio_canvas">Επεξεργαστής υποκειμένου. Σύρετε τη λαβή για σύγκριση πριν και μετά</string>
+    <string name="depth_close">Κλείσιμο</string>
+    <string name="depth_reset">"Επαναφορά"</string>
+    <string name="depth_before">Πριν</string>
+    <string name="depth_after">Μετά</string>
+    <string name="depth_tool_auto">Αυτόματη αποκοπή</string>
+    <string name="depth_tool_add">Προσθήκη</string>
+    <string name="depth_tool_erase">"Διαγραφή"</string>
+    <string name="depth_tool_soft">Απαλότητα</string>
+    <string name="depth_tool_move">"Μετακίνηση"</string>
+    <string name="depth_tool_undo">"Αναίρεση"</string>
+    <string name="depth_move_hint">Σύρετε για ευθυγράμμιση</string>
+    <string name="depth_lined_up">Ευθυγραμμισμένο με τη φωτογραφία</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · κουμπώνει στη θέση</string>
+    <string name="depth_move_empty">Επιλέξτε μια αποκοπή παρακάτω για να την τοποθετήσετε</string>
+    <string name="depth_smaller">"Μικρότερο"</string>
+    <string name="depth_bigger">Μεγαλύτερο</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Βούρτσα προσθήκης</string>
+    <string name="depth_erase_brush">Βούρτσα διαγραφής</string>
+    <string name="depth_softness">Απαλότητα άκρων</string>
+    <string name="depth_import">Χρήση εικόνας αποκοπής</string>
+    <string name="depth_import_none">Ένα PNG με διαφανές φόντο</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · βρέθηκε άλφα</string>
+    <string name="depth_import_current">Το τρέχον υποκείμενο</string>
+    <string name="depth_import_image">"Εικόνα"</string>
+    <string name="depth_pick">Επιλογή</string>
+    <string name="depth_replace">"Αντικατάσταση"</string>
+    <string name="depth_apply">"Εφαρμογή"</string>
+    <string name="depth_saving">Αποθήκευση…</string>
+    <string name="depth_saved">Το υποκείμενο αποθηκεύτηκε</string>
+    <string name="depth_loading">Φόρτωση ταπετσαρίας…</string>
+    <string name="depth_canvas_empty">Επιλέξτε μια εικόνα αποκοπής παρακάτω ή ζωγραφίστε το υποκείμενο με την Προσθήκη</string>
+    <string name="depth_canvas_empty_auto">Πατήστε Αυτόματη αποκοπή ή επιλέξτε μια εικόνα αποκοπής παρακάτω</string>
+    <string name="depth_auto_working">Εντοπισμός υποκειμένου…</string>
+    <string name="depth_auto_none">Δεν βρέθηκε υποκείμενο. Δοκιμάστε μια εικόνα αποκοπής.</string>
+    <string name="depth_auto_failed">Η αυτόματη αποκοπή δεν λειτούργησε. Δοκιμάστε μια εικόνα αποκοπής.</string>
+    <string name="depth_no_alpha">Αυτή η εικόνα δεν έχει διαφανές φόντο. Χρησιμοποιήστε αποκοπή: αντιγράψτε το υποκείμενο στις Φωτογραφίες ή στη Συλλογή, ή αφαιρέστε το φόντο σε οποιονδήποτε επεξεργαστή</string>
+    <string name="depth_bad_image">Δεν ήταν δυνατό το άνοιγμα της εικόνας</string>
+    <string name="depth_empty_image">Αυτή η εικόνα είναι πλήρως διαφανής</string>
+    <string name="depth_error_invalid">Δεν ήταν δυνατή η αποθήκευση του υποκειμένου. Δοκιμάστε ξανά</string>
+    <string name="depth_error_empty">Δεν έχει επιλεγεί τίποτα. Προσθέστε πρώτα μέρος της φωτογραφίας</string>
+    <string name="depth_error_stale">Η ταπετσαρία άλλαξε κατά την επεξεργασία. Ανοίξτε ξανά την Επεξεργασία υποκειμένου</string>
+    <string name="depth_error_unsupported">Το βάθος απαιτεί φωτογραφία ως ταπετσαρία οθόνης κλειδώματος</string>
+    <string name="depth_error_service">Το SystemUI δεν ανταποκρίθηκε. Δοκιμάστε ξανά</string>
+</resources>

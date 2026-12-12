@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Workbench</string>
+    <string name="workbench_settings_summary">Hanggang limang kamakailang app sa iisang screen</string>
+    <string name="workbench_feature">Workbench</string>
+    <string name="workbench_feature_summary">Gamitin nang sabay ang mga kamakailang app sa iisang screen</string>
+    <string name="workbench_stage_off">Naka-off ang Workbench</string>
+    <string name="workbench_stage_left">Strip sa kaliwa</string>
+    <string name="workbench_stage_top">Strip sa itaas</string>
+    <string name="workbench_stage_flat">Payak na maliliit na window</string>
+    <string name="workbench_stage_clipped">Naputol na maliliit na window</string>
+    <string name="workbench_stage_tilted">Nakatagilid na maliliit na window</string>
+    <string name="workbench_layout">Default na layout</string>
+    <string name="workbench_layout_left">Sa kaliwa</string>
+    <string name="workbench_layout_left_summary">Maliliit na window sa hanay</string>
+    <string name="workbench_layout_top">Sa itaas</string>
+    <string name="workbench_layout_top_summary">Maliliit na window sa hilera</string>
+    <string name="workbench_windows">Maliliit na window</string>
+    <string name="workbench_windows_flat">Patag</string>
+    <string name="workbench_windows_clipped">Naputol</string>
+    <string name="workbench_windows_tilted">Nakatagilid</string>
+    <string name="workbench_ways_in">Mga paraan ng pagpasok</string>
+    <string name="workbench_recents_menu">Menu ng Mga Kamakailan</string>
+    <string name="workbench_recents_menu_summary">Ipadala sa workbench mula sa menu ng app</string>
+    <string name="workbench_tile_title">Tile sa mabilisang setting</string>
+    <string name="workbench_tile_summary">Isang tile ng Workbench sa mabilisang setting</string>
+    <string name="workbench_shortcut_title">Shortcut sa home screen</string>
+    <string name="workbench_shortcut_summary">Isang icon ng Workbench sa home screen</string>
+    <string name="workbench_shortcut_unavailable">Hindi kayang i-pin ng launcher na ito ang mga shortcut</string>
+    <string name="workbench_add">Idagdag</string>
+    <string name="workbench_added">Nadagdagan</string>
+    <string name="workbench_tile_adding">Idinadagdag ang Workbench sa mabilisang setting</string>
+    <string name="workbench_shortcut_off">Naka-off ang workbench</string>
+    <string name="workbench_shortcut_request">Piliin kung saan ilalagay ang shortcut ng Workbench</string>
+    <string name="workbench_add_failed">Hindi naidagdag sa ganoong paraan</string>
+    <string name="workbench_save_failed">Hindi na-save ang setting na iyon ng Workbench</string>
+</resources>

@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Tant que le capteur de proximité est couvert, l\'écran ne s\'allume pas et ignore les contacts</string>
     <string name="screen_on_time_title">Temps d\'écran allumé</string>
     <string name="screen_on_time_summary">Affiche le temps d\'écran allumé depuis la dernière charge complète sur l\'écran de verrouillage pendant la recharge et sur la vignette Économiseur de batterie</string>
+    <string name="lockscreen_shortcut_swipe_title">Glisser vers le haut sur les raccourcis</string>
+    <string name="lockscreen_shortcut_swipe_summary">Faites glisser un raccourci de l\'écran de verrouillage vers le haut pour l\'utiliser</string>
+    <string name="lockscreen_tap_ambient_title">Appuyer pour afficher l\'écran permanent</string>
+    <string name="lockscreen_tap_ambient_summary">Un appui pendant que l\'écran est éteint affiche l\'écran permanent au lieu de réveiller le téléphone</string>
+    <string name="lock_category_unlock">Déverrouillage</string>
+    <string name="unlock_to_home_title">Après le déverrouillage</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Revenir à la dernière application</item>
+        <item>Revenir à l\'accueil après un code PIN, un schéma ou un mot de passe</item>
+        <item>Toujours revenir à l\'accueil</item>
+    </string-array>
 </resources>

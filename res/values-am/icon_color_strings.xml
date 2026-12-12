@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">የአዶ ቀለሞች</string>
+    <string name="icon_colors_default">"ነባሪ"</string>
+    <string name="icon_colors_accent">ማድመቂያ</string>
+    <string name="icon_colors_custom">ብጁ</string>
+    <string name="icon_colors_wallpaper">"ልጣፍ"</string>
+    <string name="icon_colors_app">ነጭ መተግበሪያ</string>
+    <string name="icon_colors_lock">"ማያ ገጽ ቁልፍ"</string>
+    <string name="icon_colors_lock_summary">በማያ ገጽ ቁልፍ ላይ ያሉ አዶዎች፣ የአገልግሎት ሰጪ ስም እና ባትሪ</string>
+    <string name="icon_colors_shade">የሁኔታ ራስጌ</string>
+    <string name="icon_colors_shade_summary">ሰዓት፣ አዶዎች እና ባትሪ ከፈጣን ቅንብሮች በላይ</string>
+    <string name="icon_colors_warnings">የባትሪ ማስጠንቀቂያዎች</string>
+    <string name="icon_colors_warnings_summary">ሲሞላ አረንጓዴ፣ ሲያንስ ቀይ፣ ቆጣቢ ሲሆን ቢጫ</string>
+    <string name="icon_colors_hue">"የቀለም ድባብ"</string>
+    <string name="icon_colors_pick">ማንኛውንም ቀለም ይምረጡ</string>
+    <string name="icon_colors_pick_summary">ማንኛውም ቀለም ይሰራል። ጨለማ እና ብርሃናማ አሞሌዎች እያንዳንዳቸው ለማንበብ ቀላል የሆነ የዚሁ ጥላ ያገኛሉ።</string>
+    <string name="icon_colors_parts">እነዚህን ቀለም ቀባ</string>
+    <string name="icon_colors_clock">"ሰዓት"</string>
+    <string name="icon_colors_notifications">"ማሳወቂያዎች"</string>
+    <string name="icon_colors_signal">የሞባይል ሲግናል</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"ባትሪ"</string>
+    <string name="icon_colors_other">ሌሎች አዶዎች</string>
+    <string name="icon_colors_traffic">የኔትወርክ ትራፊክ</string>
+    <string name="icon_colors_note">ወዲያውኑ ይተገበራል፣ የSystemUI ዳግም ማስጀመር አያስፈልግም። ሲግናል እና Wi-Fi በሲግናል እና Wi-Fi አዶዎች ስር የተመረጠውን ዘይቤ ይይዛሉ።</string>
+</resources>

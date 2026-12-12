@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">സിഗ്നൽ &amp; Wi-Fi ഐക്കണുകൾ</string>
+    <string name="remixer_signal_icon">മൊബൈൽ സിഗ്നൽ</string>
+    <string name="remixer_wifi_icon">"വൈഫൈ"</string>
+    <string name="remixer_icon_deck_signal">സിഗ്നൽ</string>
+    <string name="remixer_icon_style_stock">സ്റ്റോക്ക്</string>
+    <string name="remixer_icon_style_signal_deck">സിഗ്നൽ ഡെക്ക്</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi ഡെക്ക്</string>
+    <string name="remixer_icon_style_deck_description">%1$s ഡെക്ക്: %2$s</string>
+    <string name="remixer_icon_style_previous">മുൻ ശൈലി</string>
+    <string name="remixer_icon_style_next">അടുത്ത ശൈലി</string>
+    <string name="remixer_icon_style_matched">ചേരുന്ന ജോഡി</string>
+    <string name="remixer_icon_style_mixed">മിക്സ് &amp; മാച്ച്</string>
+    <string name="remixer_icon_style_link">സിഗ്നലും Wi-Fiയും ഒരുപോലെ നിലനിർത്തുക</string>
+    <string name="remixer_icon_style_unlink">സിഗ്നൽ, Wi-Fi ശൈലികൾ കൂട്ടിച്ചേർക്കുക</string>
+    <string name="remixer_icon_style_level">ശക്തി %1$d</string>
+    <string name="remixer_icon_style_weaker">ദുർബലമായ സിഗ്നൽ</string>
+    <string name="remixer_icon_style_stronger">ശക്തമായ സിഗ്നൽ</string>
+    <string name="remixer_icon_style_no_internet">ഇന്റർനെറ്റ് ഇല്ലെന്ന് കാണിക്കുക</string>
+    <string name="remixer_icon_style_apply">"ബാധകമാക്കുക"</string>
+    <string name="remixer_icon_style_applied">പ്രയോഗിച്ചു</string>
+    <string name="remixer_icon_style_restart_title">System UI പുനരാരംഭിക്കണോ?</string>
+    <string name="remixer_icon_style_restart_message">പുതിയ ഐക്കണുകൾ ലോഡ് ചെയ്യാൻ സ്റ്റാറ്റസ് ബാർ പുനരാരംഭിക്കും.</string>
+    <string name="remixer_icon_style_sims_title">പ്രത്യേക SIM ഐക്കണുകൾ</string>
+    <string name="remixer_icon_style_sims_summary">Android-ന്റെ അടുക്കിയ ഐക്കണിന് പകരം ഓരോ SIMനും നിങ്ങളുടെ ശൈലിയിൽ സ്വന്തം ഐക്കൺ ലഭിക്കും</string>
+    <string name="remixer_icon_style_restart">"റീസ്റ്റാർട്ട് ചെയ്യൂ"</string>
+    <string name="remixer_icon_style_failed">ഐക്കണുകൾ മാറ്റാനായില്ല</string>
+</resources>

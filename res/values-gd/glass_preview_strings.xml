@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">Pàipear-balla</string>
+    <string name="glass_preview_background_light">Soilleir</string>
+    <string name="glass_preview_buttons">Putanan</string>
+</resources>

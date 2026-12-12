@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Delovna miza</string>
+    <string name="workbench_settings_summary">Do pet nedavnih aplikacij na enem zaslonu</string>
+    <string name="workbench_feature">Delovna miza</string>
+    <string name="workbench_feature_summary">Uporabi nedavne aplikacije skupaj na enem zaslonu</string>
+    <string name="workbench_stage_off">Delovni prostor je izklopljen</string>
+    <string name="workbench_stage_left">Trak na levi</string>
+    <string name="workbench_stage_top">Trak na vrhu</string>
+    <string name="workbench_stage_flat">Ploska majhna okna</string>
+    <string name="workbench_stage_clipped">Obrezana majhna okna</string>
+    <string name="workbench_stage_tilted">Nagnjena majhna okna</string>
+    <string name="workbench_layout">Privzeta postavitev</string>
+    <string name="workbench_layout_left">Na levi</string>
+    <string name="workbench_layout_left_summary">Majhna okna v stolpcu</string>
+    <string name="workbench_layout_top">Na vrhu</string>
+    <string name="workbench_layout_top_summary">Majhna okna v vrsti</string>
+    <string name="workbench_windows">Majhna okna</string>
+    <string name="workbench_windows_flat">Ploščato</string>
+    <string name="workbench_windows_clipped">Obrezana</string>
+    <string name="workbench_windows_tilted">Nagnjena</string>
+    <string name="workbench_ways_in">Načini vstopa</string>
+    <string name="workbench_recents_menu">Meni nedavnih</string>
+    <string name="workbench_recents_menu_summary">Pošlji v delovni prostor iz menija aplikacije</string>
+    <string name="workbench_tile_title">Ploščica hitrih nastavitev</string>
+    <string name="workbench_tile_summary">Ploščica delovnega prostora v hitrih nastavitvah</string>
+    <string name="workbench_shortcut_title">Bližnjica na začetnem zaslonu</string>
+    <string name="workbench_shortcut_summary">Ikona delovnega prostora na začetnem zaslonu</string>
+    <string name="workbench_shortcut_unavailable">Ta začetni zaslon ne podpira pripenjanja bližnjic</string>
+    <string name="workbench_add">Dodaj</string>
+    <string name="workbench_added">Dodano</string>
+    <string name="workbench_tile_adding">Dodajanje delovnega prostora v hitre nastavitve</string>
+    <string name="workbench_shortcut_off">Delovni prostor je izklopljen</string>
+    <string name="workbench_shortcut_request">Izberi, kam dati bližnjico delovnega prostora</string>
+    <string name="workbench_add_failed">Tega načina vstopa ni bilo mogoče dodati</string>
+    <string name="workbench_save_failed">Te nastavitve Workbencha ni bilo mogoče shraniti</string>
+</resources>

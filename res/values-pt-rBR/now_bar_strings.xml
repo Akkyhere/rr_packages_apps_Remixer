@@ -107,4 +107,11 @@
     <string name="now_bar_show_page_summary">Música e vídeo, timers, chamadas e muito mais</string>
     <string name="now_bar_where">Onde mais</string>
     <string name="now_bar_pin_change">"Mudar"</string>
+    <string name="now_bar_modes">Não perturbe e modos</string>
+    <string name="now_bar_modes_summary">O modo ativo e quando ele termina</string>
+    <string name="now_bar_above_fingerprint">Acima do sensor de impressão digital</string>
+    <string name="now_bar_above_fingerprint_summary">Mantém a barra livre do ícone de impressão digital</string>
+    <string name="now_bar_show_activities">Atividades</string>
+    <string name="now_bar_show_live">Ao vivo</string>
+    <string name="now_bar_show_device">"Dispositivo"</string>
 </resources>

@@ -3,4 +3,23 @@
     <string name="volume_page_title">ଭଲ୍ୟୁମ ପ୍ୟାନେଲ</string>
     <string name="volume_page_summary">ନିଅନ, ଗ୍ଲାସ, ପିଲ୍ କିମ୍ବା କ୍ଲାସିକ RR</string>
     <string name="volume_timeout_title">ଏହା ପରେ ଲୁଚାନ୍ତୁ</string>
+    <string name="volume_previous">ପୂର୍ବ ଲୁକ</string>
+    <string name="volume_next">ପରବର୍ତ୍ତୀ ଲୁକ</string>
+    <string name="volume_try">ପରୀକ୍ଷା କରନ୍ତୁ</string>
+    <string name="volume_chip_left">"ବାମ"</string>
+    <string name="volume_chip_ringer">ରିଙ୍ଗର</string>
+    <string name="volume_chip_ticks">ଟିକ୍ସ</string>
+    <string name="volume_chip_percent">ପ୍ରତିଶତ</string>
+    <string-array name="volume_style_descriptions">
+        <item>ଷ୍ଟକ ପ୍ୟାନେଲ</item>
+        <item>ଗାଢ଼, ଝଲମଲ ଆକ୍ସେଣ୍ଟ ଧାର ସହିତ</item>
+        <item>ଫ୍ରୋଷ୍ଟେଡ ଏବଂ ଆରପାର ଦେଖାଯାଉଥିବା</item>
+        <item>ଗୋଟିଏ ପ୍ରଶସ୍ତ ପିଲ, ଯାହାକୁ ଟାଣିପାରିବେ, ହ୍ୟାଣ୍ଡଲ ନାହିଁ</item>
+        <item>ଉପରେ, ଆକ୍ସେଣ୍ଟ ବାର ସହିତ</item>
+        <item>Bento କ୍ୱିକ ସେଟିଂସ ସହିତ ମେଳ ଖାଏ</item>
+        <item>Shapes କ୍ୱିକ ସେଟିଂସ ସହିତ ମେଳ ଖାଏ</item>
+        <item>ପତଳା ଧାର ଏବଂ ଲାଇନ ଆଇକନ</item>
+        <item>ରିଙ୍ଗର ଏବଂ ସ୍ଲାଇଡର ଦୁଇ ଶେଡରେ</item>
+        <item>ସଲିଡ, ନରମ ଧାର ସହିତ</item>
+    </string-array>
 </resources>

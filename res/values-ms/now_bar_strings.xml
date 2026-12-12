@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Tukar"</string>
     <string name="now_bar_glance_settings">Tetapan aplikasi Google</string>
     <string name="now_bar_glance_settings_summary">Tempat Pada Sekilas Pandang dan Sukannya disediakan, apabila aplikasi Google menawarkannya pada peranti ini</string>
+    <string name="now_bar_modes">Jangan Ganggu dan mod</string>
+    <string name="now_bar_modes_summary">Mod yang sedang aktif dan bila ia tamat</string>
+    <string name="now_bar_above_fingerprint">Di atas penderia cap jari</string>
+    <string name="now_bar_above_fingerprint_summary">Memastikan bar kekal bersih daripada ikon cap jari</string>
+    <string name="now_bar_show_activities">Aktiviti</string>
+    <string name="now_bar_show_live">Langsung</string>
+    <string name="now_bar_show_device">"Peranti"</string>
 </resources>

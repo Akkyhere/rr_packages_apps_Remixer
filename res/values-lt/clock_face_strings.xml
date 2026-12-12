@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Perkrauti užrakinimo ekraną?</string>
     <string name="clock_faces_restart_message">Perjungiant tarp sistemos laikrodžio ir pasirinktinių stilių SystemUI bus paleista iš naujo. Ekranas sekundei užges.</string>
     <string name="clock_faces_note">Peržiūras SystemUI piešia ant jūsų užrakinimo ekrano fono. Spalva, dydis ir padėtis iš karto pakeičia užrakinimo ekraną.</string>
+    <string name="clock_faces_grid">Tinklelio laikrodžiai</string>
+    <string name="clock_faces_grid_tower">Data virš vienos aukštos eilutės.</string>
+    <string name="clock_faces_grid_pillar">Valanda virš minutės. Minutė įgauna antrosios spalvą.</string>
+    <string name="clock_faces_grid_stagger">Keturi skaitmenys, dešinė pora pakelta 46 dp.</string>
+    <string name="clock_faces_grid_block">Kaip Tower, bet be dvitaškio ir su kvadratiniais kampais.</string>
+    <string name="clock_faces_grid_gala">Valandos virš minučių plačiais serifiniais skaitmenimis.</string>
+    <string name="clock_faces_grid_column">Keturi sukrauti skaitmenys su data viduryje.</string>
+    <string name="clock_faces_grid_marquee">Data virš didelio centruoto laiko.</string>
+    <string name="clock_faces_grid_ledger">Data, informacijos eilutė ir laikas, visi vienoje pusėje.</string>
+    <string name="clock_faces_grid_stack">Valanda virš minutės vienoje pusėje.</string>
+    <string name="clock_faces_grid_ticker">Viena eilutė: laikas, diena ir informacija bei didelė lengva data.</string>
+    <string name="clock_faces_grid_card">Diena ir informacija, tada laikas ir didelė data.</string>
+    <string name="clock_faces_color_hue">"Atspalvis"</string>
+    <string name="clock_faces_brightness">"Šviesumas"</string>
+    <string name="clock_faces_brightness_value">Ryškumas · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Tekstas"</string>
+    <string name="clock_faces_weight">Storis</string>
+    <string name="clock_faces_weight_value">Storis · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Storis · Šrifto nustatymas</string>
+    <string name="clock_faces_weight_drawn">Storis nustato nubrėžtų skaitmenų linijos plotį.</string>
+    <string name="clock_faces_typeface">Šriftas</string>
+    <string name="clock_faces_grid_size_hint">Stulpeliai × eilutės užrakinimo ekrano tinklelyje</string>
+    <string name="clock_faces_grid_position">Padėtis</string>
+    <string name="clock_faces_grid_left">"Kairė"</string>
+    <string name="clock_faces_grid_center">Centras</string>
+    <string name="clock_faces_grid_right">"Dešinė"</string>
+    <string name="clock_faces_info">Informacijos eilutė</string>
+    <string name="clock_faces_info_off">"Išjungta"</string>
+    <string name="clock_faces_info_own">Jūsų tekstas</string>
+    <string name="clock_faces_info_countdown">Atgalinis skaičiavimas</string>
+    <string name="clock_faces_info_text">"Tekstas"</string>
+    <string name="clock_faces_info_text_empty">Palieskite, kad parašytumėte eilutę po laikrodžiu</string>
+    <string name="clock_faces_info_label">Etiketė</string>
+    <string name="clock_faces_info_label_empty">"Nėra"</string>
+    <string name="clock_faces_info_date">"Data"</string>
+    <string name="clock_faces_info_date_empty">Pasirinkite dieną, iki kurios skaičiuoti</string>
+    <string name="clock_faces_give_way">Palikti vietos pranešimams</string>
+    <string name="clock_faces_give_way_summary">Susitraukia, kai rodomi pranešimai ar medijos grotuvas, ir slenka į visada įjungtą ekraną</string>
+    <string name="clock_faces_give_way_size">Dydis su pranešimais</string>
+    <string name="clock_faces_give_way_size_value">Dydis su pranešimais · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Tinklelio laikrodžiai persijungia į kitą trumpesnį dydį, jei tokį turi.</string>
+    <string name="clock_faces_aod_title">Visada įjungto ekrano veidas</string>
+    <string name="clock_faces_aod_same">Toks pat kaip užrakinimo ekrane</string>
+    <string name="clock_faces_aod_same_desc">Jūsų užrakinimo ekrano veidas, taip kaip jį piešia visada įjungtas ekranas</string>
+    <string name="clock_faces_aod_system">Sistemos laikrodis išlaiko savo visada įjungto ekrano išvaizdą. Norėdami naudoti pasirinktinį veidą, pasirinkite Laikrodžio veidai.</string>
+    <string name="clock_faces_aod_note">Kiekvienas veidas piešiamas taip, kaip jį rodo visada įjungtas ekranas: baltas ir šiek tiek prigesintas. Dydį, poziciją, storį ir informacijos eilutę nustato Laikrodžio veidai. Veidas keičiasi, kai ekranas pereina į visada įjungtą režimą, ir grįžta, kai ekranas pažadinamas.</string>
 </resources>

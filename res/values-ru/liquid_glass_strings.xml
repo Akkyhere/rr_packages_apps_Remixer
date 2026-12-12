@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Сплошной при экономии заряда</string>
     <string name="liquid_glass_battery_saver_summary">Отключает стекло, пока включена экономия заряда</string>
     <string name="liquid_glass_footer">Стекло также отключается, когда телефон сильно нагрет.</string>
+    <string name="liquid_glass_island_title">RR Island</string>
+    <string name="liquid_glass_island_summary">Жестовая панель и её карточки, когда вид острова — «Стекло»</string>
+    <string name="liquid_glass_folders_title">Папки на главном экране</string>
+    <string name="liquid_glass_folders_summary">Папки, когда они открыты</string>
+    <string name="liquid_glass_folder_cards_title">Карточки папок на главном экране</string>
+    <string name="liquid_glass_folder_cards_summary">Закрытые папки на главном экране и в доке</string>
+    <string name="liquid_glass_folder_cards_category">Карточки папок</string>
+    <string name="liquid_glass_folder_card_opacity_title">Непрозрачность</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Насколько карточки закрывают обои, со стеклом или без него</string>
 </resources>

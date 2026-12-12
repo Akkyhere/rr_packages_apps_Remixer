@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"アイコン"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel クラシック</string>
+    <string name="remixer_now_playing_classic_tag">旧 Pixel</string>
+    <string name="remixer_now_playing_art">アルバムアート</string>
+    <string name="remixer_now_playing_art_tag">曲のジャケット画像</string>
+    <string name="remixer_now_playing_island">アイランドでも使用</string>
+    <string name="remixer_now_playing_island_summary">ピルの先頭とカードの画像</string>
+    <string name="remixer_now_playing_note">アルバムアートは、一致するたびに少し遅れて表示されます。届くまでの間、または曲にジャケット画像がない場合は、Pixel 2026 のアイコンが表示されます。</string>
+</resources>

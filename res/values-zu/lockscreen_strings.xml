@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Ngenkathi inzwa yokusondela imbozwe, isikrini asivuki futhi asiphenduli ekuthintweni</string>
     <string name="screen_on_time_title">Isikhathi sesikrini esivulekile</string>
     <string name="screen_on_time_summary">Bonisa isikhathi sesikrini esivulekile kusukela ekushajweni okugcwele okwamanje esikrinini sokukhiya lapho ushaja nasethayeleni le-Battery Saver</string>
+    <string name="lockscreen_shortcut_swipe_title">Swayipha phezulu kwizinqamuleli</string>
+    <string name="lockscreen_shortcut_swipe_summary">Hudula inqamuleli yesikrini sokukhiya phezulu ukuze uyisebenzise</string>
+    <string name="lockscreen_tap_ambient_title">Thinta ukuze ubonise i-ambient</string>
+    <string name="lockscreen_tap_ambient_summary">Ukuthinta lapho isikrini sicimile kubonisa isikrini se-ambient esikhundleni sokuvusa ifoni</string>
+    <string name="lock_category_unlock">Ukuvula</string>
+    <string name="unlock_to_home_title">Ngemva kokuvula</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Buyela ohlelweni lokusebenza lokugcina</item>
+        <item>Hamba ekhaya ngemva kwePIN, iphethini noma iphasiwedi</item>
+        <item>Hamba ekhaya njalo</item>
+    </string-array>
 </resources>

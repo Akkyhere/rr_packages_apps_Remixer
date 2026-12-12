@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Dybdebakgrunn</string>
+    <string name="depth_summary">Plasser motivet i bildet foran klokken</string>
+    <string name="depth_use">Bruk dybdebakgrunn</string>
+    <string name="depth_stage_description">Forhåndsvisning av låseskjermen. Trykk for å spille av vekkingen igjen</string>
+    <string name="depth_remix">Remiks det</string>
+    <string name="depth_wake">Vekking</string>
+    <string name="depth_tilt_stepper">Vipp <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Mindre vipping</string>
+    <string name="depth_tilt_more">Mer vipping</string>
+    <string name="depth_live">Direkte</string>
+    <string name="depth_legend_clock">"Klokke"</string>
+    <string name="depth_legend_subject">Motiv</string>
+    <string name="depth_legend_wall">Vegg</string>
+    <string name="depth_legend_unit">dp ved full vipping</string>
+    <string name="depth_clock">"Klokke"</string>
+    <string name="depth_clock_summary">Hvilken som helst klokke på låseskjermen, tilpasset motivet</string>
+    <string name="depth_clock_behind">Bak motivet</string>
+    <string name="depth_tag_depth">Dybde</string>
+    <string name="depth_tag_yours">Egen</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · foran</string>
+    <string name="depth_adjust">Juster klokke</string>
+    <string name="depth_adjust_none">Der ansiktet vanligvis står</string>
+    <string name="depth_adjust_down">ned <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">opp <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">høyre <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">venstre <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Ferdig"</string>
+    <string name="depth_adjust_size">"Størrelse"</string>
+    <string name="depth_adjust_fit">Tilpass til motiv</string>
+    <string name="depth_adjust_canvas">Klokke på låseskjermen. Dra for å flytte den, eller dra hjørnehåndtaket for å endre størrelse</string>
+    <string name="depth_adjust_move_up">Flytt klokken opp</string>
+    <string name="depth_adjust_move_down">Flytt klokken ned</string>
+    <string name="depth_adjust_move_left">Flytt klokken til venstre</string>
+    <string name="depth_adjust_move_right">Flytt klokken til høyre</string>
+    <string name="depth_framing_stacked">Stablet</string>
+    <string name="depth_framing_framed">Innrammet</string>
+    <string name="depth_framing_in_front">Foran</string>
+    <string name="depth_depth">Dybde</string>
+    <string name="depth_tilt">3D-vipping</string>
+    <string name="depth_tilt_summary">Gyroskopet flytter klokken bak motivet</string>
+    <string name="depth_tilt_value">klokke ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Av"</string>
+    <string name="depth_tilt_subtle">Subtil</string>
+    <string name="depth_tilt_strong">Sterk</string>
+    <string name="depth_fade">Nedtoning nederst</string>
+    <string name="depth_fade_summary">Blander motivet inn i widgetområdet · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Av · motivet går til bunnen</string>
+    <string name="depth_opacity">Motivets synlighet</string>
+    <string name="depth_opacity_summary">Senk den for å la klokken skinne gjennom · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Bevegelse</string>
+    <string name="depth_aod_reveal">AOD-avsløring</string>
+    <string name="depth_aod_reveal_summary">Motivet vises som dempet tekst med en aksentstrek; vekking avslører bildet rundt det</string>
+    <string name="depth_unlock_lift">Låseløft</string>
+    <string name="depth_unlock_lift_summary">Utklippet løfter seg og tones ut når du låser opp</string>
+    <string name="depth_subject">Motiv</string>
+    <string name="depth_subject_ready">Klipp ut for denne bakgrunnen</string>
+    <string name="depth_subject_stale">Klipp for en eldre bakgrunn</string>
+    <string name="depth_subject_none">Velg et utklippsbilde</string>
+    <string name="depth_remove">Fjern motiv</string>
+    <string name="depth_remove_summary">Låseskjermen går tilbake til det vanlige bildet</string>
+    <string name="depth_remove_title">Fjerne motivet?</string>
+    <string name="depth_remove_message">Dybdebakgrunn slås av til du klipper ut et motiv igjen.</string>
+    <string name="depth_footer">Widgets, Now Bar og varsler ligger alltid over motivet. Motivet tones ut når du drar ned skyggen.</string>
+    <string name="depth_notice_none_title">Velg et motiv først</string>
+    <string name="depth_notice_none">Klipp motivet ut av låseskjermbildet ditt for å plassere det foran klokken.</string>
+    <string name="depth_notice_stale_title">Bakgrunnen er endret.</string>
+    <string name="depth_notice_stale">Klipp ut motivet på nytt.</string>
+    <string name="depth_notice_unsupported_title">Dybde er ikke tilgjengelig</string>
+    <string name="depth_notice_service_title">Kunne ikke laste låseskjermen</string>
+    <string name="depth_retry">"Prøv på nytt"</string>
+    <string name="depth_studio_title">Rediger motiv</string>
+    <string name="depth_share_label">Angi som dybdemotiv</string>
+    <string name="depth_studio_canvas">Motivredigering. Dra håndtaket for å sammenligne før og etter</string>
+    <string name="depth_close">Lukk</string>
+    <string name="depth_reset">"Tilbakestill"</string>
+    <string name="depth_before">Før</string>
+    <string name="depth_after">Etter</string>
+    <string name="depth_tool_auto">Automatisk klipp</string>
+    <string name="depth_tool_add">Legg til</string>
+    <string name="depth_tool_erase">"Slett"</string>
+    <string name="depth_tool_soft">Mykhet</string>
+    <string name="depth_tool_move">"Flytt"</string>
+    <string name="depth_tool_undo">"Angre"</string>
+    <string name="depth_move_hint">Dra for å justere</string>
+    <string name="depth_lined_up">Justert etter bildet</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · fester seg til plass</string>
+    <string name="depth_move_empty">Velg et utklipp nedenfor for å plassere det</string>
+    <string name="depth_smaller">"Mindre"</string>
+    <string name="depth_bigger">Større</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Legg til pensel</string>
+    <string name="depth_erase_brush">Viskepensel</string>
+    <string name="depth_softness">Kantmykhet</string>
+    <string name="depth_import">Bruk et utklippsbilde</string>
+    <string name="depth_import_none">En PNG med gjennomsiktig bakgrunn</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa funnet</string>
+    <string name="depth_import_current">Gjeldende motiv</string>
+    <string name="depth_import_image">"Bilde"</string>
+    <string name="depth_pick">Velg</string>
+    <string name="depth_replace">"Erstatt"</string>
+    <string name="depth_apply">"Bruk"</string>
+    <string name="depth_saving">Lagrer…</string>
+    <string name="depth_saved">Motiv lagret</string>
+    <string name="depth_loading">Laster bakgrunnen…</string>
+    <string name="depth_canvas_empty">Velg et utklippsbilde nedenfor, eller mal motivet med Legg til</string>
+    <string name="depth_canvas_empty_auto">Trykk Automatisk klipp, eller velg et utklippsbilde nedenfor</string>
+    <string name="depth_auto_working">Finner motivet…</string>
+    <string name="depth_auto_none">Fant ikke noe motiv. Prøv et utklippsbilde.</string>
+    <string name="depth_auto_failed">Automatisk klipp fungerte ikke. Prøv et utklippsbilde.</string>
+    <string name="depth_no_alpha">Dette bildet har ingen gjennomsiktig bakgrunn. Bruk et utklipp: kopier motivet i Bilder eller Galleri, eller fjern bakgrunnen i en hvilken som helst redigerer</string>
+    <string name="depth_bad_image">Kunne ikke åpne bildet</string>
+    <string name="depth_empty_image">Bildet er helt gjennomsiktig</string>
+    <string name="depth_error_invalid">Kunne ikke lagre motivet. Prøv igjen</string>
+    <string name="depth_error_empty">Ingenting er valgt. Legg til litt av bildet først</string>
+    <string name="depth_error_stale">Bakgrunnen endret seg mens du redigerte. Åpne Rediger motiv på nytt</string>
+    <string name="depth_error_unsupported">Dybde krever et bilde som låseskjermbakgrunn</string>
+    <string name="depth_error_service">SystemUI svarte ikke. Prøv igjen</string>
+</resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Herlaai die sluitskerm?</string>
     <string name="clock_faces_restart_message">Wisselings tussen die stelselklok en pasgemaakte gesigte herlaai SystemUI. Die skerm word vir ’n sekonde donker.</string>
     <string name="clock_faces_note">Voorskoue word deur SystemUI op jou sluitskerm-muurpapier geteken. Kleur, grootte en posisie verander die sluitskerm dadelik.</string>
+    <string name="clock_faces_grid">Roosterklokke</string>
+    <string name="clock_faces_grid_tower">Die datum oor een hoë lyn.</string>
+    <string name="clock_faces_grid_pillar">Uur oor minuut. Die minuut kry die tweede kleur.</string>
+    <string name="clock_faces_grid_stagger">Vier syfers, die regte paar 46 dp hoër gestel.</string>
+    <string name="clock_faces_grid_block">Soos Tower sonder dubbelpunt en met vierkantige hoeke.</string>
+    <string name="clock_faces_grid_gala">Ure oor minute in breë sierletter-syfers.</string>
+    <string name="clock_faces_grid_column">Vier gestapelde syfers met die datum in die middel.</string>
+    <string name="clock_faces_grid_marquee">Die datum oor \'n groot, gesentreerde tyd.</string>
+    <string name="clock_faces_grid_ledger">Datum, inligtingslyn en tyd, alles op een rand.</string>
+    <string name="clock_faces_grid_stack">Uur oor minuut op een rand.</string>
+    <string name="clock_faces_grid_ticker">Een ry: tyd, dag en inligting, \'n groot liggewig datum.</string>
+    <string name="clock_faces_grid_card">Dag en inligting, dan die tyd, dan \'n groot datum.</string>
+    <string name="clock_faces_color_hue">"Kleur"</string>
+    <string name="clock_faces_brightness">"Helderheid"</string>
+    <string name="clock_faces_brightness_value">Helderheid · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Teks"</string>
+    <string name="clock_faces_weight">Gewig</string>
+    <string name="clock_faces_weight_value">Gewig · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Gewig · Die gesig s\'n</string>
+    <string name="clock_faces_weight_drawn">Gewig stel die lynwydte van die getekende syfers.</string>
+    <string name="clock_faces_typeface">Lettervorm</string>
+    <string name="clock_faces_grid_size_hint">Kolomme × rye op die sluitskermrooster</string>
+    <string name="clock_faces_grid_position">Posisie</string>
+    <string name="clock_faces_grid_left">"Links"</string>
+    <string name="clock_faces_grid_center">Middel</string>
+    <string name="clock_faces_grid_right">"Regs"</string>
+    <string name="clock_faces_info">Inligtingslyn</string>
+    <string name="clock_faces_info_off">"Af"</string>
+    <string name="clock_faces_info_own">Jou teks</string>
+    <string name="clock_faces_info_countdown">Aftelling</string>
+    <string name="clock_faces_info_text">"Teks"</string>
+    <string name="clock_faces_info_text_empty">Tik om \'n lyn onder die klok te skryf</string>
+    <string name="clock_faces_info_label">Etiket</string>
+    <string name="clock_faces_info_label_empty">"Geen"</string>
+    <string name="clock_faces_info_date">"Datum"</string>
+    <string name="clock_faces_info_date_empty">Kies die dag om na te tel</string>
+    <string name="clock_faces_give_way">Maak plek vir kennisgewings</string>
+    <string name="clock_faces_give_way_summary">Krimp terwyl kennisgewings of die mediaspeler wys, en gly in die altyd-aan-vertoning</string>
+    <string name="clock_faces_give_way_size">Grootte met kennisgewings</string>
+    <string name="clock_faces_give_way_size_value">Grootte met kennisgewings · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Roosterklokke skuif af na hul volgende kleiner grootte, waar daar een is.</string>
+    <string name="clock_faces_aod_title">Altyd-aan-gesig</string>
+    <string name="clock_faces_aod_same">Dieselfde as sluitskerm</string>
+    <string name="clock_faces_aod_same_desc">Jou sluitskermgesig, soos die altyd-aan-vertoning dit teken</string>
+    <string name="clock_faces_aod_system">Die stelselklok behou sy eie altyd-aan-voorkoms. Kies \'n pasgemaakte gesig onder Klokgesigte om hier een te gebruik.</string>
+    <string name="clock_faces_aod_note">Elke gesig word geteken soos die altyd-aan-vertoning dit wys: wit en effens gedemp. Grootte, posisie, gewig en die inligtingslyn kom van Klokgesigte. Die gesig wissel in soos die skerm na altyd-aan gaan, en terug wanneer dit wakker word.</string>
 </resources>

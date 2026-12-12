@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">ხელსაწყოების პანელი</string>
     <string name="sidebar_tools_summary">ეკრანის ანაბეჭდი და ფანარი თქვენს აპებს ქვემოთ</string>
     <string name="sidebar_footer">სახელური თხელი ხაზია თქვენი აქცენტის ფერით; გადაათრიეთ კიდის გასწვრივ მის გადასატანად. ჟესტებით ნავიგაციისას ის მხოლოდ საკუთარ ნაწილს ფარავს, უკან დაბრუნება კი დანარჩენ კიდეზე მუშაობს.</string>
+    <string name="pie_category_where">სად გაიხსნება</string>
+    <string name="pie_category_look">ლუქი</string>
+    <string name="three_finger_swipe_title">სამთითიანი გადასმა ქვევით</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>მოქმედების გარეშე</item>
+        <item>"ეკრანის ანაბეჭდი"</item>
+        <item>ეკრანის ნაწილობრივი ანაბეჭდი</item>
+        <item>"ბოლოდროინდელი აპები"</item>
+        <item>წინა აპი</item>
+        <item>"ეკრანის გაყოფა"</item>
+        <item>"კამერის გახსნა"</item>
+        <item>მუსიკის დაკვრა ან პაუზა</item>
+        <item>ზარის რეჟიმის შეცვლა</item>
+        <item>"ეკრანის გამორთვა"</item>
+        <item>"ასისტენტი"</item>
+    </string-array>
 </resources>

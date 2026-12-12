@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"બદલો"</string>
     <string name="now_bar_glance_settings">Google ઍપ સેટિંગ્સ</string>
     <string name="now_bar_glance_settings_summary">At a Glance અને તેની Sports ક્યાં સેટ કરવી, જ્યારે આ ડિવાઇસ પર Google ઍપ તે ઓફર કરે</string>
+    <string name="now_bar_modes">ખલેલ પાડશો નહીં અને મોડ</string>
+    <string name="now_bar_modes_summary">ચાલુ મોડ અને તે ક્યારે પૂરો થશે</string>
+    <string name="now_bar_above_fingerprint">ફિંગરપ્રિન્ટ સેન્સરની ઉપર</string>
+    <string name="now_bar_above_fingerprint_summary">બાર ફિંગરપ્રિન્ટ આઇકનથી મુક્ત રાખે છે</string>
+    <string name="now_bar_show_activities">પ્રવૃત્તિઓ</string>
+    <string name="now_bar_show_live">લાઇવ</string>
+    <string name="now_bar_show_device">"ઉપકરણ"</string>
 </resources>

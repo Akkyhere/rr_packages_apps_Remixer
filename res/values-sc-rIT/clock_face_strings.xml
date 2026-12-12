@@ -5,4 +5,14 @@
     <string name="clock_faces_color_default">Predefinidu</string>
     <string name="clock_faces_size">Mannària</string>
     <string name="clock_faces_restart">Torra a aviare</string>
+    <string name="clock_faces_color_hue">Tonalidade</string>
+    <string name="clock_faces_brightness">Lugore</string>
+    <string name="clock_faces_text">Testu</string>
+    <string name="clock_faces_grid_position">Positzione</string>
+    <string name="clock_faces_grid_left">Manca</string>
+    <string name="clock_faces_grid_right">Dereta</string>
+    <string name="clock_faces_info_off">Istudadu</string>
+    <string name="clock_faces_info_text">Testu</string>
+    <string name="clock_faces_info_label_empty">Perunu</string>
+    <string name="clock_faces_info_date">Data</string>
 </resources>

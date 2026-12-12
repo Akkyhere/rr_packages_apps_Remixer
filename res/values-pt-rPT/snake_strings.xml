@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Cobra"</string>
+    <string name="snake_new_game">Novo jogo</string>
+    <string name="snake_level">Nível</string>
+    <string name="snake_maze">Labirinto</string>
+    <string name="snake_screen">"Ecrã"</string>
+    <string name="snake_top_score">Melhor pontuação</string>
+    <string name="snake_maze_none">Sem labirinto</string>
+    <string name="snake_maze_box">Caixa</string>
+    <string name="snake_maze_tunnel">Túnel</string>
+    <string name="snake_screen_classic">Clássico</string>
+    <string name="snake_screen_blue">"Azul"</string>
+    <string name="snake_screen_night">Noite</string>
+    <string name="snake_paused">Em pausa</string>
+    <string name="snake_continue">"Continuar"</string>
+    <string name="snake_game_over">Fim de jogo!</string>
+    <string name="snake_your_score">Sua pontuação</string>
+    <string name="snake_new_top">Nova melhor pontuação</string>
+    <string name="snake_top">Melhor <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Jogar novamente</string>
+    <string name="snake_menu">Menu</string>
+    <string name="snake_info">Nível <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Deslize no ecrã para direcionar, ou use 2 4 6 8</string>
+    <string name="snake_back">Voltar para Ring sync</string>
+    <string name="snake_key_up">Cima</string>
+    <string name="snake_key_down">Baixo</string>
+    <string name="snake_key_left">"Esquerda"</string>
+    <string name="snake_key_right">"Direita"</string>
+    <string name="snake_key_ok">OK</string>
+</resources>

@@ -65,4 +65,8 @@
         <item>Look tofauti kila unapofungua kifaa</item>
         <item>Look tofauti kila siku</item>
     </string-array>
+    <string name="looks_rename">"Badilisha jina"</string>
+    <string name="looks_part_shortcuts">Njia za mkato za skrini iliyofungwa</string>
+    <string name="looks_shortcuts_swipe">Telezesha juu au gusa na ushikilie ili kutumia</string>
+    <string name="looks_shortcuts_hold">Gusa na ushikilie ili kutumia</string>
 </resources>

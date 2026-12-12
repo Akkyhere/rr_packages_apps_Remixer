@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">앱 알림 추가</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · 눌러서 변경, 길게 눌러서 가장자리 색상 설정</string>
     <string name="haptic_remix_no_contacts">연락처에서 번호를 가져오지 못했습니다</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g>의 가장자리 조명</string>
 </resources>

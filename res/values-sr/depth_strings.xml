@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Позадина дубине</string>
+    <string name="depth_summary">Поставите објекат са фотографије испред сата</string>
+    <string name="depth_use">Користи позадину дубине</string>
+    <string name="depth_stage_description">Преглед закљученог екрана. Додирните да поновите буђење</string>
+    <string name="depth_remix">Реміксујте</string>
+    <string name="depth_wake">Буђење</string>
+    <string name="depth_tilt_stepper">Нагињање <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Мање нагињања</string>
+    <string name="depth_tilt_more">Више нагињања</string>
+    <string name="depth_live">Уживо</string>
+    <string name="depth_legend_clock">"Сат"</string>
+    <string name="depth_legend_subject">Објекат</string>
+    <string name="depth_legend_wall">Зид</string>
+    <string name="depth_legend_unit">dp при пуном нагињању</string>
+    <string name="depth_clock">"Сат"</string>
+    <string name="depth_clock_summary">Било који сат закљученог екрана, прилагођен објекту</string>
+    <string name="depth_clock_behind">Иза објекта</string>
+    <string name="depth_tag_depth">Дубина</string>
+    <string name="depth_tag_yours">Ваш</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · испред</string>
+    <string name="depth_adjust">Подеси сат</string>
+    <string name="depth_adjust_none">Где се сат обично налази</string>
+    <string name="depth_adjust_down">доле <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">горе <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">десно <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">лево <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Готово"</string>
+    <string name="depth_adjust_size">"Величина"</string>
+    <string name="depth_adjust_fit">Прилагоди објекту</string>
+    <string name="depth_adjust_canvas">Сат закљученог екрана. Превуците га да померите или превуците ћошак да промените величину</string>
+    <string name="depth_adjust_move_up">Помери сат горе</string>
+    <string name="depth_adjust_move_down">Помери сат доле</string>
+    <string name="depth_adjust_move_left">Помери сат лево</string>
+    <string name="depth_adjust_move_right">Помери сат десно</string>
+    <string name="depth_framing_stacked">Слагано</string>
+    <string name="depth_framing_framed">Уоквирен</string>
+    <string name="depth_framing_in_front">Испред</string>
+    <string name="depth_depth">Дубина</string>
+    <string name="depth_tilt">3D нагињање</string>
+    <string name="depth_tilt_summary">Жироскоп помера сат иза објекта</string>
+    <string name="depth_tilt_value">сат ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Искључено"</string>
+    <string name="depth_tilt_subtle">Суптилно</string>
+    <string name="depth_tilt_strong">Јако</string>
+    <string name="depth_fade">Доње нестајање</string>
+    <string name="depth_fade_summary">Стапа објекат са подручјем виџета · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Искључено · објекат иде до дна</string>
+    <string name="depth_opacity">Непровидност објекта</string>
+    <string name="depth_opacity_summary">Смањите је да сат прозире · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Покрет</string>
+    <string name="depth_aod_reveal">Откривање стално укљученог екрана</string>
+    <string name="depth_aod_reveal_summary">Објекат остаје као тамна линија са танком линијом акцента; буђење открива фотографију око њега</string>
+    <string name="depth_unlock_lift">Подизање при откључавању</string>
+    <string name="depth_unlock_lift_summary">Исечак се подиже и нестаје при откључавању</string>
+    <string name="depth_subject">Објекат</string>
+    <string name="depth_subject_ready">Исецање за ову позадину</string>
+    <string name="depth_subject_stale">Исецање за старију позадину</string>
+    <string name="depth_subject_none">Изаберите слику исечка</string>
+    <string name="depth_remove">Уклони објекат</string>
+    <string name="depth_remove_summary">Закључани екран се враћа на обичну фотографију</string>
+    <string name="depth_remove_title">Уклонити објекат?</string>
+    <string name="depth_remove_message">Позадина дубине се искључује док поново не исечете објекат.</string>
+    <string name="depth_footer">Виџети, Now Bar и обавештења увек остају изнад објекта. Објекат нестаје кад повучете панел.</string>
+    <string name="depth_notice_none_title">Прво изаберите објекат</string>
+    <string name="depth_notice_none">Исеците објекат са фотографије закљученог екрана да га поставите испред сата.</string>
+    <string name="depth_notice_stale_title">Позадина је промењена.</string>
+    <string name="depth_notice_stale">Поново исеците објекат.</string>
+    <string name="depth_notice_unsupported_title">Дубина није доступна</string>
+    <string name="depth_notice_service_title">Не могу да учитам закључани екран</string>
+    <string name="depth_retry">"Пробај поново"</string>
+    <string name="depth_studio_title">Уреди објекат</string>
+    <string name="depth_share_label">Постави као објекат дубине</string>
+    <string name="depth_studio_canvas">Уређивач објекта. Превуците ручицу да упоредите пре и после</string>
+    <string name="depth_close">Затвори</string>
+    <string name="depth_reset">"Ресетуј"</string>
+    <string name="depth_before">Пре</string>
+    <string name="depth_after">После</string>
+    <string name="depth_tool_auto">Аутоматско исецање</string>
+    <string name="depth_tool_add">Додај</string>
+    <string name="depth_tool_erase">"Обриши"</string>
+    <string name="depth_tool_soft">Мекоћа</string>
+    <string name="depth_tool_move">"Премести"</string>
+    <string name="depth_tool_undo">"Опозови"</string>
+    <string name="depth_move_hint">Превуците да поравнате</string>
+    <string name="depth_lined_up">Поравнато са фотографијом</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · прилагођава се</string>
+    <string name="depth_move_empty">Изаберите исечак испод да га поставите</string>
+    <string name="depth_smaller">"Мање"</string>
+    <string name="depth_bigger">Веће</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Четка за додавање</string>
+    <string name="depth_erase_brush">Четка за брисање</string>
+    <string name="depth_softness">Мекоћа ивица</string>
+    <string name="depth_import">Користи слику исечка</string>
+    <string name="depth_import_none">PNG са провидном позадином</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · пронађена провидност</string>
+    <string name="depth_import_current">Тренутни објекат</string>
+    <string name="depth_import_image">"Слика"</string>
+    <string name="depth_pick">Изабери</string>
+    <string name="depth_replace">"Замени"</string>
+    <string name="depth_apply">"Примени"</string>
+    <string name="depth_saving">Чување…</string>
+    <string name="depth_saved">Објекат сачуван</string>
+    <string name="depth_loading">Учитавање позадине…</string>
+    <string name="depth_canvas_empty">Изаберите слику исечка испод или осликајте објекат алатком Додај</string>
+    <string name="depth_canvas_empty_auto">Додирните Аутоматско исецање или изаберите слику исечка испод</string>
+    <string name="depth_auto_working">Тражење објекта…</string>
+    <string name="depth_auto_none">Објекат није пронађен. Пробајте слику исечка.</string>
+    <string name="depth_auto_failed">Аутоматско исецање није успело. Пробајте слику исечка.</string>
+    <string name="depth_no_alpha">Ова слика нема провидну позадину. Користите исечак: копирајте објекат у Photos или Gallery или уклоните позадину у било ком уређивачу</string>
+    <string name="depth_bad_image">Не могу да отворим ту слику</string>
+    <string name="depth_empty_image">Та слика је потпуно провидна</string>
+    <string name="depth_error_invalid">Не могу да сачувам објекат. Покушајте поново</string>
+    <string name="depth_error_empty">Ништа није изабрано. Прво додајте део фотографије</string>
+    <string name="depth_error_stale">Позадина је промењена док сте уређивали. Поново отворите Уреди објекат</string>
+    <string name="depth_error_unsupported">Дубина захтева фотографију као позадину закљученог екрана</string>
+    <string name="depth_error_service">SystemUI није одговорио. Покушајте поново</string>
+</resources>

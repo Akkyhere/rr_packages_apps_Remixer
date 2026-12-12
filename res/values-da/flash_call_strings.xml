@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Indgående opkald"</string>
+    <string name="flashlight_on_call_title">Blink med lommelygten ved indgående opkald</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ignorer Forstyr ikke</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Blink også når Forstyr ikke er aktiv</string>
+    <string name="flashlight_on_call_rate_title">Blinkhastighed</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Deaktiveret"</item>
+        <item>Når man ringer</item>
+        <item>Når ringetonen er tavs</item>
+        <item>Når helt lydløs (ingen ringetone eller vibration)</item>
+        <item>"Altid"</item>
+    </string-array>
+</resources>

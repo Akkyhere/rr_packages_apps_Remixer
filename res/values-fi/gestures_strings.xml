@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Työkalurivi</string>
     <string name="sidebar_tools_summary">Kuvakaappaus ja taskulamppu sovellusten alla</string>
     <string name="sidebar_footer">Kahva on ohut viiva korostusvärilläsi; vedä sitä siirtääksesi sitä pitkin reunaa. Eleohjauksella se kattaa vain oman osuutensa reunasta, ja takaisin pääsee kaikkialla muualla.</string>
+    <string name="pie_category_where">Mistä avautuu</string>
+    <string name="pie_category_look">Look</string>
+    <string name="three_finger_swipe_title">Kolmen sormen pyyhkäisy alas</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Ei toimintoa</item>
+        <item>"Kuvakaappaus"</item>
+        <item>Osittainen kuvakaappaus</item>
+        <item>"Viimeaikaiset sovellukset"</item>
+        <item>Viimeinen sovellus</item>
+        <item>"Jaettu näyttö"</item>
+        <item>"Avaa kamera"</item>
+        <item>Toista tai keskeytä musiikki</item>
+        <item>Vaihda soittoäänen tilaa</item>
+        <item>"Sammuta näyttö"</item>
+        <item>Avustaja</item>
+    </string-array>
 </resources>

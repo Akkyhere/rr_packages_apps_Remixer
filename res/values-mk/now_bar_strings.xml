@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Промени"</string>
     <string name="now_bar_glance_settings">Поставки на апликацијата Google</string>
     <string name="now_bar_glance_settings_summary">Каде се поставуваат At a Glance и неговите спортски известувања, кога Google апликацијата ги нуди на овој уред</string>
+    <string name="now_bar_modes">Не вознемирувај и режими</string>
+    <string name="now_bar_modes_summary">Активниот режим и кога завршува</string>
+    <string name="now_bar_above_fingerprint">Над сензорот за отпечатоци</string>
+    <string name="now_bar_above_fingerprint_summary">Ја чува лентата чиста од иконата за отпечаток</string>
+    <string name="now_bar_show_activities">Активности</string>
+    <string name="now_bar_show_live">Во живо</string>
+    <string name="now_bar_show_device">"Уред"</string>
 </resources>

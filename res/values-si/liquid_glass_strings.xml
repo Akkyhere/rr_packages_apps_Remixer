@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">බැටරි සේවරයේදී ඝන</string>
     <string name="liquid_glass_battery_saver_summary">බැටරි සුරැකුම ක්‍රියාත්මක වන විට වීදුරු ක්‍රියාවිරහිත කරයි</string>
     <string name="liquid_glass_footer">දුරකථනය ඉතා උණුසුම් වන විටද වීදුරු ක්‍රියාවිරහිත වේ.</string>
+    <string name="liquid_glass_island_title">RR දූපත</string>
+    <string name="liquid_glass_island_summary">දූපත් පෙනුම වීදුරු නම්, කුඩා තීරුව සහ එහි කාඩ්පත්</string>
+    <string name="liquid_glass_folders_title">මුල් පිටු තිරයේ බහාලුම්</string>
+    <string name="liquid_glass_folders_summary">විවෘත වන විට බහාලුම්</string>
+    <string name="liquid_glass_folder_cards_title">මුල් පිටු තිරයේ ෆෝල්ඩර කාඩ්පත්</string>
+    <string name="liquid_glass_folder_cards_summary">මුල් පිටු තිරයේ හා ඩොක් එකේ වැසූ ෆෝල්ඩර</string>
+    <string name="liquid_glass_folder_cards_category">ෆෝල්ඩර කාඩ්පත්</string>
+    <string name="liquid_glass_folder_card_opacity_title">අපාරදෘශ්‍යතාව</string>
+    <string name="liquid_glass_folder_card_opacity_summary">කාඩ්පත් වෝල්පේපරය කොපමණ ආවරණය කරන්නේද, වීදුරු සමඟ හෝ තොරව</string>
 </resources>

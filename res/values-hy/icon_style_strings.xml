@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Ազդանշանի և Wi-Fi պատկերակներ</string>
+    <string name="remixer_signal_icon">Բջջային ազդանշան</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Ազդանշան</string>
+    <string name="remixer_icon_style_stock">Ստանդարտ</string>
+    <string name="remixer_icon_style_signal_deck">Ազդանշանի շարք</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi շարք</string>
+    <string name="remixer_icon_style_deck_description">%1$s շարք՝ %2$s</string>
+    <string name="remixer_icon_style_previous">Նախորդ ոճը</string>
+    <string name="remixer_icon_style_next">Հաջորդ ոճը</string>
+    <string name="remixer_icon_style_matched">Համապատասխանող զույգ</string>
+    <string name="remixer_icon_style_mixed">Խառնել և համապատասխանեցնել</string>
+    <string name="remixer_icon_style_link">Պահել ազդանշանն ու Wi-Fi-ը համապատասխանեցված</string>
+    <string name="remixer_icon_style_unlink">Խառնել ազդանշանի և Wi-Fi ոճերը</string>
+    <string name="remixer_icon_style_level">Ուժգնություն %1$d</string>
+    <string name="remixer_icon_style_weaker">Թույլ ազդանշան</string>
+    <string name="remixer_icon_style_stronger">Ուժեղ ազդանշան</string>
+    <string name="remixer_icon_style_no_internet">Ցույց տալ ինտերնետ չկա</string>
+    <string name="remixer_icon_style_apply">"Կիրառել"</string>
+    <string name="remixer_icon_style_applied">Կիրառված է</string>
+    <string name="remixer_icon_style_restart_title">Վերագործարկե՞լ System UI-ը։</string>
+    <string name="remixer_icon_style_restart_message">Կարգավիճակի գոտին կվերագործարկվի նոր պատկերակները բեռնելու համար։</string>
+    <string name="remixer_icon_style_sims_title">Առանձին SIM պատկերակներ</string>
+    <string name="remixer_icon_style_sims_summary">Յուրաքանչյուր SIM ստանում է իր սեփական պատկերակը ձեր ոճով, Android-ի միացված պատկերակի փոխարեն</string>
+    <string name="remixer_icon_style_restart">"Վերագործարկել"</string>
+    <string name="remixer_icon_style_failed">Չհաջողվեց փոխել պատկերակները</string>
+</resources>

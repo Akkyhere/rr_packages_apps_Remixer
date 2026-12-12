@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Yılan"</string>
+    <string name="snake_new_game">Yeni oyun</string>
+    <string name="snake_level">Seviye</string>
+    <string name="snake_maze">Labirent</string>
+    <string name="snake_screen">"Ekran"</string>
+    <string name="snake_top_score">En yüksek skor</string>
+    <string name="snake_maze_none">Labirent yok</string>
+    <string name="snake_maze_box">Kutu</string>
+    <string name="snake_maze_tunnel">Tünel</string>
+    <string name="snake_screen_classic">Klasik</string>
+    <string name="snake_screen_blue">"Mavi"</string>
+    <string name="snake_screen_night">Gece</string>
+    <string name="snake_paused">Duraklatıldı</string>
+    <string name="snake_continue">"Devam"</string>
+    <string name="snake_game_over">Oyun bitti!</string>
+    <string name="snake_your_score">Skorunuz</string>
+    <string name="snake_new_top">Yeni en yüksek skor</string>
+    <string name="snake_top">En iyi <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Tekrar oyna</string>
+    <string name="snake_menu">"Menü"</string>
+    <string name="snake_info">Seviye <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Yönlendirmek için ekrana kaydırın veya 2 4 6 8 tuşlarını kullanın</string>
+    <string name="snake_back">Ring sync\'e dön</string>
+    <string name="snake_key_up">Yukarı</string>
+    <string name="snake_key_down">Aşağı</string>
+    <string name="snake_key_left">"Sol"</string>
+    <string name="snake_key_right">"Sağ"</string>
+    <string name="snake_key_ok">"Tamam"</string>
+</resources>

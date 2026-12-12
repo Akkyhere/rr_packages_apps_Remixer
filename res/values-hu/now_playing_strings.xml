@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Ikon"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel klasszikus</string>
+    <string name="remixer_now_playing_classic_tag">Régebbi Pixel-ek</string>
+    <string name="remixer_now_playing_art">Albumborító</string>
+    <string name="remixer_now_playing_art_tag">A dal borítója</string>
+    <string name="remixer_now_playing_island">A sziget is ezt használja</string>
+    <string name="remixer_now_playing_island_summary">A pill eleje és a kártya képe</string>
+    <string name="remixer_now_playing_note">A borítókép minden találat után egy pillanattal később jelenik meg. Amíg meg nem érkezik, vagy ha a dalnak nincs borítója, a Pixel 2026 ikon látszik helyette.</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Rắn"</string>
+    <string name="snake_new_game">Ván mới</string>
+    <string name="snake_level">Cấp độ</string>
+    <string name="snake_maze">Mê cung</string>
+    <string name="snake_screen">"Màn hình"</string>
+    <string name="snake_top_score">Điểm cao nhất</string>
+    <string name="snake_maze_none">Không có mê cung</string>
+    <string name="snake_maze_box">Hộp</string>
+    <string name="snake_maze_tunnel">Đường hầm</string>
+    <string name="snake_screen_classic">Cổ điển</string>
+    <string name="snake_screen_blue">"Lam"</string>
+    <string name="snake_screen_night">Ban đêm</string>
+    <string name="snake_paused">Đã tạm dừng</string>
+    <string name="snake_continue">"Tiếp tục"</string>
+    <string name="snake_game_over">Hết trò chơi!</string>
+    <string name="snake_your_score">Điểm của bạn</string>
+    <string name="snake_new_top">Kỷ lục mới</string>
+    <string name="snake_top">Top <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Chơi lại</string>
+    <string name="snake_menu">Menu</string>
+    <string name="snake_info">Cấp <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Vuốt trên màn hình để điều hướng, hoặc dùng 2 4 6 8</string>
+    <string name="snake_back">Quay lại Ring sync</string>
+    <string name="snake_key_up">Lên</string>
+    <string name="snake_key_down">Xuống</string>
+    <string name="snake_key_left">"Trái"</string>
+    <string name="snake_key_right">"Phải"</string>
+    <string name="snake_key_ok">OK</string>
+</resources>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Saareke</string>
+    <string name="island_summary">Live-toiminnot kameran ympärillä</string>
+    <string name="island_show">Näytä saareke</string>
+    <string name="island_preview">Esikatselu: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Kaikki"</string>
+    <string name="island_size">"Koko"</string>
+    <string name="island_pill">Kapseli</string>
+    <string name="island_pill_summary">Kuinka pitkä saareke on. 100 on oletus</string>
+    <string name="island_thickness">Paksuus</string>
+    <string name="island_thickness_summary">Kuinka korkea saareke on. Pienempi arvo tekee siitä ohuemman</string>
+    <string name="island_lens">Kameran aukko</string>
+    <string name="island_lens_summary">Kameran aukon ympärillä oleva ympyrä. 100 vastaa aukkoa, ja se pysyy peitettynä</string>
+    <string name="island_look">Look</string>
+    <string name="island_rim">Reunan väri</string>
+    <string name="island_apply">"Käytä"</string>
+    <string name="island_applied">Otettu käyttöön</string>
+    <string name="island_sweep">Pyyhkäisy</string>
+    <string name="island_surface">Pinta</string>
+    <string name="island_rim_strength">Reunan hehkun voimakkuus</string>
+    <string name="island_rim_strength_summary">Pillerin ja avatun kortin ympärillä olevan reunan voimakkuus</string>
+    <string name="island_card_density">Kortin tiheys</string>
+    <string name="island_motion">Liike ja eleet</string>
+    <string name="island_motion_summary">Kun palaat kotiin sovelluksesta</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Toinen toiminto irtoaa kuplana</string>
+    <string name="island_card_swipe">Kortin sivulle pyyhkäisy</string>
+    <string name="island_bubble_swipe">Kuplan sivulle pyyhkäisy</string>
+    <string name="island_tap_action">Napautustoiminto</string>
+    <string name="island_hold_action">Pitkän painalluksen toiminto</string>
+    <string name="island_card_timeout">Kortin automaattinen tiivistys</string>
+    <string name="island_sweep_category">Reunapyyhkäisy</string>
+    <string name="island_sweep_glow">Tilapalkin pyyhkäisyhehku</string>
+    <string name="island_sweep_glow_summary">Lyhyt reunavalon kierto valituissa saarekkeen tapahtumissa</string>
+    <string name="island_sweep_color">Pyyhkäisyn väri</string>
+    <string name="island_sweep_style">Pyyhkäisyn tyyli</string>
+    <string name="island_sweep_events">Pyyhkäisyn laukaisijat</string>
+    <string name="island_shows">Mitä näytetään</string>
+    <string name="island_shows_ringer">Soittoääni</string>
+    <string name="island_calls_messages">Puhelut ja viestit</string>
+    <string name="island_photo_first">Ensin kuva</string>
+    <string name="island_photo_first_summary">Soittajan tai lähettäjän kuva 3 s ajan, sitten sovelluksen kuvake</string>
+    <string name="island_messages_popup">Viestit ponnahdusten sijaan</string>
+    <string name="island_messages_popup_summary">Keskustelut näkyvät saarekkeessa, eivät ilmoituksena</string>
+    <string name="island_message_preview">Viestin esikatselu</string>
+    <string name="island_message_preview_summary">Näytä viestin sisältö, ei vain lähettäjää</string>
+    <string name="island_all_popups">Kaikki ponnahdusilmoitukset</string>
+    <string name="island_all_popups_summary">Ohjaa ponnahdusilmoitukset saarekkeeseen turvallisella suodattimella</string>
+    <string name="island_extras">Kortin lisätoiminnot</string>
+    <string name="island_music_art_blur">Hämärretty albumitausta</string>
+    <string name="island_music_art_blur_summary">Pehmeä kansikuvan sävy Musiikki-kortin takana</string>
+    <string name="island_charging_persistent">Pidä latauksen aikana</string>
+    <string name="island_charging_persistent_summary">Pysy tilapalkissa, kunnes irrotetaan</string>
+    <string name="island_buds_persistent">Pidä kuulokkeet saarekkeessa</string>
+    <string name="island_buds_persistent_summary">Pois: näytetään lyhyt yhdistysilmoitus; päällä: pysyy yhdistettynä</string>
+    <string name="island_battery">"Akku"</string>
+    <string name="island_calm_bars">Rauhalliset palkit</string>
+    <string name="island_calm_bars_summary">Musiikkipalkit pysyvät paikallaan albumin värissä</string>
+    <string name="island_hide_fullscreen">Piilota koko näytön sovelluksissa</string>
+    <string name="island_hide_fullscreen_summary">Pelit ja video käyttävät koko ruutua</string>
+    <string name="island_fullscreen_mode">Koko näytön toiminta</string>
+    <string name="island_hide_landscape">Piilota vaakatilassa</string>
+    <string name="island_footer">Mitään ei piirretä, kun mikään ei muutu. Ajastimet päivittyvät kerran sekunnissa, ja vain kun ne näkyvät.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Lasi</item>
+        <item>Neon</item>
+        <item>Haamu</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Tapahtumat"</item>
+        <item>Korostusväri</item>
+        <item>"Harmaa"</item>
+        <item>"Pois päältä"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dynaaminen Monet-sävy</item>
+        <item>Puhdas AMOLED-musta</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Tiivis</item>
+        <item>Vakio</item>
+        <item>Väljä</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Lentäen sisään</item>
+        <item>Nosto</item>
+        <item>Imeytys</item>
+        <item>"Pois päältä"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Älykäs (hylkää yksi, sivu useita)</item>
+        <item>Hylkää aina</item>
+        <item>Vaihda vain kortteja</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Hylkää"</item>
+        <item>Vaihda pääpillerin kanssa</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Avoin kortti</item>
+        <item>"Avaa sovellus"</item>
+        <item>Ensisijainen toiminto (toista/tauko)</item>
+        <item>Pienennä renkaaksi</item>
+        <item>"Hylkää"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Pois päältä"</item>
+        <item>"5 sekuntia"</item>
+        <item>8 sekuntia</item>
+        <item>"15 sekuntia"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Toiminta / albumin väri</item>
+        <item>Korostusväri</item>
+        <item>Prisma-spektri</item>
+        <item>Puhdas valkoinen</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Terävä (0,9 s)</item>
+        <item>Tasapainoinen (1,2 s)</item>
+        <item>Silkkinen (1,8 s)</item>
+        <item>Kaksoiskiertorata</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Uusia hälytyksiä"</item>
+        <item>Seuraa muutosta</item>
+        <item>"Ladataan"</item>
+        <item>Kortin avaus</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Piilota kaikki</item>
+        <item>Vain puhelut &amp; kriittiset hälytykset</item>
+        <item>Vain kameran haamurengas</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Musiikki"</item>
+        <item>Viesti</item>
+        <item>Ajastin</item>
+        <item>Puhelu</item>
+        <item>"Ladataan"</item>
+        <item>Pistemäärä</item>
+        <item>"Poista lukitus"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Musiikki"</item>
+        <item>"Viestit"</item>
+        <item>"Puhelut"</item>
+        <item>Ajastimet</item>
+        <item>Sekuntikello</item>
+        <item>"Näytön tallennus"</item>
+        <item>"Ladataan"</item>
+        <item>Live-tulokset</item>
+        <item>Navigointi</item>
+        <item>Live-päivitykset</item>
+        <item>Äänitys</item>
+        <item>"Poista lukitus"</item>
+        <item>Hälytysliukusäädin</item>
+        <item>Taskulamppu</item>
+        <item>"Lataukset"</item>
+        <item>Nappikuulokkeet</item>
+        <item>"Hotspot"</item>
+        <item>VPN</item>
+        <item>"Musiikintunnistus"</item>
+        <item>"Suoratoisto"</item>
+        <item>"Virta vähissä"</item>
+        <item>"Älä häiritse"</item>
+        <item>"Leikepöytä"</item>
+    </string-array>
+</resources>

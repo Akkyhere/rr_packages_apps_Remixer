@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Иконите за сигнал и Wi-Fi</string>
+    <string name="remixer_signal_icon">Мобилен сигнал</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Сигнал</string>
+    <string name="remixer_icon_style_stock">Стандардно</string>
+    <string name="remixer_icon_style_signal_deck">Сигнал палуба</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi палуба</string>
+    <string name="remixer_icon_style_deck_description">%1$s палуба: %2$s</string>
+    <string name="remixer_icon_style_previous">Претходен стил</string>
+    <string name="remixer_icon_style_next">Следен стил</string>
+    <string name="remixer_icon_style_matched">Соодветен пар</string>
+    <string name="remixer_icon_style_mixed">Мешај и спарувај</string>
+    <string name="remixer_icon_style_link">Задржи го сигналот и Wi-Fi усогласени</string>
+    <string name="remixer_icon_style_unlink">Мешај стилови за сигнал и Wi-Fi</string>
+    <string name="remixer_icon_style_level">Јачина %1$d</string>
+    <string name="remixer_icon_style_weaker">Послаб сигнал</string>
+    <string name="remixer_icon_style_stronger">Посилен сигнал</string>
+    <string name="remixer_icon_style_no_internet">Прикажи без интернет</string>
+    <string name="remixer_icon_style_apply">"Примени"</string>
+    <string name="remixer_icon_style_applied">Применето</string>
+    <string name="remixer_icon_style_restart_title">Да се рестартира SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Статусната лента ќе се рестартира за да ги вчита новите икони.</string>
+    <string name="remixer_icon_style_sims_title">Одделни икони за SIM</string>
+    <string name="remixer_icon_style_sims_summary">Секоја SIM добива своја икона во вашиот стил, наместо единствената групирана икона на Android</string>
+    <string name="remixer_icon_style_restart">"Рестартирај"</string>
+    <string name="remixer_icon_style_failed">Иконите не можеа да се променат</string>
+</resources>

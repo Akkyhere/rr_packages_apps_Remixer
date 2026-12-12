@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Prikaži vreme znotraj urnih videzov, kjer je za to prostor</string>
     <string name="remixer_weather_service">Vremenska storitev</string>
     <string name="remixer_weather_page_summary">Vremenska napoved na zaklenjenem zaslonu in kaj prikazuje</string>
+    <string name="weather_category_source">Vir</string>
 </resources>

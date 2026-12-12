@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">જગ્યા હોય એવા ઘડિયાળના ચહેરામાં હવામાન બતાવો</string>
     <string name="remixer_weather_service">હવામાન સેવા</string>
     <string name="remixer_weather_page_summary">લૉક સ્ક્રીન હવામાન અને તે શું બતાવે છે</string>
+    <string name="weather_category_source">સ્રોત</string>
 </resources>

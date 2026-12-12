@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Pepejal semasa Penjimat Bateri</string>
     <string name="liquid_glass_battery_saver_summary">Mematikan kaca semasa Penjimat Bateri dihidupkan</string>
     <string name="liquid_glass_footer">Kaca juga dimatikan apabila telefon sangat panas.</string>
+    <string name="liquid_glass_island_title">RR Island</string>
+    <string name="liquid_glass_island_summary">Pil dan kadnya, apabila gaya island ialah Kaca</string>
+    <string name="liquid_glass_folders_title">Folder skrin utama</string>
+    <string name="liquid_glass_folders_summary">Folder semasa ia dibuka</string>
+    <string name="liquid_glass_folder_cards_title">Kad folder skrin utama</string>
+    <string name="liquid_glass_folder_cards_summary">Folder tertutup pada skrin utama dan dok</string>
+    <string name="liquid_glass_folder_cards_category">Kad folder</string>
+    <string name="liquid_glass_folder_card_opacity_title">Kelegapan</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Sejauh mana kad menutupi hiasan latar, dengan atau tanpa kaca</string>
 </resources>

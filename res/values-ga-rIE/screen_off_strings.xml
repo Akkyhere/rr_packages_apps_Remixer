@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="screen_off_speed">Luas</string>
+    <string name="screen_off_speed_slow">Mall</string>
+    <string name="screen_off_equalizer">Cothromóir</string>
+    <string name="screen_off_scan">Scanadh</string>
+    <string name="screen_off_blink">Caoch</string>
+    <string name="screen_off_fade">Céimnigh amach</string>
+    <string name="screen_off_shutter">Comhla</string>
+</resources>

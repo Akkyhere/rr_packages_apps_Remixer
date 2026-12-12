@@ -37,4 +37,48 @@
     <string name="clock_faces_restart_title">Ponovo pokrenuti zaključani ekran?</string>
     <string name="clock_faces_restart_message">Prebacivanje između sistemskog sata i prilagođenih izgleda ponovo pokreće SystemUI. Ekran se na sekundu isključi.</string>
     <string name="clock_faces_note">Preglede crta SystemUI na pozadini zaključanog ekrana. Boja, veličina i položaj odmah menjaju zaključani ekran.</string>
+    <string name="clock_faces_grid">Satovi u mreži</string>
+    <string name="clock_faces_grid_tower">Datum iznad jedne visoke linije.</string>
+    <string name="clock_faces_grid_pillar">Sat iznad minuta. Minuti dobijaju drugu boju.</string>
+    <string name="clock_faces_grid_stagger">Četiri cifre, desni par postavljen 46 dp više.</string>
+    <string name="clock_faces_grid_block">Kao Tower, bez dvotačke i sa oštrim uglovima.</string>
+    <string name="clock_faces_grid_gala">Sati iznad minuta širokim serifnim ciframa.</string>
+    <string name="clock_faces_grid_column">Četiri cifre jedna iznad druge, datum u sredini.</string>
+    <string name="clock_faces_grid_marquee">Datum iznad velikog vremena u sredini.</string>
+    <string name="clock_faces_grid_ledger">Datum, informacioni red i vreme, na jednoj ivici.</string>
+    <string name="clock_faces_grid_stack">Sat iznad minuta na jednoj ivici.</string>
+    <string name="clock_faces_grid_ticker">Jedan red: vreme, dan i informacije, veliki laki datum.</string>
+    <string name="clock_faces_grid_card">Dan i informacije, vreme, pa veliki datum.</string>
+    <string name="clock_faces_brightness">"Osvetljenost"</string>
+    <string name="clock_faces_brightness_value">Osvetljenost · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Tekst"</string>
+    <string name="clock_faces_weight">Debljina</string>
+    <string name="clock_faces_weight_value">Debljina · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Debljina · Sopstvena vrednost izgleda</string>
+    <string name="clock_faces_weight_drawn">Debljina određuje širinu linija nacrtanih cifara.</string>
+    <string name="clock_faces_typeface">Vrsta fonta</string>
+    <string name="clock_faces_grid_size_hint">Kolone × redovi u mreži zaključanog ekrana</string>
+    <string name="clock_faces_grid_left">"Levo"</string>
+    <string name="clock_faces_grid_center">Sredina</string>
+    <string name="clock_faces_grid_right">"Desno"</string>
+    <string name="clock_faces_info">Informacioni red</string>
+    <string name="clock_faces_info_off">"Isključeno"</string>
+    <string name="clock_faces_info_own">Vaš tekst</string>
+    <string name="clock_faces_info_countdown">Odbrojavanje</string>
+    <string name="clock_faces_info_text">"Tekst"</string>
+    <string name="clock_faces_info_text_empty">Dodirnite da napišete red ispod sata</string>
+    <string name="clock_faces_info_label">Oznaka</string>
+    <string name="clock_faces_info_label_empty">"Ništa"</string>
+    <string name="clock_faces_info_date">"Datum"</string>
+    <string name="clock_faces_info_date_empty">Izaberite dan do kojeg se broji</string>
+    <string name="clock_faces_give_way">Napravi prostor za obaveštenja</string>
+    <string name="clock_faces_give_way_summary">Smanjuje se dok se prikazuju obaveštenja ili plejer, i klizi u uvek uključeni prikaz</string>
+    <string name="clock_faces_give_way_size">Veličina sa obaveštenjima</string>
+    <string name="clock_faces_give_way_size_value">Veličina sa obaveštenjima · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Satovi u mreži prelaze na sledeću manju veličinu, kada je ima.</string>
+    <string name="clock_faces_aod_title">Izgled uvek uključenog ekrana</string>
+    <string name="clock_faces_aod_same">Isto kao zaključani ekran</string>
+    <string name="clock_faces_aod_same_desc">Vaš izgled zaključanog ekrana, onako kako ga prikazuje uvek uključeni ekran</string>
+    <string name="clock_faces_aod_system">Sistemski sat zadržava svoj izgled za uvek uključeni ekran. Izaberite prilagođeni izgled u Izgledima sata da biste ga koristili ovde.</string>
+    <string name="clock_faces_aod_note">Svako lice je prikazano onako kako ga prikazuje ekran uvek uključen, belo i blago pritamnjeno. Veličina, položaj, debljina i informacioni red dolaze iz Satova. Lice se menja kada ekran pređe u režim uvek uključenog prikaza i vraća se pri buđenju.</string>
 </resources>

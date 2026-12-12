@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Συμπαγές σε Εξοικονόμηση μπαταρίας</string>
     <string name="liquid_glass_battery_saver_summary">Απενεργοποιεί το γυαλί όταν είναι ενεργή η Εξοικονόμηση μπαταρίας</string>
     <string name="liquid_glass_footer">Το γυαλί απενεργοποιείται επίσης όταν το τηλέφωνο είναι πολύ ζεστό.</string>
+    <string name="liquid_glass_island_title">Νησίδα RR</string>
+    <string name="liquid_glass_island_summary">Η μπάρα και οι κάρτες της, όταν η εμφάνιση της νησίδας είναι Glass</string>
+    <string name="liquid_glass_folders_title">Φάκελοι στην αρχική οθόνη</string>
+    <string name="liquid_glass_folders_summary">Φάκελοι όσο είναι ανοιχτοί</string>
+    <string name="liquid_glass_folder_cards_title">Κάρτες φακέλων αρχικής οθόνης</string>
+    <string name="liquid_glass_folder_cards_summary">Κλειστοί φάκελοι στην αρχική οθόνη και στη βάση</string>
+    <string name="liquid_glass_folder_cards_category">Κάρτες φακέλων</string>
+    <string name="liquid_glass_folder_card_opacity_title">Αδιαφάνεια</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Πόσο καλύπτουν οι κάρτες την ταπετσαρία, με ή χωρίς γυαλί</string>
 </resources>

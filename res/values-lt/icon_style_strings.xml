@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Signalo ir Wi-Fi piktogramos</string>
+    <string name="remixer_signal_icon">Mobilusis signalas</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Signalas</string>
+    <string name="remixer_icon_style_stock">Standartinė</string>
+    <string name="remixer_icon_style_signal_deck">Signalo rinkinys</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi rinkinys</string>
+    <string name="remixer_icon_style_deck_description">%1$s rinkinys: %2$s</string>
+    <string name="remixer_icon_style_previous">Ankstesnis stilius</string>
+    <string name="remixer_icon_style_next">Kitas stilius</string>
+    <string name="remixer_icon_style_matched">Suderinta pora</string>
+    <string name="remixer_icon_style_mixed">Maišyti ir derinti</string>
+    <string name="remixer_icon_style_link">Išlaikyti signalo ir Wi-Fi suderinimą</string>
+    <string name="remixer_icon_style_unlink">Maišyti signalo ir Wi-Fi stilius</string>
+    <string name="remixer_icon_style_level">Stiprumas %1$d</string>
+    <string name="remixer_icon_style_weaker">Silpnesnis signalas</string>
+    <string name="remixer_icon_style_stronger">Stipresnis signalas</string>
+    <string name="remixer_icon_style_no_internet">Rodyti be interneto</string>
+    <string name="remixer_icon_style_apply">"Taikyti"</string>
+    <string name="remixer_icon_style_applied">Pritaikyta</string>
+    <string name="remixer_icon_style_restart_title">Paleisti sistemos sąsają iš naujo?</string>
+    <string name="remixer_icon_style_restart_message">Būsenos juosta paleidžiama iš naujo, kad įkeltų naujas piktogramas.</string>
+    <string name="remixer_icon_style_sims_title">Atskiros SIM piktogramos</string>
+    <string name="remixer_icon_style_sims_summary">Kiekviena SIM kortelė gauna savo piktogramą jūsų stiliumi, o ne bendrą Android piktogramą</string>
+    <string name="remixer_icon_style_restart">"Paleisti iš naujo"</string>
+    <string name="remixer_icon_style_failed">Nepavyko pakeisti piktogramų</string>
+</resources>

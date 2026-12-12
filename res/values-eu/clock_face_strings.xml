@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Pantaila blokeatua berrabiarazi?</string>
     <string name="clock_faces_restart_message">Sistemaren erlojuaren eta itxura pertsonalizatuen artean aldatzeak SystemUI berrabiarazten du. Pantaila segundo batez ilunduko da.</string>
     <string name="clock_faces_note">SystemUI-k zure pantaila blokeatuaren horma-paperean marrazten ditu aurrebistak. Kolorea, tamaina eta posizioa berehala aldatzen dira pantaila blokeatuan.</string>
+    <string name="clock_faces_grid">Sareta-erloju</string>
+    <string name="clock_faces_grid_tower">Data buru-belarri luzeko lerro batean.</string>
+    <string name="clock_faces_grid_pillar">Ordua minutuaren gainean. Minutuak bigarren kolorea hartzen du.</string>
+    <string name="clock_faces_grid_stagger">Lau digitu, pare egokia 46 dp gorago ezarrita.</string>
+    <string name="clock_faces_grid_block">Tower bezalakoa, two-punturik gabe eta izkina zuzenekin.</string>
+    <string name="clock_faces_grid_gala">Orduak minutuen gainean, zabal serif digituekin.</string>
+    <string name="clock_faces_grid_column">Lau digitu pilatuta, data erdian.</string>
+    <string name="clock_faces_grid_marquee">Data erdiko ordu handi baten gainean.</string>
+    <string name="clock_faces_grid_ledger">Data, info-lerroa eta ordua, guztiak ertz berean.</string>
+    <string name="clock_faces_grid_stack">Ordua eta minutua ertz batean.</string>
+    <string name="clock_faces_grid_ticker">Ilara bat: ordua, eguna eta informazioa, data handi eta argia.</string>
+    <string name="clock_faces_grid_card">Eguna eta infoa, ordua, eta gero data handia.</string>
+    <string name="clock_faces_color_hue">"Ñabardura"</string>
+    <string name="clock_faces_brightness">"Distira"</string>
+    <string name="clock_faces_brightness_value">Distira · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Bidali testu-mezua"</string>
+    <string name="clock_faces_weight">Pisua</string>
+    <string name="clock_faces_weight_value">Pisua · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Pisua · Letra-tipoarena</string>
+    <string name="clock_faces_weight_drawn">Pisuak marraztutako digituen trazuaren zabalera ezartzen du.</string>
+    <string name="clock_faces_typeface">Letra-tipoa</string>
+    <string name="clock_faces_grid_size_hint">Zutabeak × errenkadak pantaila blokeatuaren sarean</string>
+    <string name="clock_faces_grid_position">Posizioa</string>
+    <string name="clock_faces_grid_left">"Ezkerrekoa"</string>
+    <string name="clock_faces_grid_center">Erdian</string>
+    <string name="clock_faces_grid_right">"Eskuinekoa"</string>
+    <string name="clock_faces_info">Informazio-lerroa</string>
+    <string name="clock_faces_info_off">"Desaktibatuta"</string>
+    <string name="clock_faces_info_own">Zure testua</string>
+    <string name="clock_faces_info_countdown">Kontaketa atzerakoia</string>
+    <string name="clock_faces_info_text">"Bidali testu-mezua"</string>
+    <string name="clock_faces_info_text_empty">Sakatu erlojuaren azpian lerro bat idazteko</string>
+    <string name="clock_faces_info_label">Etiketa</string>
+    <string name="clock_faces_info_label_empty">"Bat ere ez"</string>
+    <string name="clock_faces_info_date">"Data"</string>
+    <string name="clock_faces_info_date_empty">Hautatu kontatzeko eguna</string>
+    <string name="clock_faces_give_way">Egin tarte jakinarazpenentzat</string>
+    <string name="clock_faces_give_way_summary">Txikitzen da jakinarazpenak edo multimedia-erreproduzitzailea agertzen direnean, eta beti piztutako pantailara leunki pasatzen da</string>
+    <string name="clock_faces_give_way_size">Tamaina jakinarazpenekin</string>
+    <string name="clock_faces_give_way_size_value">Tamaina jakinarazpenekin · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Erloju sareta bere hurrengo tamaina txikiagora jaisten da, baldin badu.</string>
+    <string name="clock_faces_aod_title">Beti piztutako aurpegia</string>
+    <string name="clock_faces_aod_same">Pantaila blokeatuaren berdina</string>
+    <string name="clock_faces_aod_same_desc">Pantaila blokeatuko aurpegia, beti piztutako pantailak marrazten duen moduan</string>
+    <string name="clock_faces_aod_system">Sistemaren erlojuak bere beti piztutako itxura mantentzen du. Hemen bat erabiltzeko, hautatu aurpegi pertsonalizatu bat Erloju-aurpegiak atalean.</string>
+    <string name="clock_faces_aod_note">Aurpegi bakoitza beti piztutako pantailak erakusten duen moduan marrazten da: zuria eta apur bat iluntzea. Tamaina, posizioa, pisua eta info-lerroa Erloju-aurpegiak atalean ezartzen dira. Aurpegia aldatzen da pantaila beti piztutako moduan jartzen denean, eta esnatzean berriro.</string>
 </resources>

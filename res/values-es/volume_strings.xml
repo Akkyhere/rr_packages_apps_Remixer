@@ -3,4 +3,23 @@
     <string name="volume_page_title">Panel de volumen</string>
     <string name="volume_page_summary">Neón, Cristal, Píldora o RR clásico</string>
     <string name="volume_timeout_title">Ocultar tras</string>
+    <string name="volume_previous">Look anterior</string>
+    <string name="volume_next">Siguiente look</string>
+    <string name="volume_try">Pruébalo</string>
+    <string name="volume_chip_left">Izquierda</string>
+    <string name="volume_chip_ringer">Timbre</string>
+    <string name="volume_chip_ticks">Marcas</string>
+    <string name="volume_chip_percent">Porcentaje</string>
+    <string-array name="volume_style_descriptions">
+        <item>El panel estándar</item>
+        <item>Oscuro, con un contorno de acento brillante</item>
+        <item>Esmerilado y translúcido</item>
+        <item>Una única píldora ancha que arrastras, sin asa</item>
+        <item>En la parte superior, con una barra de acento</item>
+        <item>Igual que los ajustes rápidos Bento</item>
+        <item>Igual que los ajustes rápidos Shapes</item>
+        <item>Contornos finos e iconos de línea</item>
+        <item>Tono y controles deslizantes en dos tonalidades</item>
+        <item>Sólido, con contornos suaves</item>
+    </string-array>
 </resources>

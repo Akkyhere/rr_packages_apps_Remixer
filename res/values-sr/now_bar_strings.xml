@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Промени"</string>
     <string name="now_bar_glance_settings">Подешавања Google апликације</string>
     <string name="now_bar_glance_settings_summary">Где се подешавају At a Glance и његов Sports, када Google апликација то нуди на овом уређају</string>
+    <string name="now_bar_modes">Не узнемиравај и режими</string>
+    <string name="now_bar_modes_summary">Режим који је укључен и када се завршава</string>
+    <string name="now_bar_above_fingerprint">Изнад сензора за отисак прста</string>
+    <string name="now_bar_above_fingerprint_summary">Трака не прекрива икону отиска прста</string>
+    <string name="now_bar_show_activities">Активности</string>
+    <string name="now_bar_show_live">Уживо</string>
+    <string name="now_bar_show_device">"Уређај"</string>
 </resources>

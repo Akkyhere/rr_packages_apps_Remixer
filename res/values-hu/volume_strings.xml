@@ -3,4 +3,23 @@
     <string name="volume_page_title">Hangerőszabályzó</string>
     <string name="volume_page_summary">Neon, üveg, pirula vagy klasszikus RR</string>
     <string name="volume_timeout_title">Elrejtés ennyi idő után</string>
+    <string name="volume_previous">Előző megjelenés</string>
+    <string name="volume_next">Következő megjelenés</string>
+    <string name="volume_try">Próbáld ki</string>
+    <string name="volume_chip_left">"Bal"</string>
+    <string name="volume_chip_ringer">Csengés</string>
+    <string name="volume_chip_ticks">Jelölések</string>
+    <string name="volume_chip_percent">Százalék</string>
+    <string-array name="volume_style_descriptions">
+        <item>Az alapértelmezett panel</item>
+        <item>Sötét, izzó kiemelőszínű szegéllyel</item>
+        <item>Üvegszerű és áttetsző</item>
+        <item>Egy széles, húzható sáv, fogantyú nélkül</item>
+        <item>A képernyő tetején, kiemelőszínű sávval</item>
+        <item>Megegyezik a Bento gyorsbeállításokkal</item>
+        <item>Megegyezik a Shapes gyorsbeállításokkal</item>
+        <item>Vékony körvonalak és vonalas ikonok</item>
+        <item>Csengő és csúszkák két árnyalatban</item>
+        <item>Tömör, lágy körvonalakkal</item>
+    </string-array>
 </resources>

@@ -65,4 +65,8 @@
         <item>’n Ander uitleg by elke ontsluiting</item>
         <item>’n Ander uitleg elke dag</item>
     </string-array>
+    <string name="looks_rename">"Hernoem"</string>
+    <string name="looks_part_shortcuts">Sluitskerm-kortpaaie</string>
+    <string name="looks_shortcuts_swipe">Swiep op of raak en hou vas om te gebruik</string>
+    <string name="looks_shortcuts_hold">Raak en hou vas om te gebruik</string>
 </resources>

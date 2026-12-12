@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Պատկերակ"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel classic</string>
+    <string name="remixer_now_playing_classic_tag">Ավելի հին Pixel-ներ</string>
+    <string name="remixer_now_playing_art">Ալբոմի արտ</string>
+    <string name="remixer_now_playing_art_tag">Երգի շապիկը</string>
+    <string name="remixer_now_playing_island">Island-ն էլ է օգտագործում այն</string>
+    <string name="remixer_now_playing_island_summary">Pill-ի սկզբնական պատկերը և քարտի նկարը</string>
+    <string name="remixer_now_playing_note">Ալբոմի նկարը հայտնվում է յուրաքանչյուր համընկնումից հետո մի պահ անց։ Մինչև դրա գալը կամ երբ երգը շապիկ չունի, փոխարենը ցուցադրվում է Pixel 2026 պատկերակը։</string>
+</resources>

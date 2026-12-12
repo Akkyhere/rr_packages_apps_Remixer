@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Culori pictograme</string>
+    <string name="icon_colors_default">"Prestabilit"</string>
+    <string name="icon_colors_accent">Accent</string>
+    <string name="icon_colors_custom">Personalizat</string>
+    <string name="icon_colors_wallpaper">"Imagine de fundal"</string>
+    <string name="icon_colors_app">Aplicație albă</string>
+    <string name="icon_colors_lock">"Ecran de blocare"</string>
+    <string name="icon_colors_lock_summary">Pictograme, numele operatorului și bateria pe ecranul de blocare</string>
+    <string name="icon_colors_shade">Antet panou</string>
+    <string name="icon_colors_shade_summary">Ceas, pictograme și baterie deasupra Setărilor rapide</string>
+    <string name="icon_colors_warnings">Avertismente baterie</string>
+    <string name="icon_colors_warnings_summary">Verde la încărcare, roșu la nivel scăzut, chihlimbar la economisire</string>
+    <string name="icon_colors_hue">"Tonalitate"</string>
+    <string name="icon_colors_pick">Alege orice culoare</string>
+    <string name="icon_colors_pick_summary">Orice culoare funcționează. Bările întunecate și cele luminoase primesc fiecare o nuanță a ei, ușor de citit.</string>
+    <string name="icon_colors_parts">Colorează acestea</string>
+    <string name="icon_colors_clock">Ceas</string>
+    <string name="icon_colors_notifications">"Notificări"</string>
+    <string name="icon_colors_signal">Semnal mobil</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Baterie"</string>
+    <string name="icon_colors_other">Alte pictograme</string>
+    <string name="icon_colors_traffic">Trafic de rețea</string>
+    <string name="icon_colors_note">Se aplică imediat, fără repornirea System UI. Semnalul și Wi-Fi păstrează stilul ales la Pictograme semnal și Wi-Fi.</string>
+</resources>

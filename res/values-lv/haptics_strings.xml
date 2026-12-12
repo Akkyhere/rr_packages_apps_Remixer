@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Pievienot lietotnes paziņojumus</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · pieskarieties, lai mainītu, turiet, lai mainītu malu krāsu</string>
     <string name="haptic_remix_no_contacts">No Kontaktpersonām neatgriezās neviens numurs</string>
+    <string name="haptic_remix_app_edge_color">Malas apgaismojums: <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

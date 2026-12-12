@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">දූපත</string>
+    <string name="island_summary">කැමරාව වටා සජීවී ක්‍රියාකාරකම්</string>
+    <string name="island_show">දූපත පෙන්වන්න</string>
+    <string name="island_preview">පෙරදසුන: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"සියලු"</string>
+    <string name="island_size">"තරම"</string>
+    <string name="island_pill">පිල්ල</string>
+    <string name="island_pill_summary">දූපත කොපමණ දිග ද යන්න. 100 සම්මතය වේ</string>
+    <string name="island_thickness">ඝනකම</string>
+    <string name="island_thickness_summary">දූපත කොපමණ උස ද යන්න. අඩු කිරීමෙන් එය තුනී වේ</string>
+    <string name="island_lens">කැමරා කට්ටිය</string>
+    <string name="island_lens_summary">කැමරා කට්ටිය වටා ඇති වෘත්තය. 100 කට්ටියට ගැලපේ, එය සැමවිටම ආවරණය වේ</string>
+    <string name="island_look">පෙනුම</string>
+    <string name="island_rim">දාර වර්ණය</string>
+    <string name="island_apply">"යොදන්න"</string>
+    <string name="island_applied">යොදන ලදි</string>
+    <string name="island_sweep">ස්වීප්</string>
+    <string name="island_surface">පෘෂ්ඨය</string>
+    <string name="island_rim_strength">දාර දිලිසීමේ ශක්තිය</string>
+    <string name="island_rim_strength_summary">පිල සහ විවෘත කාඩ්පත වටා රූපරේඛා තීව්‍රතාව</string>
+    <string name="island_card_density">කාඩ්පත් ඝනත්වය</string>
+    <string name="island_motion">චලනය සහ ඉංගිත</string>
+    <string name="island_motion_summary">එහි යෙදුමෙන් මුල් පිටුවට යන විට</string>
+    <string name="island_duo">ද්විත්ව</string>
+    <string name="island_duo_summary">දෙවන ක්‍රියාකාරකමක් බුබුළක් ලෙස වෙන් වේ</string>
+    <string name="island_card_swipe">කාඩ්පත පැත්තට ස්වයිප් කිරීම</string>
+    <string name="island_bubble_swipe">බුබුල පැත්තට ස්වයිප් කිරීම</string>
+    <string name="island_tap_action">තට්ටු කිරීමේ ක්‍රියාව</string>
+    <string name="island_hold_action">දිගු ඔබීමේ ක්‍රියාව</string>
+    <string name="island_card_timeout">කාඩ්පත ස්වයංක්‍රීයව හැකිළීම</string>
+    <string name="island_sweep_category">දාර අවලෝකනය</string>
+    <string name="island_sweep_glow">තත්ත්ව තීරු දීප්තිය</string>
+    <string name="island_sweep_glow_summary">තෝරාගත් දූපත් සිදුවීම් මත දාර ආලෝක කක්ෂයක් කෙටියෙන් ගමන් කරයි</string>
+    <string name="island_sweep_color">අවලෝකන වර්ණය</string>
+    <string name="island_sweep_style">අවලෝකන ශෛලිය</string>
+    <string name="island_sweep_events">අවලෝකන ප්‍රේරක</string>
+    <string name="island_shows">පෙන්වන දේ</string>
+    <string name="island_shows_ringer">රින්ගරය</string>
+    <string name="island_calls_messages">ඇමතුම් සහ පණිවිඩ</string>
+    <string name="island_photo_first">පළමුව ඡායාරූපය</string>
+    <string name="island_photo_first_summary">ඇමතුම්කරු හෝ යවන්නාගේ ඡායාරූපය තත්පර 3ක් පෙන්වා, පසුව යෙදුම් නිරූපකය</string>
+    <string name="island_messages_popup">උත්පතන වෙනුවට පණිවිඩ</string>
+    <string name="island_messages_popup_summary">සංවාද දූපතේ පෙන්වයි, හෙඩ්-අප් ලෙස නොවේ</string>
+    <string name="island_message_preview">පණිවිඩ පෙරදසුන</string>
+    <string name="island_message_preview_summary">යවන්නා කවුද යන්න පමණක් නොව පණිවිඩයේ අන්තර්ගතය පෙන්වන්න</string>
+    <string name="island_all_popups">සියලු උත්පතන දැනුම්දීම්</string>
+    <string name="island_all_popups_summary">ආරක්ෂිත පෙරහන භාවිතා කර හෙඩ්-අප් ඇඟවීම් දූපතට යොමු කරන්න</string>
+    <string name="island_extras">කාඩ්පත් අමතර</string>
+    <string name="island_music_art_blur">අස්පස්ටර ඇල්බම් පසුබිම</string>
+    <string name="island_music_art_blur_summary">සංගීත කාඩ්පත පිටුපස මෘදු කවර කලා වර්ණ ආලේපනය</string>
+    <string name="island_charging_persistent">ආරෝපණය වෙද්දී තබන්න</string>
+    <string name="island_charging_persistent_summary">ප්ලග් ගලවන තෙක් තත්ත්ව තීරුවේ රැඳී සිටින්න</string>
+    <string name="island_buds_persistent">කනකොටුව දූපතේ තබන්න</string>
+    <string name="island_buds_persistent_summary">ක්‍රියාවිරහිත නම් කෙටි සම්බන්ධ පණිවිඩයක් පෙන්වයි; ක්‍රියාත්මක නම් සම්බන්ධව සිටින තෙක් රැඳේ</string>
+    <string name="island_battery">"බැටරිය"</string>
+    <string name="island_calm_bars">සන්සුන් තීරු</string>
+    <string name="island_calm_bars_summary">සංගීත තීරු ඇල්බම් වර්ණයෙන් නිශ්චලව රැඳේ</string>
+    <string name="island_hide_fullscreen">පූර්ණ තිර යෙදුම්වල සඟවන්න</string>
+    <string name="island_hide_fullscreen_summary">ක්‍රීඩා සහ වීඩියෝ මුළු තිරයම ගනී</string>
+    <string name="island_fullscreen_mode">පූර්ණ තිර හැසිරීම</string>
+    <string name="island_hide_landscape">දිගු තිරයේදී සඟවන්න</string>
+    <string name="island_footer">කිසිවක් වෙනස් නොවන විට කිසිවක් ඇඳීම නොකරයි. කාල ගණකය තත්පරයට වරක් ටික් කරයි, ඔබට එය පෙනෙන විට පමණි.</string>
+    <string-array name="island_looks">
+        <item>ප්‍රභාවලය</item>
+        <item>වීදුරු</item>
+        <item>නියොන්</item>
+        <item>ඡායාව</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"ක්‍රියාකාරකම"</item>
+        <item>උච්චාරණ</item>
+        <item>"අළු"</item>
+        <item>"ක්‍රියාවිරහිතයි"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>ගතික මොනෙට් ආලේපනය</item>
+        <item>ප්‍රබල AMOLED කළු</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>සංක්ෂිප්ත</item>
+        <item>සම්මත</item>
+        <item>විශාල</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>පියාසර ඇතුල්වීම</item>
+        <item>ඔසවන්න</item>
+        <item>උරාගැනීම</item>
+        <item>"ක්‍රියාවිරහිතයි"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>සාමාන්‍ය (තනි දැනුම්දීම ඉවත් කරන්න, බහු දැනුම්දීම් පිටු වශයෙන්)</item>
+        <item>සෑම විටම ඉවත් කරන්න</item>
+        <item>කාඩ්පත් පමණක් මාරු කරන්න</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"ඉවත ලන්න"</item>
+        <item>ප්‍රධාන pill සමඟ මාරු කරන්න</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>කාඩ්පත විවෘත කරන්න</item>
+        <item>"යෙදුම විවෘත කරන්න"</item>
+        <item>ප්‍රාථමික ක්‍රියාව (වාදනය/විරාම)</item>
+        <item>කවයට කුඩා කරන්න</item>
+        <item>"ඉවත ලන්න"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"ක්‍රියාවිරහිතයි"</item>
+        <item>"තත්පර 5"</item>
+        <item>තත්පර 8ක්</item>
+        <item>"තත්පර 15"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>ක්‍රියාකාරකම / ඇල්බම් වර්ණය</item>
+        <item>උච්චාරණ වර්ණය</item>
+        <item>ප්‍රිස්ම වර්ණාවලිය</item>
+        <item>සුදු පැහැ පමණි</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>තියුණු (තත්පර 0.9)</item>
+        <item>සමතුලිත (තත්පර 1.2)</item>
+        <item>මෘදු (තත්පර 1.8)</item>
+        <item>ද්විත්ව කක්ෂය</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"ප්‍රවෘත්ති ඇඟවීම්"</item>
+        <item>ගීත වෙනස් වීම</item>
+        <item>"ආරෝපණය වෙමින්"</item>
+        <item>කාඩ්පත විවෘතයි</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>සියල්ල සඟවන්න</item>
+        <item>ඇමතුම් සහ තීරණාත්මක ඇඟවීම් පමණි</item>
+        <item>ඡායා කැමරා කවය පමණි</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"සංගීතය"</item>
+        <item>පණිවිඩය</item>
+        <item>කාලමාපකය</item>
+        <item>ඇමතුම</item>
+        <item>"ආරෝපණය වෙමින්"</item>
+        <item>ලකුණු</item>
+        <item>"අඟුල අරින්න"</item>
+        <item>ද්විත්ව</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"සංගීතය"</item>
+        <item>"පණිවිඩ"</item>
+        <item>"ඇමතුම්"</item>
+        <item>ටයිමර</item>
+        <item>විරාම ඝටිකාව</item>
+        <item>"තිර පටිගත කිරීම"</item>
+        <item>"ආරෝපණය වෙමින්"</item>
+        <item>සජීවී ලකුණු</item>
+        <item>සංචලනය</item>
+        <item>සජීවී යාවත්කාලීන</item>
+        <item>හඬ හඳුනාගැනීම</item>
+        <item>"අඟුල අරින්න"</item>
+        <item>ඇලට් ස්ලයිඩරය</item>
+        <item>"සැණෙළි ආලෝකය"</item>
+        <item>"බාගැනීම්"</item>
+        <item>කන්ද්‍රාසි</item>
+        <item>"හොට්ස්පොට්"</item>
+        <item>VPN</item>
+        <item>දැන් වාදනය වෙමින්</item>
+        <item>විකාශනය</item>
+        <item>"බැටරිය අඩුයි"</item>
+        <item>"බාධා නොකරන්න"</item>
+        <item>"පසුරු පුවරුව"</item>
+    </string-array>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Tela sempre ativada"</string>
+    <string name="aod_mode">Quando aparece</string>
+    <string name="aod_mode_settings">Como definido nas Configurações</string>
+    <string name="aod_mode_all_day">O dia todo</string>
+    <string name="aod_mode_scheduled">"Programada"</string>
+    <string name="aod_mode_tap_lift">Toque ou levante</string>
+    <string name="aod_mode_notifications">Somente novas notificações</string>
+    <string name="aod_mode_scheduled_window">Agendado · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Início</string>
+    <string name="aod_to">Fim</string>
+    <string name="aod_face">"Rosto"</string>
+    <string name="aod_minmode_title">Modo sempre ativo mínimo</string>
+    <string name="aod_minmode_summary">Permite que apps compatíveis, como o Google Maps, mostrem uma tela de baixo consumo em vez da tela sempre ativa</string>
+    <string name="aod_footer">Todo o dia, Toque ou levante e Somente novas notificações alteram as configurações da tela sempre ativa apenas uma vez; você pode mudá-las depois nas Configurações. Agendado liga a tela sempre ativa no início, a partir da próxima vez que a tela apagar, e desliga no fim. Ela aguarda enquanto o Nightstand estiver ativo ou a Economia de bateria pausar a tela sempre ativa.</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Biểu tượng tín hiệu và Wi-Fi</string>
+    <string name="remixer_signal_icon">Tín hiệu di động</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Tín hiệu</string>
+    <string name="remixer_icon_style_stock">Mặc định</string>
+    <string name="remixer_icon_style_signal_deck">Bộ tín hiệu</string>
+    <string name="remixer_icon_style_wifi_deck">Bộ Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Bộ %1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">Kiểu trước</string>
+    <string name="remixer_icon_style_next">Kiểu tiếp theo</string>
+    <string name="remixer_icon_style_matched">Cặp khớp nhau</string>
+    <string name="remixer_icon_style_mixed">Trộn và ghép</string>
+    <string name="remixer_icon_style_link">Giữ tín hiệu và Wi-Fi khớp nhau</string>
+    <string name="remixer_icon_style_unlink">Trộn kiểu tín hiệu và Wi-Fi</string>
+    <string name="remixer_icon_style_level">Cường độ %1$d</string>
+    <string name="remixer_icon_style_weaker">Tín hiệu yếu hơn</string>
+    <string name="remixer_icon_style_stronger">Tín hiệu mạnh hơn</string>
+    <string name="remixer_icon_style_no_internet">Hiện không có internet</string>
+    <string name="remixer_icon_style_apply">"Áp dụng"</string>
+    <string name="remixer_icon_style_applied">Đã áp dụng</string>
+    <string name="remixer_icon_style_restart_title">Khởi động lại SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Thanh trạng thái sẽ khởi động lại để tải biểu tượng mới.</string>
+    <string name="remixer_icon_style_sims_title">Biểu tượng SIM riêng biệt</string>
+    <string name="remixer_icon_style_sims_summary">Mỗi SIM có biểu tượng riêng theo kiểu của bạn, thay vì biểu tượng xếp chồng của Android</string>
+    <string name="remixer_icon_style_restart">"Khởi động lại"</string>
+    <string name="remixer_icon_style_failed">Không thể đổi biểu tượng</string>
+</resources>

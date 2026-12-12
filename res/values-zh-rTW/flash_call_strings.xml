@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"來電"</string>
+    <string name="flashlight_on_call_title">來電時閃爍手電筒</string>
+    <string name="flashlight_on_call_ignore_dnd_title">忽略零打擾模式</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">即使零打擾模式啟用時也會閃爍</string>
+    <string name="flashlight_on_call_rate_title">閃爍頻率</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"已停用"</item>
+        <item>響鈴時</item>
+        <item>靜音時</item>
+        <item>完全靜音時（無響鈴或震動）</item>
+        <item>"一律採用"</item>
+    </string-array>
+</resources>

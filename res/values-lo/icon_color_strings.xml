@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">ສີໄອຄອນ</string>
+    <string name="icon_colors_default">"ຄ່າເລີ່ມຕົ້ນ"</string>
+    <string name="icon_colors_accent">ສີເນັ້ນ</string>
+    <string name="icon_colors_custom">ກຳນົດເອງ</string>
+    <string name="icon_colors_wallpaper">"ຮູບພື້ນຫຼັງ"</string>
+    <string name="icon_colors_app">ແອັບສີຂາວ</string>
+    <string name="icon_colors_lock">"ໜ້າຈໍລັອກ"</string>
+    <string name="icon_colors_lock_summary">ໄອຄອນ, ຊື່ຜູ້ໃຫ້ບໍລິການ ແລະ ແບັດເຕີຣີ ເທິງໜ້າຈໍລັອກ</string>
+    <string name="icon_colors_shade">ສ່ວນຫົວຂອງແຖບແຈ້ງເຕືອນ</string>
+    <string name="icon_colors_shade_summary">ໂມງ, ໄອຄອນ ແລະ ແບັດເຕີຣີ ເໜືອການຕັ້ງຄ່າດ່ວນ</string>
+    <string name="icon_colors_warnings">ການແຈ້ງເຕືອນແບັດເຕີຣີ</string>
+    <string name="icon_colors_warnings_summary">ສີຂຽວເມື່ອກຳລັງສາກ, ສີແດງເມື່ອຕ່ຳ, ສີເຫຼືອງເມື່ອໃຊ້ໂໝດປະຢັດ</string>
+    <string name="icon_colors_hue">"ໂທນສີ"</string>
+    <string name="icon_colors_pick">ເລືອກສີໃດກໍໄດ້</string>
+    <string name="icon_colors_pick_summary">ສີໃດກໍໄດ້ໃຊ້ໄດ້. ແຖບມືດ ແລະ ແຖບສະຫວ່າງຈະໄດ້ສີໂທນທີ່ອ່ານງ່າຍ.</string>
+    <string name="icon_colors_parts">ກຳນົດສີເຫຼົ່ານີ້</string>
+    <string name="icon_colors_clock">"ໂມງ"</string>
+    <string name="icon_colors_notifications">"ການແຈ້ງເຕືອນ"</string>
+    <string name="icon_colors_signal">ສັນຍານມືຖື</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"ແບັດເຕີຣີ"</string>
+    <string name="icon_colors_other">ໄອຄອນອື່ນໆ</string>
+    <string name="icon_colors_traffic">ການໃຊ້ງານເຄືອຂ່າຍ</string>
+    <string name="icon_colors_note">ນຳໃຊ້ທັນທີ ໂດຍບໍ່ຕ້ອງຣີສະຕາດ System UI. ສັນຍານ ແລະ Wi-Fi ຈະຄົງຮູບແບບທີ່ເລືອກໄວ້ໃນ ໄອຄອນສັນຍານ ແລະ Wi-Fi.</string>
+</resources>

@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">ಸ್ಥಳವಿರುವ ಗಡಿಯಾರ ಮುಖಗಳಲ್ಲಿ ಹವಾಮಾನವನ್ನು ತೋರಿಸಿ</string>
     <string name="remixer_weather_service">ಹವಾಮಾನ ಸೇವೆ</string>
     <string name="remixer_weather_page_summary">ಲಾಕ್ ಪರದೆಯ ಹವಾಮಾನ ಮತ್ತು ಅದು ತೋರಿಸುವುದು</string>
+    <string name="weather_category_source">ಮೂಲ</string>
 </resources>

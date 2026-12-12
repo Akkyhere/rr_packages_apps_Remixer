@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"ไอคอน"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel คลาสสิก</string>
+    <string name="remixer_now_playing_classic_tag">Pixel รุ่นเก่า</string>
+    <string name="remixer_now_playing_art">ปกอัลบั้ม</string>
+    <string name="remixer_now_playing_art_tag">ปกของเพลง</string>
+    <string name="remixer_now_playing_island">ไอส์แลนด์ใช้ด้วยเช่นกัน</string>
+    <string name="remixer_now_playing_island_summary">ภาพนำของแถบและภาพของการ์ด</string>
+    <string name="remixer_now_playing_note">ภาพปกอัลบั้มจะปรากฏหลังจากแต่ละการจับคู่ไปสักครู่ จนกว่าจะมาถึง หรือเมื่อเพลงไม่มีปก ไอคอน Pixel 2026 จะแสดงแทน</string>
+</resources>

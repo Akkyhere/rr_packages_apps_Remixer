@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Näytä sää kellotauluissa, joissa on tilaa sille</string>
     <string name="remixer_weather_service">Sääpalvelu</string>
     <string name="remixer_weather_page_summary">Lukitusnäytön sää ja sen näyttämät tiedot</string>
+    <string name="weather_category_source">Lähde</string>
 </resources>

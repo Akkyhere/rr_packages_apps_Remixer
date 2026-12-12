@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"変更"</string>
     <string name="now_bar_glance_settings">Google アプリの設定</string>
     <string name="now_bar_glance_settings_summary">このデバイスで Google アプリが提供している場合に、「At a Glance」とそのスポーツ情報を設定する場所</string>
+    <string name="now_bar_modes">サイレント モードとモード</string>
+    <string name="now_bar_modes_summary">オン中のモードと終了時刻</string>
+    <string name="now_bar_above_fingerprint">指紋センサーの上</string>
+    <string name="now_bar_above_fingerprint_summary">指紋アイコンがバーに重ならないようにします</string>
+    <string name="now_bar_show_activities">アクティビティ</string>
+    <string name="now_bar_show_live">ライブ</string>
+    <string name="now_bar_show_device">"デバイス"</string>
 </resources>

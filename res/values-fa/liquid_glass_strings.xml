@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">در حالت ذخیره باتری، یکدست</string>
     <string name="liquid_glass_battery_saver_summary">وقتی ذخیره باتری روشن است، شیشه خاموش می‌شود</string>
     <string name="liquid_glass_footer">شیشه وقتی گوشی خیلی داغ است هم خاموش می‌شود.</string>
+    <string name="liquid_glass_island_title">جزیره RR</string>
+    <string name="liquid_glass_island_summary">نوار و کارت‌های آن، وقتی ظاهر جزیره شیشه‌ای است</string>
+    <string name="liquid_glass_folders_title">پوشه‌های صفحه اصلی</string>
+    <string name="liquid_glass_folders_summary">پوشه‌ها وقتی باز هستند</string>
+    <string name="liquid_glass_folder_cards_title">کارت‌های پوشه روی صفحه اصلی</string>
+    <string name="liquid_glass_folder_cards_summary">پوشه‌های بسته روی صفحه اصلی و داک</string>
+    <string name="liquid_glass_folder_cards_category">کارت‌های پوشه</string>
+    <string name="liquid_glass_folder_card_opacity_title">کدورت</string>
+    <string name="liquid_glass_folder_card_opacity_summary">کارت‌ها چقدر کاغذدیواری را می‌پوشانند، با یا بی شیشه</string>
 </resources>

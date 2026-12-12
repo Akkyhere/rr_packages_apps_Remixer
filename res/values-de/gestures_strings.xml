@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Tool-Reihe</string>
     <string name="sidebar_tools_summary">Screenshot und Taschenlampe unter deinen Apps</string>
     <string name="sidebar_footer">Der Griff ist eine dünne Linie in deinem Akzent; ziehe ihn, um ihn am Rand zu verschieben. Bei Gestennavigation belegt er nur seinen Teil des Rands, Zurück funktioniert überall sonst.</string>
+    <string name="pie_category_where">Wo er sich öffnet</string>
+    <string name="pie_category_look">Aussehen</string>
+    <string name="three_finger_swipe_title">Drei-Finger-Wischen nach unten</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Keine Aktion</item>
+        <item>"Screenshot"</item>
+        <item>Teil-Screenshot</item>
+        <item>"Zuletzt aktive Apps"</item>
+        <item>Vorherige App</item>
+        <item>"Splitscreen"</item>
+        <item>"Kamera öffnen"</item>
+        <item>Musik abspielen oder pausieren</item>
+        <item>Umschalten des Klingelmodus</item>
+        <item>Bildschirm ausschalten</item>
+        <item>Assistant</item>
+    </string-array>
 </resources>

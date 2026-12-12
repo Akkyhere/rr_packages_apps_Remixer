@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Chuqurlik fon rasmi</string>
+    <string name="depth_summary">Rasmingizdagi predmetni soat oldiga qo‘yish</string>
+    <string name="depth_use">Chuqurlik fon rasmidan foydalanish</string>
+    <string name="depth_stage_description">Ekran qulfi ko‘rinishi. Qayta ko‘rish uchun bosing</string>
+    <string name="depth_remix">Qayta sozlang</string>
+    <string name="depth_wake">Uyg‘otish</string>
+    <string name="depth_tilt_stepper">Egilish <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Kamroq egilish</string>
+    <string name="depth_tilt_more">Ko‘proq egilish</string>
+    <string name="depth_live">Jonli</string>
+    <string name="depth_legend_clock">"Soat"</string>
+    <string name="depth_legend_subject">Predmet</string>
+    <string name="depth_legend_wall">Devor</string>
+    <string name="depth_legend_unit">dp to‘liq egilishda</string>
+    <string name="depth_clock">"Soat"</string>
+    <string name="depth_clock_summary">Har qanday ekran qulfi soati, predmetga moslashtiriladi</string>
+    <string name="depth_clock_behind">Predmet orqasida</string>
+    <string name="depth_tag_depth">Chuqurlik</string>
+    <string name="depth_tag_yours">Sizniki</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · oldida</string>
+    <string name="depth_adjust">Soatni sozlash</string>
+    <string name="depth_adjust_none">Soat odatda joylashadigan joy</string>
+    <string name="depth_adjust_down">pastga <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">yuqoriga <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">o‘ngga <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">chapga <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Tayyor"</string>
+    <string name="depth_adjust_size">"Hajmi"</string>
+    <string name="depth_adjust_fit">Predmetga moslashtirish</string>
+    <string name="depth_adjust_canvas">Ekran qulfi soati. Ko‘chirish uchun suring yoki o‘lchamini o‘zgartirish uchun burchak tugmachasini suring</string>
+    <string name="depth_adjust_move_up">Soatni yuqoriga siljitish</string>
+    <string name="depth_adjust_move_down">Soatni pastga siljitish</string>
+    <string name="depth_adjust_move_left">Soatni chapga siljitish</string>
+    <string name="depth_adjust_move_right">Soatni o‘ngga siljitish</string>
+    <string name="depth_framing_stacked">Ustma-ust</string>
+    <string name="depth_framing_framed">Ramkali</string>
+    <string name="depth_framing_in_front">Oldida</string>
+    <string name="depth_depth">Chuqurlik</string>
+    <string name="depth_tilt">3D egilish</string>
+    <string name="depth_tilt_summary">Giroskop soatni predmet orqasiga suradi</string>
+    <string name="depth_tilt_value">soat ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Oʻchiq"</string>
+    <string name="depth_tilt_subtle">Yengil</string>
+    <string name="depth_tilt_strong">Kuchli</string>
+    <string name="depth_fade">Pastki so‘nish</string>
+    <string name="depth_fade_summary">Predmetni vidjetlar sohasiga qo‘shadi · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">O‘chiq · predmet pastga cho‘ziladi</string>
+    <string name="depth_opacity">Predmet shaffofligi</string>
+    <string name="depth_opacity_summary">Soat ko‘rinishi uchun pasaytiring · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Harakat</string>
+    <string name="depth_aod_reveal">Doimiy displey ochilishi</string>
+    <string name="depth_aod_reveal_summary">Predmet urg‘u chizig‘i bilan xira rangda qoladi; uyg‘otilganda atrofdagi rasm ochiladi</string>
+    <string name="depth_unlock_lift">Qulfni ochishda ko‘tarish</string>
+    <string name="depth_unlock_lift_summary">Qulfni ochayotganda kesilgan qism ko‘tarilib, yo‘qola boradi</string>
+    <string name="depth_subject">Predmet</string>
+    <string name="depth_subject_ready">Ushbu fon uchun kesib olish</string>
+    <string name="depth_subject_stale">Eski fon uchun kesib olish</string>
+    <string name="depth_subject_none">Kesilgan rasmni tanlash</string>
+    <string name="depth_remove">Predmetni olib tashlash</string>
+    <string name="depth_remove_summary">Ekran qulfi oddiy rasmga qaytadi</string>
+    <string name="depth_remove_title">Predmet olib tashlansinmi?</string>
+    <string name="depth_remove_message">Predmetni qayta kesib olguncha chuqurlik fon rasmi o‘chiq bo‘ladi.</string>
+    <string name="depth_footer">Vidjetlar, Now Bar va bildirishnomalar doim predmet ustida turadi. Holat sohasini pastga tortganda predmet asta yo‘qoladi.</string>
+    <string name="depth_notice_none_title">Avval predmetni tanlang</string>
+    <string name="depth_notice_none">Chuqurlikda soat oldiga chiqarish uchun ekran qulfi rasmidan predmetni kesib oling.</string>
+    <string name="depth_notice_stale_title">Fon rasmi o‘zgardi.</string>
+    <string name="depth_notice_stale">Predmetni yana kesib oling.</string>
+    <string name="depth_notice_unsupported_title">Chuqurlik mavjud emas</string>
+    <string name="depth_notice_service_title">Ekran qulfini yuklab bo‘lmadi</string>
+    <string name="depth_retry">"Qayta urinish"</string>
+    <string name="depth_studio_title">Predmetni tahrirlash</string>
+    <string name="depth_share_label">Chuqurlik predmeti sifatida belgilash</string>
+    <string name="depth_studio_canvas">Predmet muharriri. Oldin va keyin ni solishtirish uchun tutqichni suring</string>
+    <string name="depth_close">Yopish</string>
+    <string name="depth_reset">"Tiklash"</string>
+    <string name="depth_before">Oldin</string>
+    <string name="depth_after">Keyin</string>
+    <string name="depth_tool_auto">Avtomatik kesish</string>
+    <string name="depth_tool_add">Qo‘shish</string>
+    <string name="depth_tool_erase">"Tozalash"</string>
+    <string name="depth_tool_soft">Yumshoqlik</string>
+    <string name="depth_tool_move">"Boshqa joyga olish"</string>
+    <string name="depth_tool_undo">"Bekor qilish"</string>
+    <string name="depth_move_hint">Tekislash uchun suring</string>
+    <string name="depth_lined_up">Rasmga moslashtirildi</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · moslashadi</string>
+    <string name="depth_move_empty">Joylashtirish uchun quyidagi kesilgan rasmlardan birini tanlang</string>
+    <string name="depth_smaller">"Kichikroq"</string>
+    <string name="depth_bigger">Kattaroq</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Qo‘shish cho‘tkasi</string>
+    <string name="depth_erase_brush">O‘chirish cho‘tkasi</string>
+    <string name="depth_softness">Chekka yumshoqligi</string>
+    <string name="depth_import">Kesilgan rasmdan foydalanish</string>
+    <string name="depth_import_none">Shaffof fonli PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa topildi</string>
+    <string name="depth_import_current">Joriy predmet</string>
+    <string name="depth_import_image">"Rasm"</string>
+    <string name="depth_pick">Tanlash</string>
+    <string name="depth_replace">"Almashtirish"</string>
+    <string name="depth_apply">"Tatbiq etish"</string>
+    <string name="depth_saving">Saqlanmoqda…</string>
+    <string name="depth_saved">Predmet saqlandi</string>
+    <string name="depth_loading">Fon rasmi yuklanmoqda…</string>
+    <string name="depth_canvas_empty">Quyida kesilgan rasmni tanlang yoki Qo‘shish bilan predmetni bo‘yang</string>
+    <string name="depth_canvas_empty_auto">Avtomatik kesish tugmasini bosing yoki quyidan kesilgan rasmni tanlang</string>
+    <string name="depth_auto_working">Predmet qidirilmoqda…</string>
+    <string name="depth_auto_none">Predmet topilmadi. Kesilgan rasmni sinab ko‘ring.</string>
+    <string name="depth_auto_failed">Avtomatik kesish ishlamadi. Kesilgan rasmni sinab ko‘ring.</string>
+    <string name="depth_no_alpha">Bu rasmda shaffof fon yo‘q. Kesilgan rasmdan foydalaning: Fotolar yoki Galereyada predmetni nusxalang yoki istalgan muharrirda fonni olib tashlang</string>
+    <string name="depth_bad_image">Bu rasmni ochib bo‘lmadi</string>
+    <string name="depth_empty_image">Bu rasm to‘liq shaffof</string>
+    <string name="depth_error_invalid">Predmetni saqlab bo‘lmadi. Qayta urinib ko‘ring</string>
+    <string name="depth_error_empty">Hech narsa ajratilmagan. Avval rasmdan bir qismni qo‘shing</string>
+    <string name="depth_error_stale">Tahrirlash vaqtida fon rasmi o‘zgardi. Predmetni tahrirlashni qayta oching</string>
+    <string name="depth_error_unsupported">Chuqurlik uchun ekran qulfi foni sifatida rasm kerak</string>
+    <string name="depth_error_service">Tizim UI javob bermadi. Qayta urinib ko‘ring</string>
+</resources>

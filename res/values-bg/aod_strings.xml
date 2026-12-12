@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Винаги включен дисплей"</string>
+    <string name="aod_mode">Кога се показва</string>
+    <string name="aod_mode_settings">Както е зададено в настройките</string>
+    <string name="aod_mode_all_day">"Цял ден"</string>
+    <string name="aod_mode_scheduled">"Насрочено"</string>
+    <string name="aod_mode_tap_lift">Докосване или вдигане</string>
+    <string name="aod_mode_notifications">Само нови известия</string>
+    <string name="aod_mode_scheduled_window">По график · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Начало</string>
+    <string name="aod_to">Край</string>
+    <string name="aod_face">"Лице"</string>
+    <string name="aod_minmode_title">Минимален режим на винаги включен дисплей</string>
+    <string name="aod_minmode_summary">Позволява на поддържани приложения като Google Maps да показват екран с ниска консумация вместо винаги включения дисплей</string>
+    <string name="aod_footer">„Цял ден“, „Докосване или вдигане“ и „Само нови известия“ променят настройките на винаги включения дисплей само веднъж; можеш да ги промениш по-късно в настройките. „По график“ включва винаги включения дисплей в началото, от следващото изгасване на екрана, и го изключва в края. Изчаква, докато работи „Нощно шкафче“, или докато режимът на пестене на батерията постави на пауза винаги включения дисплей.</string>
+</resources>

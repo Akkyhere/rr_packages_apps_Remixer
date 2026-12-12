@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Աշխատասեղան</string>
+    <string name="workbench_settings_summary">Մինչև հինգ վերջին հավելված մեկ էկրանին</string>
+    <string name="workbench_feature">Աշխատասեղան</string>
+    <string name="workbench_feature_summary">Օգտագործեք վերջին հավելվածները միասին մեկ էկրանին</string>
+    <string name="workbench_stage_off">Workbench is off</string>
+    <string name="workbench_stage_left">Strip on the left</string>
+    <string name="workbench_stage_top">Վերևում՝ շերտ</string>
+    <string name="workbench_stage_flat">Հարթ փոքր պատուհաններ</string>
+    <string name="workbench_stage_clipped">Կտրված փոքր պատուհաններ</string>
+    <string name="workbench_stage_tilted">Թեքված փոքր պատուհաններ</string>
+    <string name="workbench_layout">Լռելյայն դասավորություն</string>
+    <string name="workbench_layout_left">Ձախում</string>
+    <string name="workbench_layout_left_summary">Փոքր պատուհաններ սյունակում</string>
+    <string name="workbench_layout_top">Վերևում</string>
+    <string name="workbench_layout_top_summary">Փոքր պատուհաններ շարքում</string>
+    <string name="workbench_windows">Փոքր պատուհաններ</string>
+    <string name="workbench_windows_flat">Հարթ</string>
+    <string name="workbench_windows_clipped">Կտրված</string>
+    <string name="workbench_windows_tilted">Թեքված</string>
+    <string name="workbench_ways_in">Մուտքի եղանակներ</string>
+    <string name="workbench_recents_menu">Վերջինների ընտրացանկ</string>
+    <string name="workbench_recents_menu_summary">Ուղարկել աշխատահարթակ՝ ծրագրի ընտրացանկից</string>
+    <string name="workbench_tile_title">Արագ կարգավորումների սալիկ</string>
+    <string name="workbench_tile_summary">Աշխատահարթակի սալիկ արագ կարգավորումներում</string>
+    <string name="workbench_shortcut_title">Հիմնական էկրանի դյուրանցում</string>
+    <string name="workbench_shortcut_summary">Աշխատահարթակի պատկերակ հիմնական էկրանին</string>
+    <string name="workbench_shortcut_unavailable">Այս գործարկիչը չի կարող ամրացնել դյուրանցումներ</string>
+    <string name="workbench_add">Ավելացնել</string>
+    <string name="workbench_added">Ավելացվել է</string>
+    <string name="workbench_tile_adding">Աշխատահարթակն ավելացվում է արագ կարգավորումներում</string>
+    <string name="workbench_shortcut_off">Աշխատահարթակն անջատված է</string>
+    <string name="workbench_shortcut_request">Ընտրեք, թե որտեղ տեղադրել աշխատահարթակի դյուրանցումը</string>
+    <string name="workbench_add_failed">Չհաջողվեց ավելացնել այդ մուտքի եղանակը</string>
+    <string name="workbench_save_failed">Չհաջողվեց պահել աշխատահարթակի այդ կարգավորումը</string>
+</resources>

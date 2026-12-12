@@ -3,4 +3,23 @@
     <string name="volume_page_title">Панель громкости</string>
     <string name="volume_page_summary">Неон, Стекло, Полоска или Классический RR</string>
     <string name="volume_timeout_title">Скрывать через</string>
+    <string name="volume_previous">Предыдущий вид</string>
+    <string name="volume_next">Следующий вид</string>
+    <string name="volume_try">Проверить</string>
+    <string name="volume_chip_left">"Левый"</string>
+    <string name="volume_chip_ringer">Звонок</string>
+    <string name="volume_chip_ticks">Засечки</string>
+    <string name="volume_chip_percent">Проценты</string>
+    <string-array name="volume_style_descriptions">
+        <item>Стандартная панель</item>
+        <item>Тёмная, с светящимся акцентным контуром</item>
+        <item>Матовая и полупрозрачная</item>
+        <item>Одна широкая пилюля, которую можно тянуть, без ручки</item>
+        <item>Сверху, с акцентной полосой</item>
+        <item>Как быстрые настройки Bento</item>
+        <item>Как быстрые настройки Shapes</item>
+        <item>Тонкие контуры и линейные значки</item>
+        <item>Звонок и ползунки в двух оттенках</item>
+        <item>Сплошная, с мягкими контурами</item>
+    </string-array>
 </resources>

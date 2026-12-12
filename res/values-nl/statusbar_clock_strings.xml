@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline naast de tijd</string>
     <string name="sb_clock_flatline_summary">RR\'s hartslaglijn in de chip: klopt mee met muziek, piekt wanneer een melding binnenkomt</string>
+    <string name="sb_privacy_indicators_category">Privacy-indicatoren</string>
+    <string name="sb_mic_camera_indicator_title">Indicator microfoon en camera</string>
+    <string name="sb_mic_camera_indicator_summary">Toon een indicator wanneer een app de microfoon of camera gebruikt</string>
+    <string name="sb_location_indicator_title">Locatie-indicator</string>
+    <string name="sb_location_indicator_summary">Toon een indicator wanneer een app de locatie gebruikt</string>
+    <string name="sb_projection_indicator_title">Indicator schermdelen</string>
+    <string name="sb_projection_indicator_summary">Toon een indicator wanneer het scherm wordt gedeeld of opgenomen</string>
 </resources>

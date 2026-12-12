@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Alati sisse lülitatud ekraan"</string>
+    <string name="aod_mode">Millal kuvatakse</string>
+    <string name="aod_mode_settings">Nagu seadetes määratud</string>
+    <string name="aod_mode_all_day">"Kogu päev"</string>
+    <string name="aod_mode_scheduled">"Ajastatud"</string>
+    <string name="aod_mode_tap_lift">Puuduta või tõsta</string>
+    <string name="aod_mode_notifications">Ainult uued märguanded</string>
+    <string name="aod_mode_scheduled_window">Ajastatud · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Algab</string>
+    <string name="aod_to">Lõpeb</string>
+    <string name="aod_face">"Nägu"</string>
+    <string name="aod_minmode_title">Minimaalne pidev režiim</string>
+    <string name="aod_minmode_summary">Luba toetatud rakendustel, nagu Google Maps, kuvada madala energiatarbega ekraan pideva ekraani asemel</string>
+    <string name="aod_footer">Kõik päev, Puuduta või tõsta ja Ainult uued märguanded muudavad pideva ekraani seadeid ainult üks kord; neid saab hiljem seadetes muuta. Ajastatud lülitab pideva ekraani sisse algusajal, alates järgmisest ekraani väljalülitumisest, ja välja lõpuajal. See ootab, kui Nightstand töötab või Akusäästja peatab pideva ekraani.</string>
+</resources>

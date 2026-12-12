@@ -3,4 +3,23 @@
     <string name="volume_page_title">Paneli i volumit</string>
     <string name="volume_page_summary">Neon, Xhami, Pilulë ose RR Klasik</string>
     <string name="volume_timeout_title">Fshihet pas</string>
+    <string name="volume_previous">Pamja e mëparshme</string>
+    <string name="volume_next">Pamja tjetër</string>
+    <string name="volume_try">Provoje</string>
+    <string name="volume_chip_left">"Majtas"</string>
+    <string name="volume_chip_ringer">Zëri i ziles</string>
+    <string name="volume_chip_ticks">Vija</string>
+    <string name="volume_chip_percent">Përqindja</string>
+    <string-array name="volume_style_descriptions">
+        <item>Paneli standard</item>
+        <item>E errët, me kontur të ndritshme ngjyre theksi</item>
+        <item>E mat dhe transparente</item>
+        <item>Një pilulë e gjerë që tërheq, pa dorezë</item>
+        <item>Përgjatë kreut, me një shirit ngjyre theksi</item>
+        <item>Përputhet me cilësimet e shpejta Bento</item>
+        <item>Përputhet me cilësimet e shpejta Shapes</item>
+        <item>Kontur të hollë dhe ikona vijash</item>
+        <item>Zilja dhe rrëshqitësit në dy nuanca</item>
+        <item>Ngjyrë e ngurtë, me kontur të butë</item>
+    </string-array>
 </resources>

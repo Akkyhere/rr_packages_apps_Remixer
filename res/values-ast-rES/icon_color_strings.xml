@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_default">Por defeutu</string>
+    <string name="icon_colors_wallpaper">Fondu de pantalla</string>
+    <string name="icon_colors_lock">Pantalla de bloquéu</string>
+    <string name="icon_colors_clock">Reló</string>
+    <string name="icon_colors_notifications">Avisos</string>
+    <string name="icon_colors_wifi">Wi-Fi</string>
+    <string name="icon_colors_battery">Batería</string>
+</resources>

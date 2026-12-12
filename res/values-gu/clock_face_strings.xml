@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">લૉક સ્ક્રીન ફરી શરૂ કરીએ?</string>
     <string name="clock_faces_restart_message">સિસ્ટમ ઘડિયાળ અને કસ્ટમ ચહેરા વચ્ચે બદલવાથી SystemUI ફરી શરૂ થશે. સ્ક્રીન એક સેકન્ડ માટે કાળી થશે.</string>
     <string name="clock_faces_note">પૂર્વાવલોકન તમારા લૉક સ્ક્રીન વૉલપેપર પર SystemUI દ્વારા દોરવામાં આવે છે. રંગ, કદ અને સ્થાન તરત જ લૉક સ્ક્રીન બદલે છે.</string>
+    <string name="clock_faces_grid">ગ્રિડ ઘડિયાળો</string>
+    <string name="clock_faces_grid_tower">એક ઊંચી લાઇન પર તારીખ.</string>
+    <string name="clock_faces_grid_pillar">કલાક, મિનિટ પર. મિનિટ બીજો રંગ લે છે.</string>
+    <string name="clock_faces_grid_stagger">ચાર અંક, જમણી જોડી 46 dp ઉપર સેટ.</string>
+    <string name="clock_faces_grid_block">કોલોન વગર અને ચોરસ ખૂણા સાથે ટાવર જેવું.</string>
+    <string name="clock_faces_grid_gala">પહોળા સેરિફ અંકોમાં કલાક મિનિટ પર.</string>
+    <string name="clock_faces_grid_column">મધ્યમાં તારીખ સાથે ચાર સ્ટેક કરેલા અંક.</string>
+    <string name="clock_faces_grid_marquee">મોટા કેન્દ્રિત સમય પર તારીખ.</string>
+    <string name="clock_faces_grid_ledger">તારીખ, માહિતી લાઇન અને સમય, બધું એક કિનારે.</string>
+    <string name="clock_faces_grid_stack">એક કિનારે કલાક મિનિટ પર.</string>
+    <string name="clock_faces_grid_ticker">એક પંક્તિ: સમય, દિવસ અને માહિતી, મોટી હળવી તારીખ.</string>
+    <string name="clock_faces_grid_card">દિવસ અને માહિતી, પછી સમય, પછી મોટી તારીખ.</string>
+    <string name="clock_faces_color_hue">"હ્યુ"</string>
+    <string name="clock_faces_brightness">"તેજ"</string>
+    <string name="clock_faces_brightness_value">તેજ · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"ટેક્સ્ટ કરો"</string>
+    <string name="clock_faces_weight">જાડાઈ</string>
+    <string name="clock_faces_weight_value">જાડાઈ · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">જાડાઈ · ચહેરાની પોતાની</string>
+    <string name="clock_faces_weight_drawn">વજન ડિજિટના સ્ટ્રોકની પહોળાઈ સેટ કરે છે.</string>
+    <string name="clock_faces_typeface">ટાઇપફેસ</string>
+    <string name="clock_faces_grid_size_hint">લૉક સ્ક્રીન ગ્રિડ પર કૉલમ × રો</string>
+    <string name="clock_faces_grid_position">સ્થાન</string>
+    <string name="clock_faces_grid_left">"ડાબે"</string>
+    <string name="clock_faces_grid_center">મધ્યમાં</string>
+    <string name="clock_faces_grid_right">"જમણે"</string>
+    <string name="clock_faces_info">માહિતી લાઇન</string>
+    <string name="clock_faces_info_off">"બંધ છે"</string>
+    <string name="clock_faces_info_own">તમારું ટેક્સ્ટ</string>
+    <string name="clock_faces_info_countdown">કાઉન્ટડાઉન</string>
+    <string name="clock_faces_info_text">"ટેક્સ્ટ કરો"</string>
+    <string name="clock_faces_info_text_empty">ઘડિયાળ નીચે લાઇન લખવા ટૅપ કરો</string>
+    <string name="clock_faces_info_label">લેબલ</string>
+    <string name="clock_faces_info_label_empty">"કોઈ નહીં"</string>
+    <string name="clock_faces_info_date">"તારીખ"</string>
+    <string name="clock_faces_info_date_empty">ગણતરી માટે દિવસ પસંદ કરો</string>
+    <string name="clock_faces_give_way">નોટિફિકેશન માટે જગ્યા બનાવો</string>
+    <string name="clock_faces_give_way_summary">સૂચનાઓ કે મીડિયા પ્લેયર દેખાય ત્યારે સંકોચાય છે, અને હંમેશાં ચાલુ ડિસ્પ્લેમાં સરકી જાય છે</string>
+    <string name="clock_faces_give_way_size">નોટિફિકેશન સાથે કદ</string>
+    <string name="clock_faces_give_way_size_value">નોટિફિકેશન સાથે કદ · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ગ્રિડ ઘડિયાળો, જો શક્ય હોય તો, તેના આગલા નાના કદ પર જાય છે.</string>
+    <string name="clock_faces_aod_title">Always-on ફેસ</string>
+    <string name="clock_faces_aod_same">લૉક સ્ક્રીન જેવું જ</string>
+    <string name="clock_faces_aod_same_desc">તમારો લૉક સ્ક્રીન ફેસ, જેમ always-on ડિસ્પ્લે તેને દોરે છે</string>
+    <string name="clock_faces_aod_system">સિસ્ટમ ઘડિયાળ પોતાનો always-on દેખાવ જાળવે છે. અહીં ઉપયોગ કરવા ઘડિયાળ ફેસમાં કસ્ટમ ફેસ પસંદ કરો.</string>
+    <string name="clock_faces_aod_note">દરેક ફેસ always-on ડિસ્પ્લે જેવી રીતે દોરવામાં આવે છે: સફેદ અને થોડો ઝાંખો. કદ, સ્થાન, વજન અને માહિતી લાઇન ઘડિયાળ ફેસ પરથી આવે છે. સ્ક્રીન always-on મોડમાં જાય ત્યારે ફેસ આવે છે, અને જાગે ત્યારે પાછો જાય છે.</string>
 </resources>

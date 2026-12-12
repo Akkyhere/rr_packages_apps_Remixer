@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Sólido na Poupança de bateria</string>
     <string name="liquid_glass_battery_saver_summary">Desativa o vidro enquanto a Poupança de bateria está ativada</string>
     <string name="liquid_glass_footer">O vidro também é desativado quando o telemóvel está muito quente.</string>
+    <string name="liquid_glass_island_title">Ilha RR</string>
+    <string name="liquid_glass_island_summary">A pílula e seus cartões, quando o visual da ilha for Glass</string>
+    <string name="liquid_glass_folders_title">Pastas do ecrã inicial</string>
+    <string name="liquid_glass_folders_summary">Pastas enquanto estão abertas</string>
+    <string name="liquid_glass_folder_cards_title">Cartões de pasta no ecrã inicial</string>
+    <string name="liquid_glass_folder_cards_summary">Pastas fechadas no ecrã inicial e no dock</string>
+    <string name="liquid_glass_folder_cards_category">Cartões de pasta</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opacidade</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Quanto os cartões cobrem a imagem de fundo, com ou sem vidro</string>
 </resources>

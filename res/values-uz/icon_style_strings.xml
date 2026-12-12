@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Signal va Wi-Fi belgilari</string>
+    <string name="remixer_signal_icon">Mobil signal</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Signal</string>
+    <string name="remixer_icon_style_stock">Standart</string>
+    <string name="remixer_icon_style_signal_deck">Signal kartasi</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi kartasi</string>
+    <string name="remixer_icon_style_deck_description">%1$s kartasi: %2$s</string>
+    <string name="remixer_icon_style_previous">Oldingi uslub</string>
+    <string name="remixer_icon_style_next">Keyingi uslub</string>
+    <string name="remixer_icon_style_matched">Mos juftlik</string>
+    <string name="remixer_icon_style_mixed">Aralashtirish va moslash</string>
+    <string name="remixer_icon_style_link">Signal va Wi-Fi’ni mos holda saqlash</string>
+    <string name="remixer_icon_style_unlink">Signal va Wi-Fi uslublarini aralashtirish</string>
+    <string name="remixer_icon_style_level">Kuchi %1$d</string>
+    <string name="remixer_icon_style_weaker">Zaifroq signal</string>
+    <string name="remixer_icon_style_stronger">Kuchliroq signal</string>
+    <string name="remixer_icon_style_no_internet">Internet yo‘qligini ko‘rsatish</string>
+    <string name="remixer_icon_style_apply">"Tatbiq etish"</string>
+    <string name="remixer_icon_style_applied">Qo‘llangan</string>
+    <string name="remixer_icon_style_restart_title">Tizim UI qayta ishga tushirilsinmi?</string>
+    <string name="remixer_icon_style_restart_message">Yangi belgilarni yuklash uchun holat qatori qayta ishga tushadi.</string>
+    <string name="remixer_icon_style_sims_title">SIM belgilarini alohida ko‘rsatish</string>
+    <string name="remixer_icon_style_sims_summary">Har bir SIM o‘z belgisiga ega bo‘ladi, Android’ning birlashtirilgan belgisi o‘rniga</string>
+    <string name="remixer_icon_style_restart">"Qayta yoqish"</string>
+    <string name="remixer_icon_style_failed">Belgilarni o‘zgartirib bo‘lmadi</string>
+</resources>

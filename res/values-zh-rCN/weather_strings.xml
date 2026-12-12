@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">在有空间的表盘上显示天气</string>
     <string name="remixer_weather_service">天气服务</string>
     <string name="remixer_weather_page_summary">锁定屏幕天气及其显示内容</string>
+    <string name="weather_category_source">来源</string>
 </resources>

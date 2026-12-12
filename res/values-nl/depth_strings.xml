@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Diepte-achtergrond</string>
+    <string name="depth_summary">Zet het onderwerp van je foto voor de klok</string>
+    <string name="depth_use">Diepte-achtergrond gebruiken</string>
+    <string name="depth_stage_description">Voorbeeld van het vergrendelscherm. Tik om het ontwaken opnieuw af te spelen</string>
+    <string name="depth_remix">Pas het aan</string>
+    <string name="depth_wake">Ontwaken</string>
+    <string name="depth_tilt_stepper">Kanteling <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Minder kanteling</string>
+    <string name="depth_tilt_more">Meer kanteling</string>
+    <string name="depth_live">Live</string>
+    <string name="depth_legend_clock">Klok</string>
+    <string name="depth_legend_subject">Onderwerp</string>
+    <string name="depth_legend_wall">Muur</string>
+    <string name="depth_legend_unit">dp bij volledige kanteling</string>
+    <string name="depth_clock">Klok</string>
+    <string name="depth_clock_summary">Elke klok van het vergrendelscherm, passend bij je onderwerp</string>
+    <string name="depth_clock_behind">Achter onderwerp</string>
+    <string name="depth_tag_depth">Diepte</string>
+    <string name="depth_tag_yours">Eigen</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · voor</string>
+    <string name="depth_adjust">Klok aanpassen</string>
+    <string name="depth_adjust_none">Waar de klok normaal staat</string>
+    <string name="depth_adjust_down">omlaag <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">omhoog <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">rechts <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">links <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Klaar"</string>
+    <string name="depth_adjust_size">"Grootte"</string>
+    <string name="depth_adjust_fit">Passend maken bij onderwerp</string>
+    <string name="depth_adjust_canvas">Klok van het vergrendelscherm. Sleep om te verplaatsen, of sleep het hoekhandvat om het formaat te wijzigen</string>
+    <string name="depth_adjust_move_up">Verplaats de klok omhoog</string>
+    <string name="depth_adjust_move_down">Verplaats de klok omlaag</string>
+    <string name="depth_adjust_move_left">Verplaats de klok naar links</string>
+    <string name="depth_adjust_move_right">Verplaats de klok naar rechts</string>
+    <string name="depth_framing_stacked">Gestapeld</string>
+    <string name="depth_framing_framed">Omlijst</string>
+    <string name="depth_framing_in_front">Vooraan</string>
+    <string name="depth_depth">Diepte</string>
+    <string name="depth_tilt">3D-kanteling</string>
+    <string name="depth_tilt_summary">De gyroscoop schuift de klok achter het onderwerp</string>
+    <string name="depth_tilt_value">klok ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Uit"</string>
+    <string name="depth_tilt_subtle">Subtiel</string>
+    <string name="depth_tilt_strong">Sterk</string>
+    <string name="depth_fade">Onderste verloop</string>
+    <string name="depth_fade_summary">Vloeit het onderwerp in het widgetgebied · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Uit · het onderwerp loopt tot onderaan</string>
+    <string name="depth_opacity">Dekking van het onderwerp</string>
+    <string name="depth_opacity_summary">Verlaag om de klok door te laten schijnen · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Beweging</string>
+    <string name="depth_aod_reveal">AOD-onthulling</string>
+    <string name="depth_aod_reveal_summary">Het onderwerp blijft als gedimde inkt met een accentlijntje; wakker worden onthult de foto eromheen</string>
+    <string name="depth_unlock_lift">Ontgrendellift</string>
+    <string name="depth_unlock_lift_summary">De uitgesneden figuur tilt op en vervaagt bij het ontgrendelen</string>
+    <string name="depth_subject">Onderwerp</string>
+    <string name="depth_subject_ready">Uitgesneden voor deze achtergrond</string>
+    <string name="depth_subject_stale">Uitgesneden voor een oudere achtergrond</string>
+    <string name="depth_subject_none">Kies een uitgesneden afbeelding</string>
+    <string name="depth_remove">Onderwerp verwijderen</string>
+    <string name="depth_remove_summary">Het vergrendelscherm keert terug naar de gewone foto</string>
+    <string name="depth_remove_title">Onderwerp verwijderen?</string>
+    <string name="depth_remove_message">Diepte-achtergrond wordt uitgeschakeld totdat je opnieuw een onderwerp uitsnijdt.</string>
+    <string name="depth_footer">Widgets, Now Bar en meldingen blijven altijd boven het onderwerp. Het onderwerp vervaagt als je het paneel naar beneden trekt.</string>
+    <string name="depth_notice_none_title">Kies eerst een onderwerp</string>
+    <string name="depth_notice_none">Snijd het onderwerp uit je foto van het vergrendelscherm om het voor de klok te plaatsen.</string>
+    <string name="depth_notice_stale_title">De achtergrond is veranderd.</string>
+    <string name="depth_notice_stale">Snijd het onderwerp opnieuw uit.</string>
+    <string name="depth_notice_unsupported_title">Diepte is niet beschikbaar</string>
+    <string name="depth_notice_service_title">Het vergrendelscherm kon niet worden geladen</string>
+    <string name="depth_retry">"Opnieuw proberen"</string>
+    <string name="depth_studio_title">Onderwerp bewerken</string>
+    <string name="depth_share_label">Instellen als dieptet onderwerp</string>
+    <string name="depth_studio_canvas">Onderwerpeditor. Sleep de greep om voor en na te vergelijken</string>
+    <string name="depth_close">Sluiten</string>
+    <string name="depth_reset">"Resetten"</string>
+    <string name="depth_before">Voor</string>
+    <string name="depth_after">Na</string>
+    <string name="depth_tool_auto">Automatisch uitsnijden</string>
+    <string name="depth_tool_add">Toevoegen</string>
+    <string name="depth_tool_erase">"Wissen"</string>
+    <string name="depth_tool_soft">Zachtheid</string>
+    <string name="depth_tool_move">"Verplaatsen"</string>
+    <string name="depth_tool_undo">"Ongedaan maken"</string>
+    <string name="depth_move_hint">Sleep om uit te lijnen</string>
+    <string name="depth_lined_up">Uitgelijnd met de foto</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · past zich aan</string>
+    <string name="depth_move_empty">Kies hieronder een uitsnede om te plaatsen</string>
+    <string name="depth_smaller">"Kleiner"</string>
+    <string name="depth_bigger">Groter</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Penseel toevoegen</string>
+    <string name="depth_erase_brush">Penseel wissen</string>
+    <string name="depth_softness">Randzachtheid</string>
+    <string name="depth_import">Gebruik een uitgesneden afbeelding</string>
+    <string name="depth_import_none">Een PNG met transparante achtergrond</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa gevonden</string>
+    <string name="depth_import_current">Huidig onderwerp</string>
+    <string name="depth_import_image">"Afbeelding"</string>
+    <string name="depth_pick">Kiezen</string>
+    <string name="depth_replace">"Vervangen"</string>
+    <string name="depth_apply">"Toepassen"</string>
+    <string name="depth_saving">Opslaan…</string>
+    <string name="depth_saved">Onderwerp opgeslagen</string>
+    <string name="depth_loading">Achtergrond laden…</string>
+    <string name="depth_canvas_empty">Kies hieronder een uitgesneden afbeelding, of teken het onderwerp met Toevoegen</string>
+    <string name="depth_canvas_empty_auto">Tik op Automatisch uitsnijden, of kies hieronder een uitgesneden afbeelding</string>
+    <string name="depth_auto_working">Onderwerp zoeken…</string>
+    <string name="depth_auto_none">Geen onderwerp gevonden. Probeer een uitgesneden afbeelding.</string>
+    <string name="depth_auto_failed">Automatisch uitsnijden lukte niet. Probeer een uitgesneden afbeelding.</string>
+    <string name="depth_no_alpha">Deze afbeelding heeft geen transparante achtergrond. Gebruik een uitsnede: kopieer het onderwerp in Foto\'s of Galerij, of verwijder de achtergrond in een willekeurige editor</string>
+    <string name="depth_bad_image">Die afbeelding kon niet worden geopend</string>
+    <string name="depth_empty_image">Die afbeelding is volledig transparant</string>
+    <string name="depth_error_invalid">Het onderwerp kon niet worden opgeslagen. Probeer het opnieuw</string>
+    <string name="depth_error_empty">Er is niets uitgesneden. Voeg eerst een deel van de foto toe</string>
+    <string name="depth_error_stale">De achtergrond is veranderd tijdens het bewerken. Open Onderwerp bewerken opnieuw</string>
+    <string name="depth_error_unsupported">Diepte vereist een foto als achtergrond van het vergrendelscherm</string>
+    <string name="depth_error_service">Systeem-UI reageerde niet. Probeer het opnieuw</string>
+</resources>

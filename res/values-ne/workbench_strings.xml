@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">वर्कबेन्च</string>
+    <string name="workbench_settings_summary">एउटै स्क्रिनमा पाँचवटासम्म हालैका एपहरू</string>
+    <string name="workbench_feature">वर्कबेन्च</string>
+    <string name="workbench_feature_summary">हालैका एपहरू एउटै स्क्रिनमा सँगै प्रयोग गर्नुहोस्</string>
+    <string name="workbench_stage_off">वर्कबेन्च बन्द छ</string>
+    <string name="workbench_stage_left">बायाँ पट्टी</string>
+    <string name="workbench_stage_top">माथिल्लो पट्टी</string>
+    <string name="workbench_stage_flat">सपाट साना विन्डोहरू</string>
+    <string name="workbench_stage_clipped">काटिएका साना विन्डोहरू</string>
+    <string name="workbench_stage_tilted">झुकेका साना विन्डोहरू</string>
+    <string name="workbench_layout">पूर्वनिर्धारित लेआउट</string>
+    <string name="workbench_layout_left">बायाँतिर</string>
+    <string name="workbench_layout_left_summary">स्तम्भमा साना विन्डोहरू</string>
+    <string name="workbench_layout_top">माथिल्लो भागमा</string>
+    <string name="workbench_layout_top_summary">पङ्क्तिमा साना विन्डोहरू</string>
+    <string name="workbench_windows">साना विन्डोहरू</string>
+    <string name="workbench_windows_flat">फ्ल्याट</string>
+    <string name="workbench_windows_clipped">काटिएको</string>
+    <string name="workbench_windows_tilted">झुकेको</string>
+    <string name="workbench_ways_in">प्रवेश तरिकाहरू</string>
+    <string name="workbench_recents_menu">हालैका मेनु</string>
+    <string name="workbench_recents_menu_summary">एपको मेनुबाट वर्कबेन्चमा पठाउनुहोस्</string>
+    <string name="workbench_tile_title">द्रुत सेटिङ टाइल</string>
+    <string name="workbench_tile_summary">द्रुत सेटिङमा वर्कबेन्च टाइल</string>
+    <string name="workbench_shortcut_title">होम स्क्रिन सर्टकट</string>
+    <string name="workbench_shortcut_summary">होम स्क्रिनमा वर्कबेन्च आइकन</string>
+    <string name="workbench_shortcut_unavailable">यो लन्चरले सर्टकट पिन गर्न सक्दैन</string>
+    <string name="workbench_add">थप्नुहोस्</string>
+    <string name="workbench_added">थपियो</string>
+    <string name="workbench_tile_adding">द्रुत सेटिङमा वर्कबेन्च थप्दै</string>
+    <string name="workbench_shortcut_off">वर्कबेन्च बन्द छ</string>
+    <string name="workbench_shortcut_request">वर्कबेन्च सर्टकट कहाँ राख्ने छनोट गर्नुहोस्</string>
+    <string name="workbench_add_failed">त्यो तरिकाले प्रवेश थप्न सकिएन</string>
+    <string name="workbench_save_failed">त्यो वर्कबेन्च सेटिङ सेभ गर्न सकिएन</string>
+</resources>

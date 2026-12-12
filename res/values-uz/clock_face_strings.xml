@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Ekran qulfi qayta ishga tushirilsinmi?</string>
     <string name="clock_faces_restart_message">Tizim soati va maxsus ko‘rinishlar o‘rtasida almashtirilganda SystemUI qayta ishga tushadi. Ekran bir soniyaga qorong‘i bo‘ladi.</string>
     <string name="clock_faces_note">Oldindan ko‘rinishlar ekran qulfi fon rasmingizda SystemUI tomonidan chiziladi. Rang, hajm va joylashuv ekran qulfini darhol o‘zgartiradi.</string>
+    <string name="clock_faces_grid">Katakli soatlar</string>
+    <string name="clock_faces_grid_tower">Sana bitta baland chiziq ustida.</string>
+    <string name="clock_faces_grid_pillar">Soat va daqiqa. Daqiqa ikkinchi rangni oladi.</string>
+    <string name="clock_faces_grid_stagger">To‘rt raqam, o‘ng juftlik 46 dp yuqoriroq.</string>
+    <string name="clock_faces_grid_block">Tower kabi, ikki nuqtasiz va to‘rtburchak burchaklar bilan.</string>
+    <string name="clock_faces_grid_gala">Soat va daqiqalar keng serif raqamlarda.</string>
+    <string name="clock_faces_grid_column">Sana o‘rtada bo‘lgan to‘rt qavatli raqamlar.</string>
+    <string name="clock_faces_grid_marquee">Sana katta markazlashgan vaqt ustida.</string>
+    <string name="clock_faces_grid_ledger">Sana, axborot qatori va vaqt, hammasi bir chetda.</string>
+    <string name="clock_faces_grid_stack">Bir chetda soat va daqiqa.</string>
+    <string name="clock_faces_grid_ticker">Bitta qator: vaqt, kun va axborot, katta yengil sana.</string>
+    <string name="clock_faces_grid_card">Kun va axborot, vaqt, keyin katta sana.</string>
+    <string name="clock_faces_color_hue">"Tus"</string>
+    <string name="clock_faces_brightness">"Yorqinlik"</string>
+    <string name="clock_faces_brightness_value">Yorqinlik · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Matn"</string>
+    <string name="clock_faces_weight">Qalinlik</string>
+    <string name="clock_faces_weight_value">Qalinlik · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Qalinlik · Shriftniki</string>
+    <string name="clock_faces_weight_drawn">Qalinlik chizilgan raqamlarning chiziq kengligini belgilaydi.</string>
+    <string name="clock_faces_typeface">Shrift turi</string>
+    <string name="clock_faces_grid_size_hint">Ekran qulfi panjarasida ustunlar × qatorlar</string>
+    <string name="clock_faces_grid_position">Joylashuv</string>
+    <string name="clock_faces_grid_left">"Chap"</string>
+    <string name="clock_faces_grid_center">Markaz</string>
+    <string name="clock_faces_grid_right">"Oʻng"</string>
+    <string name="clock_faces_info">Axborot qatori</string>
+    <string name="clock_faces_info_off">"Oʻchiq"</string>
+    <string name="clock_faces_info_own">Sizning matningiz</string>
+    <string name="clock_faces_info_countdown">Sanagich</string>
+    <string name="clock_faces_info_text">"Matn"</string>
+    <string name="clock_faces_info_text_empty">Soat ostida bir qator yozish uchun bosing</string>
+    <string name="clock_faces_info_label">Yorliq</string>
+    <string name="clock_faces_info_label_empty">"Hech qanday"</string>
+    <string name="clock_faces_info_date">"Sana"</string>
+    <string name="clock_faces_info_date_empty">Sanash uchun kunni tanlang</string>
+    <string name="clock_faces_give_way">Bildirishnomalar uchun joy ajrating</string>
+    <string name="clock_faces_give_way_summary">Bildirishnomalar yoki media pleyer ko‘rsatilganda kichrayadi va doimo yoniq displeyga silliq o‘tadi</string>
+    <string name="clock_faces_give_way_size">Bildirishnomalar bilan o‘lcham</string>
+    <string name="clock_faces_give_way_size_value">Bildirishnomalar bilan o‘lcham · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Katta soatlar navbatdagi qisqaroq o‘lchamga o‘tadi, agar bunday o‘lcham bo‘lsa.</string>
+    <string name="clock_faces_aod_title">Doimiy ko‘rinish</string>
+    <string name="clock_faces_aod_same">Ekran qulfi bilan bir xil</string>
+    <string name="clock_faces_aod_same_desc">Ekran qulfi ciferblati doimiy ko‘rinishda qanday chizilsa, shunday</string>
+    <string name="clock_faces_aod_system">Tizim soati o‘zining doimiy ko‘rinishini saqlaydi. Bu yerda ham maxsus ciferblat ishlatish uchun Soat ciferblatlari bo‘limidan birini tanlang.</string>
+    <string name="clock_faces_aod_note">Har bir ciferblat doimiy ko‘rinishda ko‘rsatilgandek chiziladi: oqish va biroz xiralashgan. O‘lcham, joylashuv, qalinlik va axborot qatori Soat ciferblatlari bo‘limidan olinadi. Ekran doimiy ko‘rinishga o‘tganda ciferblat almashadi, uyg‘onganda esa qaytadan almashadi.</string>
 </resources>

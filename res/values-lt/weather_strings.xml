@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Rodyti orus laikrodžio ciferblatuose, kur yra vietos</string>
     <string name="remixer_weather_service">Orų paslauga</string>
     <string name="remixer_weather_page_summary">Užrakinimo ekrano orai ir ką jie rodo</string>
+    <string name="weather_category_source">Šaltinis</string>
 </resources>

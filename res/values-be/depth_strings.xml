@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Шпалеры з глыбінёй</string>
+    <string name="depth_summary">Размясціце аб\'ект са свайго фота перад гадзінніком</string>
+    <string name="depth_use">Выкарыстоўваць шпалеры з глыбінёй</string>
+    <string name="depth_stage_description">Перадпрагляд экрана блакіроўкі. Націсніце, каб прайграць пробуджэнне</string>
+    <string name="depth_remix">Перарабіце</string>
+    <string name="depth_wake">Пробуджэнне</string>
+    <string name="depth_tilt_stepper">Нахіл <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Менш нахілу</string>
+    <string name="depth_tilt_more">Больш нахілу</string>
+    <string name="depth_live">Жыва</string>
+    <string name="depth_legend_clock">Гадзіннік</string>
+    <string name="depth_legend_subject">Аб\'ект</string>
+    <string name="depth_legend_wall">Фон</string>
+    <string name="depth_legend_unit">dp пры максімальным нахіле</string>
+    <string name="depth_clock">Гадзіннік</string>
+    <string name="depth_clock_summary">Любы гадзіннік экрана блакіроўкі, падагнаны пад ваш аб\'ект</string>
+    <string name="depth_clock_behind">За аб\'ектам</string>
+    <string name="depth_tag_depth">Глыбіня</string>
+    <string name="depth_tag_yours">Ваш</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · спераду</string>
+    <string name="depth_adjust">Наладзіць гадзіннік</string>
+    <string name="depth_adjust_none">Там, дзе звычайна знаходзіцца цыферблат</string>
+    <string name="depth_adjust_down">уніз на <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">уверх на <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">направа на <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">налева на <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Гатова"</string>
+    <string name="depth_adjust_size">"Памер"</string>
+    <string name="depth_adjust_fit">Падагнаць пад аб\'ект</string>
+    <string name="depth_adjust_canvas">Гадзіннік экрана блакіроўкі. Перацягніце, каб перамясціць, або перацягніце вугловы маркер, каб змяніць памер</string>
+    <string name="depth_adjust_move_up">Перамясціць гадзіннік уверх</string>
+    <string name="depth_adjust_move_down">Перамясціць гадзіннік уніз</string>
+    <string name="depth_adjust_move_left">Перамясціць гадзіннік налева</string>
+    <string name="depth_adjust_move_right">Перамясціць гадзіннік направа</string>
+    <string name="depth_framing_stacked">Складзены</string>
+    <string name="depth_framing_framed">У рамцы</string>
+    <string name="depth_framing_in_front">Спераду</string>
+    <string name="depth_depth">Глыбіня</string>
+    <string name="depth_tilt">3D-нахіл</string>
+    <string name="depth_tilt_summary">Гіраскоп перасоўвае гадзіннік за аб\'ект</string>
+    <string name="depth_tilt_value">гадзіннік ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Выключана"</string>
+    <string name="depth_tilt_subtle">Тонкае</string>
+    <string name="depth_tilt_strong">Моцна</string>
+    <string name="depth_fade">Нізняе згасанне</string>
+    <string name="depth_fade_summary">Злівае аб\'ект з вобласцю віджэтаў · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Выключана · аб\'ект даходзіць да нізу</string>
+    <string name="depth_opacity">Празрыстасць аб\'екта</string>
+    <string name="depth_opacity_summary">Знізьце, каб гадзіннік прасвечваўся · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Рух</string>
+    <string name="depth_aod_reveal">Паказ AOD</string>
+    <string name="depth_aod_reveal_summary">Аб\'ект застаецца прыглушаным контурам з акцэнтнай лініяй; пробуджэнне паказвае фота вакол яго</string>
+    <string name="depth_unlock_lift">Падняцце пры разблакіроўцы</string>
+    <string name="depth_unlock_lift_summary">Вырэзаны аб\'ект падымаецца і згасае пры разблакіроўцы</string>
+    <string name="depth_subject">Аб\'ект</string>
+    <string name="depth_subject_ready">Вырэз для гэтых шпалер</string>
+    <string name="depth_subject_stale">Вырэз для папярэдніх шпалер</string>
+    <string name="depth_subject_none">Выберыце выяву з вырэзам</string>
+    <string name="depth_remove">Выдаліць аб\'ект</string>
+    <string name="depth_remove_summary">Экран блакіроўкі вернецца да звычайнага фота</string>
+    <string name="depth_remove_title">Выдаліць аб\'ект?</string>
+    <string name="depth_remove_message">Шпалеры з глыбінёй адключацца, пакуль вы не вырэжаце аб\'ект зноў.</string>
+    <string name="depth_footer">Віджэты, Now Bar і апавяшчэнні заўсёды знаходзяцца над аб\'ектам. Аб\'ект згасае, калі вы апускаеце шторку.</string>
+    <string name="depth_notice_none_title">Спачатку выберыце аб\'ект</string>
+    <string name="depth_notice_none">Вырэжце аб\'ект са свайго фота экрана блакіроўкі, каб размясціць яго перад гадзіннікам.</string>
+    <string name="depth_notice_stale_title">Шпалеры змяніліся.</string>
+    <string name="depth_notice_stale">Вырэжце аб\'ект зноў.</string>
+    <string name="depth_notice_unsupported_title">Глыбіня недаступная</string>
+    <string name="depth_notice_service_title">Не ўдалося загрузіць экран блакіроўкі</string>
+    <string name="depth_retry">"Паўтарыць спробу"</string>
+    <string name="depth_studio_title">Рэдагаваць аб\'ект</string>
+    <string name="depth_share_label">Задаць як аб\'ект глыбіні</string>
+    <string name="depth_studio_canvas">Рэдактар аб\'ектаў. Перацягніце маркер, каб параўнаць да і пасля</string>
+    <string name="depth_close">Закрыць</string>
+    <string name="depth_reset">"Скінуць"</string>
+    <string name="depth_before">Да</string>
+    <string name="depth_after">Пасля</string>
+    <string name="depth_tool_auto">Аўтавырэз</string>
+    <string name="depth_tool_add">Дадаць</string>
+    <string name="depth_tool_erase">"Сцерці"</string>
+    <string name="depth_tool_soft">Мяккасць</string>
+    <string name="depth_tool_move">"Перамясціць"</string>
+    <string name="depth_tool_undo">"Адрабіць"</string>
+    <string name="depth_move_hint">Перацягніце, каб выраўнаваць</string>
+    <string name="depth_lined_up">Выраўнавана па фота</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · прыцягваецца да месца</string>
+    <string name="depth_move_empty">Выберыце вырэз ніжэй, каб размясціць яго</string>
+    <string name="depth_smaller">"Меншы"</string>
+    <string name="depth_bigger">Большы</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Пэндзаль дадання</string>
+    <string name="depth_erase_brush">Пэндзаль сцірання</string>
+    <string name="depth_softness">Мяккасць краю</string>
+    <string name="depth_import">Выкарыстаць выяву з вырэзам</string>
+    <string name="depth_import_none">PNG з празрыстым фонам</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · знойдзена празрыстасць</string>
+    <string name="depth_import_current">Цяперашні аб\'ект</string>
+    <string name="depth_import_image">"Відарыс"</string>
+    <string name="depth_pick">Выбраць</string>
+    <string name="depth_replace">"Замяніць"</string>
+    <string name="depth_apply">"Прымяніць"</string>
+    <string name="depth_saving">Захаванне…</string>
+    <string name="depth_saved">Аб\'ект захаваны</string>
+    <string name="depth_loading">Загрузка шпалер…</string>
+    <string name="depth_canvas_empty">Выберыце выяву з вырэзам ніжэй або вылучыце аб\'ект пэндзлем «Дадаць»</string>
+    <string name="depth_canvas_empty_auto">Націсніце «Аўтавырэз» або выберыце выяву з вырэзам ніжэй</string>
+    <string name="depth_auto_working">Пошук аб\'екта…</string>
+    <string name="depth_auto_none">Аб\'ект не знойдзены. Паспрабуйце выяву з вырэзам.</string>
+    <string name="depth_auto_failed">Аўтавырэз не спрацаваў. Паспрабуйце выяву з вырэзам.</string>
+    <string name="depth_no_alpha">Гэта выява без празрыстага фону. Выкарыстоўвайце вырэз: скапіруйце аб\'ект у «Фота» або «Галерэі» ці выдаліце фон у любым рэдактары</string>
+    <string name="depth_bad_image">Не ўдалося адкрыць гэтую выяву</string>
+    <string name="depth_empty_image">Гэтая выява цалкам празрыстая</string>
+    <string name="depth_error_invalid">Не ўдалося захаваць аб\'ект. Паўтарыце спробу</string>
+    <string name="depth_error_empty">Нічога не вылучана. Спачатку дадайце частку фота</string>
+    <string name="depth_error_stale">Шпалеры змяніліся падчас рэдагавання. Адкрыйце «Рэдагаваць аб\'ект» зноў</string>
+    <string name="depth_error_unsupported">Для глыбіні патрэбна фота як шпалеры экрана блакіроўкі</string>
+    <string name="depth_error_service">SystemUI не адказаў. Паспрабуйце яшчэ раз</string>
+</resources>

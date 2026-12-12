@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">Klokke</string>
+    <string name="depth_clock">Klokke</string>
+    <string name="depth_adjust_done">Ferdig</string>
+    <string name="depth_adjust_size">Storleik</string>
+    <string name="depth_tilt_off">Av</string>
+    <string name="depth_retry">Prøv på nytt</string>
+    <string name="depth_reset">Nullstill</string>
+    <string name="depth_tool_erase">Slett</string>
+    <string name="depth_tool_move">Flytt</string>
+    <string name="depth_tool_undo">Angra</string>
+    <string name="depth_smaller">Mindre</string>
+    <string name="depth_import_image">Bilete</string>
+    <string name="depth_pick">Hakke</string>
+    <string name="depth_replace">Byt ut</string>
+    <string name="depth_apply">Bruk</string>
+</resources>

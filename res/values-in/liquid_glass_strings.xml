@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Solid saat Penghemat Baterai</string>
     <string name="liquid_glass_battery_saver_summary">Menonaktifkan kaca saat Penghemat Baterai aktif</string>
     <string name="liquid_glass_footer">Kaca juga nonaktif saat ponsel sangat panas.</string>
+    <string name="liquid_glass_island_title">Pulau RR</string>
+    <string name="liquid_glass_island_summary">Pil dan kartunya, saat tampilan pulau adalah Glass</string>
+    <string name="liquid_glass_folders_title">Folder layar utama</string>
+    <string name="liquid_glass_folders_summary">Folder saat terbuka</string>
+    <string name="liquid_glass_folder_cards_title">Kartu folder layar utama</string>
+    <string name="liquid_glass_folder_cards_summary">Folder tertutup di layar utama dan dock</string>
+    <string name="liquid_glass_folder_cards_category">Kartu folder</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opasitas</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Seberapa banyak kartu menutupi wallpaper, dengan atau tanpa kaca</string>
 </resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">लक स्क्रिन पुनः सुरु गर्ने हो?</string>
     <string name="clock_faces_restart_message">सिस्टम घडी र कस्टम फेसबीच बदल्दा SystemUI पुनः सुरु हुन्छ। स्क्रिन एक सेकेन्डका लागि अँध्यारो हुन्छ।</string>
     <string name="clock_faces_note">पूर्वावलोकन तपाईंको लक स्क्रिन वालपेपरमा SystemUI ले बनाउँछ। रङ, आकार र स्थिति तुरुन्तै लक स्क्रिनमा लागू हुन्छन्।</string>
+    <string name="clock_faces_grid">ग्रिड घडीहरू</string>
+    <string name="clock_faces_grid_tower">मिति एउटा अग्लो रेखामाथि।</string>
+    <string name="clock_faces_grid_pillar">घण्टा मिनेटमाथि। मिनेटले दोस्रो रङ लिन्छ।</string>
+    <string name="clock_faces_grid_stagger">चार अंक, दायाँ जोडी 46 dp माथि सेट।</string>
+    <string name="clock_faces_grid_block">कोलन बिनाको र वर्गाकार कुनाहरूसहित Tower जस्तै।</string>
+    <string name="clock_faces_grid_gala">चौडा सेरिफ अंकहरूमा घण्टा मिनेटमाथि।</string>
+    <string name="clock_faces_grid_column">बीचमा मिति सहित चार तहमा अंकहरू।</string>
+    <string name="clock_faces_grid_marquee">ठूलो केन्द्रित समयमाथि मिति।</string>
+    <string name="clock_faces_grid_ledger">मिति, जानकारी पङ्क्ति र समय, सबै एउटै किनारमा।</string>
+    <string name="clock_faces_grid_stack">एउटै किनारमा घण्टा मिनेटमाथि।</string>
+    <string name="clock_faces_grid_ticker">एउटै पङ्क्ति: समय, दिन र जानकारी, र ठूलो हल्का मिति।</string>
+    <string name="clock_faces_grid_card">दिन र जानकारी, समय, र त्यसपछि ठूलो मिति।</string>
+    <string name="clock_faces_color_hue">"रङ्ग"</string>
+    <string name="clock_faces_brightness">"ब्राइटनेस"</string>
+    <string name="clock_faces_brightness_value">चमक · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"पाठ"</string>
+    <string name="clock_faces_weight">मोटाइ</string>
+    <string name="clock_faces_weight_value">मोटाइ · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">मोटाइ · फन्टकै आफ्नै</string>
+    <string name="clock_faces_weight_drawn">मोटाइले बनाइएका अङ्कहरूको रेखाको चौडाइ तोक्छ।</string>
+    <string name="clock_faces_typeface">टाइपफेस</string>
+    <string name="clock_faces_grid_size_hint">लक स्क्रिन ग्रिडमा स्तम्भ × पङ्क्ति</string>
+    <string name="clock_faces_grid_position">स्थिति</string>
+    <string name="clock_faces_grid_left">"बायाँ"</string>
+    <string name="clock_faces_grid_center">बीच</string>
+    <string name="clock_faces_grid_right">"दायाँ"</string>
+    <string name="clock_faces_info">जानकारी पङ्क्ति</string>
+    <string name="clock_faces_info_off">"अफ छ"</string>
+    <string name="clock_faces_info_own">तपाईंको पाठ</string>
+    <string name="clock_faces_info_countdown">काउन्टडाउन</string>
+    <string name="clock_faces_info_text">"पाठ"</string>
+    <string name="clock_faces_info_text_empty">घडीमुनि एक पङ्क्ति लेख्न ट्याप गर्नुहोस्</string>
+    <string name="clock_faces_info_label">लेबल</string>
+    <string name="clock_faces_info_label_empty">"कुनै पनि होइन"</string>
+    <string name="clock_faces_info_date">"मिति"</string>
+    <string name="clock_faces_info_date_empty">गन्ती गर्नका लागि दिन छान्नुहोस्</string>
+    <string name="clock_faces_give_way">सूचनाहरूका लागि ठाउँ बनाउनुहोस्</string>
+    <string name="clock_faces_give_way_summary">सूचना वा मिडिया प्लेयर देखिँदा सानो हुन्छ, र एलवेज-अन डिस्प्लेमा सर्छ</string>
+    <string name="clock_faces_give_way_size">सूचनासँग आकार</string>
+    <string name="clock_faces_give_way_size_value">सूचनासँग आकार · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ग्रिड घडीहरू अर्को छोटो आकारमा झर्छन्, यदि त्यस्तो आकार भए।</string>
+    <string name="clock_faces_aod_title">एलवेज-अन फेस</string>
+    <string name="clock_faces_aod_same">लक स्क्रिनजस्तै</string>
+    <string name="clock_faces_aod_same_desc">तपाईंको लक स्क्रिन फेस, एलवेज-अन डिस्प्लेले देखाउने तरिकामा</string>
+    <string name="clock_faces_aod_system">प्रणाली घडीले आफ्नै एलवेज-अन रूप राख्छ। यहाँ प्रयोग गर्न कस्टम फेस छान्न घडी फेसहरूमा जानुहोस्।</string>
+    <string name="clock_faces_aod_note">प्रत्येक फेस एलवेज-अन डिस्प्लेले देखाउने जस्तै देखाइन्छ: सेतो र अलि मधुरो। आकार, स्थिति, मोटाइ र जानकारी पङ्क्ति घडी फेसहरूबाट आउँछन्। स्क्रिन एलवेज-अन मोडमा जाँदा फेस बदलिन्छ, र ब्युँझिँदा फर्कन्छ।</string>
 </resources>

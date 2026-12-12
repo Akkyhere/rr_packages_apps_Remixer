@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Island</string>
+    <string name="island_summary">Hoạt động trực tiếp quanh camera</string>
+    <string name="island_show">Hiển thị island</string>
+    <string name="island_preview">Xem trước: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Tất cả"</string>
+    <string name="island_size">"Kích thước"</string>
+    <string name="island_pill">Viên thuốc</string>
+    <string name="island_pill_summary">Độ dài của island. 100 là tiêu chuẩn</string>
+    <string name="island_thickness">Độ dày</string>
+    <string name="island_thickness_summary">Chiều cao của island. Giá trị thấp hơn sẽ mỏng hơn</string>
+    <string name="island_lens">Lỗ camera</string>
+    <string name="island_lens_summary">Vòng tròn quanh lỗ camera. 100 khớp với lỗ camera và luôn được che phủ</string>
+    <string name="island_look">Xem trước</string>
+    <string name="island_rim">Màu viền</string>
+    <string name="island_apply">"Áp dụng"</string>
+    <string name="island_applied">Đã áp dụng</string>
+    <string name="island_sweep">Quét</string>
+    <string name="island_surface">Bề mặt</string>
+    <string name="island_rim_strength">Độ sáng viền phát sáng</string>
+    <string name="island_rim_strength_summary">Độ đậm đường viền quanh pill và thẻ đang mở</string>
+    <string name="island_card_density">Mật độ thẻ</string>
+    <string name="island_motion">Chuyển động và cử chỉ</string>
+    <string name="island_motion_summary">Khi bạn về màn hình chính từ ứng dụng của thẻ</string>
+    <string name="island_duo">Đôi</string>
+    <string name="island_duo_summary">Hoạt động thứ hai tách ra thành bong bóng</string>
+    <string name="island_card_swipe">Vuốt ngang thẻ</string>
+    <string name="island_bubble_swipe">Vuốt ngang bong bóng</string>
+    <string name="island_tap_action">Hành động khi chạm</string>
+    <string name="island_hold_action">Hành động khi nhấn giữ</string>
+    <string name="island_card_timeout">Tự thu gọn thẻ</string>
+    <string name="island_sweep_category">Quét viền</string>
+    <string name="island_sweep_glow">Độ sáng quét thanh trạng thái</string>
+    <string name="island_sweep_glow_summary">Ánh sáng viền chạy quanh một lần khi có sự kiện island đã chọn</string>
+    <string name="island_sweep_color">Màu quét</string>
+    <string name="island_sweep_style">Kiểu quét</string>
+    <string name="island_sweep_events">Kích hoạt quét</string>
+    <string name="island_shows">Hiển thị gì</string>
+    <string name="island_shows_ringer">Chuông</string>
+    <string name="island_calls_messages">Cuộc gọi và tin nhắn</string>
+    <string name="island_photo_first">Ảnh trước</string>
+    <string name="island_photo_first_summary">Ảnh người gọi hoặc người gửi trong 3 giây, sau đó là biểu tượng ứng dụng</string>
+    <string name="island_messages_popup">Tin nhắn thay vì cửa sổ bật lên</string>
+    <string name="island_messages_popup_summary">Cuộc trò chuyện hiển thị trong island, không phải thông báo nổi</string>
+    <string name="island_message_preview">Xem trước tin nhắn</string>
+    <string name="island_message_preview_summary">Hiển thị nội dung tin nhắn, không chỉ tên người gửi</string>
+    <string name="island_all_popups">Tất cả thông báo bật lên</string>
+    <string name="island_all_popups_summary">Chuyển thông báo nổi vào island theo bộ lọc an toàn</string>
+    <string name="island_extras">Tuỳ chọn thẻ</string>
+    <string name="island_music_art_blur">Nền ảnh album mờ</string>
+    <string name="island_music_art_blur_summary">Sắc màu nhẹ từ ảnh bìa phía sau thẻ Nhạc</string>
+    <string name="island_charging_persistent">Giữ khi đang sạc</string>
+    <string name="island_charging_persistent_summary">Luôn ở trên thanh trạng thái cho đến khi rút sạc</string>
+    <string name="island_buds_persistent">Giữ tai nghe trong island</string>
+    <string name="island_buds_persistent_summary">Tắt sẽ hiện thông báo kết nối ngắn; bật sẽ giữ khi đang kết nối</string>
+    <string name="island_battery">"Pin"</string>
+    <string name="island_calm_bars">Thanh nhạc đứng yên</string>
+    <string name="island_calm_bars_summary">Các thanh nhạc giữ nguyên theo màu album</string>
+    <string name="island_hide_fullscreen">Ẩn trong ứng dụng toàn màn hình</string>
+    <string name="island_hide_fullscreen_summary">Trò chơi và video giữ toàn màn hình</string>
+    <string name="island_fullscreen_mode">Hành vi toàn màn hình</string>
+    <string name="island_hide_landscape">Ẩn khi xoay ngang</string>
+    <string name="island_footer">Không vẽ gì khi không có gì thay đổi. Bộ hẹn giờ cập nhật mỗi giây, và chỉ khi bạn đang nhìn thấy.</string>
+    <string-array name="island_looks">
+        <item>Vầng sáng</item>
+        <item>Kính</item>
+        <item>Neon</item>
+        <item>Bóng ma</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Hoạt động"</item>
+        <item>Nhấn mạnh</item>
+        <item>"Xám"</item>
+        <item>"Đang tắt"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Sắc Monet động</item>
+        <item>AMOLED đen tuyền</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Gọn</item>
+        <item>Tiêu chuẩn</item>
+        <item>Thoáng</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Bay vào</item>
+        <item>Nâng lên</item>
+        <item>Hấp thụ</item>
+        <item>"Đang tắt"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Thông minh (đóng đơn, đóng nhiều theo trang)</item>
+        <item>Luôn đóng</item>
+        <item>Chỉ chuyển thẻ</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Đóng"</item>
+        <item>Đổi với pill chính</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Thẻ mở</item>
+        <item>"Mở ứng dụng"</item>
+        <item>Hành động chính (phát/tạm dừng)</item>
+        <item>Thu nhỏ thành vòng</item>
+        <item>"Đóng"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Đang tắt"</item>
+        <item>"5 giây"</item>
+        <item>8 giây</item>
+        <item>"15 giây"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Màu hoạt động / album</item>
+        <item>Màu nhấn</item>
+        <item>Quang phổ lăng kính</item>
+        <item>Trắng tinh</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Nhanh gọn (0,9 giây)</item>
+        <item>Cân bằng (1,2 giây)</item>
+        <item>Mượt mà (1,8 giây)</item>
+        <item>Quỹ đạo kép</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Thông báo mới"</item>
+        <item>Khi đổi bài</item>
+        <item>"Đang sạc"</item>
+        <item>Khi mở thẻ</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Ẩn tất cả</item>
+        <item>Chỉ cuộc gọi và cảnh báo quan trọng</item>
+        <item>Chỉ vòng quanh camera bóng ma</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Âm nhạc"</item>
+        <item>Tin nhắn</item>
+        <item>Bộ hẹn giờ</item>
+        <item>Cuộc gọi</item>
+        <item>"Đang sạc"</item>
+        <item>Điểm</item>
+        <item>"Mở khóa"</item>
+        <item>Đôi</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Âm nhạc"</item>
+        <item>"Tin nhắn"</item>
+        <item>"Cuộc gọi"</item>
+        <item>Bộ hẹn giờ</item>
+        <item>Đồng hồ bấm giờ</item>
+        <item>"Ghi màn hình"</item>
+        <item>"Đang sạc"</item>
+        <item>Tỷ số trực tiếp</item>
+        <item>Điều hướng</item>
+        <item>Cập nhật trực tiếp</item>
+        <item>Nhận diện giọng nói</item>
+        <item>"Mở khóa"</item>
+        <item>Thanh trượt cảnh báo</item>
+        <item>Đèn pin</item>
+        <item>"Tệp đã tải xuống"</item>
+        <item>Tai nghe</item>
+        <item>"Điểm phát sóng"</item>
+        <item>VPN</item>
+        <item>"Phát hiện nhạc"</item>
+        <item>"Truyền"</item>
+        <item>"Pin yếu"</item>
+        <item>"Không làm phiền"</item>
+        <item>"Bảng nhớ tạm"</item>
+    </string-array>
+</resources>

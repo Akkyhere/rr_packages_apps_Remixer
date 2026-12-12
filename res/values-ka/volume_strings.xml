@@ -3,4 +3,23 @@
     <string name="volume_page_title">ხმის პანელი</string>
     <string name="volume_page_summary">ნეონი, მინა, ზოლი ან კლასიკური RR</string>
     <string name="volume_timeout_title">დამალვა მანამდე</string>
+    <string name="volume_previous">წინა სახე</string>
+    <string name="volume_next">შემდეგი სახე</string>
+    <string name="volume_try">სცადე</string>
+    <string name="volume_chip_left">"მარცხენა"</string>
+    <string name="volume_chip_ringer">ზარის ხმა</string>
+    <string name="volume_chip_ticks">ნიშნულები</string>
+    <string name="volume_chip_percent">პროცენტი</string>
+    <string-array name="volume_style_descriptions">
+        <item>სტანდარტული პანელი</item>
+        <item>მუქი, ბზინვარე აქცენტის კონტურით</item>
+        <item>მქრალი და გამჭვირვალე</item>
+        <item>ერთი ფართო ზოლი, რომელსაც გადაათრევთ, სახელურის გარეშე</item>
+        <item>ზემოთ, აქცენტის ზოლით</item>
+        <item>ემთხვევა Bento-ს სწრაფ პარამეტრებს</item>
+        <item>ემთხვევა Shapes-ის სწრაფ პარამეტრებს</item>
+        <item>თხელი კონტურები და ხაზოვანი ხატულები</item>
+        <item>ზარი და სლაიდერები ორ ტონში</item>
+        <item>მკვრივი, რბილი კონტურებით</item>
+    </string-array>
 </resources>

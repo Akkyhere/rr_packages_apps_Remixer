@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Signaal- en wifi-pictogrammen</string>
+    <string name="remixer_signal_icon">Mobiel signaal</string>
+    <string name="remixer_wifi_icon">"Wifi"</string>
+    <string name="remixer_icon_deck_signal">Signaal</string>
+    <string name="remixer_icon_style_stock">Standaard</string>
+    <string name="remixer_icon_style_signal_deck">Signaalset</string>
+    <string name="remixer_icon_style_wifi_deck">Wifi-set</string>
+    <string name="remixer_icon_style_deck_description">%1$s-set: %2$s</string>
+    <string name="remixer_icon_style_previous">Vorige stijl</string>
+    <string name="remixer_icon_style_next">Volgende stijl</string>
+    <string name="remixer_icon_style_matched">Bijpassend paar</string>
+    <string name="remixer_icon_style_mixed">Mixen en combineren</string>
+    <string name="remixer_icon_style_link">Signaal en wifi gelijk houden</string>
+    <string name="remixer_icon_style_unlink">Signaal- en wifi-stijlen mixen</string>
+    <string name="remixer_icon_style_level">Sterkte %1$d</string>
+    <string name="remixer_icon_style_weaker">Zwakker signaal</string>
+    <string name="remixer_icon_style_stronger">Sterker signaal</string>
+    <string name="remixer_icon_style_no_internet">Geen internet tonen</string>
+    <string name="remixer_icon_style_apply">"Toepassen"</string>
+    <string name="remixer_icon_style_applied">Toegepast</string>
+    <string name="remixer_icon_style_restart_title">Systeem-UI opnieuw starten?</string>
+    <string name="remixer_icon_style_restart_message">De statusbalk wordt opnieuw gestart om de nieuwe pictogrammen te laden.</string>
+    <string name="remixer_icon_style_sims_title">Aparte simpictogrammen</string>
+    <string name="remixer_icon_style_sims_summary">Elke simkaart krijgt een eigen pictogram in jouw stijl, in plaats van Android\'s gestapelde pictogram</string>
+    <string name="remixer_icon_style_restart">"Opnieuw opstarten"</string>
+    <string name="remixer_icon_style_failed">De pictogrammen konden niet worden gewijzigd</string>
+</resources>

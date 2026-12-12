@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">Cleoc</string>
+    <string name="depth_clock">Cleoc</string>
+    <string name="depth_adjust_done">Deiseil</string>
+    <string name="depth_adjust_size">Meud</string>
+    <string name="depth_tilt_off">Dheth</string>
+    <string name="depth_retry">Feuch ris a‑rithist</string>
+    <string name="depth_reset">Ath-shuidhich</string>
+    <string name="depth_tool_erase">Suath bàn</string>
+    <string name="depth_tool_move">Gluais</string>
+    <string name="depth_tool_undo">Neo-dhèan</string>
+    <string name="depth_smaller">Nas lugha</string>
+    <string name="depth_import_image">Dealbh</string>
+    <string name="depth_pick">Piocaid</string>
+    <string name="depth_replace">Cuir ’na àite</string>
+    <string name="depth_apply">Cuir an sàs</string>
+</resources>

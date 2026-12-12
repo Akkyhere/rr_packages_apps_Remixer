@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">Schimbare rapidă</string>
+    <string name="quick_switch_intro">Ecranul de pornire și recentele provin de la un singur launcher în același timp.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"În uz"</string>
+    <string name="quick_switch_selected">"Selectat"</string>
+    <string name="quick_switch_double_tap_title">Dublă atingere pentru oprire ecran</string>
+    <string name="quick_switch_double_tap_summary">Pe spațiul gol al ecranului de pornire</string>
+    <string name="quick_switch_hide_pill_title">Ascunde pastila de gesturi</string>
+    <string name="quick_switch_foot">Fiecare launcher își păstrează propriul ecran de pornire. Pictogramele neon, Slim și Spin pentru recente rămân cu RR Launcher.</string>
+    <string name="quick_switch_restart_into">Repornește și folosește <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Treci la <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Telefonul își repornește sistemul pentru a comuta. Aplicațiile deschise se închid. Ecranul de pornire <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> rămâne salvat până te întorci.</string>
+    <string name="quick_switch_confirm_restart">"Repornește"</string>
+</resources>

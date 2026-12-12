@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Isithombe sangemuva esinokujula</string>
+    <string name="depth_summary">Faka isihloko sesithombe sakho phambi kwewashi</string>
+    <string name="depth_use">Sebenzisa isithombe sangemuva esinokujula</string>
+    <string name="depth_stage_description">Ukubuka kangaphambili kwesikrini sokukhiya. Thinta ukuze uphinde ubukele ukuvuka</string>
+    <string name="depth_remix">Hlanganisa kabusha</string>
+    <string name="depth_wake">Vuka</string>
+    <string name="depth_tilt_stepper">Thenga <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Ukuthenga okuncane</string>
+    <string name="depth_tilt_more">Ukuthenga okuningi</string>
+    <string name="depth_live">Okuqondile</string>
+    <string name="depth_legend_clock">"Iwashi"</string>
+    <string name="depth_legend_subject">Isihloko</string>
+    <string name="depth_legend_wall">Udonga</string>
+    <string name="depth_legend_unit">dp ekuthengeni okugcwele</string>
+    <string name="depth_clock">"Iwashi"</string>
+    <string name="depth_clock_summary">Iwashi lesikrini sokukhiya noma yiliphi, elilingana nesihloko sakho</string>
+    <string name="depth_clock_behind">Ngemuva kwesihloko</string>
+    <string name="depth_tag_depth">Ukujula</string>
+    <string name="depth_tag_yours">Eyakho</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · phambili</string>
+    <string name="depth_adjust">Lungisa iwashi</string>
+    <string name="depth_adjust_none">Lapho ubuso bujwayele ukuba khona</string>
+    <string name="depth_adjust_down">phansi <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">phezulu <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">ngakwesokudla <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ngakwesobunxele <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Kwenziwe"</string>
+    <string name="depth_adjust_size">"Usayizi"</string>
+    <string name="depth_adjust_fit">Lingana nesihloko</string>
+    <string name="depth_adjust_canvas">Iwashi lesikrini sokukhiya. Lidonsele ukuze ulinyakazise, noma udonsele isiphethu saho ukuze ulilinganise</string>
+    <string name="depth_adjust_move_up">Phakamisa iwashi</string>
+    <string name="depth_adjust_move_down">Ehlisa iwashi</string>
+    <string name="depth_adjust_move_left">Nyakazisa iwashi ngakwesobunxele</string>
+    <string name="depth_adjust_move_right">Nyakazisa iwashi ngakwesokudla</string>
+    <string name="depth_framing_stacked">Ibekwe phezulu</string>
+    <string name="depth_framing_framed">Ifreyimu</string>
+    <string name="depth_framing_in_front">Phambili</string>
+    <string name="depth_depth">Ukujula</string>
+    <string name="depth_tilt">Ukuthenga ngo-3D</string>
+    <string name="depth_tilt_summary">I-gyro ishayela iwashi ngemuva kwesihloko</string>
+    <string name="depth_tilt_value">iwashi ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Valiwe"</string>
+    <string name="depth_tilt_subtle">Kancane</string>
+    <string name="depth_tilt_strong">Namandla</string>
+    <string name="depth_fade">Ukufiphala phansi</string>
+    <string name="depth_fade_summary">Ixuba isihloko nendawo yamawijethi · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Kuvaliwe · isihloko siya ekhoneni eliphansi</string>
+    <string name="depth_opacity">Ukungaboni kwesihloko</string>
+    <string name="depth_opacity_summary">Yehlisa ukuze iwashi libonakale ngemuva · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Ukunyakaza</string>
+    <string name="depth_aod_reveal">Ukuveza kwe-AOD</string>
+    <string name="depth_aod_reveal_summary">Isihloko sihlala njengo-ink efiphele nomugqa wombala oyinhloko; ukuvuka kuveza isithombe ozungezile</string>
+    <string name="depth_unlock_lift">Ukuphakama ekukhiyeni</string>
+    <string name="depth_unlock_lift_summary">Ingxenye esikiwe iphakama futhi yafiphala uma uvula</string>
+    <string name="depth_subject">Isihloko</string>
+    <string name="depth_subject_ready">Sika lesi sithombe sangemuva</string>
+    <string name="depth_subject_stale">Sikwe ngesithombe sangemuva esidala</string>
+    <string name="depth_subject_none">Khetha isithombe sokusika</string>
+    <string name="depth_remove">Susa isihloko</string>
+    <string name="depth_remove_summary">Isikrini sokukhiya siyabuyela esithombeni esilula</string>
+    <string name="depth_remove_title">Susa isihloko?</string>
+    <string name="depth_remove_message">Isithombe sangemuva esinokujula siyavaleka kuze kusikwe isihloko futhi.</string>
+    <string name="depth_footer">Amawijethi, i-Now Bar nezaziso zihlala phezu kwesihloko. Isihloko siyafiphala uma wehlisa i-shade.</string>
+    <string name="depth_notice_none_title">Khetha isihloko kuqala</string>
+    <string name="depth_notice_none">Sika isihloko esithombeni sakho sesikrini sokukhiya ukuze usibeke phambi kwewashi.</string>
+    <string name="depth_notice_stale_title">Isithombe sangemuva sishintshile.</string>
+    <string name="depth_notice_stale">Sika isihloko futhi.</string>
+    <string name="depth_notice_unsupported_title">Ukujula akutholakali</string>
+    <string name="depth_notice_service_title">Isikrini sokukhiya asikwazanga ukulayisha</string>
+    <string name="depth_retry">"Zama futhi"</string>
+    <string name="depth_studio_title">Hlela isihloko</string>
+    <string name="depth_share_label">Setha njengesihloko sokujula</string>
+    <string name="depth_studio_canvas">Umhleli wesihloko. Donsa isiphathi ukuqhathanisa ngaphambi nangemva</string>
+    <string name="depth_close">Vala</string>
+    <string name="depth_reset">"Setha kabusha"</string>
+    <string name="depth_before">Ngaphambi</string>
+    <string name="depth_after">Ngemva</string>
+    <string name="depth_tool_auto">Ukusika okuzenzakalelayo</string>
+    <string name="depth_tool_add">Engeza</string>
+    <string name="depth_tool_erase">"Sula"</string>
+    <string name="depth_tool_soft">Ukuthamba</string>
+    <string name="depth_tool_move">"Hambisa"</string>
+    <string name="depth_tool_undo">"Hlehlisa"</string>
+    <string name="depth_move_hint">Donsa ukuze uhlelise</string>
+    <string name="depth_lined_up">Ilungelelanisiwe nesithombe</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · ilingana ngokuzenzakalelayo</string>
+    <string name="depth_move_empty">Khetha ukusika okungezansi ukuze ubeke</string>
+    <string name="depth_smaller">"Omncanyana"</string>
+    <string name="depth_bigger">Okukhulu</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Engeza ibhulashi</string>
+    <string name="depth_erase_brush">Sula ibhulashi</string>
+    <string name="depth_softness">Ukuthamba kwemaphethelo</string>
+    <string name="depth_import">Sebenzisa isithombe esisikiwe</string>
+    <string name="depth_import_none">I-PNG enesisekelo esibonakalayo</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · i-alpha itholakele</string>
+    <string name="depth_import_current">Isihloko samanje</string>
+    <string name="depth_import_image">"Isithombe"</string>
+    <string name="depth_pick">Khetha</string>
+    <string name="depth_replace">"Miselela"</string>
+    <string name="depth_apply">"Faka"</string>
+    <string name="depth_saving">Iyalondoloza…</string>
+    <string name="depth_saved">Isihloko silondoloziwe</string>
+    <string name="depth_loading">Ilayisha isithombe sangemuva…</string>
+    <string name="depth_canvas_empty">Khetha isithombe esisikiwe ngezansi, noma pendela isihloko nge-Engeza</string>
+    <string name="depth_canvas_empty_auto">Thepha i-Auto cut, noma khetha isithombe esisikiwe ngezansi</string>
+    <string name="depth_auto_working">Ithola isihloko…</string>
+    <string name="depth_auto_none">Akukho sihloko otholakele. Zama isithombe esisikiwe.</string>
+    <string name="depth_auto_failed">I-Auto cut ayisebenzanga. Zama isithombe esisikiwe.</string>
+    <string name="depth_no_alpha">Lesi sithombe asinasisekelo esibonakalayo. Sebenzisa isithombe esisikiwe: kopisha isihloko ku-Photos noma Gallery, noma susa isisekelo kunoma yiliphi ihlelo</string>
+    <string name="depth_bad_image">Asikwazanga ukuvula leso sithombe</string>
+    <string name="depth_empty_image">Leso sithombe sibonakala ngokuphelele</string>
+    <string name="depth_error_invalid">Asikwazanga ukulondoloza isihloko. Zama futhi</string>
+    <string name="depth_error_empty">Akukho lutho olukhethiwe. Engeza okuthile kwesithombe kuqala</string>
+    <string name="depth_error_stale">Isithombe sangemuva sishintshile ngesikhathi uhlela. Vula i-Edit subject futhi</string>
+    <string name="depth_error_unsupported">Ukujula kudinga isithombe njengesithombe sangemuva sesikrini sokukhiya</string>
+    <string name="depth_error_service">I-System UI ayikwazanga ukuphendula. Zama futhi</string>
+</resources>

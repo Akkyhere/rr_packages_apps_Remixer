@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Derinlik duvar kağıdı</string>
+    <string name="depth_summary">Fotoğrafınızdaki konuyu saatin önüne yerleştirin</string>
+    <string name="depth_use">Derinlik duvar kağıdını kullan</string>
+    <string name="depth_stage_description">Kilit ekranı önizlemesi. Uyanma animasyonunu tekrar izlemek için dokunun</string>
+    <string name="depth_remix">Remiksle</string>
+    <string name="depth_wake">Uyandır</string>
+    <string name="depth_tilt_stepper">Eğim <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Daha az eğim</string>
+    <string name="depth_tilt_more">Daha fazla eğim</string>
+    <string name="depth_live">Canlı</string>
+    <string name="depth_legend_clock">Saat</string>
+    <string name="depth_legend_subject">Konu</string>
+    <string name="depth_legend_wall">Duvar</string>
+    <string name="depth_legend_unit">dp tam eğimde</string>
+    <string name="depth_clock">Saat</string>
+    <string name="depth_clock_summary">Konuya uyarlanmış herhangi bir kilit ekranı saati</string>
+    <string name="depth_clock_behind">Konunun arkasında</string>
+    <string name="depth_tag_depth">Derinlik</string>
+    <string name="depth_tag_yours">Sizin</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · önde</string>
+    <string name="depth_adjust">Saati ayarla</string>
+    <string name="depth_adjust_none">Yüzün normalde durduğu yer</string>
+    <string name="depth_adjust_down">aşağı <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">yukarı <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">sağa <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">sola <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Bitti"</string>
+    <string name="depth_adjust_size">"Boyut"</string>
+    <string name="depth_adjust_fit">Konuya sığdır</string>
+    <string name="depth_adjust_canvas">Kilit ekranı saati. Taşımak için sürükleyin, boyutunu değiştirmek için köşe tutamacını sürükleyin</string>
+    <string name="depth_adjust_move_up">Saati yukarı taşı</string>
+    <string name="depth_adjust_move_down">Saati aşağı taşı</string>
+    <string name="depth_adjust_move_left">Saati sola taşı</string>
+    <string name="depth_adjust_move_right">Saati sağa taşı</string>
+    <string name="depth_framing_stacked">Yığılmış</string>
+    <string name="depth_framing_framed">Çerçeveli</string>
+    <string name="depth_framing_in_front">Önde</string>
+    <string name="depth_depth">Derinlik</string>
+    <string name="depth_tilt">3B eğim</string>
+    <string name="depth_tilt_summary">Jiroskop saati konunun arkasına kaydırır</string>
+    <string name="depth_tilt_value">saat ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Kapalı"</string>
+    <string name="depth_tilt_subtle">Hafif</string>
+    <string name="depth_tilt_strong">Güçlü</string>
+    <string name="depth_fade">Alt kararma</string>
+    <string name="depth_fade_summary">Konuyu widget alanına karıştırır · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Kapalı · konu alta iner</string>
+    <string name="depth_opacity">Konu opaklığı</string>
+    <string name="depth_opacity_summary">Saatin görünmesi için düşürün · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Hareket</string>
+    <string name="depth_aod_reveal">AOD ortaya çıkışı</string>
+    <string name="depth_aod_reveal_summary">Konu vurgu renginde ince bir çizgiyle koyu mürekkep olarak kalır; uyanınca çevresindeki fotoğraf ortaya çıkar</string>
+    <string name="depth_unlock_lift">Kilit açma kaldırması</string>
+    <string name="depth_unlock_lift_summary">Kilidi açarken kesilmiş konu yükselir ve solar</string>
+    <string name="depth_subject">Konu</string>
+    <string name="depth_subject_ready">Bu duvar kağıdı için kes</string>
+    <string name="depth_subject_stale">Eski bir duvar kağıdı için kes</string>
+    <string name="depth_subject_none">Kesilmiş bir görsel seçin</string>
+    <string name="depth_remove">Konuyu kaldır</string>
+    <string name="depth_remove_summary">Kilit ekranı düz fotoğrafa geri döner</string>
+    <string name="depth_remove_title">Konu kaldırılsın mı?</string>
+    <string name="depth_remove_message">Konuyu yeniden kesene kadar derinlik duvar kağıdı kapalı kalır.</string>
+    <string name="depth_footer">Widget\'lar, Now Bar ve bildirimler her zaman konunun üzerinde kalır. Bildirim panelini aşağı çektiğinizde konu solar.</string>
+    <string name="depth_notice_none_title">Önce bir konu seçin</string>
+    <string name="depth_notice_none">Saatin önüne yerleştirmek için kilit ekranı fotoğrafınızdan konuyu kesin.</string>
+    <string name="depth_notice_stale_title">Duvar kağıdı değişti.</string>
+    <string name="depth_notice_stale">Konuyu yeniden kesin.</string>
+    <string name="depth_notice_unsupported_title">Derinlik kullanılamıyor</string>
+    <string name="depth_notice_service_title">Kilit ekranı yüklenemedi</string>
+    <string name="depth_retry">"Tekrar dene"</string>
+    <string name="depth_studio_title">Konuyu düzenle</string>
+    <string name="depth_share_label">Derinlik konusu olarak ayarla</string>
+    <string name="depth_studio_canvas">Konu düzenleyici. Önce ve sonrayı karşılaştırmak için tutamacı sürükleyin</string>
+    <string name="depth_close">Kapat</string>
+    <string name="depth_reset">"Sıfırla"</string>
+    <string name="depth_before">Önce</string>
+    <string name="depth_after">Sonra</string>
+    <string name="depth_tool_auto">Otomatik kes</string>
+    <string name="depth_tool_add">Ekle</string>
+    <string name="depth_tool_erase">"Sil"</string>
+    <string name="depth_tool_soft">Yumuşaklık</string>
+    <string name="depth_tool_move">"Taşı"</string>
+    <string name="depth_tool_undo">"Geri al"</string>
+    <string name="depth_move_hint">Hizalamak için sürükleyin</string>
+    <string name="depth_lined_up">Fotoğrafla hizalandı</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · sığması için yapışır</string>
+    <string name="depth_move_empty">Yerleştirmek için aşağıdan bir kesilmiş görsel seçin</string>
+    <string name="depth_smaller">"Daha küçük"</string>
+    <string name="depth_bigger">Büyüt</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Ekleme fırçası</string>
+    <string name="depth_erase_brush">Silme fırçası</string>
+    <string name="depth_softness">Kenar yumuşaklığı</string>
+    <string name="depth_import">Kesilmiş bir görsel kullan</string>
+    <string name="depth_import_none">Şeffaf arka planlı bir PNG</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · alfa bulundu</string>
+    <string name="depth_import_current">Geçerli konu</string>
+    <string name="depth_import_image">"Resim"</string>
+    <string name="depth_pick">Seç</string>
+    <string name="depth_replace">"Değiştir"</string>
+    <string name="depth_apply">"Uygula"</string>
+    <string name="depth_saving">Kaydediliyor…</string>
+    <string name="depth_saved">Konu kaydedildi</string>
+    <string name="depth_loading">Duvar kağıdı yükleniyor…</string>
+    <string name="depth_canvas_empty">Aşağıdan bir kesilmiş görsel seçin veya Ekle ile konuyu boyayın</string>
+    <string name="depth_canvas_empty_auto">Otomatik kes\'e dokunun veya aşağıdan bir kesilmiş görsel seçin</string>
+    <string name="depth_auto_working">Konu aranıyor…</string>
+    <string name="depth_auto_none">Konu bulunamadı. Kesilmiş bir görsel deneyin.</string>
+    <string name="depth_auto_failed">Otomatik kesme çalışmadı. Kesilmiş bir görsel deneyin.</string>
+    <string name="depth_no_alpha">Bu görselin şeffaf arka planı yok. Kesilmiş bir görsel kullanın: Fotoğraflar veya Galeri\'de konuyu kopyalayın ya da herhangi bir düzenleyicide arka planı kaldırın</string>
+    <string name="depth_bad_image">Bu görsel açılamadı</string>
+    <string name="depth_empty_image">Bu görsel tamamen şeffaf</string>
+    <string name="depth_error_invalid">Konu kaydedilemedi. Tekrar deneyin</string>
+    <string name="depth_error_empty">Hiçbir şey seçilmedi. Önce fotoğrafın bir kısmını ekleyin</string>
+    <string name="depth_error_stale">Düzenleme sırasında duvar kağıdı değişti. Konuyu düzenle\'yi yeniden açın</string>
+    <string name="depth_error_unsupported">Derinlik için kilit ekranı duvar kağıdı olarak bir fotoğraf gerekir</string>
+    <string name="depth_error_service">System UI yanıt vermedi. Tekrar deneyin</string>
+</resources>

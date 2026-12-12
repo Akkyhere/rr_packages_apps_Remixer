@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Перезапустити заблокований екран?</string>
     <string name="clock_faces_restart_message">Перемикання між системним годинником і власними циферблатами перезапускає SystemUI. Екран на секунду гасне.</string>
     <string name="clock_faces_note">SystemUI малює попередній перегляд на фоновому малюнку заблокованого екрана. Колір, розмір і положення одразу змінюють заблокований екран.</string>
+    <string name="clock_faces_grid">Сіткові годинники</string>
+    <string name="clock_faces_grid_tower">Дата над одним високим рядком.</string>
+    <string name="clock_faces_grid_pillar">Година над хвилиною. Хвилина отримує другий колір.</string>
+    <string name="clock_faces_grid_stagger">Чотири цифри, правий парний ряд піднято на 46 dp.</string>
+    <string name="clock_faces_grid_block">Як Tower, але без двокрапки та з квадратними кутами.</string>
+    <string name="clock_faces_grid_gala">Години над хвилинами широкими засічковими цифрами.</string>
+    <string name="clock_faces_grid_column">Чотири цифри в стовпчик, дата посередині.</string>
+    <string name="clock_faces_grid_marquee">Дата над великим центрованим часом.</string>
+    <string name="clock_faces_grid_ledger">Дата, інформаційний рядок і час — усе з одного краю.</string>
+    <string name="clock_faces_grid_stack">Година над хвилиною з одного краю.</string>
+    <string name="clock_faces_grid_ticker">Один рядок: час, день та інформація, велика світла дата.</string>
+    <string name="clock_faces_grid_card">День та інформація, потім час, далі велика дата.</string>
+    <string name="clock_faces_color_hue">"Тон"</string>
+    <string name="clock_faces_brightness">"Яскравість"</string>
+    <string name="clock_faces_brightness_value">Яскравість · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Текст</string>
+    <string name="clock_faces_weight">Товщина</string>
+    <string name="clock_faces_weight_value">Товщина · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Товщина · як у циферблата</string>
+    <string name="clock_faces_weight_drawn">Товщина задає ширину штриха намальованих цифр.</string>
+    <string name="clock_faces_typeface">Шрифт</string>
+    <string name="clock_faces_grid_size_hint">Колонки × рядки на сітці заблокованого екрана</string>
+    <string name="clock_faces_grid_position">Позиція</string>
+    <string name="clock_faces_grid_left">"Ліворуч"</string>
+    <string name="clock_faces_grid_center">По центру</string>
+    <string name="clock_faces_grid_right">"Праворуч"</string>
+    <string name="clock_faces_info">Інформаційний рядок</string>
+    <string name="clock_faces_info_off">"Вимкнено"</string>
+    <string name="clock_faces_info_own">Ваш текст</string>
+    <string name="clock_faces_info_countdown">Зворотний відлік</string>
+    <string name="clock_faces_info_text">Текст</string>
+    <string name="clock_faces_info_text_empty">Торкніться, щоб написати рядок під годинником</string>
+    <string name="clock_faces_info_label">Підпис</string>
+    <string name="clock_faces_info_label_empty">"Немає"</string>
+    <string name="clock_faces_info_date">"Дата"</string>
+    <string name="clock_faces_info_date_empty">Оберіть день, до якого рахувати</string>
+    <string name="clock_faces_give_way">Звільнити місце для сповіщень</string>
+    <string name="clock_faces_give_way_summary">Зменшується, поки показуються сповіщення або медіаплеєр, і плавно переходить на постійний дисплей</string>
+    <string name="clock_faces_give_way_size">Розмір із сповіщеннями</string>
+    <string name="clock_faces_give_way_size_value">Розмір із сповіщеннями · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Сіткові годинники переходять до наступного меншого розміру, якщо він є.</string>
+    <string name="clock_faces_aod_title">Циферблат постійного дисплея</string>
+    <string name="clock_faces_aod_same">Як на заблокованому екрані</string>
+    <string name="clock_faces_aod_same_desc">Ваш циферблат заблокованого екрана так, як його малює постійний дисплей</string>
+    <string name="clock_faces_aod_system">Системний годинник має власний вигляд для постійного дисплея. Щоб використати свій циферблат тут, виберіть його в розділі «Циферблати годинника».</string>
+    <string name="clock_faces_aod_note">Кожен циферблат малюється так, як його показує постійний дисплей: білим і трохи приглушеним. Розмір, положення, товщину та інформаційний рядок задано в «Циферблатах годинника». Циферблат з\'являється, коли екран переходить на постійний дисплей, і зникає, коли він прокидається.</string>
 </resources>

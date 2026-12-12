@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">लॉक स्क्रीन फिर से शुरू करें?</string>
     <string name="clock_faces_restart_message">सिस्टम घड़ी और कस्टम डिज़ाइन के बीच बदलने पर SystemUI फिर से शुरू होगा। स्क्रीन एक सेकंड के लिए काली हो जाएगी।</string>
     <string name="clock_faces_note">पूर्वावलोकन आपके लॉक स्क्रीन वॉलपेपर पर SystemUI बनाता है। रंग, आकार और स्थिति तुरंत लॉक स्क्रीन पर बदल जाएंगे।</string>
+    <string name="clock_faces_grid">ग्रिड घड़ियां</string>
+    <string name="clock_faces_grid_tower">एक ऊँची रेखा पर तारीख।</string>
+    <string name="clock_faces_grid_pillar">घंटा, मिनट के ऊपर। मिनट दूसरा रंग लेता है।</string>
+    <string name="clock_faces_grid_stagger">चार अंक, दायां जोड़ा 46 dp ऊपर।</string>
+    <string name="clock_faces_grid_block">कोलन के बिना और चौकोर कोनों वाली Tower जैसी।</string>
+    <string name="clock_faces_grid_gala">चौड़े सेरिफ़ अंकों में घंटे मिनटों के ऊपर।</string>
+    <string name="clock_faces_grid_column">बीच में तारीख के साथ चार ऊपर-नीचे अंक।</string>
+    <string name="clock_faces_grid_marquee">बड़े केंद्रित समय के ऊपर तारीख।</string>
+    <string name="clock_faces_grid_ledger">तारीख, जानकारी की पंक्ति और समय, सब एक किनारे पर।</string>
+    <string name="clock_faces_grid_stack">घंटा, मिनट के ऊपर, एक किनारे पर।</string>
+    <string name="clock_faces_grid_ticker">एक पंक्ति: समय, दिन और जानकारी, बड़ी हल्की तारीख।</string>
+    <string name="clock_faces_grid_card">दिन और जानकारी, फिर समय, फिर बड़ी तारीख।</string>
+    <string name="clock_faces_color_hue">"ह्यू"</string>
+    <string name="clock_faces_brightness">"स्क्रीन की रोशनी"</string>
+    <string name="clock_faces_brightness_value">चमक · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"SMS भेजें"</string>
+    <string name="clock_faces_weight">वज़न</string>
+    <string name="clock_faces_weight_value">वज़न · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">वज़न · चेहरे का अपना</string>
+    <string name="clock_faces_weight_drawn">वज़न बने अंकों की रेखा की मोटाई तय करता है।</string>
+    <string name="clock_faces_typeface">टाइपफ़ेस</string>
+    <string name="clock_faces_grid_size_hint">लॉक स्क्रीन ग्रिड पर कॉलम × पंक्तियां</string>
+    <string name="clock_faces_grid_position">स्थिति</string>
+    <string name="clock_faces_grid_left">"बायां"</string>
+    <string name="clock_faces_grid_center">बीच में</string>
+    <string name="clock_faces_grid_right">"दायां"</string>
+    <string name="clock_faces_info">जानकारी की पंक्ति</string>
+    <string name="clock_faces_info_off">"बंद है"</string>
+    <string name="clock_faces_info_own">आपका टेक्स्ट</string>
+    <string name="clock_faces_info_countdown">उल्टी गिनती</string>
+    <string name="clock_faces_info_text">"SMS भेजें"</string>
+    <string name="clock_faces_info_text_empty">घड़ी के नीचे एक पंक्ति लिखने के लिए टैप करें</string>
+    <string name="clock_faces_info_label">लेबल</string>
+    <string name="clock_faces_info_label_empty">"कोई नहीं"</string>
+    <string name="clock_faces_info_date">"तारीख"</string>
+    <string name="clock_faces_info_date_empty">वह दिन चुनें जिसकी गिनती करनी है</string>
+    <string name="clock_faces_give_way">सूचनाओं के लिए जगह बनाएं</string>
+    <string name="clock_faces_give_way_summary">कोई सूचना या मीडिया प्लेयर दिखने पर सिकुड़ता है और ऑलवेज़-ऑन डिस्प्ले में सरक जाता है</string>
+    <string name="clock_faces_give_way_size">सूचनाओं के साथ आकार</string>
+    <string name="clock_faces_give_way_size_value">सूचनाओं के साथ आकार · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ग्रिड घड़ियां, अगर उनका छोटा आकार उपलब्ध है, तो अगले छोटे आकार पर चली जाती हैं।</string>
+    <string name="clock_faces_aod_title">ऑलवेज़-ऑन फ़ेस</string>
+    <string name="clock_faces_aod_same">लॉक स्क्रीन जैसा</string>
+    <string name="clock_faces_aod_same_desc">आपका लॉक स्क्रीन फ़ेस, जैसा ऑलवेज़-ऑन डिस्प्ले उसे दिखाता है</string>
+    <string name="clock_faces_aod_system">सिस्टम घड़ी का ऑलवेज़-ऑन रूप अलग रहता है। यहां कस्टम फ़ेस इस्तेमाल करने के लिए घड़ी फ़ेस में एक चुनें।</string>
+    <string name="clock_faces_aod_note">हर फ़ेस वैसे ही दिखता है जैसे ऑलवेज़-ऑन डिस्प्ले उसे दिखाता है: सफ़ेद और थोड़ा धुंधला। आकार, स्थिति, वज़न और जानकारी वाली लाइन घड़ी फ़ेस से आती है। स्क्रीन ऑलवेज़-ऑन मोड में जाने पर फ़ेस बदल जाता है और जागने पर वापस आ जाता है।</string>
 </resources>

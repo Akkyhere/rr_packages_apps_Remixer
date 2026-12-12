@@ -72,4 +72,8 @@
         <item>हर अनलॉक पर एक अलग लुक</item>
         <item>हर दिन एक अलग लुक</item>
     </string-array>
+    <string name="looks_rename">"नाम बदलें"</string>
+    <string name="looks_part_shortcuts">लॉक स्क्रीन शॉर्टकट</string>
+    <string name="looks_shortcuts_swipe">इस्तेमाल के लिए ऊपर स्वाइप करें या दबाकर रखें</string>
+    <string name="looks_shortcuts_hold">इस्तेमाल के लिए दबाकर रखें</string>
 </resources>

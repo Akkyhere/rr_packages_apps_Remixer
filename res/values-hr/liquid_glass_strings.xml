@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Neprozirno u štednji baterije</string>
     <string name="liquid_glass_battery_saver_summary">Isključuje staklo dok je štednja baterije uključena</string>
     <string name="liquid_glass_footer">Staklo se također isključuje dok je telefon vrlo vruć.</string>
+    <string name="liquid_glass_island_title">RR Otok</string>
+    <string name="liquid_glass_island_summary">Pilula i njezine kartice, kada je izgled otoka Staklo</string>
+    <string name="liquid_glass_folders_title">Mape na početnom zaslonu</string>
+    <string name="liquid_glass_folders_summary">Mape dok su otvorene</string>
+    <string name="liquid_glass_folder_cards_title">Kartice mapa na početnom zaslonu</string>
+    <string name="liquid_glass_folder_cards_summary">Zatvorene mape na početnom zaslonu i u docku</string>
+    <string name="liquid_glass_folder_cards_category">Kartice mapa</string>
+    <string name="liquid_glass_folder_card_opacity_title">Neprozirnost</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Koliko kartice pokrivaju pozadinu, sa staklom ili bez njega</string>
 </resources>

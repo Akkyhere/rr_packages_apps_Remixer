@@ -65,4 +65,8 @@
         <item>Look yang berbeza setiap kali membuka kunci</item>
         <item>Look yang berbeza setiap hari</item>
     </string-array>
+    <string name="looks_rename">"Namakan semula"</string>
+    <string name="looks_part_shortcuts">Pintasan skrin kunci</string>
+    <string name="looks_shortcuts_swipe">Leret ke atas atau tekan lama untuk guna</string>
+    <string name="looks_shortcuts_hold">Tekan lama untuk guna</string>
 </resources>

@@ -65,4 +65,8 @@
         <item>हरेक अनलकमा फरक Look</item>
         <item>हरेक दिन फरक Look</item>
     </string-array>
+    <string name="looks_rename">"नाम बदल्नुहोस्"</string>
+    <string name="looks_part_shortcuts">लक स्क्रिन सर्टकटहरू</string>
+    <string name="looks_shortcuts_swipe">प्रयोग गर्न माथि स्वाइप गर्नुहोस् वा थिचेर राख्नुहोस्</string>
+    <string name="looks_shortcuts_hold">प्रयोग गर्न थिचेर राख्नुहोस्</string>
 </resources>

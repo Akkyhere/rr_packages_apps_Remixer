@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">آئیکن رنگ</string>
+    <string name="icon_colors_default">"ڈیفالٹ"</string>
+    <string name="icon_colors_accent">لہجہ</string>
+    <string name="icon_colors_custom">حسب ضرورت</string>
+    <string name="icon_colors_wallpaper">"وال پیپر"</string>
+    <string name="icon_colors_app">سفید ایپ</string>
+    <string name="icon_colors_lock">"مقفل اسکرین"</string>
+    <string name="icon_colors_lock_summary">مقفل اسکرین پر آئیکنز، کیریئر کا نام اور بیٹری</string>
+    <string name="icon_colors_shade">شیڈ ہیڈر</string>
+    <string name="icon_colors_shade_summary">فوری ترتیبات کے اوپر گھڑی، آئیکنز اور بیٹری</string>
+    <string name="icon_colors_warnings">بیٹری انتباہات</string>
+    <string name="icon_colors_warnings_summary">سبز چارجنگ، سرخ کم بیٹری، کہرا سیور</string>
+    <string name="icon_colors_hue">"ہیو"</string>
+    <string name="icon_colors_pick">کوئی بھی رنگ چنیں</string>
+    <string name="icon_colors_pick_summary">کوئی بھی رنگ کام کرتا ہے۔ گہری اور ہلکی بارز کو اس کا ایک شیڈ ملتا ہے جو پڑھنے میں آسان رہتا ہے۔</string>
+    <string name="icon_colors_parts">یہ رنگ کریں</string>
+    <string name="icon_colors_clock">"گھڑی"</string>
+    <string name="icon_colors_notifications">"اطلاعات"</string>
+    <string name="icon_colors_signal">موبائل سگنل</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"بیٹری"</string>
+    <string name="icon_colors_other">دیگر آئیکنز</string>
+    <string name="icon_colors_traffic">نیٹ ورک ٹریفک</string>
+    <string name="icon_colors_note">فوری طور پر لاگو ہوتا ہے، سسٹم UI دوبارہ شروع نہیں ہوتا۔ سگنل اور وائی فائی وہی انداز رکھتے ہیں جو سگنل اور وائی فائی آئیکنز کے تحت منتخب ہو۔</string>
+</resources>

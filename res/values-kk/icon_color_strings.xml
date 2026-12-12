@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Белгіше түстері</string>
+    <string name="icon_colors_default">"Әдепкі"</string>
+    <string name="icon_colors_accent">Акцент</string>
+    <string name="icon_colors_custom">Теңшелген</string>
+    <string name="icon_colors_wallpaper">"Тұсқағаз"</string>
+    <string name="icon_colors_app">Ақ қолданба</string>
+    <string name="icon_colors_lock">"Құлыптаулы экран"</string>
+    <string name="icon_colors_lock_summary">Құлыптаулы экрандағы белгішелер, оператор атауы және батарея</string>
+    <string name="icon_colors_shade">Күй жолағының тақырыбы</string>
+    <string name="icon_colors_shade_summary">Жылдам параметрлер үстіндегі сағат, белгішелер және батарея</string>
+    <string name="icon_colors_warnings">Батарея ескертулері</string>
+    <string name="icon_colors_warnings_summary">Зарядтау — жасыл, төмен — қызыл, үнемдеу — кәріптас</string>
+    <string name="icon_colors_hue">"Реңк"</string>
+    <string name="icon_colors_pick">Кез келген түсті таңдаңыз</string>
+    <string name="icon_colors_pick_summary">Кез келген түс жұмыс істейді. Қараңғы және жарық жолақтардың әрқайсысына оқуға оңай реңк беріледі.</string>
+    <string name="icon_colors_parts">Осыларды бояу</string>
+    <string name="icon_colors_clock">Cағат</string>
+    <string name="icon_colors_notifications">"Хабарландырулар"</string>
+    <string name="icon_colors_signal">Ұялы сигнал</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Батарея"</string>
+    <string name="icon_colors_other">Басқа белгішелер</string>
+    <string name="icon_colors_traffic">Желі трафигі</string>
+    <string name="icon_colors_note">Жүйе UI-ді қайта іске қоспай-ақ бірден қолданылады. Сигнал мен Wi-Fi «Сигнал және Wi-Fi белгішелері» бөлімінде таңдалған стильді сақтайды.</string>
+</resources>

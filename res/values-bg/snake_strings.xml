@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Змия"</string>
+    <string name="snake_new_game">Нова игра</string>
+    <string name="snake_level">Ниво</string>
+    <string name="snake_maze">Лабиринт</string>
+    <string name="snake_screen">"Екран"</string>
+    <string name="snake_top_score">Най-добър резултат</string>
+    <string name="snake_maze_none">Без лабиринт</string>
+    <string name="snake_maze_box">Кутия</string>
+    <string name="snake_maze_tunnel">Тунел</string>
+    <string name="snake_screen_classic">Класически</string>
+    <string name="snake_screen_blue">"Синьо"</string>
+    <string name="snake_screen_night">Нощен</string>
+    <string name="snake_paused">На пауза</string>
+    <string name="snake_continue">"Напред"</string>
+    <string name="snake_game_over">Край на играта!</string>
+    <string name="snake_your_score">Твоят резултат</string>
+    <string name="snake_new_top">Нов личен рекорд</string>
+    <string name="snake_top">Топ <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Игрй отново</string>
+    <string name="snake_menu">"Меню"</string>
+    <string name="snake_info">Ниво <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Плъзни по екрана, за да управляваш, или използвай 2 4 6 8</string>
+    <string name="snake_back">Обратно към Ring sync</string>
+    <string name="snake_key_up">Нагоре</string>
+    <string name="snake_key_down">Надолу</string>
+    <string name="snake_key_left">"Ляво"</string>
+    <string name="snake_key_right">"Дясно"</string>
+    <string name="snake_key_ok">ОК</string>
+</resources>

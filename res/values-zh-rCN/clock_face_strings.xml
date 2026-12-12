@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">要重启锁定屏幕吗？</string>
     <string name="clock_faces_restart_message">在系统时钟和自定义表盘之间切换会重启 SystemUI。屏幕会变暗一秒钟。</string>
     <string name="clock_faces_note">预览由 SystemUI 绘制在你的锁定屏幕壁纸上。颜色、大小和位置会立即改变锁定屏幕。</string>
+    <string name="clock_faces_grid">网格时钟</string>
+    <string name="clock_faces_grid_tower">日期位于一条高竖线之上。</string>
+    <string name="clock_faces_grid_pillar">小时在分钟之上。分钟使用第二种颜色。</string>
+    <string name="clock_faces_grid_stagger">四位数字，右侧一对高出 46 dp。</string>
+    <string name="clock_faces_grid_block">类似 Tower，无冒号，方角。</string>
+    <string name="clock_faces_grid_gala">小时在分钟之上，使用宽体衬线数字。</string>
+    <string name="clock_faces_grid_column">四位数字堆叠，日期位于中间。</string>
+    <string name="clock_faces_grid_marquee">日期位于居中的大号时间之上。</string>
+    <string name="clock_faces_grid_ledger">日期、信息行和时间，全部位于同一边缘。</string>
+    <string name="clock_faces_grid_stack">小时在分钟之上，位于同一边缘。</string>
+    <string name="clock_faces_grid_ticker">单行：时间、星期和信息，日期为大号细体。</string>
+    <string name="clock_faces_grid_card">星期和信息，时间，然后是大号日期。</string>
+    <string name="clock_faces_color_hue">"色调"</string>
+    <string name="clock_faces_brightness">"亮度"</string>
+    <string name="clock_faces_brightness_value">亮度 · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">文本</string>
+    <string name="clock_faces_weight">粗细</string>
+    <string name="clock_faces_weight_value">粗细 · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">粗细 · 表盘自带</string>
+    <string name="clock_faces_weight_drawn">粗细决定所绘数字的笔画宽度。</string>
+    <string name="clock_faces_typeface">字型</string>
+    <string name="clock_faces_grid_size_hint">锁定屏幕网格的列数 × 行数</string>
+    <string name="clock_faces_grid_position">位置</string>
+    <string name="clock_faces_grid_left">左侧</string>
+    <string name="clock_faces_grid_center">居中</string>
+    <string name="clock_faces_grid_right">右侧</string>
+    <string name="clock_faces_info">信息行</string>
+    <string name="clock_faces_info_off">"已关闭"</string>
+    <string name="clock_faces_info_own">你的文字</string>
+    <string name="clock_faces_info_countdown">倒數計時</string>
+    <string name="clock_faces_info_text">文本</string>
+    <string name="clock_faces_info_text_empty">轻触以在时钟下方输入一行文字</string>
+    <string name="clock_faces_info_label">标签</string>
+    <string name="clock_faces_info_label_empty">"无"</string>
+    <string name="clock_faces_info_date">"日期"</string>
+    <string name="clock_faces_info_date_empty">选择要倒计时到的日期</string>
+    <string name="clock_faces_give_way">为通知留出空间</string>
+    <string name="clock_faces_give_way_summary">显示通知或媒体播放器时缩小，并滑入息屏显示</string>
+    <string name="clock_faces_give_way_size">有通知时的尺寸</string>
+    <string name="clock_faces_give_way_size_value">有通知时的尺寸 · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">网格时钟会缩小到下一个更小的尺寸（如果有的话）。</string>
+    <string name="clock_faces_aod_title">息屏表盘</string>
+    <string name="clock_faces_aod_same">与锁定屏幕相同</string>
+    <string name="clock_faces_aod_same_desc">你的锁定屏幕表盘，以息屏显示的方式呈现</string>
+    <string name="clock_faces_aod_system">系统时钟保留其自身的息屏外观。若要在此使用自定义表盘，请在时钟表盘中选择一个。</string>
+    <string name="clock_faces_aod_note">每个表盘都按息屏显示的方式绘制：白色并略微变暗。大小、位置、粗细和信息行来自时钟表盘。屏幕进入息屏时表盘切换上来，唤醒时切换回去。</string>
 </resources>

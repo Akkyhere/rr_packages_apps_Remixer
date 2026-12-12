@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">ไอส์แลนด์</string>
+    <string name="island_summary">กิจกรรมสดรอบกล้อง</string>
+    <string name="island_show">แสดงไอส์แลนด์</string>
+    <string name="island_preview">ตัวอย่าง: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"ทั้งหมด"</string>
+    <string name="island_size">"ขนาด"</string>
+    <string name="island_pill">แคปซูล</string>
+    <string name="island_pill_summary">ความยาวของไอส์แลนด์ 100 คือมาตรฐาน</string>
+    <string name="island_thickness">ความหนา</string>
+    <string name="island_thickness_summary">ความสูงของไอส์แลนด์ ค่าต่ำจะทำให้บางลง</string>
+    <string name="island_lens">รอยตัดกล้อง</string>
+    <string name="island_lens_summary">วงกลมรอบรอยตัดกล้อง 100 ตรงกับรอยตัด และจะคงถูกบังไว้</string>
+    <string name="island_look">ลุค</string>
+    <string name="island_rim">สีขอบ</string>
+    <string name="island_apply">"ใช้"</string>
+    <string name="island_applied">ใช้แล้ว</string>
+    <string name="island_sweep">กวาด</string>
+    <string name="island_surface">พื้นผิว</string>
+    <string name="island_rim_strength">ความเข้มของแสงเรืองขอบ</string>
+    <string name="island_rim_strength_summary">ความเข้มของเส้นรอบแถบและการ์ดที่เปิดอยู่</string>
+    <string name="island_card_density">ความหนาแน่นของการ์ด</string>
+    <string name="island_motion">การเคลื่อนไหวและท่าทาง</string>
+    <string name="island_motion_summary">เมื่อคุณกลับหน้าหลักจากแอปนั้น</string>
+    <string name="island_duo">คู่</string>
+    <string name="island_duo_summary">กิจกรรมที่สองจะแยกออกเป็นบับเบิล</string>
+    <string name="island_card_swipe">การปัดการ์ดด้านข้าง</string>
+    <string name="island_bubble_swipe">การปัดบับเบิลด้านข้าง</string>
+    <string name="island_tap_action">การดำเนินการเมื่อแตะ</string>
+    <string name="island_hold_action">การดำเนินการเมื่อกดค้าง</string>
+    <string name="island_card_timeout">ยุบการ์ดอัตโนมัติ</string>
+    <string name="island_sweep_category">กวาดขอบ</string>
+    <string name="island_sweep_glow">แสงกวาดแถบสถานะ</string>
+    <string name="island_sweep_glow_summary">แสงขอบวงโคจรสั้น ๆ เมื่อเกิดเหตุการณ์ไอส์แลนด์ที่เลือก</string>
+    <string name="island_sweep_color">สีการกวาด</string>
+    <string name="island_sweep_style">รูปแบบการกวาด</string>
+    <string name="island_sweep_events">ตัวกระตุ้นการกวาด</string>
+    <string name="island_shows">สิ่งที่แสดง</string>
+    <string name="island_shows_ringer">เสียงเรียก</string>
+    <string name="island_calls_messages">สายและข้อความ</string>
+    <string name="island_photo_first">รูปถ่ายก่อน</string>
+    <string name="island_photo_first_summary">รูปของผู้โทรหรือผู้ส่งเป็นเวลา 3 วินาที จากนั้นแสดงไอคอนแอป</string>
+    <string name="island_messages_popup">ข้อความแทนป๊อปอัป</string>
+    <string name="island_messages_popup_summary">การสนทนาจะแสดงในไอส์แลนด์ ไม่ใช่เป็นการแจ้งเตือนลอย</string>
+    <string name="island_message_preview">ตัวอย่างข้อความ</string>
+    <string name="island_message_preview_summary">แสดงเนื้อหาของข้อความ ไม่ใช่แค่ผู้ส่ง</string>
+    <string name="island_all_popups">การแจ้งเตือนป๊อปอัปทั้งหมด</string>
+    <string name="island_all_popups_summary">ส่งการแจ้งเตือนลอยเข้าไอส์แลนด์ โดยใช้ตัวกรองที่ปลอดภัย</string>
+    <string name="island_extras">ส่วนเสริมการ์ด</string>
+    <string name="island_music_art_blur">พื้นหลังอัลบั้มเบลอ</string>
+    <string name="island_music_art_blur_summary">เฉดสีปกอัลบั้มนุ่ม ๆ ด้านหลังการ์ดเพลง</string>
+    <string name="island_charging_persistent">คงไว้ขณะชาร์จ</string>
+    <string name="island_charging_persistent_summary">คงอยู่ในแถบสถานะจนกว่าจะถอดสาย</string>
+    <string name="island_buds_persistent">คงหูฟังไว้ในไอส์แลนด์</string>
+    <string name="island_buds_persistent_summary">ปิดจะแสดงการแจ้งเตือนการเชื่อมต่อสั้น ๆ เปิดจะค้างไว้ขณะเชื่อมต่อ</string>
+    <string name="island_battery">"แบตเตอรี่"</string>
+    <string name="island_calm_bars">แถบนิ่ง</string>
+    <string name="island_calm_bars_summary">แถบเพลงนิ่งด้วยสีอัลบั้ม</string>
+    <string name="island_hide_fullscreen">ซ่อนในแอปเต็มจอ</string>
+    <string name="island_hide_fullscreen_summary">เกมและวิดีโอใช้หน้าจอทั้งหมด</string>
+    <string name="island_fullscreen_mode">พฤติกรรมเต็มจอ</string>
+    <string name="island_hide_landscape">ซ่อนในแนวนอน</string>
+    <string name="island_footer">ไม่มีการวาดเมื่อไม่มีอะไรเปลี่ยน ตัวจับเวลาเดินวินาทีละครั้ง และทำงานเฉพาะเมื่อคุณมองเห็นเท่านั้น</string>
+    <string-array name="island_looks">
+        <item>ฮาโล</item>
+        <item>กระจกใส</item>
+        <item>นีออน</item>
+        <item>โกสต์</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"กิจกรรม"</item>
+        <item>สีเน้น</item>
+        <item>"เทา"</item>
+        <item>"ปิด"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>โทนสี Monet แบบไดนามิก</item>
+        <item>AMOLED ดำสนิท</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>กระชับ</item>
+        <item>มาตรฐาน</item>
+        <item>กว้างขวาง</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>บินเข้า</item>
+        <item>ยกขึ้น</item>
+        <item>ดูดซับ</item>
+        <item>"ปิด"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>อัจฉริยะ (ปิดรายการเดียว, รวมหลายรายการเป็นหน้า)</item>
+        <item>ปิดเสมอ</item>
+        <item>สลับการ์ดเท่านั้น</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"ปิด"</item>
+        <item>สลับกับแถบหลัก</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>การ์ดที่เปิดอยู่</item>
+        <item>"เปิดแอป"</item>
+        <item>การดำเนินการหลัก (เล่น/หยุดชั่วคราว)</item>
+        <item>ย่อเป็นวง</item>
+        <item>"ปิด"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"ปิด"</item>
+        <item>"5 วินาที"</item>
+        <item>8 วินาที</item>
+        <item>"15 วินาที"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>สีกิจกรรม / อัลบั้ม</item>
+        <item>สีเน้น</item>
+        <item>สเปกตรัมปริซึม</item>
+        <item>ขาวบริสุทธิ์</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>คมชัด (0.9 วินาที)</item>
+        <item>สมดุล (1.2 วินาที)</item>
+        <item>นุ่มลื่น (1.8 วินาที)</item>
+        <item>วงโคจรคู่</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"การแจ้งเตือนใหม่"</item>
+        <item>เมื่อเปลี่ยนเพลง</item>
+        <item>"กำลังชาร์จ"</item>
+        <item>เมื่อเปิดการ์ด</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>ซ่อนทั้งหมด</item>
+        <item>เฉพาะการโทรและการแจ้งเตือนสำคัญ</item>
+        <item>เฉพาะวงแหวนกล้องโกสต์</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"เพลง"</item>
+        <item>ข้อความ</item>
+        <item>ตัวจับเวลา</item>
+        <item>การโทร</item>
+        <item>"กำลังชาร์จ"</item>
+        <item>คะแนน</item>
+        <item>"ปลดล็อก"</item>
+        <item>คู่</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"เพลง"</item>
+        <item>"ข้อความ"</item>
+        <item>"การโทร"</item>
+        <item>ตัวจับเวลา</item>
+        <item>จับเวลา</item>
+        <item>"บันทึกหน้าจอ"</item>
+        <item>"กำลังชาร์จ"</item>
+        <item>คะแนนสด</item>
+        <item>การนำทาง</item>
+        <item>การอัปเดตสด</item>
+        <item>การบันทึกเสียง</item>
+        <item>"ปลดล็อก"</item>
+        <item>สวิตช์ปรับโหมดเสียง</item>
+        <item>"ไฟฉาย"</item>
+        <item>"ดาวน์โหลด"</item>
+        <item>หูฟัง</item>
+        <item>"ฮอตสปอต"</item>
+        <item>VPN</item>
+        <item>"กำลังเล่น"</item>
+        <item>"แคสต์"</item>
+        <item>"แบตเตอรี่อ่อน"</item>
+        <item>"ห้ามรบกวน"</item>
+        <item>"คลิปบอร์ด"</item>
+    </string-array>
+</resources>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">วอลเปเปอร์แบบมีความลึก</string>
+    <string name="depth_summary">วางหัวเรื่องของภาพไว้หน้านาฬิกา</string>
+    <string name="depth_use">ใช้วอลเปเปอร์แบบมีความลึก</string>
+    <string name="depth_stage_description">ตัวอย่างหน้าจอล็อก แตะเพื่อเล่นการปลุกอีกครั้ง</string>
+    <string name="depth_remix">รีมิกซ์</string>
+    <string name="depth_wake">ปลุก</string>
+    <string name="depth_tilt_stepper">เอียง <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">เอียงน้อยลง</string>
+    <string name="depth_tilt_more">เอียงมากขึ้น</string>
+    <string name="depth_live">สด</string>
+    <string name="depth_legend_clock">"นาฬิกา"</string>
+    <string name="depth_legend_subject">หัวเรื่อง</string>
+    <string name="depth_legend_wall">พื้นหลัง</string>
+    <string name="depth_legend_unit">dp เมื่อเอียงสุด</string>
+    <string name="depth_clock">"นาฬิกา"</string>
+    <string name="depth_clock_summary">นาฬิกาหน้าจอล็อกแบบใดก็ได้ ปรับให้พอดีกับหัวเรื่อง</string>
+    <string name="depth_clock_behind">อยู่หลังหัวเรื่อง</string>
+    <string name="depth_tag_depth">ความลึก</string>
+    <string name="depth_tag_yours">ของคุณ</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · อยู่หน้า</string>
+    <string name="depth_adjust">ปรับนาฬิกา</string>
+    <string name="depth_adjust_none">ตำแหน่งปกติของหน้าปัด</string>
+    <string name="depth_adjust_down">ลง <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">ขึ้น <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">ขวา <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">ซ้าย <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"เสร็จสิ้น"</string>
+    <string name="depth_adjust_size">"ขนาด"</string>
+    <string name="depth_adjust_fit">ปรับให้พอดีกับหัวเรื่อง</string>
+    <string name="depth_adjust_canvas">นาฬิกาหน้าจอล็อก ลากเพื่อย้าย หรือลากปุ่มมุมเพื่อปรับขนาด</string>
+    <string name="depth_adjust_move_up">เลื่อนนาฬิกาขึ้น</string>
+    <string name="depth_adjust_move_down">เลื่อนนาฬิกาลง</string>
+    <string name="depth_adjust_move_left">เลื่อนนาฬิกาไปทางซ้าย</string>
+    <string name="depth_adjust_move_right">เลื่อนนาฬิกาไปทางขวา</string>
+    <string name="depth_framing_stacked">ซ้อน</string>
+    <string name="depth_framing_framed">มีกรอบ</string>
+    <string name="depth_framing_in_front">อยู่หน้า</string>
+    <string name="depth_depth">ความลึก</string>
+    <string name="depth_tilt">เอียงแบบ 3D</string>
+    <string name="depth_tilt_summary">เซนเซอร์ไจโรจะเลื่อนนาฬิกาไปอยู่หลังหัวเรื่อง</string>
+    <string name="depth_tilt_value">นาฬิกา ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"ปิด"</string>
+    <string name="depth_tilt_subtle">เบา</string>
+    <string name="depth_tilt_strong">เข้ม</string>
+    <string name="depth_fade">จางด้านล่าง</string>
+    <string name="depth_fade_summary">ทำให้หัวเรื่องกลมกลืนกับพื้นที่วิดเจ็ต · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">ปิด · หัวเรื่องจะไหลลงไปด้านล่าง</string>
+    <string name="depth_opacity">ความทึบของหัวเรื่อง</string>
+    <string name="depth_opacity_summary">ลดลงเพื่อให้เห็นนาฬิกาผ่านหัวเรื่อง · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">การเคลื่อนไหว</string>
+    <string name="depth_aod_reveal">การเปิดเผยขณะแสดงตลอดเวลา</string>
+    <string name="depth_aod_reveal_summary">หัวเรื่องจะเป็นสีหมองพร้อมเส้นสีเน้นบาง ๆ เมื่อปลุกเครื่อง ภาพรอบหัวเรื่องจะปรากฏขึ้น</string>
+    <string name="depth_unlock_lift">ยกออขณะปลดล็อก</string>
+    <string name="depth_unlock_lift_summary">ส่วนที่ตัดออกจะลอยขึ้นและจางหายเมื่อคุณปลดล็อก</string>
+    <string name="depth_subject">หัวเรื่อง</string>
+    <string name="depth_subject_ready">ตัดหัวเรื่องสำหรับวอลเปเปอร์นี้</string>
+    <string name="depth_subject_stale">ตัดสำหรับวอลเปเปอร์เก่า</string>
+    <string name="depth_subject_none">เลือกรูปภาพที่ตัดหัวเรื่องแล้ว</string>
+    <string name="depth_remove">นำหัวเรื่องออก</string>
+    <string name="depth_remove_summary">หน้าจอล็อกจะกลับไปเป็นภาพถ่ายธรรมดา</string>
+    <string name="depth_remove_title">นำหัวเรื่องออกหรือไม่?</string>
+    <string name="depth_remove_message">วอลเปเปอร์แบบมีความลึกจะปิดจนกว่าคุณจะตัดหัวเรื่องใหม่</string>
+    <string name="depth_footer">วิดเจ็ต Now Bar และการแจ้งเตือนจะอยู่เหนือหัวเรื่องเสมอ หัวเรื่องจะจางหายเมื่อคุณดึงแถบแจ้งเตือนลง</string>
+    <string name="depth_notice_none_title">เลือกหัวเรื่องก่อน</string>
+    <string name="depth_notice_none">ตัดหัวเรื่องออกจากภาพหน้าจอล็อกเพื่อวางไว้หน้านาฬิกา</string>
+    <string name="depth_notice_stale_title">วอลเปเปอร์เปลี่ยนแล้ว</string>
+    <string name="depth_notice_stale">ตัดหัวเรื่องใหม่อีกครั้ง</string>
+    <string name="depth_notice_unsupported_title">ใช้ความลึกไม่ได้</string>
+    <string name="depth_notice_service_title">โหลดหน้าจอล็อกไม่ได้</string>
+    <string name="depth_retry">"ลองอีกครั้ง"</string>
+    <string name="depth_studio_title">แก้ไขหัวเรื่อง</string>
+    <string name="depth_share_label">ตั้งเป็นหัวเรื่องความลึก</string>
+    <string name="depth_studio_canvas">ตัวแก้ไขหัวเรื่อง ลากที่จุดจับเพื่อเปรียบเทียบก่อนและหลัง</string>
+    <string name="depth_close">ปิด</string>
+    <string name="depth_reset">"รีเซ็ต"</string>
+    <string name="depth_before">ก่อน</string>
+    <string name="depth_after">หลัง</string>
+    <string name="depth_tool_auto">ตัดอัตโนมัติ</string>
+    <string name="depth_tool_add">เพิ่ม</string>
+    <string name="depth_tool_erase">"ลบ"</string>
+    <string name="depth_tool_soft">ความนุ่ม</string>
+    <string name="depth_tool_move">"ย้าย"</string>
+    <string name="depth_tool_undo">"เลิกทำ"</string>
+    <string name="depth_move_hint">ลากเพื่อจัดแนว</string>
+    <string name="depth_lined_up">จัดแนวกับภาพแล้ว</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · ดึดเข้าให้พอดี</string>
+    <string name="depth_move_empty">เลือกภาพที่ตัดแล้วด้านล่างเพื่อวาง</string>
+    <string name="depth_smaller">"เล็กลง"</string>
+    <string name="depth_bigger">ใหญ่ขึ้น</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">แปรงเพิ่ม</string>
+    <string name="depth_erase_brush">แปรงลบ</string>
+    <string name="depth_softness">ความนุ่มขอบ</string>
+    <string name="depth_import">ใช้รูปภาพที่ตัดแล้ว</string>
+    <string name="depth_import_none">ไฟล์ PNG ที่มีพื้นหลังโปร่งใส</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · พบค่าอัลฟา</string>
+    <string name="depth_import_current">หัวเรื่องปัจจุบัน</string>
+    <string name="depth_import_image">"ไฟล์รูปภาพ"</string>
+    <string name="depth_pick">เลือก</string>
+    <string name="depth_replace">"แทนที่"</string>
+    <string name="depth_apply">"ใช้"</string>
+    <string name="depth_saving">กำลังบันทึก…</string>
+    <string name="depth_saved">บันทึกหัวเรื่องแล้ว</string>
+    <string name="depth_loading">กำลังโหลดวอลเปเปอร์…</string>
+    <string name="depth_canvas_empty">เลือกรูปภาพที่ตัดแล้วด้านล่าง หรือระบายหัวเรื่องด้วยแปรงเพิ่ม</string>
+    <string name="depth_canvas_empty_auto">แตะตัดอัตโนมัติ หรือเลือกรูปภาพที่ตัดแล้วด้านล่าง</string>
+    <string name="depth_auto_working">กำลังค้นหาหัวเรื่อง…</string>
+    <string name="depth_auto_none">ไม่พบหัวเรื่อง ลองใช้รูปภาพที่ตัดแล้ว</string>
+    <string name="depth_auto_failed">ตัดอัตโนมัติไม่สำเร็จ ลองใช้รูปภาพที่ตัดแล้ว</string>
+    <string name="depth_no_alpha">รูปนี้ไม่มีพื้นหลังโปร่งใส ใช้รูปที่ตัดแล้ว: คัดลอกหัวเรื่องจากแอป Photos หรือ Gallery หรือลบพื้นหลังในโปรแกรมแก้ไขใดก็ได้</string>
+    <string name="depth_bad_image">เปิดรูปภาพนั้นไม่ได้</string>
+    <string name="depth_empty_image">รูปภาพนี้โปร่งใสทั้งหมด</string>
+    <string name="depth_error_invalid">บันทึกหัวเรื่องไม่สำเร็จ ลองใหม่อีกครั้ง</string>
+    <string name="depth_error_empty">ยังไม่ได้เลือกส่วนใด เพิ่มส่วนของภาพก่อน</string>
+    <string name="depth_error_stale">วอลเปเปอร์เปลี่ยนระหว่างการแก้ไข เปิดแก้ไขหัวเรื่องอีกครั้ง</string>
+    <string name="depth_error_unsupported">ความลึกต้องใช้ภาพถ่ายเป็นวอลเปเปอร์หน้าจอล็อก</string>
+    <string name="depth_error_service">System UI ไม่ตอบสนอง ลองใหม่อีกครั้ง</string>
+</resources>

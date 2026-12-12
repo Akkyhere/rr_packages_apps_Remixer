@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Izithonjana zesignali nowi-Fi</string>
+    <string name="remixer_signal_icon">Isignali yeselula</string>
+    <string name="remixer_wifi_icon">"I-Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Isignali</string>
+    <string name="remixer_icon_style_stock">Okujwayelekile</string>
+    <string name="remixer_icon_style_signal_deck">Idekhi yesignali</string>
+    <string name="remixer_icon_style_wifi_deck">Idekhi ye-Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">Idekhi ye-%1$s: %2$s</string>
+    <string name="remixer_icon_style_previous">Isitayela sangaphambili</string>
+    <string name="remixer_icon_style_next">Isitayela esilandelayo</string>
+    <string name="remixer_icon_style_matched">Okufanayo kwephaya</string>
+    <string name="remixer_icon_style_mixed">Xuba nokuhambisana</string>
+    <string name="remixer_icon_style_link">Gcina isignali nowi-Fi kuhambisana</string>
+    <string name="remixer_icon_style_unlink">Xuba isitayela sesignali nowi-Fi</string>
+    <string name="remixer_icon_style_level">Amandla %1$d</string>
+    <string name="remixer_icon_style_weaker">Isignali ebuthakathaka</string>
+    <string name="remixer_icon_style_stronger">Isignali eqinile</string>
+    <string name="remixer_icon_style_no_internet">Bonisa ukungabi nokuxhumeka kwe-inthanethi</string>
+    <string name="remixer_icon_style_apply">"Faka"</string>
+    <string name="remixer_icon_style_applied">Kusetshenzisiwe</string>
+    <string name="remixer_icon_style_restart_title">Qalisa kabusha i-System UI?</string>
+    <string name="remixer_icon_style_restart_message">Ibha yesimo iqala kabusha ukuze ilayishe izithonjana ezintsha.</string>
+    <string name="remixer_icon_style_sims_title">Hlukanisa izithonjana ze-SIM</string>
+    <string name="remixer_icon_style_sims_summary">I-SIM ngayinye ithola isithonjana sayo ngesitayela sakho, esikhundleni sesithonjana esihlanganisiwe se-Android</string>
+    <string name="remixer_icon_style_restart">"Qala kabusha"</string>
+    <string name="remixer_icon_style_failed">Izithonjana azikwazanga ukushintshwa</string>
+</resources>

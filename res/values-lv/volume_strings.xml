@@ -3,4 +3,23 @@
     <string name="volume_page_title">Skaļuma panelis</string>
     <string name="volume_page_summary">Neona, stikla, kapsulas vai klasiskais RR</string>
     <string name="volume_timeout_title">Paslēpt pēc</string>
+    <string name="volume_previous">Iepriekšējais izskats</string>
+    <string name="volume_next">Nākamais izskats</string>
+    <string name="volume_try">Izmēģināt</string>
+    <string name="volume_chip_left">"Pa kreisi"</string>
+    <string name="volume_chip_ringer">Zvana signāls</string>
+    <string name="volume_chip_ticks">Atzīmes</string>
+    <string name="volume_chip_percent">Procenti</string>
+    <string-array name="volume_style_descriptions">
+        <item>Standarta panelis</item>
+        <item>Tumšs, ar spīdošu akcenta kontūru</item>
+        <item>Matēts un caurspīdīgs</item>
+        <item>Viena plata kapsula, ko velciet, bez roktura</item>
+        <item>Augšā, ar akcenta joslu</item>
+        <item>Atbilst Bento ātrajiem iestatījumiem</item>
+        <item>Atbilst Shapes ātrajiem iestatījumiem</item>
+        <item>Plānas kontūras un līniju ikonas</item>
+        <item>Zvans un slīdņi divos toņos</item>
+        <item>Ar cietu fonu un mīkstām kontūrām</item>
+    </string-array>
 </resources>

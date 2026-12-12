@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Վերամեկնարկե՞լ կողպէկրանը:</string>
     <string name="clock_faces_restart_message">Համակարգային ժամացույցի և հատուկ ձևերի փոխարկումը վերամեկնարկում է SystemUI-ը։ Էկրանը մեկ վայրկյան մթնում է։</string>
     <string name="clock_faces_note">Նախադիտումները նկարվում են SystemUI-ի կողմից ձեր կողպէկրանի պաստառին։ Գույնը, չափը և դիրքը անմիջապես փոխում են կողպէկրանը։</string>
+    <string name="clock_faces_grid">Ցանցային ժամացույցներ</string>
+    <string name="clock_faces_grid_tower">Ամսաթիվը մեկ բարձր գծի վրա։</string>
+    <string name="clock_faces_grid_pillar">Ժամ՝ րոպեից վերև։ Րոպեն ստանում է երկրորդ գույնը։</string>
+    <string name="clock_faces_grid_stagger">Չորս թիվ, աջ զույգը 46 dp ավելի բարձր։</string>
+    <string name="clock_faces_grid_block">Ինչպես Tower, բայց առանց երկու կետի և անկյուններով քառակուսի։</string>
+    <string name="clock_faces_grid_gala">Ժամերը րոպեներից վերև՝ լայն սերիֆ թվերով։</string>
+    <string name="clock_faces_grid_column">Չորս գծված թիվ, ամսաթիվը՝ կենտրոնում։</string>
+    <string name="clock_faces_grid_marquee">Ամսաթիվը՝ մեծ կենտրոնացված ժամի վերևում։</string>
+    <string name="clock_faces_grid_ledger">Ամսաթիվը, տեղեկատվական տողը և ժամը՝ բոլորը մեկ եզրի վրա։</string>
+    <string name="clock_faces_grid_stack">Ժամը՝ րոպեից վերև մեկ եզրի վրա։</string>
+    <string name="clock_faces_grid_ticker">Մեկ տող՝ ժամ, օր և տեղեկություն, մեծ բարակ ամսաթիվ։</string>
+    <string name="clock_faces_grid_card">Օրը և տեղեկությունը, ապա ժամը, ապա մեծ ամսաթիվ։</string>
+    <string name="clock_faces_color_hue">"Գուներանգ"</string>
+    <string name="clock_faces_brightness">"Պայծառություն"</string>
+    <string name="clock_faces_brightness_value">Պայծառություն · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Հաղորդագրել"</string>
+    <string name="clock_faces_weight">Հաստություն</string>
+    <string name="clock_faces_weight_value">Հաստություն · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Հաստություն · Ցուցանակի սեփականը</string>
+    <string name="clock_faces_weight_drawn">Հաստությունը որոշում է նկարված թվերի գծի լայնությունը։</string>
+    <string name="clock_faces_typeface">Տառատեսակ</string>
+    <string name="clock_faces_grid_size_hint">Սյունակ × տող կողպէկրանի ցանցում</string>
+    <string name="clock_faces_grid_position">Դիրք</string>
+    <string name="clock_faces_grid_left">"Ձախ"</string>
+    <string name="clock_faces_grid_center">Կենտրոն</string>
+    <string name="clock_faces_grid_right">"Աջ"</string>
+    <string name="clock_faces_info">Տեղեկատվական տող</string>
+    <string name="clock_faces_info_off">"Անջատված է"</string>
+    <string name="clock_faces_info_own">Ձեր տեքստը</string>
+    <string name="clock_faces_info_countdown">Հաշվարկ հակառակ</string>
+    <string name="clock_faces_info_text">"Հաղորդագրել"</string>
+    <string name="clock_faces_info_text_empty">Հպեք՝ ժամացույցի տակ գիր գրելու համար</string>
+    <string name="clock_faces_info_label">Պիտակ</string>
+    <string name="clock_faces_info_label_empty">"Ոչ մեկը"</string>
+    <string name="clock_faces_info_date">"Ամսաթիվ"</string>
+    <string name="clock_faces_info_date_empty">Ընտրեք օրը, որի հաշվարկը կատարվի</string>
+    <string name="clock_faces_give_way">Տեղ ստեղծել ծանուցումների համար</string>
+    <string name="clock_faces_give_way_summary">Փոքրանում է, երբ ցույց են տրվում ծանուցումները կամ մեդիա նվագարկիչը, և սահում միշտ միացված էկրան</string>
+    <string name="clock_faces_give_way_size">Չափ ծանուցումների հետ</string>
+    <string name="clock_faces_give_way_size_value">Չափ ծանուցումների հետ · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Ցանցային ժամացույցները իջնում են իրենց հաջորդ, ավելի փոքր չափին, եթե այն կա։</string>
+    <string name="clock_faces_aod_title">Միշտ միացված ցուցանակ</string>
+    <string name="clock_faces_aod_same">Ինչպես կողպէկրանինը</string>
+    <string name="clock_faces_aod_same_desc">Ձեր կողպէկրանի ցուցանակը, ինչպես այն նկարում է միշտ միացված էկրանը</string>
+    <string name="clock_faces_aod_system">Համակարգի ժամացույցը պահում է իր սեփական միշտ միացված տեսքը։ Ընտրեք հատուկ ցուցանակ Ժամացույցների ցուցանակներում՝ այն այստեղ օգտագործելու համար։</string>
+    <string name="clock_faces_aod_note">Յուրաքանչյուր ցուցանակ նկարվում է այնպես, ինչպես ցույց է տալիս միշտ միացված էկրանը՝ սպիտակ և մի փոքր մգացված։ Չափը, դիրքը, հաստությունը և տեղեկատվական տողը գալիս են Ժամացույցների ցուցանակներից։ Ցուցանակը փոխվում է, երբ էկրանը անցնում է միշտ միացված ռեժիմի, և վերադառնում է արթնանալիս։</string>
 </resources>

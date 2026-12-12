@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">新增應用程式的通知</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · 點按可更改，按住可設定邊緣顏色</string>
     <string name="haptic_remix_no_contacts">通訊錄未返回號碼</string>
+    <string name="haptic_remix_app_edge_color"><xliff:g id="app" example="Messages">%1$s</xliff:g> 的邊緣光</string>
 </resources>

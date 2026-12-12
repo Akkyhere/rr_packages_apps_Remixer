@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Proximity sensor ကို ဖုံးထားစဉ် ဖန်သားပြင် မနိုးပါ၊ အထိအတွေ့များကို လျစ်လျူရှုပါမည်</string>
     <string name="screen_on_time_title">ဖန်သားပြင်ဖွင့်ထားသည့်အချိန်</string>
     <string name="screen_on_time_summary">အားသွင်းနေစဉ်နှင့် Battery Saver အကွက်ငယ်တွင် နောက်ဆုံး အပြည့်အ၀ အားသွင်းပြီးချိန်မှစ၍ ဖန်သားပြင်ဖွင့်ထားသည့်အချိန်ကို လော့ခ်စခရင်တွင် ပြပါ</string>
+    <string name="lockscreen_shortcut_swipe_title">ဖြတ်လမ်းများပေါ်တွင် အပေါ်သို့ ပွတ်ဆွဲပါ</string>
+    <string name="lockscreen_shortcut_swipe_summary">အသုံးပြုရန် lock screen ဖြတ်လမ်းကို အပေါ်သို့ ဆွဲပါ</string>
+    <string name="lockscreen_tap_ambient_title">ထိ၍ ambient ပြရန်</string>
+    <string name="lockscreen_tap_ambient_summary">ဖန်သားပြင်ပိတ်ထားစဉ် တစ်ချက်ထိလျှင် ဖုန်းနိုးမည့်အစား ambient ဖန်သားပြင်ကို ပြမည်</string>
+    <string name="lock_category_unlock">သော့ဖွင့်နေသည်</string>
+    <string name="unlock_to_home_title">သော့ဖွင့်ပြီးနောက်</string>
+    <string-array name="unlock_to_home_entries">
+        <item>နောက်ဆုံးအက်ပ်သို့ ပြန်သွားရန်</item>
+        <item>PIN၊ ပုံစံ သို့မဟုတ် စကားဝှက်ပြီးနောက် ပင်မစာမျက်နှာသို့ သွားပါ</item>
+        <item>အမြဲ ပင်မစာမျက်နှာသို့ သွားပါ</item>
+    </string-array>
 </resources>

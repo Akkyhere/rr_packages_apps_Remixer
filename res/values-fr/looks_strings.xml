@@ -73,4 +73,8 @@
         <item>Un Look différent à chaque déverrouillage</item>
         <item>Un Look différent chaque jour</item>
     </string-array>
+    <string name="looks_rename">"Renommer"</string>
+    <string name="looks_part_shortcuts">Raccourcis de l\'écran de verrouillage</string>
+    <string name="looks_shortcuts_swipe">Glissez vers le haut ou appuyez longuement pour utiliser</string>
+    <string name="looks_shortcuts_hold">Appuyez longuement pour utiliser</string>
 </resources>

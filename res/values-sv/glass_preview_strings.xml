@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Bakgrund"</string>
+    <string name="glass_preview_background_light">Ljust</string>
+    <string name="glass_preview_background_lines">Linjer</string>
+    <string name="glass_preview_buttons">Knappar</string>
+    <string name="glass_preview_panels">"Paneler"</string>
+    <string name="glass_preview_now_playing">"Nu spelas"</string>
+    <string name="glass_preview_tile_internet">"Internet"</string>
+    <string name="glass_preview_channel">Förhandsvisning av Liquid Glass</string>
+    <string name="glass_preview_sample_text">Detta är en exempelavisering</string>
+    <string name="glass_melt_try_title">Testa att smälta</string>
+    <string name="glass_melt_try_hint">Dra dropparna mot varandra. Gå tillbaka när du är klar</string>
+</resources>

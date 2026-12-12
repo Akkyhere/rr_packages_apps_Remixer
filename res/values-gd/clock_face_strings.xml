@@ -5,4 +5,13 @@
     <string name="clock_faces_color_default">Bun-roghainn</string>
     <string name="clock_faces_size">Meud</string>
     <string name="clock_faces_restart">Ath-thòisich</string>
+    <string name="clock_faces_color_hue">Tuar</string>
+    <string name="clock_faces_brightness">Soilleireachd</string>
+    <string name="clock_faces_text">Teacsa</string>
+    <string name="clock_faces_grid_left">Clì</string>
+    <string name="clock_faces_grid_right">Deas</string>
+    <string name="clock_faces_info_off">Dheth</string>
+    <string name="clock_faces_info_text">Teacsa</string>
+    <string name="clock_faces_info_label_empty">Chan eil gin</string>
+    <string name="clock_faces_info_date">Ceann-là</string>
 </resources>

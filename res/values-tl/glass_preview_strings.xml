@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">Wallpaper</string>
+    <string name="glass_preview_background_light">"Kaunti"</string>
+    <string name="glass_preview_background_lines">Mga linya</string>
+    <string name="glass_preview_buttons">"Mga Button"</string>
+    <string name="glass_preview_panels">"Mga Panel"</string>
+    <string name="glass_preview_now_playing">"Nagpe-play ngayon"</string>
+    <string name="glass_preview_tile_internet">"Internet"</string>
+    <string name="glass_preview_channel">Preview ng Liquid Glass</string>
+    <string name="glass_preview_sample_text">Halimbawang notification ito</string>
+    <string name="glass_melt_try_title">Subukan ang pagtunaw</string>
+    <string name="glass_melt_try_hint">I-drag ang mga patak papunta sa isa\'t isa. Bumalik kapag tapos ka na</string>
+</resources>

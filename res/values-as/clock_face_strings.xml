@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">লক স্ক্ৰীন পুনৰাৰম্ভ কৰিবনে?</string>
     <string name="clock_faces_restart_message">ছিষ্টেম ঘড়ী আৰু নিজা ঘড়ীৰ মাজত সলনি কৰিলে SystemUI পুনৰাৰম্ভ হয়। স্ক্ৰীন এক ছেকেণ্ডৰ বাবে ডাৰ্ক হ\'ব।</string>
     <string name="clock_faces_note">পূৰ্বদৃশ্যসমূহ আপোনাৰ লক স্ক্ৰীন ৱালপেপাৰত SystemUI ৱে আঁকে। ৰং, আকাৰ আৰু স্থানে লক স্ক্ৰীন তৎক্ষণাত সলনি কৰে।</string>
+    <string name="clock_faces_grid">গ্ৰিড ঘড়ী</string>
+    <string name="clock_faces_grid_tower">তাৰিখ এটা ওখ শাৰীৰ ওপৰত।</string>
+    <string name="clock_faces_grid_pillar">ঘণ্টা ওপৰত, মিনিট তলত। মিনিটে দ্বিতীয় ৰং লয়।</string>
+    <string name="clock_faces_grid_stagger">চাৰিটা অংক, সঠিক যোৰটো 46 dp ওপৰলৈ।</string>
+    <string name="clock_faces_grid_block">Tower ৰ দৰে, কোলন নোহোৱাকৈ আৰু বৰ্গাকাৰ কোণৰে।</string>
+    <string name="clock_faces_grid_gala">বহল serif অংকত ঘণ্টা ওপৰত, মিনিট তলত।</string>
+    <string name="clock_faces_grid_column">মাজত তাৰিখ থকা চাৰিটা উঁচুকৈ থকা অংক।</string>
+    <string name="clock_faces_grid_marquee">ডাঙৰ মাজৰ সময়ৰ ওপৰত তাৰিখ।</string>
+    <string name="clock_faces_grid_ledger">তাৰিখ, তথ্য শাৰী আৰু সময়, সকলো এটা কাষতে।</string>
+    <string name="clock_faces_grid_stack">এটা কাষতে ঘণ্টা ওপৰত, মিনিট তলত।</string>
+    <string name="clock_faces_grid_ticker">এটা শাৰী: সময়, দিন আৰু তথ্য, এটা ডাঙৰ পাতল তাৰিখ।</string>
+    <string name="clock_faces_grid_card">দিন আৰু তথ্য, তাৰ পিছত সময়, তাৰ পিছত এটা ডাঙৰ তাৰিখ।</string>
+    <string name="clock_faces_color_hue">Hue</string>
+    <string name="clock_faces_brightness">"উজ্জ্বলতা"</string>
+    <string name="clock_faces_brightness_value">উজ্জ্বলতা · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"বাৰ্তা পঠিয়াওক"</string>
+    <string name="clock_faces_weight">ওজন</string>
+    <string name="clock_faces_weight_value">ওজন · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">ওজন · ফন্টৰ নিজৰ</string>
+    <string name="clock_faces_weight_drawn">ওজনে আঁকা অংকবোৰৰ ৰেখাৰ বহলতা ঠিক কৰে।</string>
+    <string name="clock_faces_typeface">ফন্ট শৈলী</string>
+    <string name="clock_faces_grid_size_hint">লক স্ক্ৰীনৰ গ্ৰিডত স্তম্ভ × শাৰী</string>
+    <string name="clock_faces_grid_position">স্থান</string>
+    <string name="clock_faces_grid_left">"বাওঁ"</string>
+    <string name="clock_faces_grid_center">মাজত</string>
+    <string name="clock_faces_grid_right">"সোঁ"</string>
+    <string name="clock_faces_info">তথ্য শাৰী</string>
+    <string name="clock_faces_info_off">"অফ আছে"</string>
+    <string name="clock_faces_info_own">আপোনাৰ লিখনি</string>
+    <string name="clock_faces_info_countdown">উলটা গণনা</string>
+    <string name="clock_faces_info_text">"বাৰ্তা পঠিয়াওক"</string>
+    <string name="clock_faces_info_text_empty">ঘড়ীৰ তলত এটা শাৰী লিখিবলৈ টিপক</string>
+    <string name="clock_faces_info_label">লেবেল</string>
+    <string name="clock_faces_info_label_empty">"নাই"</string>
+    <string name="clock_faces_info_date">"তাৰিখ"</string>
+    <string name="clock_faces_info_date_empty">গণনা কৰিবলৈ দিন বাছক</string>
+    <string name="clock_faces_give_way">জাননীৰ বাবে ঠাই ৰাখক</string>
+    <string name="clock_faces_give_way_summary">জাননী অথবা মিডিয়া প্লেয়াৰ দেখুৱালে সৰু হয়, আৰু সদায় অন ডিছপ্লেলৈ মসৃণভাৱে যায়</string>
+    <string name="clock_faces_give_way_size">জাননীৰ সৈতে আকাৰ</string>
+    <string name="clock_faces_give_way_size_value">জাননীৰ সৈতে আকাৰ · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">গ্ৰিড ঘড়ীবোৰ পৰৱৰ্তী সৰু আকাৰলৈ সৰু হয়, যদি থাকে।</string>
+    <string name="clock_faces_aod_title">সদায় অন মুখ</string>
+    <string name="clock_faces_aod_same">লক স্ক্ৰীনৰ দৰে</string>
+    <string name="clock_faces_aod_same_desc">আপোনাৰ লক স্ক্ৰীনৰ মুখ, সদায় অন ডিছপ্লেয়ে যিদৰে আঁকে</string>
+    <string name="clock_faces_aod_system">ছিষ্টেম ঘড়ীয়ে নিজৰ সদায় অন ৰূপ ৰাখে। ইয়াত ব্যৱহাৰ কৰিবলৈ ঘড়ী মুখবোৰত এটা নিজা মুখ বাছক।</string>
+    <string name="clock_faces_aod_note">প্ৰতিটো মুখ সদায় অন ডিছপ্লেয়ে যিদৰে দেখুৱায় সেইদৰে আঁকা হয়: সাদা আৰু অলপ মলিন। আকাৰ, স্থান, ওজন আৰু তথ্য শাৰী ঘড়ী মুখবোৰৰ পৰা আহে। স্ক্ৰীন সদায় অন অৱস্থালৈ যোৱাৰ সময়ত মুখটো বদলি হয়, আৰু জাগ্ৰত হোৱাৰ সময়ত উভতি আহে।</string>
 </resources>

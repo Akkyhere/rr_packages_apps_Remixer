@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Layar always-on"</string>
+    <string name="aod_mode">Kapan ditampilkan</string>
+    <string name="aod_mode_settings">Sesuai pengaturan</string>
+    <string name="aod_mode_all_day">"Seharian"</string>
+    <string name="aod_mode_scheduled">"Terjadwal"</string>
+    <string name="aod_mode_tap_lift">Ketuk atau angkat</string>
+    <string name="aod_mode_notifications">Hanya notifikasi baru</string>
+    <string name="aod_mode_scheduled_window">Terjadwal · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Mulai</string>
+    <string name="aod_to">Berakhir</string>
+    <string name="aod_face">"Wajah"</string>
+    <string name="aod_minmode_title">Mode layar selalu aktif minimal</string>
+    <string name="aod_minmode_summary">Izinkan aplikasi yang didukung seperti Google Maps menampilkan layar hemat daya sebagai ganti layar selalu aktif</string>
+    <string name="aod_footer">Sepanjang hari, Ketuk atau angkat, dan Hanya notifikasi baru hanya mengubah pengaturan layar selalu aktif sekali; Anda dapat mengubahnya di Pengaturan nanti. Terjadwal menyalakan layar selalu aktif saat mulai, mulai dari kali berikutnya layar mati, dan mematikannya saat berakhir. Layar ini menunggu saat Nightstand berjalan atau Penghemat baterai menjeda layar selalu aktif.</string>
+</resources>

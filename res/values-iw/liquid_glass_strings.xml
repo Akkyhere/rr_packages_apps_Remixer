@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">אטום במצב חיסכון בסוללה</string>
     <string name="liquid_glass_battery_saver_summary">מכבה את הזכוכית כשחיסכון בסוללה פועל</string>
     <string name="liquid_glass_footer">הזכוכית מתכבה גם כשהטלפון חם מאוד.</string>
+    <string name="liquid_glass_island_title">אי RR</string>
+    <string name="liquid_glass_island_summary">הכדור והכרטיסים שלו, כשהמראה של האי הוא Glass</string>
+    <string name="liquid_glass_folders_title">תיקיות במסך הבית</string>
+    <string name="liquid_glass_folders_summary">תיקיות בזמן פתיחתן</string>
+    <string name="liquid_glass_folder_cards_title">כרטיסי תיקיות במסך הבית</string>
+    <string name="liquid_glass_folder_cards_summary">תיקיות סגורות במסך הבית ובדוק</string>
+    <string name="liquid_glass_folder_cards_category">כרטיסי תיקיות</string>
+    <string name="liquid_glass_folder_card_opacity_title">אטימות</string>
+    <string name="liquid_glass_folder_card_opacity_summary">כמה הכרטיסים מכסים את הטפט, עם או בלי זכוכית</string>
 </resources>

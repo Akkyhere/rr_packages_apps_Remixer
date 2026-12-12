@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"ഇൻകമിംഗ് കോളുകൾ"</string>
+    <string name="flashlight_on_call_title">ഇൻകമിംഗ് കോളിൽ ടോർച്ച് മിന്നിക്കുക</string>
+    <string name="flashlight_on_call_ignore_dnd_title">ശല്യപ്പെടുത്തരുത് അവഗണിക്കുക</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">ശല്യപ്പെടുത്തരുത് സജീവമായിരിക്കുമ്പോഴും മിന്നിക്കുക</string>
+    <string name="flashlight_on_call_rate_title">മിന്നൽ നിരക്ക്</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"പ്രവർത്തനരഹിതമാക്കി"</item>
+        <item>റിംഗ് ചെയ്യുമ്പോൾ</item>
+        <item>റിംഗർ നിശ്ശബ്ദമാകുമ്പോൾ</item>
+        <item>പൂർണ്ണമായി നിശ്ശബ്ദമാകുമ്പോൾ (റിംഗറോ വൈബ്രേഷനോ ഇല്ല)</item>
+        <item>"എല്ലായ്‌പ്പോഴും"</item>
+    </string-array>
+</resources>

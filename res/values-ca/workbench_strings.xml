@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Taula de treball</string>
+    <string name="workbench_settings_summary">Fins a cinc aplicacions recents en una pantalla</string>
+    <string name="workbench_feature">Taula de treball</string>
+    <string name="workbench_feature_summary">Utilitza aplicacions recents juntes en una pantalla</string>
+    <string name="workbench_stage_off">El banc de treball està desactivat</string>
+    <string name="workbench_stage_left">Franja a l\'esquerra</string>
+    <string name="workbench_stage_top">Franja a dalt</string>
+    <string name="workbench_stage_flat">Finestres petites planes</string>
+    <string name="workbench_stage_clipped">Finestres petites retallades</string>
+    <string name="workbench_stage_tilted">Finestres petites inclinades</string>
+    <string name="workbench_layout">Disposició predeterminada</string>
+    <string name="workbench_layout_left">A l\'esquerra</string>
+    <string name="workbench_layout_left_summary">Finestres petites en columna</string>
+    <string name="workbench_layout_top">A dalt</string>
+    <string name="workbench_layout_top_summary">Finestres petites en fila</string>
+    <string name="workbench_windows">Finestres petites</string>
+    <string name="workbench_windows_flat">Pla</string>
+    <string name="workbench_windows_clipped">Retallades</string>
+    <string name="workbench_windows_tilted">Inclinades</string>
+    <string name="workbench_ways_in">Vies d\'entrada</string>
+    <string name="workbench_recents_menu">Menú de recents</string>
+    <string name="workbench_recents_menu_summary">Envia al banc de treball des del menú d\'una aplicació</string>
+    <string name="workbench_tile_title">Icona de configuració ràpida</string>
+    <string name="workbench_tile_summary">Una icona del banc de treball a la configuració ràpida</string>
+    <string name="workbench_shortcut_title">Drecera a la pantalla d\'inici</string>
+    <string name="workbench_shortcut_summary">Una icona del banc de treball a la pantalla d\'inici</string>
+    <string name="workbench_shortcut_unavailable">Aquest llançador no pot fixar dreceres</string>
+    <string name="workbench_add">Afegeix</string>
+    <string name="workbench_added">Afegit</string>
+    <string name="workbench_tile_adding">S\'afegeix el Banc de treball a la configuració ràpida</string>
+    <string name="workbench_shortcut_off">El banc de treball està desactivat</string>
+    <string name="workbench_shortcut_request">Tria on posar la drecera del banc de treball</string>
+    <string name="workbench_add_failed">No s\'ha pogut afegir per aquesta via</string>
+    <string name="workbench_save_failed">No s\'ha pogut desar aquesta configuració del banc de treball</string>
+</resources>

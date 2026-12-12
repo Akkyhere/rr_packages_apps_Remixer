@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">Mandhari ya kina</string>
+    <string name="depth_summary">Weka kitu kikuu cha picha yako mbele ya saa</string>
+    <string name="depth_use">Tumia mandhari ya kina</string>
+    <string name="depth_stage_description">Onyesho la kukagua skrini iliyofungwa. Gusa kucheza tena kuamka</string>
+    <string name="depth_remix">Ibadilishe</string>
+    <string name="depth_wake">Amka</string>
+    <string name="depth_tilt_stepper">Kuinamisha <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">Kuinamisha kidogo</string>
+    <string name="depth_tilt_more">Mwelekeo zaidi</string>
+    <string name="depth_live">Moja kwa moja</string>
+    <string name="depth_legend_clock">"Saa"</string>
+    <string name="depth_legend_subject">Mhusika</string>
+    <string name="depth_legend_wall">Ukuta</string>
+    <string name="depth_legend_unit">dp kwa mwelekeo kamili</string>
+    <string name="depth_clock">"Saa"</string>
+    <string name="depth_clock_summary">Saa yoyote ya skrini iliyofungwa, iliyowekwa kwa mhusika wako</string>
+    <string name="depth_clock_behind">Nyuma ya mhusika</string>
+    <string name="depth_tag_depth">Kina</string>
+    <string name="depth_tag_yours">Yako</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · mbele</string>
+    <string name="depth_adjust">Rekebisha saa</string>
+    <string name="depth_adjust_none">Mahali uso wa saa kwa kawaida unapokaa</string>
+    <string name="depth_adjust_down">chini <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">juu <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">kulia <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">kushoto <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"Nimemaliza"</string>
+    <string name="depth_adjust_size">"Ukubwa"</string>
+    <string name="depth_adjust_fit">Lingana na mhusika</string>
+    <string name="depth_adjust_canvas">Saa ya skrini iliyofungwa. Buruta ili kuisogeza, au buruta kitone chake cha kona ili ubadilishe ukubwa</string>
+    <string name="depth_adjust_move_up">Sogeza saa juu</string>
+    <string name="depth_adjust_move_down">Sogeza saa chini</string>
+    <string name="depth_adjust_move_left">Sogeza saa kushoto</string>
+    <string name="depth_adjust_move_right">Sogeza saa kulia</string>
+    <string name="depth_framing_stacked">Zilizopangwa</string>
+    <string name="depth_framing_framed">Imefremiwa</string>
+    <string name="depth_framing_in_front">Mbele</string>
+    <string name="depth_depth">Kina</string>
+    <string name="depth_tilt">Mwelekeo wa 3D</string>
+    <string name="depth_tilt_summary">Gyro huteleza saa nyuma ya mhusika</string>
+    <string name="depth_tilt_value">saa ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"Imezimwa"</string>
+    <string name="depth_tilt_subtle">Hafifu</string>
+    <string name="depth_tilt_strong">Imara</string>
+    <string name="depth_fade">Kufifia chini</string>
+    <string name="depth_fade_summary">Huchanganya mhusika na eneo la wijeti · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">Imezimwa · mhusika anaenda hadi chini</string>
+    <string name="depth_opacity">Uwazi wa mhusika</string>
+    <string name="depth_opacity_summary">Ipunguze ili saa ionekane kupitia humo · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">Mwendo</string>
+    <string name="depth_aod_reveal">Ufunuo wa AOD</string>
+    <string name="depth_aod_reveal_summary">Mhusika anabaki kama wino hafifu wenye mstari wa lafudhi; kuamka kunafunua picha inayomzunguka</string>
+    <string name="depth_unlock_lift">Kuinua wakati wa kufungua</string>
+    <string name="depth_unlock_lift_summary">Umbo lililokatwa linainuka na kufifia unapofungua kifaa</string>
+    <string name="depth_subject">Mhusika</string>
+    <string name="depth_subject_ready">Kata kwa mandhari hii</string>
+    <string name="depth_subject_stale">Kata kwa mandhari ya zamani</string>
+    <string name="depth_subject_none">Chagua picha iliyokatwa</string>
+    <string name="depth_remove">Ondoa mhusika</string>
+    <string name="depth_remove_summary">Skrini iliyofungwa itarudi kwenye picha ya kawaida</string>
+    <string name="depth_remove_title">Ondoa mhusika?</string>
+    <string name="depth_remove_message">Ukuta wa kina utazimwa hadi ukate mhusika tena.</string>
+    <string name="depth_footer">Wijeti, Now Bar na arifa daima zitabaki juu ya mhusika. Mhusika atafifia unapovuta kivuli cha arifa chini.</string>
+    <string name="depth_notice_none_title">Chagua mhusika kwanza</string>
+    <string name="depth_notice_none">Kata mhusika kutoka kwenye picha ya skrini iliyofungwa ili aweke mbele ya saa.</string>
+    <string name="depth_notice_stale_title">Mandhari imebadilika.</string>
+    <string name="depth_notice_stale">Kata mhusika tena.</string>
+    <string name="depth_notice_unsupported_title">Kina hakipatikani</string>
+    <string name="depth_notice_service_title">Imeshindwa kupakia skrini iliyofungwa</string>
+    <string name="depth_retry">"Jaribu tena"</string>
+    <string name="depth_studio_title">Hariri mhusika</string>
+    <string name="depth_share_label">Weka kama mhusika wa kina</string>
+    <string name="depth_studio_canvas">Kihariri cha mhusika. Buruta mpini ulinganishe kabla na baada</string>
+    <string name="depth_close">Funga</string>
+    <string name="depth_reset">"Weka upya"</string>
+    <string name="depth_before">Kabla</string>
+    <string name="depth_after">Baada</string>
+    <string name="depth_tool_auto">Kukata kiotomatiki</string>
+    <string name="depth_tool_add">Ongeza</string>
+    <string name="depth_tool_erase">"Futa"</string>
+    <string name="depth_tool_soft">Ulaini</string>
+    <string name="depth_tool_move">"Hamisha"</string>
+    <string name="depth_tool_undo">"Tendua"</string>
+    <string name="depth_move_hint">Buruta ili kupanga</string>
+    <string name="depth_lined_up">Imepangwa na picha</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · hujipanga kutoshea</string>
+    <string name="depth_move_empty">Chagua umbo lililokatwa hapa chini ili kuliweka</string>
+    <string name="depth_smaller">"Ndogo kiasi"</string>
+    <string name="depth_bigger">Kubwa zaidi</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">Ongeza brashi</string>
+    <string name="depth_erase_brush">Futa brashi</string>
+    <string name="depth_softness">Ulaini wa ukingo</string>
+    <string name="depth_import">Tumia picha iliyokatwa</string>
+    <string name="depth_import_none">PNG yenye mandhari ya uwazi</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · uwazi umepatikana</string>
+    <string name="depth_import_current">Mhusika wa sasa</string>
+    <string name="depth_import_image">"Picha"</string>
+    <string name="depth_pick">Chagua</string>
+    <string name="depth_replace">"Badilisha"</string>
+    <string name="depth_apply">"Tumia"</string>
+    <string name="depth_saving">Inahifadhi…</string>
+    <string name="depth_saved">Mhusika amehifadhiwa</string>
+    <string name="depth_loading">Inapakia mandhari…</string>
+    <string name="depth_canvas_empty">Chagua picha iliyokatwa hapa chini, au chora mhusika kwa Ongeza</string>
+    <string name="depth_canvas_empty_auto">Gusa Kukata kiotomatiki, au chagua picha iliyokatwa hapa chini</string>
+    <string name="depth_auto_working">Inatafuta mhusika…</string>
+    <string name="depth_auto_none">Mhusika hajapatikana. Jaribu picha iliyokatwa.</string>
+    <string name="depth_auto_failed">Kukata kiotomatiki hakukufanya kazi. Jaribu picha iliyokatwa.</string>
+    <string name="depth_no_alpha">Picha hii haina mandhari ya uwazi. Tumia picha iliyokatwa: nakili mhusika kwenye Picha au Gallery, au ondoa mandhari kwenye kihariri chochote</string>
+    <string name="depth_bad_image">Imeshindwa kufungua picha hiyo</string>
+    <string name="depth_empty_image">Picha hiyo ni ya uwazi kabisa</string>
+    <string name="depth_error_invalid">Imeshindwa kuhifadhi mhusika. Jaribu tena</string>
+    <string name="depth_error_empty">Hakuna kilichochaguliwa. Ongeza sehemu ya picha kwanza</string>
+    <string name="depth_error_stale">Mandhari yamebadilika ukiwa unahariri. Fungua Hariri mhusika tena</string>
+    <string name="depth_error_unsupported">Kina kinahitaji picha kama mandhari ya skrini iliyofungwa</string>
+    <string name="depth_error_service">Mfumo wa UI haukujibu. Jaribu tena</string>
+</resources>

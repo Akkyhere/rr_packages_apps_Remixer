@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">टूल की पंक्ति</string>
     <string name="sidebar_tools_summary">आपके ऐप्स के नीचे स्क्रीनशॉट और फ़्लैशलाइट</string>
     <string name="sidebar_footer">हैंडल आपके एक्सेंट रंग की पतली लकीर है; इसे किनारे पर खींचकर हिलाएं। जेस्चर नेविगेशन के साथ यह किनारे के अपने हिस्से पर ही रहता है, बाकी जगह बैक चलता रहता है।</string>
+    <string name="pie_category_where">कहां खुलेगा</string>
+    <string name="pie_category_look">लुक</string>
+    <string name="three_finger_swipe_title">तीन उंगलियों से नीचे स्वाइप</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>कोई कार्रवाई नहीं</item>
+        <item>"स्क्रीनशॉट"</item>
+        <item>आंशिक स्क्रीनशॉट</item>
+        <item>"हाल ही में इस्तेमाल किए गए ऐप्लिकेशन"</item>
+        <item>आखिरी ऐप</item>
+        <item>"स्प्लिट स्क्रीन"</item>
+        <item>"कैमरा खोलें"</item>
+        <item>संगीत चलाएं या रोकें</item>
+        <item>रिंगर मोड बदलें</item>
+        <item>"स्क्रीन बंद करें"</item>
+        <item>असिस्टेंट</item>
+    </string-array>
 </resources>

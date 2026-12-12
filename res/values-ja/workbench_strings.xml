@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">ワークベンチ</string>
+    <string name="workbench_settings_summary">最近使ったアプリを最大 5 つ、一画面に表示</string>
+    <string name="workbench_feature">ワークベンチ</string>
+    <string name="workbench_feature_summary">最近使ったアプリを一画面で同時に使用</string>
+    <string name="workbench_stage_off">ワークベンチはオフです</string>
+    <string name="workbench_stage_left">左側のストリップ</string>
+    <string name="workbench_stage_top">上部のストリップ</string>
+    <string name="workbench_stage_flat">フラットな小さいウィンドウ</string>
+    <string name="workbench_stage_clipped">切り取られた小さいウィンドウ</string>
+    <string name="workbench_stage_tilted">傾いた小さいウィンドウ</string>
+    <string name="workbench_layout">標準のレイアウト</string>
+    <string name="workbench_layout_left">左側</string>
+    <string name="workbench_layout_left_summary">小さいウィンドウを縦に並べる</string>
+    <string name="workbench_layout_top">上部</string>
+    <string name="workbench_layout_top_summary">小さいウィンドウを横に並べる</string>
+    <string name="workbench_windows">小さいウィンドウ</string>
+    <string name="workbench_windows_flat">フラット</string>
+    <string name="workbench_windows_clipped">切り取り</string>
+    <string name="workbench_windows_tilted">傾斜</string>
+    <string name="workbench_ways_in">起動方法</string>
+    <string name="workbench_recents_menu">最近使ったアプリのメニュー</string>
+    <string name="workbench_recents_menu_summary">アプリのメニューからワークベンチに送る</string>
+    <string name="workbench_tile_title">クイック設定タイル</string>
+    <string name="workbench_tile_summary">クイック設定のワークベンチ タイル</string>
+    <string name="workbench_shortcut_title">ホーム画面のショートカット</string>
+    <string name="workbench_shortcut_summary">ホーム画面のワークベンチ アイコン</string>
+    <string name="workbench_shortcut_unavailable">このランチャーではショートカットを固定できません</string>
+    <string name="workbench_add">追加</string>
+    <string name="workbench_added">追加</string>
+    <string name="workbench_tile_adding">ワークベンチをクイック設定に追加しています</string>
+    <string name="workbench_shortcut_off">ワークベンチはオフです</string>
+    <string name="workbench_shortcut_request">ワークベンチのショートカットを配置する場所を選択</string>
+    <string name="workbench_add_failed">この起動方法を追加できませんでした</string>
+    <string name="workbench_save_failed">そのワークベンチの設定を保存できませんでした</string>
+</resources>

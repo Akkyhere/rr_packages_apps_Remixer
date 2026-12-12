@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">ವರ್ಕ್‌ಬೆಂಚ್</string>
+    <string name="workbench_settings_summary">ಒಂದೇ ಪರದೆಯಲ್ಲಿ ಗರಿಷ್ಠ ಐದು ಇತ್ತೀಚಿನ ಆ್ಯಪ್‌ಗಳು</string>
+    <string name="workbench_feature">ವರ್ಕ್‌ಬೆಂಚ್</string>
+    <string name="workbench_feature_summary">ಇತ್ತೀಚಿನ ಆ್ಯಪ್‌ಗಳನ್ನು ಒಂದೇ ಪರದೆಯಲ್ಲಿ ಒಟ್ಟಿಗೆ ಬಳಸಿ</string>
+    <string name="workbench_stage_off">ವರ್ಕ್‌ಬೆಂಚ್ ಆಫ್ ಆಗಿದೆ</string>
+    <string name="workbench_stage_left">ಎಡಭಾಗದಲ್ಲಿ ಪಟ್ಟಿ</string>
+    <string name="workbench_stage_top">ಮೇಲ್ಭಾಗದಲ್ಲಿ ಪಟ್ಟಿ</string>
+    <string name="workbench_stage_flat">ಸಮತಟ್ಟಾದ ಸಣ್ಣ ವಿಂಡೋಗಳು</string>
+    <string name="workbench_stage_clipped">ಕತ್ತರಿಸಿದ ಸಣ್ಣ ವಿಂಡೋಗಳು</string>
+    <string name="workbench_stage_tilted">ಓರೆಯಾದ ಸಣ್ಣ ವಿಂಡೋಗಳು</string>
+    <string name="workbench_layout">ಡೀಫಾಲ್ಟ್ ಲೇಔಟ್</string>
+    <string name="workbench_layout_left">ಎಡಭಾಗದಲ್ಲಿ</string>
+    <string name="workbench_layout_left_summary">ಕಾಲಂನಲ್ಲಿ ಸಣ್ಣ ವಿಂಡೋಗಳು</string>
+    <string name="workbench_layout_top">ಮೇಲ್ಭಾಗದಲ್ಲಿ</string>
+    <string name="workbench_layout_top_summary">ಸಾಲಿನಲ್ಲಿ ಸಣ್ಣ ವಿಂಡೋಗಳು</string>
+    <string name="workbench_windows">ಸಣ್ಣ ವಿಂಡೋಗಳು</string>
+    <string name="workbench_windows_flat">ಫ್ಲ್ಯಾಟ್</string>
+    <string name="workbench_windows_clipped">ಕತ್ತರಿಸಿದ</string>
+    <string name="workbench_windows_tilted">ಓರೆಯಾದ</string>
+    <string name="workbench_ways_in">ಪ್ರವೇಶ ಮಾರ್ಗಗಳು</string>
+    <string name="workbench_recents_menu">ಇತ್ತೀಚಿನ ಮೆನು</string>
+    <string name="workbench_recents_menu_summary">ಆ್ಯಪ್‌ನ ಮೆನುವಿನಲ್ಲಿ ವರ್ಕ್‌ಬೆಂಚ್‌ಗೆ ಕಳುಹಿಸಿ</string>
+    <string name="workbench_tile_title">ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಟೈಲ್</string>
+    <string name="workbench_tile_summary">ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ವರ್ಕ್‌ಬೆಂಚ್ ಟೈಲ್</string>
+    <string name="workbench_shortcut_title">ಹೋಮ್ ಸ್ಕ್ರೀನ್ ಶಾರ್ಟ್‌ಕಟ್</string>
+    <string name="workbench_shortcut_summary">ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ವರ್ಕ್‌ಬೆಂಚ್ ಐಕಾನ್</string>
+    <string name="workbench_shortcut_unavailable">ಈ ಲಾಂಚರ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ಪಿನ್ ಮಾಡಲಾಗುವುದಿಲ್ಲ</string>
+    <string name="workbench_add">ಸೇರಿಸಿ</string>
+    <string name="workbench_added">ಸೇರಿಸಲಾಗಿದೆ</string>
+    <string name="workbench_tile_adding">ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ವರ್ಕ್‌ಬೆಂಚ್ ಸೇರಿಸಲಾಗುತ್ತಿದೆ</string>
+    <string name="workbench_shortcut_off">ವರ್ಕ್‌ಬೆಂಚ್ ಆಫ್ ಆಗಿದೆ</string>
+    <string name="workbench_shortcut_request">ವರ್ಕ್‌ಬೆಂಚ್ ಶಾರ್ಟ್‌ಕಟ್ ಎಲ್ಲಿ ಇಡಬೇಕು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="workbench_add_failed">ಆ ರೀತಿಯಲ್ಲಿ ಸೇರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="workbench_save_failed">ಆ ವರ್ಕ್‌ಬೆಂಚ್ ಸೆಟ್ಟಿಂಗ್ ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+</resources>

@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Promijeni"</string>
     <string name="now_bar_glance_settings">Postavke aplikacije Google</string>
     <string name="now_bar_glance_settings_summary">Mjesto za postavljanje Pogleda na prvi pogled i njegovih sportskih sadržaja, kad ih Google aplikacija na ovom uređaju nudi</string>
+    <string name="now_bar_modes">Ne uznemiravaj i načini</string>
+    <string name="now_bar_modes_summary">Aktivni način i kada završava</string>
+    <string name="now_bar_above_fingerprint">Iznad senzora otiska prsta</string>
+    <string name="now_bar_above_fingerprint_summary">Drži traku slobodnom od ikone otiska prsta</string>
+    <string name="now_bar_show_activities">Aktivnosti</string>
+    <string name="now_bar_show_live">Uživo</string>
+    <string name="now_bar_show_device">"Uređaj"</string>
 </resources>

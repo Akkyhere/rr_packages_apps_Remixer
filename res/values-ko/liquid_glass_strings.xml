@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">절전 모드에서 불투명하게</string>
     <string name="liquid_glass_battery_saver_summary">절전 모드가 켜져 있으면 글래스 효과를 끔</string>
     <string name="liquid_glass_footer">기기가 매우 뜨거울 때도 글래스 효과가 꺼집니다.</string>
+    <string name="liquid_glass_island_title">RR 아일랜드</string>
+    <string name="liquid_glass_island_summary">아일랜드 모양이 Glass일 때의 알약과 카드</string>
+    <string name="liquid_glass_folders_title">홈 화면 폴더</string>
+    <string name="liquid_glass_folders_summary">열린 폴더</string>
+    <string name="liquid_glass_folder_cards_title">홈 화면 폴더 카드</string>
+    <string name="liquid_glass_folder_cards_summary">홈 화면과 독에 있는 닫힌 폴더</string>
+    <string name="liquid_glass_folder_cards_category">폴더 카드</string>
+    <string name="liquid_glass_folder_card_opacity_title">불투명도</string>
+    <string name="liquid_glass_folder_card_opacity_summary">카드가 배경화면을 얼마나 가리는지, 유리 효과 사용 여부</string>
 </resources>

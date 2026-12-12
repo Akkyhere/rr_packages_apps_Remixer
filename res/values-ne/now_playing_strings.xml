@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"आइकन"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">पिक्सेल क्लासिक</string>
+    <string name="remixer_now_playing_classic_tag">पुराना पिक्सेलहरू</string>
+    <string name="remixer_now_playing_art">एल्बम आर्ट</string>
+    <string name="remixer_now_playing_art_tag">गीतको कभर</string>
+    <string name="remixer_now_playing_island">आइल्यान्डले पनि यसलाई प्रयोग गर्छ</string>
+    <string name="remixer_now_playing_island_summary">पिलको अगाडिको भाग र कार्डको तस्बिर</string>
+    <string name="remixer_now_playing_note">हरेक मिलानपछि एल्बम कला एक छिनपछि देखिन्छ। आउनुअघि, वा गीतको कभर नभएमा, पिक्सेल २०२६ आइकनले ठाउँ लिन्छ।</string>
+</resources>

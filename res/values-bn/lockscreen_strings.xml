@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">প্রক্সিমিটি সেন্সর ঢাকা থাকলে স্ক্রিন জাগবে না এবং স্পর্শ উপেক্ষা করবে</string>
     <string name="screen_on_time_title">স্ক্রিন-অন সময়</string>
     <string name="screen_on_time_summary">চার্জ হওয়ার সময় লক স্ক্রিনে এবং ব্যাটারি সেভার টাইলে শেষ পূর্ণ চার্জের পর থেকে স্ক্রিন-অন সময় দেখান</string>
+    <string name="lockscreen_shortcut_swipe_title">শর্টকাটে উপরে সোয়াইপ করুন</string>
+    <string name="lockscreen_shortcut_swipe_summary">ব্যবহার করতে লক স্ক্রিন শর্টকাটটি উপরে টেনে আনুন</string>
+    <string name="lockscreen_tap_ambient_title">ট্যাপে ambient দেখান</string>
+    <string name="lockscreen_tap_ambient_summary">স্ক্রিন বন্ধ থাকলে একটি ট্যাপে ফোন না জেগে ambient ডিসপ্লে দেখাবে</string>
+    <string name="lock_category_unlock">আনলক হচ্ছে</string>
+    <string name="unlock_to_home_title">আনলকের পরে</string>
+    <string-array name="unlock_to_home_entries">
+        <item>শেষ অ্যাপে ফিরুন</item>
+        <item>PIN, প্যাটার্ন বা পাসওয়ার্ডের পর হোম স্ক্রিনে যান</item>
+        <item>সবসময় হোমে যান</item>
+    </string-array>
 </resources>

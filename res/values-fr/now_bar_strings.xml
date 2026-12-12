@@ -107,4 +107,11 @@
     <string name="now_bar_show_page_summary">Musique et vidéo, minuteurs, appels et plus</string>
     <string name="now_bar_where">Où d\'autre</string>
     <string name="now_bar_pin_change">"Modifier"</string>
+    <string name="now_bar_modes">Ne pas déranger et modes</string>
+    <string name="now_bar_modes_summary">Le mode activé et son heure de fin</string>
+    <string name="now_bar_above_fingerprint">Au-dessus du capteur d\'empreinte</string>
+    <string name="now_bar_above_fingerprint_summary">Garde la barre dégagée de l\'icône d\'empreinte</string>
+    <string name="now_bar_show_activities">Activités</string>
+    <string name="now_bar_show_live">En direct</string>
+    <string name="now_bar_show_device">"Appareil"</string>
 </resources>

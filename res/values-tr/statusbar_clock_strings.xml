@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Saatin yanında Flatline</string>
     <string name="sb_clock_flatline_summary">Çipin içinde RR\'nin kalp atışı çizgisi: müzikle atar, bildirim gelince yükselir</string>
+    <string name="sb_privacy_indicators_category">Gizlilik göstergeleri</string>
+    <string name="sb_mic_camera_indicator_title">Mikrofon ve kamera göstergesi</string>
+    <string name="sb_mic_camera_indicator_summary">Bir uygulama mikrofonu veya kamerayı kullandığında gösterge çıksın</string>
+    <string name="sb_location_indicator_title">Konum göstergesi</string>
+    <string name="sb_location_indicator_summary">Bir uygulama konumu kullandığında gösterge çıksın</string>
+    <string name="sb_projection_indicator_title">Ekran paylaşım göstergesi</string>
+    <string name="sb_projection_indicator_summary">Ekran paylaşıldığında veya kaydedildiğinde gösterge çıksın</string>
 </resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_signal_size_title">신호 아이콘 크기</string>
+    <string name="sb_wifi_size_title">Wi‑Fi 아이콘 크기</string>
+    <string name="sb_battery_size_title">배터리 크기</string>
+</resources>

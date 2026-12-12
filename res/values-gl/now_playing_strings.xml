@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Icona"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel clásico</string>
+    <string name="remixer_now_playing_classic_tag">Pixels antigos</string>
+    <string name="remixer_now_playing_art">Portada do álbum</string>
+    <string name="remixer_now_playing_art_tag">A portada da canción</string>
+    <string name="remixer_now_playing_island">A illa tamén a usa</string>
+    <string name="remixer_now_playing_island_summary">A icona da pastilla e a imaxe da tarxeta</string>
+    <string name="remixer_now_playing_note">A portada do álbum aparece uns segundos despois de cada coincidencia. Ata que chegue, ou cando unha canción non teña portada, aparece a icona de Pixel 2026.</string>
+</resources>

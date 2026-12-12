@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">ലോക്ക് സ്‌ക്രീൻ പുനരാരംഭിക്കണോ?</string>
     <string name="clock_faces_restart_message">സിസ്റ്റം ക്ലോക്കും കസ്റ്റം ഡിസൈനുകളും തമ്മിൽ മാറുമ്പോൾ SystemUI പുനരാരംഭിക്കും. സ്ക്രീൻ ഒരു സെക്കൻഡ് നേരം ഇരുണ്ടുപോകും.</string>
     <string name="clock_faces_note">പ്രിവ്യൂകൾ നിങ്ങളുടെ ലോക്ക് സ്‌ക്രീൻ വാൾപേപ്പറിൽ SystemUI വരയ്ക്കുന്നതാണ്. നിറം, വലുപ്പം, സ്ഥാനം എന്നിവ ലോക്ക് സ്‌ക്രീനിൽ ഉടൻ മാറും.</string>
+    <string name="clock_faces_grid">ഗ്രിഡ് ക്ലോക്കുകൾ</string>
+    <string name="clock_faces_grid_tower">ഒരു ഉയരമുള്ള വരിക്ക് മുകളിൽ തീയതി.</string>
+    <string name="clock_faces_grid_pillar">മണിക്കൂർ, മിനിറ്റിന് മുകളിൽ. മിനിറ്റ് രണ്ടാം നിറം സ്വീകരിക്കും.</string>
+    <string name="clock_faces_grid_stagger">നാല് അക്കങ്ങൾ, വലതുവശത്തെ ജോഡി 46 dp ഉയരത്തിൽ.</string>
+    <string name="clock_faces_grid_block">കോളൻ ഇല്ലാതെയും ചതുരാകൃതിയിലുള്ള മൂലകളോടെയും Tower പോലെ.</string>
+    <string name="clock_faces_grid_gala">വീതിയുള്ള സെരിഫ് അക്കങ്ങളിൽ മണിക്കൂറും മിനിറ്റും.</string>
+    <string name="clock_faces_grid_column">മധ്യത്തിൽ തീയതിയോടെ നാല് അടുക്കിയ അക്കങ്ങൾ.</string>
+    <string name="clock_faces_grid_marquee">വലിയ മധ്യ സമയത്തിന് മുകളിൽ തീയതി.</string>
+    <string name="clock_faces_grid_ledger">തീയതി, വിവരവരിയും സമയവും, എല്ലാം ഒരു അരികിൽ.</string>
+    <string name="clock_faces_grid_stack">ഒരു അരികിൽ മണിക്കൂറും മിനിറ്റും.</string>
+    <string name="clock_faces_grid_ticker">ഒരു വരി: സമയം, ദിവസം, വിവരം, വലിയ ലൈറ്റ് തീയതി.</string>
+    <string name="clock_faces_grid_card">ദിവസവും വിവരവും, പിന്നെ സമയം, പിന്നെ വലിയ തീയതി.</string>
+    <string name="clock_faces_color_hue">"ഹ്യൂ"</string>
+    <string name="clock_faces_brightness">"തെളിച്ചം"</string>
+    <string name="clock_faces_brightness_value">തെളിച്ചം · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"ടെക്‌സ്റ്റ്"</string>
+    <string name="clock_faces_weight">കനം</string>
+    <string name="clock_faces_weight_value">കനം · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">കനം · ഡിസൈനിന്റേത്</string>
+    <string name="clock_faces_weight_drawn">കനം വരച്ച അക്കങ്ങളുടെ സ്ട്രോക്ക് വീതി നിശ്ചയിക്കുന്നു.</string>
+    <string name="clock_faces_typeface">ടൈപ്പ്ഫേസ്</string>
+    <string name="clock_faces_grid_size_hint">ലോക്ക് സ്‌ക്രീൻ ഗ്രിഡിലെ കോളങ്ങൾ × വരികൾ</string>
+    <string name="clock_faces_grid_position">സ്ഥാനം</string>
+    <string name="clock_faces_grid_left">"ഇടത്"</string>
+    <string name="clock_faces_grid_center">മധ്യത്ത്</string>
+    <string name="clock_faces_grid_right">"വലത്"</string>
+    <string name="clock_faces_info">വിവരവരി</string>
+    <string name="clock_faces_info_off">"ഓഫാണ്"</string>
+    <string name="clock_faces_info_own">നിങ്ങളുടെ വാചകം</string>
+    <string name="clock_faces_info_countdown">കൗണ്ട്ഡൗൺ</string>
+    <string name="clock_faces_info_text">"ടെക്‌സ്റ്റ്"</string>
+    <string name="clock_faces_info_text_empty">ക്ലോക്കിന് താഴെ ഒരു വരി എഴുതാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="clock_faces_info_label">ലേബൽ</string>
+    <string name="clock_faces_info_label_empty">"ഒന്നുമില്ല"</string>
+    <string name="clock_faces_info_date">"തീയതി"</string>
+    <string name="clock_faces_info_date_empty">എണ്ണേണ്ട ദിവസം തിരഞ്ഞെടുക്കുക</string>
+    <string name="clock_faces_give_way">അറിയിപ്പുകൾക്ക് ഇടം നൽകുക</string>
+    <string name="clock_faces_give_way_summary">അറിയിപ്പുകളോ മീഡിയ പ്ലെയറോ കാണിക്കുമ്പോൾ ചുരുങ്ങുകയും ആംബിയന്റ് ഡിസ്പ്ലേയിലേക്ക് സുഗമമായി മാറുകയും ചെയ്യും</string>
+    <string name="clock_faces_give_way_size">അറിയിപ്പുകളോടൊപ്പം വലുപ്പം</string>
+    <string name="clock_faces_give_way_size_value">അറിയിപ്പുകളോടൊപ്പം വലുപ്പം · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ഗ്രിഡ് ക്ലോക്കുകൾ അടുത്ത ചെറിയ വലുപ്പത്തിലേക്ക് മാറും, അങ്ങനെയൊന്ന് ഉണ്ടെങ്കിൽ.</string>
+    <string name="clock_faces_aod_title">എപ്പോഴും ഓൺ ഡിസൈൻ</string>
+    <string name="clock_faces_aod_same">ലോക്ക് സ്‌ക്രീനിന് സമാനം</string>
+    <string name="clock_faces_aod_same_desc">ആംബിയന്റ് ഡിസ്പ്ലേ വരയ്ക്കുന്ന പോലെ നിങ്ങളുടെ ലോക്ക് സ്‌ക്രീൻ ഡിസൈൻ</string>
+    <string name="clock_faces_aod_system">സിസ്റ്റം ക്ലോക്കിന് അതിന്റേതായ എപ്പോഴും ഓൺ രൂപമുണ്ട്. ഇവിടെ ഉപയോഗിക്കാൻ ക്ലോക്ക് ഡിസൈനുകളിൽ ഒരു ഇഷ്ടാനുസൃത ഡിസൈൻ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="clock_faces_aod_note">ഓരോ ഡിസൈനും ആംബിയന്റ് ഡിസ്പ്ലേ കാണിക്കുന്ന പോലെ വരയ്ക്കുന്നു: വെളുപ്പും അല്പം മങ്ങിയതും. വലുപ്പം, സ്ഥാനം, കനം, വിവരവരി എന്നിവ ക്ലോക്ക് ഡിസൈനുകളിൽ നിന്ന് വരുന്നു. സ്ക്രീൻ ആംബിയന്റ് ഡിസ്പ്ലേയിലേക്ക് പോകുമ്പോൾ ഡിസൈൻ മാറുകയും ഉണരുമ്പോൾ തിരികെ വരികയും ചെയ്യും.</string>
 </resources>

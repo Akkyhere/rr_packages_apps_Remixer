@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Radni sto</string>
+    <string name="workbench_settings_summary">Do pet nedavnih aplikacija na jednom ekranu</string>
+    <string name="workbench_feature">Radni sto</string>
+    <string name="workbench_feature_summary">Koristi nedavne aplikacije zajedno na jednom ekranu</string>
+    <string name="workbench_stage_off">Radni sto je isključen</string>
+    <string name="workbench_stage_left">Traka lijevo</string>
+    <string name="workbench_stage_top">Traka na vrhu</string>
+    <string name="workbench_stage_flat">Ravni mali prozori</string>
+    <string name="workbench_stage_clipped">Odsječeni mali prozori</string>
+    <string name="workbench_stage_tilted">Nagnuti mali prozori</string>
+    <string name="workbench_layout">Standardni raspored</string>
+    <string name="workbench_layout_left">Lijevo</string>
+    <string name="workbench_layout_left_summary">Mali prozori u koloni</string>
+    <string name="workbench_layout_top">Na vrhu</string>
+    <string name="workbench_layout_top_summary">Mali prozori u redu</string>
+    <string name="workbench_windows">Mali prozori</string>
+    <string name="workbench_windows_flat">Ravno</string>
+    <string name="workbench_windows_clipped">Odsječeno</string>
+    <string name="workbench_windows_tilted">Nagnuto</string>
+    <string name="workbench_ways_in">Načini ulaska</string>
+    <string name="workbench_recents_menu">Meni nedavnih</string>
+    <string name="workbench_recents_menu_summary">Pošalji na radni sto u meniju aplikacije</string>
+    <string name="workbench_tile_title">Pločica brzih postavki</string>
+    <string name="workbench_tile_summary">Pločica Radnog stola u brzim postavkama</string>
+    <string name="workbench_shortcut_title">Prečica na početnom ekranu</string>
+    <string name="workbench_shortcut_summary">Ikona Radnog stola na početnom ekranu</string>
+    <string name="workbench_shortcut_unavailable">Ovaj launcher ne može da zakači prečice</string>
+    <string name="workbench_add">Dodaj</string>
+    <string name="workbench_added">Dodano</string>
+    <string name="workbench_tile_adding">Dodajem Radni sto u brze postavke</string>
+    <string name="workbench_shortcut_off">Radni sto je isključen</string>
+    <string name="workbench_shortcut_request">Odaberi gdje staviti prečicu Radnog stola</string>
+    <string name="workbench_add_failed">Ovaj način ulaska nije moguć</string>
+    <string name="workbench_save_failed">Ta postavka Radnog stola nije sačuvana</string>
+</resources>

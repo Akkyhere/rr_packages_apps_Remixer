@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Appels entrants"</string>
+    <string name="flashlight_on_call_title">Faire clignoter la lampe de poche à l\'appel entrant</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ignorer Ne pas déranger</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Clignoter même lorsque Ne pas déranger est activé</string>
+    <string name="flashlight_on_call_rate_title">Fréquence de clignotement</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Désactivé"</item>
+        <item>En mode sonnerie</item>
+        <item>En mode vibreur</item>
+        <item>En silence total (ni sonnerie ni vibration)</item>
+        <item>"Toujours"</item>
+    </string-array>
+</resources>

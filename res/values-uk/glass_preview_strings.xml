@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Фоновий малюнок"</string>
+    <string name="glass_preview_background_light">Світла</string>
+    <string name="glass_preview_background_lines">Лінії</string>
+    <string name="glass_preview_buttons">Кнопки</string>
+    <string name="glass_preview_panels">"Панелі"</string>
+    <string name="glass_preview_now_playing">"Грає зараз"</string>
+    <string name="glass_preview_tile_internet">"Інтернет"</string>
+    <string name="glass_preview_channel">Попередній перегляд Liquid Glass</string>
+    <string name="glass_preview_sample_text">Це зразок сповіщення</string>
+    <string name="glass_melt_try_title">Спробуйте розплавити</string>
+    <string name="glass_melt_try_hint">Перетягуйте краплі одну в одну. Коли закінчите, натисніть «Назад»</string>
+</resources>

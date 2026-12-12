@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"تغيير"</string>
     <string name="now_bar_glance_settings">إعدادات تطبيق Google</string>
     <string name="now_bar_glance_settings_summary">مكان ضبط \"نظرة سريعة\" وقسم الرياضة فيها، عندما يتيح تطبيق Google ذلك على هذا الجهاز</string>
+    <string name="now_bar_modes">عدم الإزعاج والأوضاع</string>
+    <string name="now_bar_modes_summary">الوضع المفعّل وموعد انتهائه</string>
+    <string name="now_bar_above_fingerprint">فوق مستشعر البصمة</string>
+    <string name="now_bar_above_fingerprint_summary">يُبقي الشريط خاليًا من أيقونة البصمة</string>
+    <string name="now_bar_show_activities">الأنشطة</string>
+    <string name="now_bar_show_live">مباشر</string>
+    <string name="now_bar_show_device">"الجهاز"</string>
 </resources>

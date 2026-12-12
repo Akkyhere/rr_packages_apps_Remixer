@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">Ganti cepat</string>
+    <string name="quick_switch_intro">Layar utama dan Terbaru berasal dari satu launcher dalam satu waktu.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Sedang digunakan"</string>
+    <string name="quick_switch_selected">"Dipilih"</string>
+    <string name="quick_switch_double_tap_title">Ketuk dua kali untuk tidur</string>
+    <string name="quick_switch_double_tap_summary">Di ruang kosong layar utama</string>
+    <string name="quick_switch_hide_pill_title">Sembunyikan pil gerakan</string>
+    <string name="quick_switch_foot">Setiap launcher memiliki layar utamanya sendiri. Ikon Neon, Terbaru Slim dan Spin tetap bersama RR Launcher.</string>
+    <string name="quick_switch_restart_into">Mulai ulang dan gunakan <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Beralih ke <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Ponsel memulai ulang sistemnya untuk beralih. Aplikasi yang terbuka akan ditutup. Layar utama <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> kamu tetap tersimpan untuk saat kembali.</string>
+    <string name="quick_switch_confirm_restart">"Mulai ulang"</string>
+</resources>

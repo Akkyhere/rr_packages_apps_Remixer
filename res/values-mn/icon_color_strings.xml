@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Дүрсний өнгө</string>
+    <string name="icon_colors_default">"Өгөгдмөл"</string>
+    <string name="icon_colors_accent">Акцент</string>
+    <string name="icon_colors_custom">Өөрийн</string>
+    <string name="icon_colors_wallpaper">"Дэлгэцийн зураг"</string>
+    <string name="icon_colors_app">Цагаан апп</string>
+    <string name="icon_colors_lock">"Түгжээтэй дэлгэц"</string>
+    <string name="icon_colors_lock_summary">Түгжээтэй дэлгэц дээрх дүрс, операторын нэр ба батарей</string>
+    <string name="icon_colors_shade">Статус самбарын толгой</string>
+    <string name="icon_colors_shade_summary">Цаг, дүрс ба батарей Шуурхай тохиргооны дээр</string>
+    <string name="icon_colors_warnings">Батарейн анхааруулга</string>
+    <string name="icon_colors_warnings_summary">Цэнэглэж байгаа үед ногоон, бага үед улаан, хэмнэгч үед шар</string>
+    <string name="icon_colors_hue">"Үндсэн өнгөжүүлэлт"</string>
+    <string name="icon_colors_pick">Дурын өнгө сонгох</string>
+    <string name="icon_colors_pick_summary">Ямар ч өнгө боломжтой. Бараан ба гэрэл статус самбар бүр уншихад тохиромжтой сүүдэртэй байна.</string>
+    <string name="icon_colors_parts">Эдгээрийг будах</string>
+    <string name="icon_colors_clock">"Цаг"</string>
+    <string name="icon_colors_notifications">"Мэдэгдэл"</string>
+    <string name="icon_colors_signal">Мобайл дохио</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Батарей"</string>
+    <string name="icon_colors_other">Бусад дүрс</string>
+    <string name="icon_colors_traffic">Сүлжээний хөдөлгөөн</string>
+    <string name="icon_colors_note">Шууд хэрэглэгдэнэ, SystemUI дахин эхлүүлэхгүй. Дохио ба Wi-Fi нь Signal &amp; Wi-Fi дүрс доорх сонгосон загварыг хадгална.</string>
+</resources>

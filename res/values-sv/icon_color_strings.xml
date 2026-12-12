@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Ikonfärger</string>
+    <string name="icon_colors_default">"Standard"</string>
+    <string name="icon_colors_accent">Accent</string>
+    <string name="icon_colors_custom">Anpassad</string>
+    <string name="icon_colors_wallpaper">"Bakgrund"</string>
+    <string name="icon_colors_app">Vit app</string>
+    <string name="icon_colors_lock">"Låsskärm"</string>
+    <string name="icon_colors_lock_summary">Ikoner, operatörsnamn och batteri på låsskärmen</string>
+    <string name="icon_colors_shade">Sidhuvud för skuggan</string>
+    <string name="icon_colors_shade_summary">Klocka, ikoner och batteri ovanför snabbinställningarna</string>
+    <string name="icon_colors_warnings">Batterivarningar</string>
+    <string name="icon_colors_warnings_summary">Grönt laddning, rött lågt, gult sparläge</string>
+    <string name="icon_colors_hue">"Nyans"</string>
+    <string name="icon_colors_pick">Välj valfri färg</string>
+    <string name="icon_colors_pick_summary">Vilken färg som helst fungerar. Mörka och ljusa staplar får var sin nyans av den som är lätt att läsa.</string>
+    <string name="icon_colors_parts">Färglägg dessa</string>
+    <string name="icon_colors_clock">Klocka</string>
+    <string name="icon_colors_notifications">"Aviseringar"</string>
+    <string name="icon_colors_signal">Mobilsignal</string>
+    <string name="icon_colors_wifi">"Wifi"</string>
+    <string name="icon_colors_battery">"Batteri"</string>
+    <string name="icon_colors_other">Andra ikoner</string>
+    <string name="icon_colors_traffic">Nätverkstrafik</string>
+    <string name="icon_colors_note">Tillämpas direkt, ingen omstart av SystemUI. Signal och Wi-Fi behåller stilen du valt under Signal- och Wi-Fi-ikoner.</string>
+</resources>

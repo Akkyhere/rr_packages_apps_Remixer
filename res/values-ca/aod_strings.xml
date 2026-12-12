@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Pantalla sempre activa"</string>
+    <string name="aod_mode">Quan es mostra</string>
+    <string name="aod_mode_settings">Segons la configuració</string>
+    <string name="aod_mode_all_day">"Tot el dia"</string>
+    <string name="aod_mode_scheduled">"Programat"</string>
+    <string name="aod_mode_tap_lift">Toca o aixeca</string>
+    <string name="aod_mode_notifications">Només notificacions noves</string>
+    <string name="aod_mode_scheduled_window">Programat · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Inici</string>
+    <string name="aod_to">Fi</string>
+    <string name="aod_face">"Cara"</string>
+    <string name="aod_minmode_title">Mode mínim sempre encès</string>
+    <string name="aod_minmode_summary">Permet que les apps compatibles, com Google Maps, mostrin una pantalla de baix consum en lloc de la pantalla sempre encesa</string>
+    <string name="aod_footer">Tot el dia, Toca o aixeca i Només notificacions noves només canvien la configuració de la pantalla sempre encesa una vegada; pots canviar-la més tard a Configuració. Programat encén la pantalla sempre encesa a l\'inici, des del proper cop que la pantalla s\'apagui, i l\'apaga al final. Espera mentre s\'executa Rellotge de tauleta o mentre l\'Estalvi de bateria la pausa.</string>
+</resources>

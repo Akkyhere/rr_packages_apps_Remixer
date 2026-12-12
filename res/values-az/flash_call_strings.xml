@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Gələn zənglər"</string>
+    <string name="flashlight_on_call_title">Gələn zəngdə fənəri yandırıb-söndür</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Narahat etməyin rejimini nəzərə almа</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Narahat etməyin aktiv olanda da yanıb-sönsün</string>
+    <string name="flashlight_on_call_rate_title">Yanma sürəti</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hs</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Deaktiv"</item>
+        <item>Zəng Səsi Çalarkən</item>
+        <item>Zəng Səsi Səssiz Olduğunda</item>
+        <item>Tamamilə səssiz olduqda (zil və vibrasiya yoxdur)</item>
+        <item>"Həmişə"</item>
+    </string-array>
+</resources>

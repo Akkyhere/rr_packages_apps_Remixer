@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Долазни позиви"</string>
+    <string name="flashlight_on_call_title">Трепери лампа при доласку позива</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Занемари режим Не узнемиравај</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Трепери и када је Не узнемиравај укључено</string>
+    <string name="flashlight_on_call_rate_title">Brzina treptanja</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Онемогућено"</item>
+        <item>Kada zvoni</item>
+        <item>Kada je zvono isključeno</item>
+        <item>Када је потпуно тихо (без звона и вибрације)</item>
+        <item>"Увек"</item>
+    </string-array>
+</resources>

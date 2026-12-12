@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Ändra"</string>
     <string name="now_bar_glance_settings">Inställningar för Google-appen</string>
     <string name="now_bar_glance_settings_summary">Där At a Glance och dess Sports ställs in, när Google-appen erbjuder dem på den här enheten</string>
+    <string name="now_bar_modes">Stör ej och lägen</string>
+    <string name="now_bar_modes_summary">Läget som är på och när det slutar</string>
+    <string name="now_bar_above_fingerprint">Ovanför fingeravtrycksgivaren</string>
+    <string name="now_bar_above_fingerprint_summary">Håller fältet fritt från fingeravtrycksikonen</string>
+    <string name="now_bar_show_activities">Aktiviteter</string>
+    <string name="now_bar_show_live">Live</string>
+    <string name="now_bar_show_device">"Enhet"</string>
 </resources>

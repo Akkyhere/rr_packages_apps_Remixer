@@ -65,4 +65,8 @@
         <item>Look ផ្សេងគ្នានៅគ្រប់ការដោះសោ</item>
         <item>Look ផ្សេងគ្នារាល់ថ្ងៃ</item>
     </string-array>
+    <string name="looks_rename">"ប្ដូរ​ឈ្មោះ"</string>
+    <string name="looks_part_shortcuts">ផ្លូវកាត់អេក្រង់ចាក់សោ</string>
+    <string name="looks_shortcuts_swipe">អូសឡើងលើ ឬចុចឱ្យជាប់ដើម្បីប្រើ</string>
+    <string name="looks_shortcuts_hold">ចុចឱ្យជាប់ដើម្បីប្រើ</string>
 </resources>

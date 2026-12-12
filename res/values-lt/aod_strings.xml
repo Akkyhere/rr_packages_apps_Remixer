@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Visada veikiantis ekranas"</string>
+    <string name="aod_mode">Kada rodoma</string>
+    <string name="aod_mode_settings">Kaip nustatyta Nustatymuose</string>
+    <string name="aod_mode_all_day">"Visos dienos"</string>
+    <string name="aod_mode_scheduled">"Suplanuotas"</string>
+    <string name="aod_mode_tap_lift">Palieskite arba pakelkite</string>
+    <string name="aod_mode_notifications">Tik nauji pranešimai</string>
+    <string name="aod_mode_scheduled_window">Suplanuota · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Pradžia</string>
+    <string name="aod_to">Pabaiga</string>
+    <string name="aod_face">"Veidas"</string>
+    <string name="aod_minmode_title">Minimalus visada rodomas režimas</string>
+    <string name="aod_minmode_summary">Leisti palaikomoms programoms, pvz., „Google Maps“, rodyti mažo energijos suvartojimo ekraną vietoj visada rodomo ekrano</string>
+    <string name="aod_footer">Visa diena, Palieskite arba pakelkite ir Tik nauji pranešimai pakeičia visada rodomo ekrano nustatymus tik vieną kartą; vėliau juos galite keisti Nustatymuose. Suplanuota įjungia visada rodomą ekraną pradžioje, nuo kito ekrano išjungimo, o pabaigoje – išjungia. Jis laukia, kol veiks Nightstand arba Akumuliatoriaus taupymas sustabdys visada rodomą ekraną.</string>
+</resources>

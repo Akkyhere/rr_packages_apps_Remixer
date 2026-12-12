@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">वेळेच्या बाजूला Flatline</string>
     <string name="sb_clock_flatline_summary">चिपमधील RR ची हार्टबीट रेषा: संगीतासोबत ठोके, सूचना आल्यावर उसळी</string>
+    <string name="sb_privacy_indicators_category">गोपनीयता सूचक</string>
+    <string name="sb_mic_camera_indicator_title">मायक्रोफोन आणि कॅमेरा सूचक</string>
+    <string name="sb_mic_camera_indicator_summary">ॲप मायक्रोफोन किंवा कॅमेरा वापरते तेव्हा सूचक दाखवा</string>
+    <string name="sb_location_indicator_title">स्थान सूचक</string>
+    <string name="sb_location_indicator_summary">ॲप स्थान वापरते तेव्हा सूचक दाखवा</string>
+    <string name="sb_projection_indicator_title">स्क्रीन शेअरिंग सूचक</string>
+    <string name="sb_projection_indicator_summary">स्क्रीन शेअर किंवा रेकॉर्ड होते तेव्हा सूचक दाखवा</string>
 </resources>

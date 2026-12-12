@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Näita ilma kellakujundustes, kus sellele ruumi on</string>
     <string name="remixer_weather_service">Ilmateenus</string>
     <string name="remixer_weather_page_summary">Avalukustusekraani ilm ja mida see näitab</string>
+    <string name="weather_category_source">Allikas</string>
 </resources>

@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">แถบเครื่องมือ</string>
     <string name="sidebar_tools_summary">ภาพหน้าจอและไฟฉายอยู่ใต้แอปของคุณ</string>
     <string name="sidebar_footer">ที่จับเป็นเส้นบางสีเน้นของคุณ ลากเพื่อย้ายไปตามขอบ เมื่อใช้ท่าทางนำทาง ที่จับจะครอบคลุมเฉพาะส่วนของตัวเองบนขอบ และการย้อนกลับจะใช้ได้ในที่อื่น</string>
+    <string name="pie_category_where">เปิดที่ไหน</string>
+    <string name="pie_category_look">ลุค</string>
+    <string name="three_finger_swipe_title">ปัดลงด้วยสามนิ้ว</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>ไม่ทำอะไร</item>
+        <item>"ภาพหน้าจอ"</item>
+        <item>ภาพหน้าจอบางส่วน</item>
+        <item>"แอปล่าสุด"</item>
+        <item>แอปล่าสุด</item>
+        <item>"แยกหน้าจอ"</item>
+        <item>"เปิดกล้อง"</item>
+        <item>เล่นหรือหยุดเพลงชั่วคราว</item>
+        <item>เปลี่ยนโหมดเสียงเรียกเข้า</item>
+        <item>"ปิดหน้าจอ"</item>
+        <item>ผู้ช่วย</item>
+    </string-array>
 </resources>

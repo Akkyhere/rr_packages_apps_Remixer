@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Saar</string>
+    <string name="island_summary">Kaamera ümber olevad aktiivsed tegevused</string>
+    <string name="island_show">Näita saart</string>
+    <string name="island_preview">Eelvaade: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Kõik"</string>
+    <string name="island_size">"Suurus"</string>
+    <string name="island_pill">Navigeerimisriba</string>
+    <string name="island_pill_summary">Kui pikk saar on. 100 on standard</string>
+    <string name="island_thickness">Paksus</string>
+    <string name="island_thickness_summary">Kui kõrge saar on. Madalam väärtus muudab selle õhemaks</string>
+    <string name="island_lens">Kaamera väljalõige</string>
+    <string name="island_lens_summary">Kaamera väljalõike ümbritsev ring. 100 vastab väljalõikele ja jääb alati kaetuks</string>
+    <string name="island_look">Vaade</string>
+    <string name="island_rim">Serva värv</string>
+    <string name="island_apply">"Rakenda"</string>
+    <string name="island_applied">Rakendatud</string>
+    <string name="island_sweep">Pühkimine</string>
+    <string name="island_surface">Pind</string>
+    <string name="island_rim_strength">Serva hõõgumise tugevus</string>
+    <string name="island_rim_strength_summary">Piluli ja avatud kaardi ümbritseva joone intensiivsus</string>
+    <string name="island_card_density">Kaardi tihedus</string>
+    <string name="island_motion">Liigutused ja žestid</string>
+    <string name="island_motion_summary">Kui lähed koju selle rakenduse küljest</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Teine tegevus eraldub mullina</string>
+    <string name="island_card_swipe">Kaardi külgsuunaline pühkimine</string>
+    <string name="island_bubble_swipe">Mulli külgsuunaline pühkimine</string>
+    <string name="island_tap_action">Puudutuse toiming</string>
+    <string name="island_hold_action">Pikal vajutusel toiming</string>
+    <string name="island_card_timeout">Kaardi automaatne sulgemine</string>
+    <string name="island_sweep_category">Serva pühkimine</string>
+    <string name="island_sweep_glow">Olekuriba pühkimise hõõgumine</string>
+    <string name="island_sweep_glow_summary">Lühike serva valguse ringlus valitud saare sündmustel</string>
+    <string name="island_sweep_color">Pühkimise värv</string>
+    <string name="island_sweep_style">Pühkimise stiil</string>
+    <string name="island_sweep_events">Pühkimise käivitajad</string>
+    <string name="island_shows">Mida kuvada</string>
+    <string name="island_shows_ringer">Helinatugevus</string>
+    <string name="island_calls_messages">Kõned ja sõnumid</string>
+    <string name="island_photo_first">Kõigepealt foto</string>
+    <string name="island_photo_first_summary">Helistaja või saatja foto 3 s, seejärel rakenduse ikoon</string>
+    <string name="island_messages_popup">Sõnumid hüpikute asemel</string>
+    <string name="island_messages_popup_summary">Vestlused kuvatakse saarel, mitte ülevalt hüppava teatisena</string>
+    <string name="island_message_preview">Sõnumi eelvaade</string>
+    <string name="island_message_preview_summary">Näita, mida sõnum ütleb, mitte ainult kes saatis</string>
+    <string name="island_all_popups">Kõik hüpikteatised</string>
+    <string name="island_all_popups_summary">Suuna ülevalt hüppavad teatised ohutu filtri abil saarele</string>
+    <string name="island_extras">Kaardi lisad</string>
+    <string name="island_music_art_blur">Hägune albumi taust</string>
+    <string name="island_music_art_blur_summary">Pehme kaanevärvi toon muusikakaardi taga</string>
+    <string name="island_charging_persistent">Hoia laadimise ajal</string>
+    <string name="island_charging_persistent_summary">Püsi olekuribal, kuni laadimiskaabel eemaldatakse</string>
+    <string name="island_buds_persistent">Hoia kõrvaklapid saarel</string>
+    <string name="island_buds_persistent_summary">Väljas näitab lühikest ühendumisteadet; sees jääb nähtavaks ühenduse ajal</string>
+    <string name="island_battery">"Aku"</string>
+    <string name="island_calm_bars">Rahulikud ribad</string>
+    <string name="island_calm_bars_summary">Muusikariba jääb albumi värvis paigale</string>
+    <string name="island_hide_fullscreen">Peida täisekraanirakendustes</string>
+    <string name="island_hide_fullscreen_summary">Mängud ja video kasutavad kogu ekraani</string>
+    <string name="island_fullscreen_mode">Täisekraani käitumine</string>
+    <string name="island_hide_landscape">Peida horisontaalasendis</string>
+    <string name="island_footer">Midagi ei joonistu, kui midagi ei muutu. Taimerid lööb iga sekund, ja ainult siis, kui neid näed.</string>
+    <string-array name="island_looks">
+        <item>Hala</item>
+        <item>Klaas</item>
+        <item>Neoon</item>
+        <item>Kummitus</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Tegevused"</item>
+        <item>Aktsent</item>
+        <item>"Hall"</item>
+        <item>"Väljas"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dünaamiline Monet\'i toon</item>
+        <item>Täismust AMOLED</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Kompaktne</item>
+        <item>Tavaline</item>
+        <item>Avar</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Sisselend</item>
+        <item>Tõus</item>
+        <item>Neelamine</item>
+        <item>"Väljas"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Nutikas (ühe sulgemine, mitme lehitsemine)</item>
+        <item>Sulge alati</item>
+        <item>Ainult kaartide vahetamine</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Loobu"</item>
+        <item>Vaheta põhiribaga</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Ava kaart</item>
+        <item>"Ava rakendus"</item>
+        <item>Põhitegevus (esita/peata)</item>
+        <item>Minimeeri rõngaks</item>
+        <item>"Loobu"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Väljas"</item>
+        <item>"5 sekundit"</item>
+        <item>8 sekundit</item>
+        <item>"15 sekundit"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Tegevuse / albumi värv</item>
+        <item>Aktsentvärv</item>
+        <item>Prisma spekter</item>
+        <item>Puhas valge</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Terav (0,9 s)</item>
+        <item>Tasakaalus (1,2 s)</item>
+        <item>Siidine (1,8 s)</item>
+        <item>Kahekordne orbiit</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Uued häired"</item>
+        <item>Loo vahetus</item>
+        <item>"Laadimine"</item>
+        <item>Kaardi avamine</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Peida kõik</item>
+        <item>Ainult kõned ja kriitilised teavitused</item>
+        <item>Ainult kummituslik kaameraring</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Muusika"</item>
+        <item>"Sõnum"</item>
+        <item>Taimer</item>
+        <item>Kõne</item>
+        <item>"Laadimine"</item>
+        <item>Skoor</item>
+        <item>"Ava"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Muusika"</item>
+        <item>"Sõnumid"</item>
+        <item>"Kõned"</item>
+        <item>Taimerid</item>
+        <item>Stopper</item>
+        <item>"Ekraanisalvestus"</item>
+        <item>"Laadimine"</item>
+        <item>Reaalajas tulemused</item>
+        <item>Navigeerimine</item>
+        <item>Reaalajas uuendused</item>
+        <item>Häalsalvestus</item>
+        <item>"Ava"</item>
+        <item>Hoiatusliugur</item>
+        <item>Taskulamp</item>
+        <item>"Allalaadimised"</item>
+        <item>Kõrvaklapid</item>
+        <item>"Kuumkoht"</item>
+        <item>VPN</item>
+        <item>"Hetkel mängimas"</item>
+        <item>"Ülekandmine"</item>
+        <item>"Akutase on madal"</item>
+        <item>"Mitte segada"</item>
+        <item>"Lõikelaud"</item>
+    </string-array>
+</resources>

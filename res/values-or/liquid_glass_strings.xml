@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">ବ୍ୟାଟେରୀ ସେଭର ସମୟରେ କଠିନ</string>
     <string name="liquid_glass_battery_saver_summary">ବ୍ୟାଟେରୀ ସେଭର ଚାଲୁ ଥିଲେ ଗ୍ଲାସ ବନ୍ଦ ହୁଏ</string>
     <string name="liquid_glass_footer">ଫୋନ୍ ଅତ୍ୟଧିକ ଗରମ ହେଲେ ମଧ୍ୟ ଗ୍ଲାସ ବନ୍ଦ ହୁଏ।</string>
+    <string name="liquid_glass_island_title">RR ଆଇଲ୍ୟାଣ୍ଡ</string>
+    <string name="liquid_glass_island_summary">ଆଇଲ୍ୟାଣ୍ଡର ରୂପ ଗ୍ଲାସ ହେଲେ ପିଲ ଏବଂ ଏହାର କାର୍ଡ</string>
+    <string name="liquid_glass_folders_title">ହୋମ ସ୍କ୍ରିନ ଫୋଲ୍ଡର</string>
+    <string name="liquid_glass_folders_summary">ଖୋଲା ଥିବାବେଳେ ଫୋଲ୍ଡର</string>
+    <string name="liquid_glass_folder_cards_title">ହୋମ ସ୍କ୍ରିନ ଫୋଲ୍ଡର କାର୍ଡ</string>
+    <string name="liquid_glass_folder_cards_summary">ହୋମ ସ୍କ୍ରିନ ଓ ଡକରେ ବନ୍ଦ ଫୋଲ୍ଡର</string>
+    <string name="liquid_glass_folder_cards_category">ଫୋଲ୍ଡର କାର୍ଡ</string>
+    <string name="liquid_glass_folder_card_opacity_title">ଅପାସିଟି</string>
+    <string name="liquid_glass_folder_card_opacity_summary">ୱାଲପେପରକୁ କାର୍ଡଗୁଡ଼ିକ କେତେ ଢାକେ, ଗ୍ଲାସ ସହିତ ବା ବିନା</string>
 </resources>

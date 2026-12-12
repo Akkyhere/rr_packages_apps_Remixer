@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Isithonjana"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Pixel yakudala</string>
+    <string name="remixer_now_playing_classic_tag">Ama-Pixel amadala</string>
+    <string name="remixer_now_playing_art">Ubuciko bekhava</string>
+    <string name="remixer_now_playing_art_tag">Ikhava yengoma</string>
+    <string name="remixer_now_playing_island">I-island nayo iyayisebenzisa</string>
+    <string name="remixer_now_playing_island_summary">Isiqalo se-pill nesithombe sekhadi</string>
+    <string name="remixer_now_playing_note">Isithombe sealbhamu sivela kancane ngemva kwesinye isiqephu ngasinye esihambisanayo. Kuze kufike, noma uma ingoma ingenayo ikhava, isithonjana se-Pixel 2026 siyasisekela.</string>
+</resources>

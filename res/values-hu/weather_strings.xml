@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Időjárás megjelenítése azokon az óralapokon, ahol van rá hely</string>
     <string name="remixer_weather_service">Időjárás-szolgáltatás</string>
     <string name="remixer_weather_page_summary">A lezárási képernyő időjárása és annak tartalma</string>
+    <string name="weather_category_source">Forrás</string>
 </resources>

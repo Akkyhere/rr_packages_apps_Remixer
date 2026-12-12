@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"ገቢ ጥሪዎች"</string>
+    <string name="flashlight_on_call_title">ገቢ ጥሪ ላይ የባትሪ ብርሃንን አብራና አጥፋ</string>
+    <string name="flashlight_on_call_ignore_dnd_title">አትረብሽን ችላ በል</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">አትረብሽ በርቶ እንኳን አብራና አጥፋ</string>
+    <string name="flashlight_on_call_rate_title">የብልጭታ ፍጥነት</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"ተሰናክሏል"</item>
+        <item>ሲደወል</item>
+        <item>ደዋይ ጸጥ ሲል</item>
+        <item>ሙሉ በሙሉ ጸጥ ሲል (ደዋይም ንዝረትም የለም)</item>
+        <item>"ሁልጊዜ"</item>
+    </string-array>
+</resources>

@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Vositalar qatori</string>
     <string name="sidebar_tools_summary">Ilovalaringiz ostida skrinshot va fonar</string>
     <string name="sidebar_footer">Dastak urg\'u rangidagi ingichka chiziq; uni chekka bo\'ylab sudrab ko\'chiring. Imo-ishora navigatsiyasida u faqat o\'z qismini egallaydi, orqaga qaytish esa boshqa joylarda ishlaydi.</string>
+    <string name="pie_category_where">Qayerda ochiladi</string>
+    <string name="pie_category_look">Namuna</string>
+    <string name="three_finger_swipe_title">Uch barmoq bilan pastga surish</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Harakat yo‘q</item>
+        <item>"Skrinshot"</item>
+        <item>Qisman skrinshot</item>
+        <item>"Oxirgi ilovalar"</item>
+        <item>Oxirgi ilova</item>
+        <item>"Ekranni ikkiga ajratish"</item>
+        <item>"Kamerani ochish"</item>
+        <item>Musiqani ijro etish yoki to‘xtatish</item>
+        <item>Jiringlash rejimini o‘zgartirish</item>
+        <item>"Ekranni o‘chirib qo‘yish"</item>
+        <item>"Assistent"</item>
+    </string-array>
 </resources>

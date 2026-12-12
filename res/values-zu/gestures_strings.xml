@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Umugqa wamathuluzi</string>
     <string name="sidebar_tools_summary">Isithombe-skrini ne-Flashlight ngaphansi kwezinhlelo zakho</string>
     <string name="sidebar_footer">Isibambo ngumugqa omncane wombala wokugqamisa; sidonse ukusihambisa emaphethelweni. Ngokuthinta kokuzula sigubha ingxenye yaso yomphetho kuphela, futhi ukubuyela emuva kusebenza kwezinye izindawo.</string>
+    <string name="pie_category_where">Lapho ivula khona</string>
+    <string name="pie_category_look">Ukubukeka</string>
+    <string name="three_finger_swipe_title">Ukuswayipha ngeminwe emithathu phansi</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Akukho senzo</item>
+        <item>"Isithombe-skrini"</item>
+        <item>Isithombe-skrini esingxenye</item>
+        <item>"Ama-app wakamuva"</item>
+        <item>Uhlelo lwakamuva</item>
+        <item>"Hlukanisa isikrini"</item>
+        <item>"Vula ikhamera"</item>
+        <item>Dlala noma misa umculo</item>
+        <item>Shintsha imodi yokukhala</item>
+        <item>"Vala isikrini"</item>
+        <item>"Umsizi"</item>
+    </string-array>
 </resources>

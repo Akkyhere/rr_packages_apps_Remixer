@@ -3,4 +3,23 @@
     <string name="volume_page_title">Hljóðstyrkspjald</string>
     <string name="volume_page_summary">Neon, gler, pilla eða klassískt RR</string>
     <string name="volume_timeout_title">Fela eftir</string>
+    <string name="volume_previous">Fyrra útlit</string>
+    <string name="volume_next">Næsta útlit</string>
+    <string name="volume_try">Prófaðu</string>
+    <string name="volume_chip_left">"Vinstri"</string>
+    <string name="volume_chip_ringer">Hringing</string>
+    <string name="volume_chip_ticks">Strik</string>
+    <string name="volume_chip_percent">Prósenta</string>
+    <string-array name="volume_style_descriptions">
+        <item>Venjulega spjaldið</item>
+        <item>Dökkt, með glóandi áherslulitaðri útlínu</item>
+        <item>Matt og gegnsætt</item>
+        <item>Ein breið stika sem þú dregur, án handfangs</item>
+        <item>Efst, með áherslustiku</item>
+        <item>Samsvarar Bento flýtistillingum</item>
+        <item>Samsvarar Shapes flýtistillingum</item>
+        <item>Þunnar útlínur og línutákn</item>
+        <item>Hringing og sleðar í tveimur tónum</item>
+        <item>Heilt, með mjúkum útlínum</item>
+    </string-array>
 </resources>

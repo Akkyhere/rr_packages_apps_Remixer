@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">ಲಾಕ್ ಸ್ಕ್ರೀನ್ ಮರುಪ್ರಾರಂಭಿಸಬೇಕೇ?</string>
     <string name="clock_faces_restart_message">ಸಿಸ್ಟಂ ಗಡಿಯಾರ ಮತ್ತು ಕಸ್ಟಮ್ ಶೈಲಿಗಳ ನಡುವೆ ಬದಲಾಯಿಸಿದಾಗ SystemUI ಮರುಪ್ರಾರಂಭವಾಗುತ್ತದೆ. ಸ್ಕ್ರೀನ್ ಒಂದು ಸೆಕೆಂಡ್ ಕಪ್ಪಾಗುತ್ತದೆ.</string>
     <string name="clock_faces_note">ಪೂರ್ವವೀಕ್ಷಣೆಗಳನ್ನು ನಿಮ್ಮ ಲಾಕ್ ಸ್ಕ್ರೀನ್ ವಾಲ್‌ಪೇಪರ್ ಮೇಲೆ SystemUI ಚಿತ್ರಿಸುತ್ತದೆ. ಬಣ್ಣ, ಗಾತ್ರ ಮತ್ತು ಸ್ಥಾನ ತಕ್ಷಣ ಲಾಕ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಬದಲಾಗುತ್ತವೆ.</string>
+    <string name="clock_faces_grid">ಗ್ರಿಡ್ ಗಡಿಯಾರಗಳು</string>
+    <string name="clock_faces_grid_tower">ದಿನಾಂಕ ಒಂದು ಉದ್ದ ಸಾಲಿನ ಮೇಲೆ.</string>
+    <string name="clock_faces_grid_pillar">ಗಂಟೆ ನಿಮಿಷದ ಮೇಲೆ. ನಿಮಿಷಕ್ಕೆ ಎರಡನೇ ಬಣ್ಣ ಸಿಗುತ್ತದೆ.</string>
+    <string name="clock_faces_grid_stagger">ನಾಲ್ಕು ಅಂಕಿಗಳು, ಬಲ ಜೋಡಿಯನ್ನು 46 dp ಮೇಲೆ ಹೊಂದಿಸಲಾಗಿದೆ.</string>
+    <string name="clock_faces_grid_block">ಕೊಲೊನ್ ಇಲ್ಲದೆ ಮತ್ತು ಚೌಕ ಮೂಲೆಗಳೊಂದಿಗೆ Tower ನಂತೆ.</string>
+    <string name="clock_faces_grid_gala">ಅಗಲವಾದ ಸೆರಿಫ್ ಅಂಕಿಗಳಲ್ಲಿ ಗಂಟೆಗಳು ಮೇಲೆ, ನಿಮಿಷಗಳು ಕೆಳಗೆ.</string>
+    <string name="clock_faces_grid_column">ಮಧ್ಯದಲ್ಲಿ ದಿನಾಂಕದೊಂದಿಗೆ ನಾಲ್ಕು ಜೋಡಿಸಿದ ಅಂಕಿಗಳು.</string>
+    <string name="clock_faces_grid_marquee">ದೊಡ್ಡ ಮಧ್ಯದ ಸಮಯದ ಮೇಲೆ ದಿನಾಂಕ.</string>
+    <string name="clock_faces_grid_ledger">ದಿನಾಂಕ, ಮಾಹಿತಿ ಸಾಲು ಮತ್ತು ಸಮಯ, ಎಲ್ಲವೂ ಒಂದು ಅಂಚಿನಲ್ಲಿ.</string>
+    <string name="clock_faces_grid_stack">ಗಂಟೆ ನಿಮಿಷದ ಮೇಲೆ ಒಂದು ಅಂಚಿನಲ್ಲಿ.</string>
+    <string name="clock_faces_grid_ticker">ಒಂದು ಸಾಲು: ಸಮಯ, ದಿನ ಮತ್ತು ಮಾಹಿತಿ, ದೊಡ್ಡ ತೆಳುವಾದ ದಿನಾಂಕ.</string>
+    <string name="clock_faces_grid_card">ದಿನ ಮತ್ತು ಮಾಹಿತಿ, ನಂತರ ಸಮಯ, ನಂತರ ದೊಡ್ಡ ದಿನಾಂಕ.</string>
+    <string name="clock_faces_color_hue">"ವರ್ಣ"</string>
+    <string name="clock_faces_brightness">"ಪ್ರಖರತೆ"</string>
+    <string name="clock_faces_brightness_value">ಹೊಳಪು · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"ಪಠ್ಯ"</string>
+    <string name="clock_faces_weight">ದಪ್ಪ</string>
+    <string name="clock_faces_weight_value">ದಪ್ಪ · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">ದಪ್ಪ · ಫೇಸ್‌ನದೇ</string>
+    <string name="clock_faces_weight_drawn">ದಪ್ಪವು ಬರೆಯಲಾದ ಅಂಕಿಗಳ ಸ್ಟ್ರೋಕ್ ಅಗಲವನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ.</string>
+    <string name="clock_faces_typeface">ಟೈಪ್‌ಫೇಸ್</string>
+    <string name="clock_faces_grid_size_hint">ಲಾಕ್ ಸ್ಕ್ರೀನ್ ಗ್ರಿಡ್‌ನಲ್ಲಿ ಕಾಲಮ್ × ಸಾಲುಗಳು</string>
+    <string name="clock_faces_grid_position">ಸ್ಥಾನ</string>
+    <string name="clock_faces_grid_left">"ಎಡ"</string>
+    <string name="clock_faces_grid_center">ಮಧ್ಯ</string>
+    <string name="clock_faces_grid_right">"ಬಲ"</string>
+    <string name="clock_faces_info">ಮಾಹಿತಿ ಸಾಲು</string>
+    <string name="clock_faces_info_off">"ಆಫ್"</string>
+    <string name="clock_faces_info_own">ನಿಮ್ಮ ಪಠ್ಯ</string>
+    <string name="clock_faces_info_countdown">ಕೌಂಟ್‌ಡೌನ್</string>
+    <string name="clock_faces_info_text">"ಪಠ್ಯ"</string>
+    <string name="clock_faces_info_text_empty">ಗಡಿಯಾರದ ಕೆಳಗೆ ಒಂದು ಸಾಲು ಬರೆಯಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="clock_faces_info_label">ಲೇಬಲ್</string>
+    <string name="clock_faces_info_label_empty">"ಯಾವುದೂ ಇಲ್ಲ"</string>
+    <string name="clock_faces_info_date">"ದಿನಾಂಕ"</string>
+    <string name="clock_faces_info_date_empty">ಎಣಿಸಲು ದಿನವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="clock_faces_give_way">ನೋಟಿಫಿಕೇಶನ್‌ಗಳಿಗೆ ಸ್ಥಳಾವಕಾಶ ಮಾಡಿ</string>
+    <string name="clock_faces_give_way_summary">ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ಅಥವಾ ಮೀಡಿಯಾ ಪ್ಲೇಯರ್ ತೋರಿಸುವಾಗ ಕುಗ್ಗುತ್ತದೆ, ಮತ್ತು ಯಾವಾಗಲೂ ಆನ್ ಪ್ರದರ್ಶನಕ್ಕೆ ಸರಾಗವಾಗಿ ಜಾರುತ್ತದೆ</string>
+    <string name="clock_faces_give_way_size">ನೋಟಿಫಿಕೇಶನ್‌ಗಳೊಂದಿಗೆ ಗಾತ್ರ</string>
+    <string name="clock_faces_give_way_size_value">ನೋಟಿಫಿಕೇಶನ್‌ಗಳೊಂದಿಗೆ ಗಾತ್ರ · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">ಗ್ರಿಡ್ ಗಡಿಯಾರಗಳು ಇದ್ದರೆ ಅವುಗಳ ಮುಂದಿನ ಚಿಕ್ಕ ಗಾತ್ರಕ್ಕೆ ಇಳಿಯುತ್ತವೆ.</string>
+    <string name="clock_faces_aod_title">ಯಾವಾಗಲೂ ಆನ್ ಮುಖ</string>
+    <string name="clock_faces_aod_same">ಲಾಕ್ ಸ್ಕ್ರೀನ್‌ನಂತೆಯೇ</string>
+    <string name="clock_faces_aod_same_desc">ಯಾವಾಗಲೂ ಆನ್ ಪ್ರದರ್ಶನ ಚಿತ್ರಿಸುವಂತೆ ನಿಮ್ಮ ಲಾಕ್ ಸ್ಕ್ರೀನ್ ಮುಖ</string>
+    <string name="clock_faces_aod_system">ಸಿಸ್ಟಮ್ ಗಡಿಯಾರವು ತನ್ನದೇ ಆದ ಯಾವಾಗಲೂ ಆನ್ ನೋಟವನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತದೆ. ಇಲ್ಲಿ ಬಳಸಲು ಗಡಿಯಾರ ಮುಖಗಳಲ್ಲಿ ಕಸ್ಟಮ್ ಮುಖವನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="clock_faces_aod_note">ಪ್ರತಿಯೊಂದು ಮುಖವನ್ನು ಯಾವಾಗಲೂ ಆನ್ ಪ್ರದರ್ಶನ ತೋರಿಸುವ ರೀತಿಯಲ್ಲಿ ಚಿತ್ರಿಸಲಾಗುತ್ತದೆ: ಬಿಳಿ ಮತ್ತು ಸ್ವಲ್ಪ ಮಂಕಾಗಿ. ಗಾತ್ರ, ಸ್ಥಾನ, ದಪ್ಪ ಮತ್ತು ಮಾಹಿತಿ ಸಾಲು ಗಡಿಯಾರ ಮುಖಗಳಿಂದ ಬರುತ್ತವೆ. ಪರದೆ ಯಾವಾಗಲೂ ಆನ್ ಸ್ಥಿತಿಗೆ ಹೋದಾಗ ಮುಖ ಬದಲಾಗುತ್ತದೆ, ಎಚ್ಚರಗೊಂಡಾಗ ಮತ್ತೆ ಬದಲಾಗುತ್ತದೆ.</string>
 </resources>

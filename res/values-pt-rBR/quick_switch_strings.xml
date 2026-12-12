@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">Troca rápida</string>
+    <string name="quick_switch_intro">Sua tela inicial e os recentes vêm de um launcher por vez.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Em uso"</string>
+    <string name="quick_switch_selected">"Selecionado"</string>
+    <string name="quick_switch_double_tap_title">Toque duplo para desligar</string>
+    <string name="quick_switch_double_tap_summary">Em espaço vazio da tela inicial</string>
+    <string name="quick_switch_hide_pill_title">Ocultar a pílula de gestos</string>
+    <string name="quick_switch_foot">Cada launcher mantém a própria tela inicial. Ícones Neon e recentes Slim e Spin ficam com o RR Launcher.</string>
+    <string name="quick_switch_restart_into">Reiniciar e usar <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Trocar para <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">O aparelho reinicia o sistema para trocar. Os apps abertos serão fechados. Sua tela inicial do <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> fica salva para quando você voltar.</string>
+    <string name="quick_switch_confirm_restart">"Reiniciar"</string>
+</resources>

@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">ເປັນແຂງໃນໂໝດປະຢັດແບັດເຕີຣີ</string>
     <string name="liquid_glass_battery_saver_summary">ປິດແກ້ວເມື່ອເປີດໂໝດປະຢັດແບັດເຕີຣີ</string>
     <string name="liquid_glass_footer">ແກ້ວຈະປິດເມື່ອໂທລະສັບຮ້ອນຫຼາຍເຊັ່ນກັນ.</string>
+    <string name="liquid_glass_island_title">RR Island</string>
+    <string name="liquid_glass_island_summary">ແຖບ ແລະກາດຂອງມັນ ເມື່ອຮູບແບບເກາະເປັນ Glass</string>
+    <string name="liquid_glass_folders_title">ໂຟລເດີໂຮມສະກຣີນ</string>
+    <string name="liquid_glass_folders_summary">ໂຟລເດີຂະນະເປີດຢູ່</string>
+    <string name="liquid_glass_folder_cards_title">ກາດໂຟນເດີໜ້າຫຼັກ</string>
+    <string name="liquid_glass_folder_cards_summary">ໂຟນເດີທີ່ປິດຢູ່ໜ້າຫຼັກ ແລະ dock</string>
+    <string name="liquid_glass_folder_cards_category">ກາດໂຟນເດີ</string>
+    <string name="liquid_glass_folder_card_opacity_title">ຄວາມໂປ່ງໃສ</string>
+    <string name="liquid_glass_folder_card_opacity_summary">ກາດປົກຮູບພື້ນຫຼັງຫຼາຍປານໃດ ມີ ຫຼືບໍ່ມີກະຈົກ</string>
 </resources>

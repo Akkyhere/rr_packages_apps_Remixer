@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline לצד השעה</string>
     <string name="sb_clock_flatline_summary">קו הלב של RR בתוך השבב: פועם עם המוזיקה, מזנק כשמגיעה התראה</string>
+    <string name="sb_privacy_indicators_category">אינדיקטורים לפרטיות</string>
+    <string name="sb_mic_camera_indicator_title">אינדיקטור מיקרופון ומצלמה</string>
+    <string name="sb_mic_camera_indicator_summary">הצג אינדיקטור כשאפליקציה משתמשת במיקרופון או במצלמה</string>
+    <string name="sb_location_indicator_title">אינדיקטור מיקום</string>
+    <string name="sb_location_indicator_summary">הצג אינדיקטור כשאפליקציה משתמשת במיקום</string>
+    <string name="sb_projection_indicator_title">אינדיקטור שיתוף מסך</string>
+    <string name="sb_projection_indicator_summary">הצג אינדיקטור כשהמסך משותף או מוקלט</string>
 </resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Khởi động lại màn hình khóa?</string>
     <string name="clock_faces_restart_message">Chuyển giữa đồng hồ hệ thống và mặt tùy chỉnh sẽ khởi động lại SystemUI. Màn hình sẽ tối trong một giây.</string>
     <string name="clock_faces_note">SystemUI vẽ bản xem trước trên hình nền màn hình khóa của bạn. Màu, kích thước và vị trí thay đổi ngay trên màn hình khóa.</string>
+    <string name="clock_faces_grid">Đồng hồ lưới</string>
+    <string name="clock_faces_grid_tower">Ngày nằm trên một dòng cao.</string>
+    <string name="clock_faces_grid_pillar">Giờ trên phút. Phút dùng màu thứ hai.</string>
+    <string name="clock_faces_grid_stagger">Bốn chữ số, cặp bên phải được nâng lên 46 dp.</string>
+    <string name="clock_faces_grid_block">Giống Tower nhưng không có dấu hai chấm và góc vuông.</string>
+    <string name="clock_faces_grid_gala">Giờ trên phút với chữ số serif rộng.</string>
+    <string name="clock_faces_grid_column">Bốn chữ số xếp chồng, ngày ở giữa.</string>
+    <string name="clock_faces_grid_marquee">Ngày nằm trên giờ lớn canh giữa.</string>
+    <string name="clock_faces_grid_ledger">Ngày, dòng thông tin và giờ, tất cả trên một cạnh.</string>
+    <string name="clock_faces_grid_stack">Giờ trên phút trên một cạnh.</string>
+    <string name="clock_faces_grid_ticker">Một dòng: giờ, thứ và thông tin, ngày lớn nhẹ.</string>
+    <string name="clock_faces_grid_card">Thứ và thông tin, rồi giờ, sau đó là ngày lớn.</string>
+    <string name="clock_faces_color_hue">"Màu sắc"</string>
+    <string name="clock_faces_brightness">"Độ sáng"</string>
+    <string name="clock_faces_brightness_value">Độ sáng · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Văn bản</string>
+    <string name="clock_faces_weight">Độ đậm</string>
+    <string name="clock_faces_weight_value">Độ đậm · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Độ đậm · Theo mặt đồng hồ</string>
+    <string name="clock_faces_weight_drawn">Độ đậm đặt độ dày nét của các chữ số được vẽ.</string>
+    <string name="clock_faces_typeface">Kiểu chữ</string>
+    <string name="clock_faces_grid_size_hint">Cột × hàng trên lưới màn hình khóa</string>
+    <string name="clock_faces_grid_position">Vị trí</string>
+    <string name="clock_faces_grid_left">"Trái"</string>
+    <string name="clock_faces_grid_center">Giữa</string>
+    <string name="clock_faces_grid_right">"Phải"</string>
+    <string name="clock_faces_info">Dòng thông tin</string>
+    <string name="clock_faces_info_off">"Đang tắt"</string>
+    <string name="clock_faces_info_own">Nội dung của bạn</string>
+    <string name="clock_faces_info_countdown">Đếm ngược</string>
+    <string name="clock_faces_info_text">Văn bản</string>
+    <string name="clock_faces_info_text_empty">Chạm để viết một dòng dưới đồng hồ</string>
+    <string name="clock_faces_info_label">Nhãn</string>
+    <string name="clock_faces_info_label_empty">"Không có"</string>
+    <string name="clock_faces_info_date">"Ngày"</string>
+    <string name="clock_faces_info_date_empty">Chọn ngày để đếm đến</string>
+    <string name="clock_faces_give_way">Chừa chỗ cho thông báo</string>
+    <string name="clock_faces_give_way_summary">Thu nhỏ khi có thông báo hoặc trình phát đa phương tiện, rồi trượt vào màn hình luôn bật</string>
+    <string name="clock_faces_give_way_size">Cỡ khi có thông báo</string>
+    <string name="clock_faces_give_way_size_value">Cỡ khi có thông báo · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Đồng hồ lưới sẽ chuyển xuống cỡ ngắn hơn tiếp theo, nếu có.</string>
+    <string name="clock_faces_aod_title">Mặt đồng hồ luôn bật</string>
+    <string name="clock_faces_aod_same">Giống màn hình khóa</string>
+    <string name="clock_faces_aod_same_desc">Mặt đồng hồ màn hình khóa của bạn, như màn hình luôn bật hiển thị</string>
+    <string name="clock_faces_aod_system">Đồng hồ hệ thống giữ kiểu luôn bật riêng. Chọn mặt đồng hồ tùy chỉnh trong Mặt đồng hồ để dùng ở đây.</string>
+    <string name="clock_faces_aod_note">Mỗi mặt được vẽ như màn hình luôn bật hiển thị: màu trắng và hơi mờ. Cỡ, vị trí, độ đậm và dòng thông tin lấy từ Mặt đồng hồ. Mặt đồng hồ đổi sang khi màn hình chuyển sang chế độ luôn bật và đổi lại khi đánh thức.</string>
 </resources>

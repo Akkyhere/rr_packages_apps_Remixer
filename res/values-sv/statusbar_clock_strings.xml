@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline bredvid tiden</string>
     <string name="sb_clock_flatline_summary">RR:s hjärtlinje inuti chipet: slår med musiken, spikar när en avisering kommer</string>
+    <string name="sb_privacy_indicators_category">Sekretessindikatorer</string>
+    <string name="sb_mic_camera_indicator_title">Mikrofon- och kameraindikator</string>
+    <string name="sb_mic_camera_indicator_summary">Visa en indikator när en app använder mikrofonen eller kameran</string>
+    <string name="sb_location_indicator_title">Platsindikator</string>
+    <string name="sb_location_indicator_summary">Visa en indikator när en app använder platsen</string>
+    <string name="sb_projection_indicator_title">Indikator för skärmdelning</string>
+    <string name="sb_projection_indicator_summary">Visa en indikator när skärmen delas eller spelas in</string>
 </resources>

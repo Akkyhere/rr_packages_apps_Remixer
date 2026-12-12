@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline blakus laikam</string>
     <string name="sb_clock_flatline_summary">RR sirdspukstu līnija čipā: pulsē kopā ar mūziku, asi pieaug, kad ienāk paziņojums</string>
+    <string name="sb_privacy_indicators_category">Privātuma indikatori</string>
+    <string name="sb_mic_camera_indicator_title">Mikrofona un kameras indikators</string>
+    <string name="sb_mic_camera_indicator_summary">Rādīt indikatoru, kad lietotne izmanto mikrofonu vai kameru</string>
+    <string name="sb_location_indicator_title">Atrašanās vietas indikators</string>
+    <string name="sb_location_indicator_summary">Rādīt indikatoru, kad lietotne izmanto atrašanās vietu</string>
+    <string name="sb_projection_indicator_title">Ekrāna koplietošanas indikators</string>
+    <string name="sb_projection_indicator_summary">Rādīt indikatoru, kad ekrāns tiek koplietots vai ierakstīts</string>
 </resources>

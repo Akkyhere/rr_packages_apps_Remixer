@@ -5,4 +5,14 @@
     <string name="clock_faces_color_default">Standard</string>
     <string name="clock_faces_size">Storleik</string>
     <string name="clock_faces_restart">Start på nytt</string>
+    <string name="clock_faces_color_hue">Fargetone</string>
+    <string name="clock_faces_brightness">Lysstyrke</string>
+    <string name="clock_faces_text">Tekst</string>
+    <string name="clock_faces_grid_position">Plassering</string>
+    <string name="clock_faces_grid_left">Venstre</string>
+    <string name="clock_faces_grid_right">Høgre</string>
+    <string name="clock_faces_info_off">Av</string>
+    <string name="clock_faces_info_text">Tekst</string>
+    <string name="clock_faces_info_label_empty">Ingen</string>
+    <string name="clock_faces_info_date">Dato</string>
 </resources>

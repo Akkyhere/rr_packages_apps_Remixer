@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">მყარი ბატარეის დამზოგველში</string>
     <string name="liquid_glass_battery_saver_summary">მინას თიშავს, როცა ბატარეის დამზოგველი ჩართულია</string>
     <string name="liquid_glass_footer">მინა ასევე გამოირთვება, როცა ტელეფონი ძალიან ცხელია.</string>
+    <string name="liquid_glass_island_title">RR კუნძული</string>
+    <string name="liquid_glass_island_summary">ზოლი და მისი ბარათები, როცა კუნძულის სტილია მინა</string>
+    <string name="liquid_glass_folders_title">მთავარი ეკრანის საქაღალდეები</string>
+    <string name="liquid_glass_folders_summary">საქაღალდეები, როცა ღიაა</string>
+    <string name="liquid_glass_folder_cards_title">მთავარი ეკრანის საქაღალდის ბარათები</string>
+    <string name="liquid_glass_folder_cards_summary">დახურული საქაღალდეები მთავარ ეკრანსა და დოკზე</string>
+    <string name="liquid_glass_folder_cards_category">საქაღალდის ბარათები</string>
+    <string name="liquid_glass_folder_card_opacity_title">გამჭვირვალობა</string>
+    <string name="liquid_glass_folder_card_opacity_summary">რამდენად ფარავს ბარათები ფონს, მინით ან მის გარეშე</string>
 </resources>

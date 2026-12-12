@@ -14,4 +14,5 @@
     <string name="custom_clock_weather_summary">Yeri olan saat ciferblatlarında havanı göstər</string>
     <string name="remixer_weather_service">Hava xidməti</string>
     <string name="remixer_weather_page_summary">Kilid ekranında hava proqnozu və onun göstərdikləri</string>
+    <string name="weather_category_source">Mənbə</string>
 </resources>

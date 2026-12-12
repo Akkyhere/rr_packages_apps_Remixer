@@ -3,4 +3,23 @@
     <string name="volume_page_title">Панэль гучнасці</string>
     <string name="volume_page_summary">Неон, шкло, капсула або класічны RR</string>
     <string name="volume_timeout_title">Схаваць праз</string>
+    <string name="volume_previous">Папярэдні выгляд</string>
+    <string name="volume_next">Наступны выгляд</string>
+    <string name="volume_try">Паспрабуйце</string>
+    <string name="volume_chip_left">Злева</string>
+    <string name="volume_chip_ringer">Званок</string>
+    <string name="volume_chip_ticks">Дзяленні</string>
+    <string name="volume_chip_percent">Працэнты</string>
+    <string-array name="volume_style_descriptions">
+        <item>Стандартная панэль</item>
+        <item>Цёмная, са светлым контурам акцэнтнага колеру</item>
+        <item>Матавая і прасвечвальная</item>
+        <item>Адна шырокая пілюля, якую можна перацягваць, без ручкі</item>
+        <item>Уверсе, з акцэнтнай смужкай</item>
+        <item>Як хуткія налады Bento</item>
+        <item>Як хуткія налады Shapes</item>
+        <item>Тонкія контуры і лінейныя значкі</item>
+        <item>Гучнасць званка і паўзункі ў двух адценнях</item>
+        <item>Суцэльная, з мяккімі контурамі</item>
+    </string-array>
 </resources>

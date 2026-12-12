@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"ইনকামিং কল"</string>
+    <string name="flashlight_on_call_title">ইনকামিং কলে ফ্ল্যাশলাইট ঝলকান</string>
+    <string name="flashlight_on_call_ignore_dnd_title">বিরক্ত করবে না উপেক্ষা করুন</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">বিরক্ত করবে না চালু থাকলেও ঝলকান</string>
+    <string name="flashlight_on_call_rate_title">পলক এর হার</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"বন্ধ করা আছে"</item>
+        <item>যখন বাজছে</item>
+        <item>যখন রিংগার নীরব থাকে</item>
+        <item>সম্পূর্ণ নীরব থাকলে (রিংগার বা ভাইব্রেশন ছাড়া)</item>
+        <item>"সবসময়"</item>
+    </string-array>
+</resources>

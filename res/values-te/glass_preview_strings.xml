@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"వాల్‌పేపర్"</string>
+    <string name="glass_preview_background_light">"తక్కువగా ఉంది"</string>
+    <string name="glass_preview_background_lines">గీతలు</string>
+    <string name="glass_preview_buttons">"బటన్‌లు"</string>
+    <string name="glass_preview_panels">"ప్యానెల్స్"</string>
+    <string name="glass_preview_now_playing">ప్రస్తుతం ప్లే అవుతోంది</string>
+    <string name="glass_preview_tile_internet">"ఇంటర్నెట్"</string>
+    <string name="glass_preview_channel">Liquid Glass ప్రివ్యూ</string>
+    <string name="glass_preview_sample_text">ఇది ఒక నమూనా నోటిఫికేషన్</string>
+    <string name="glass_melt_try_title">మెల్ట్ చేసి చూడండి</string>
+    <string name="glass_melt_try_hint">చుక్కలను ఒకదానిలోకి ఒకటి లాగండి. పూర్తయ్యాక వెనక్కి వెళ్లండి</string>
+</resources>

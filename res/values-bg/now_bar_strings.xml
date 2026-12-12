@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Промяна"</string>
     <string name="now_bar_glance_settings">Настройки на приложението Google</string>
     <string name="now_bar_glance_settings_summary">Къде се настройват „At a Glance“ и „Sports“, когато приложението Google ги предлага на това устройство</string>
+    <string name="now_bar_modes">Не безпокойте и режими</string>
+    <string name="now_bar_modes_summary">Активният режим и кога приключва</string>
+    <string name="now_bar_above_fingerprint">Над сензора за пръстов отпечатък</string>
+    <string name="now_bar_above_fingerprint_summary">Пази лентата чиста от иконата за пръстов отпечатък</string>
+    <string name="now_bar_show_activities">Дейности</string>
+    <string name="now_bar_show_live">На живо</string>
+    <string name="now_bar_show_device">"Устройство"</string>
 </resources>

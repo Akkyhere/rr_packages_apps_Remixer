@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Doim yoniq ekran"</string>
+    <string name="aod_mode">Qachon ko‘rinadi</string>
+    <string name="aod_mode_settings">Sozlamalarda belgilanganidek</string>
+    <string name="aod_mode_all_day">Butun kun</string>
+    <string name="aod_mode_scheduled">"Rejalashtirilgan"</string>
+    <string name="aod_mode_tap_lift">Bosish yoki ko‘tarish</string>
+    <string name="aod_mode_notifications">Faqat yangi bildirishnomalar</string>
+    <string name="aod_mode_scheduled_window">Rejalashtirilgan · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Boshlanishi</string>
+    <string name="aod_to">Tugashi</string>
+    <string name="aod_face">"Yuz"</string>
+    <string name="aod_minmode_title">Minimal doimiy rejim</string>
+    <string name="aod_minmode_summary">Google Maps kabi qo‘llab-quvvatlanadigan ilovalarga doimiy displey o‘rniga kam quvvatli ekran ko‘rsatishga ruxsat berish</string>
+    <string name="aod_footer">Kun bo‘yi, Bosish yoki ko‘tarish va Faqat yangi bildirishnomalar doimiy displey sozlamalarini bir marta o‘zgartiradi; keyinroq Sozlamalarda o‘zgartirishingiz mumkin. Rejalashtirilgan rejim boshlanganda, ekran keyingi o‘chishidan boshlab doimiy displeyni yoqadi va tugaganda o‘chiradi. Nightstand ishlayotganda yoki Batareya tejamkori doimiy displeyni to‘xtatganda kutadi.</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_preview_all">Gach</string>
+    <string name="island_size">Méid</string>
+    <string name="island_apply">Cuir isteach</string>
+    <string name="island_battery">Ceallraí</string>
+</resources>

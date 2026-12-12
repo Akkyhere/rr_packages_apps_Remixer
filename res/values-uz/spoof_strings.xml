@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Hech qanday ilova tanlanmagan"</string>
     <string name="hide_developer_status_empty">Dasturchi sozlamalari yoki USB disk raskadrovkasi yoqilganda ishlamaydigan ilovalarni tanlang</string>
     <string name="hide_developer_status_clear">Tozalash</string>
+    <string name="ts_import_keybox_summary">Keybox XML faylini import qiling yoki uni tutib olingan ma’lumotdan oling</string>
+    <string name="ts_keybox_extract_failed">Ushbu fayldan keybox o‘qib bo‘lmadi: %s</string>
+    <string name="ts_auto_target">Yangi ilovalarni avtomatik qo‘shish</string>
+    <string name="ts_auto_target_summary">Yangi o‘rnatilgan ilovalar nishonlar ro‘yxatiga avtomatik qo‘shiladi. Do‘konlar, root va tizim vositalari hamda proksi mijozlari doim o‘tkazib yuboriladi.</string>
 </resources>

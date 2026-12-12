@@ -3,4 +3,23 @@
     <string name="volume_page_title">भोल्युम प्यानल</string>
     <string name="volume_page_summary">नियोन, ग्लास, पिल वा क्लासिक RR</string>
     <string name="volume_timeout_title">यसपछि लुकाउनुहोस्</string>
+    <string name="volume_previous">अघिल्लो लुक</string>
+    <string name="volume_next">अर्को लुक</string>
+    <string name="volume_try">प्रयास गर्नुहोस्</string>
+    <string name="volume_chip_left">"बायाँ"</string>
+    <string name="volume_chip_ringer">Ringer</string>
+    <string name="volume_chip_ticks">टिक चिन्हहरू</string>
+    <string name="volume_chip_percent">प्रतिशत</string>
+    <string-array name="volume_style_descriptions">
+        <item>स्टक प्यानल</item>
+        <item>गाढा, चम्कने एक्सेन्ट रूपरेखासहित</item>
+        <item>तुषारयुक्त र आरपार देखिने</item>
+        <item>ह्यान्डल बिना तान्न मिल्ने एउटा फराकिलो पिल</item>
+        <item>माथि, एक्सेन्ट पट्टीसहित</item>
+        <item>बेन्टो द्रुत सेटिङसँग मिल्दो</item>
+        <item>सेपहरू द्रुत सेटिङसँग मिल्दो</item>
+        <item>पातला रूपरेखा र लाइन आइकनहरू</item>
+        <item>घन्टी र स्लाइडरहरू दुई शेडमा</item>
+        <item>ठोस, नरम रूपरेखासहित</item>
+    </string-array>
 </resources>

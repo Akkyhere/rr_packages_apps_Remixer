@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">سگنل اور Wi-Fi آئیکنز</string>
+    <string name="remixer_signal_icon">موبائل سگنل</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">سگنل</string>
+    <string name="remixer_icon_style_stock">اسٹاک</string>
+    <string name="remixer_icon_style_signal_deck">سگنل ڈیک</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi ڈیک</string>
+    <string name="remixer_icon_style_deck_description">%1$s ڈیک: %2$s</string>
+    <string name="remixer_icon_style_previous">پچھلا اسٹائل</string>
+    <string name="remixer_icon_style_next">اگلا اسٹائل</string>
+    <string name="remixer_icon_style_matched">ملتا جلتا جوڑا</string>
+    <string name="remixer_icon_style_mixed">ملائیں اور جوڑیں</string>
+    <string name="remixer_icon_style_link">سگنل اور Wi-Fi کو ملتا جلتا رکھیں</string>
+    <string name="remixer_icon_style_unlink">سگنل اور Wi-Fi کے اسٹائل ملائیں</string>
+    <string name="remixer_icon_style_level">طاقت %1$d</string>
+    <string name="remixer_icon_style_weaker">کمزور سگنل</string>
+    <string name="remixer_icon_style_stronger">مضبوط سگنل</string>
+    <string name="remixer_icon_style_no_internet">انٹرنیٹ نہ ہونے کا نشان دکھائیں</string>
+    <string name="remixer_icon_style_apply">"لاگو کریں"</string>
+    <string name="remixer_icon_style_applied">لاگو شدہ</string>
+    <string name="remixer_icon_style_restart_title">SystemUI دوبارہ شروع کریں؟</string>
+    <string name="remixer_icon_style_restart_message">نئے آئیکنز لوڈ کرنے کے لیے اسٹیٹس بار دوبارہ شروع ہوگا۔</string>
+    <string name="remixer_icon_style_sims_title">الگ SIM آئیکنز</string>
+    <string name="remixer_icon_style_sims_summary">ہر SIM کو Android کے ایک مجموعی آئیکن کے بجائے آپ کے اسٹائل میں اپنا آئیکن ملے گا</string>
+    <string name="remixer_icon_style_restart">"ری سٹارٹ کریں"</string>
+    <string name="remixer_icon_style_failed">آئیکنز تبدیل نہیں ہو سکے</string>
+</resources>

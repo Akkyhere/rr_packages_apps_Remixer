@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Փոխել"</string>
     <string name="now_bar_glance_settings">Google հավելվածի կարգավորումներ</string>
     <string name="now_bar_glance_settings_summary">Այն վայրը, որտեղ կարգավորվում են At a Glance-ը և դրա Sports-ը, երբ Google հավելվածը դրանք առաջարկում է այս սարքի վրա</string>
+    <string name="now_bar_modes">Չանհանգստացնել և ռեժիմներ</string>
+    <string name="now_bar_modes_summary">Ակտիվ ռեժիմը և երբ է այն ավարտվում</string>
+    <string name="now_bar_above_fingerprint">Մատնահետքի սենսորից վերև</string>
+    <string name="now_bar_above_fingerprint_summary">Պահում է գոտին մատնահետքի պատկերակից ազատ</string>
+    <string name="now_bar_show_activities">Գործողություններ</string>
+    <string name="now_bar_show_live">Ուղիղ</string>
+    <string name="now_bar_show_device">"Սարք"</string>
 </resources>

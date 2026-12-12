@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Входящие вызовы"</string>
+    <string name="flashlight_on_call_title">Мигать фонариком при входящем звонке</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Игнорировать режим «Не беспокоить»</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Мигать, даже когда включён режим «Не беспокоить»</string>
+    <string name="flashlight_on_call_rate_title">Частота мигания</string>
+    <string name="flashlight_on_call_rate_value">%1$d Гц</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Отключено"</item>
+        <item>При звонке</item>
+        <item>Когда звонок беззвучный</item>
+        <item>Когда полная тишина (без звонка и вибрации)</item>
+        <item>"Всегда"</item>
+    </string-array>
+</resources>

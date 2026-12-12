@@ -183,4 +183,8 @@
     <string name="hide_developer_status_none">"Awekho ama-app akhethiwe"</string>
     <string name="hide_developer_status_empty">Khetha izinhlelo zokusebenza ezenqaba ukusebenza uma izinketho zesishothi noma ukulungisa kwe-USB kuvulekile</string>
     <string name="hide_developer_status_clear">Sula</string>
+    <string name="ts_import_keybox_summary">Ngenisa ifayela le-XML le-keybox, noma khipha elinye ku-capture</string>
+    <string name="ts_keybox_extract_failed">Ayikwazanga ukufunda i-keybox kulelo fayela: %s</string>
+    <string name="ts_auto_target">Engeza izinhlelo zokusebenza ezisha ngokuzenzakalelayo</string>
+    <string name="ts_auto_target_summary">Engeza izinhlelo zokusebenza ezifakiwe ngokuzenzakalelayo kuhlu lwamathagethi. Izitolo, amathuluzi we-root nesistimu kanye nabaxhumi be-proxy bagxilwa njalo.</string>
 </resources>

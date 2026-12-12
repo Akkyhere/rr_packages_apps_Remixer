@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Да се рестартира ли заключеният екран?</string>
     <string name="clock_faces_restart_message">При превключване между системния часовник и персонализираните стилове SystemUI се рестартира. Екранът за секунда потъмнява.</string>
     <string name="clock_faces_note">Визуализациите се изчертават от SystemUI върху тапета на заключения екран. Цветът, размерът и позицията се променят веднага на заключения екран.</string>
+    <string name="clock_faces_grid">Мрежови часовници</string>
+    <string name="clock_faces_grid_tower">Датата над една висока линия.</string>
+    <string name="clock_faces_grid_pillar">Час над минути. Минутите вземат втория цвят.</string>
+    <string name="clock_faces_grid_stagger">Четири цифри, като двойката вдясно е с 46 dp по-високо.</string>
+    <string name="clock_faces_grid_block">Като Tower без двоеточие и с квадратни ъгли.</string>
+    <string name="clock_faces_grid_gala">Часове над минути с широки serif цифри.</string>
+    <string name="clock_faces_grid_column">Четири подредени цифри с датата по средата.</string>
+    <string name="clock_faces_grid_marquee">Датата над голям центриран час.</string>
+    <string name="clock_faces_grid_ledger">Дата, информационен ред и час, всички на един ръб.</string>
+    <string name="clock_faces_grid_stack">Час над минути на един ръб.</string>
+    <string name="clock_faces_grid_ticker">Един ред: час, ден и информация, голяма светла дата.</string>
+    <string name="clock_faces_grid_card">Ден и информация, после часът, след това голяма дата.</string>
+    <string name="clock_faces_color_hue">"Нюанс"</string>
+    <string name="clock_faces_brightness">"Яркост"</string>
+    <string name="clock_faces_brightness_value">Яркост · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Текст</string>
+    <string name="clock_faces_weight">Дебелина</string>
+    <string name="clock_faces_weight_value">Дебелина · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Дебелина · Собствена на шрифта</string>
+    <string name="clock_faces_weight_drawn">Дебелината задава ширината на линиите на нарисуваните цифри.</string>
+    <string name="clock_faces_typeface">Шрифт</string>
+    <string name="clock_faces_grid_size_hint">Колони × редове в мрежата на заключения екран</string>
+    <string name="clock_faces_grid_position">Позиция</string>
+    <string name="clock_faces_grid_left">"Ляво"</string>
+    <string name="clock_faces_grid_center">Център</string>
+    <string name="clock_faces_grid_right">"Дясно"</string>
+    <string name="clock_faces_info">Информационен ред</string>
+    <string name="clock_faces_info_off">"Изкл."</string>
+    <string name="clock_faces_info_own">Вашият текст</string>
+    <string name="clock_faces_info_countdown">Обратно броене</string>
+    <string name="clock_faces_info_text">Текст</string>
+    <string name="clock_faces_info_text_empty">Докоснете, за да напишете ред под часовника</string>
+    <string name="clock_faces_info_label">Етикет</string>
+    <string name="clock_faces_info_label_empty">"Няма"</string>
+    <string name="clock_faces_info_date">"Дата"</string>
+    <string name="clock_faces_info_date_empty">Изберете деня, до който да броите</string>
+    <string name="clock_faces_give_way">Оставете място за известия</string>
+    <string name="clock_faces_give_way_summary">Се свива, докато се показват известия или медийният плейър, и плавно преминава към постоянния дисплей</string>
+    <string name="clock_faces_give_way_size">Размер с известия</string>
+    <string name="clock_faces_give_way_size_value">Размер с известия · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Мрежовите часовници преминават към следващия по-малък размер, когато има такъв.</string>
+    <string name="clock_faces_aod_title">Облик на постоянния дисплей</string>
+    <string name="clock_faces_aod_same">Същият като на заключения екран</string>
+    <string name="clock_faces_aod_same_desc">Вашият облик на заключен екран, както го рисува постоянният дисплей</string>
+    <string name="clock_faces_aod_system">Системният часовник запазва собствения си вид за постоянния дисплей. Изберете персонализиран облик в Облици на часовника, за да го използвате тук.</string>
+    <string name="clock_faces_aod_note">Всеки облик се рисува така, както го показва постоянният дисплей: бял и леко притъмнен. Размерът, позицията, дебелината и информационният ред идват от Облици на часовника. Обликът се сменя, когато екранът премине в постоянния дисплей, и се връща при събуждане.</string>
 </resources>

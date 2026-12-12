@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">Hurtigskift</string>
+    <string name="quick_switch_intro">Din startskærm og dine seneste apps kommer fra én launcher ad gangen.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"I brug"</string>
+    <string name="quick_switch_selected">"Valgt"</string>
+    <string name="quick_switch_double_tap_title">Dobbeltryk for at sove</string>
+    <string name="quick_switch_double_tap_summary">På tomt område på startskærmen</string>
+    <string name="quick_switch_hide_pill_title">Skjul bevægelseslinjen</string>
+    <string name="quick_switch_foot">Hver launcher har sin egen startskærm. Neon-ikoner samt Slim- og Spin-oversigten bliver hos RR Launcher.</string>
+    <string name="quick_switch_restart_into">Genstart og brug <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Skift til <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Telefonen genstarter sit system for at skifte. Åbne apps lukkes. Din <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g>-startskærm gemmes, til du vender tilbage.</string>
+    <string name="quick_switch_confirm_restart">"Genstart"</string>
+</resources>

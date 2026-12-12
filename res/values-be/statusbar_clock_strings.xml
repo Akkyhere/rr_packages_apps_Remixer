@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline побач з гадзінай</string>
     <string name="sb_clock_flatline_summary">Лінія пульсу RR унутры пліткі: б\'ецца ў такт музыцы, скача пры новым апавяшчэнні</string>
+    <string name="sb_privacy_indicators_category">Індыкатары прыватнасці</string>
+    <string name="sb_mic_camera_indicator_title">Індыкатар мікрафона і камеры</string>
+    <string name="sb_mic_camera_indicator_summary">Паказваць індыкатар, калі праграма выкарыстоўвае мікрафон або камеру</string>
+    <string name="sb_location_indicator_title">Індыкатар месцазнаходжання</string>
+    <string name="sb_location_indicator_summary">Паказваць індыкатар, калі праграма выкарыстоўвае месцазнаходжанне</string>
+    <string name="sb_projection_indicator_title">Індыкатар сумеснага доступу да экрана</string>
+    <string name="sb_projection_indicator_summary">Паказваць індыкатар, калі экран перадаецца або запісваецца</string>
 </resources>

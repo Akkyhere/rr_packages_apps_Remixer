@@ -107,4 +107,11 @@
     <string name="now_bar_pin_change">"Thay đổi"</string>
     <string name="now_bar_glance_settings">Cài đặt ứng dụng Google</string>
     <string name="now_bar_glance_settings_summary">Nơi thiết lập At a Glance và Thể thao, khi ứng dụng Google cung cấp trên thiết bị này</string>
+    <string name="now_bar_modes">Không làm phiền và chế độ</string>
+    <string name="now_bar_modes_summary">Chế độ đang bật và thời gian kết thúc</string>
+    <string name="now_bar_above_fingerprint">Phía trên cảm biến vân tay</string>
+    <string name="now_bar_above_fingerprint_summary">Giữ thanh trạng thái thoáng, không che biểu tượng vân tay</string>
+    <string name="now_bar_show_activities">Hoạt động</string>
+    <string name="now_bar_show_live">Trực tiếp</string>
+    <string name="now_bar_show_device">"Thiết bị"</string>
 </resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">ប្ដូរយ៉ាងឆាប់</string>
+    <string name="quick_switch_intro">អេក្រង់ដើម និងថ្មីៗរបស់អ្នកមកពី Launcher តែមួយក្នុងមួយពេល។</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"កំពុង​ប្រើ"</string>
+    <string name="quick_switch_selected">"បានជ្រើសរើស"</string>
+    <string name="quick_switch_double_tap_title">ចុចពីរដងដើម្បីដេក</string>
+    <string name="quick_switch_double_tap_summary">នៅចន្លោះទំនេរនៃអេក្រង់ដើម</string>
+    <string name="quick_switch_hide_pill_title">លាក់របារចលនា</string>
+    <string name="quick_switch_foot">Launcher នីមួយៗរក្សាអេក្រង់ដើមរបស់ខ្លួន។ រូបតំណាងនីអុង ថ្មីៗ Slim និង Spin នៅជាមួយ RR Launcher។</string>
+    <string name="quick_switch_restart_into">ចាប់ផ្ដើមឡើងវិញ ហើយប្រើ <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">ប្ដូរទៅ <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">ទូរស័ព្ទចាប់ផ្ដើមប្រព័ន្ធឡើងវិញដើម្បីប្ដូរ។ កម្មវិធីដែលបើកនឹងបិទ។ អេក្រង់ដើម <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> របស់អ្នកនឹងត្រូវរក្សាទុកសម្រាប់ពេលអ្នកត្រឡប់មកវិញ។</string>
+    <string name="quick_switch_confirm_restart">"ចាប់ផ្ដើមឡើងវិញ"</string>
+</resources>

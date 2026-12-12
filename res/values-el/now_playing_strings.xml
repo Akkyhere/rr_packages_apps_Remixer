@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="remixer_now_playing_icon">"Εικονίδιο"</string>
+    <string name="remixer_now_playing_pixel">Pixel 2026</string>
+    <string name="remixer_now_playing_pixel_tag">Pixel 11</string>
+    <string name="remixer_now_playing_classic">Κλασικό Pixel</string>
+    <string name="remixer_now_playing_classic_tag">Παλαιότερα Pixel</string>
+    <string name="remixer_now_playing_art">Εξώφυλλο άλμπουμ</string>
+    <string name="remixer_now_playing_art_tag">Το εξώφυλλο του τραγουδιού</string>
+    <string name="remixer_now_playing_island">Το Island το χρησιμοποιεί επίσης</string>
+    <string name="remixer_now_playing_island_summary">Το στοιχείο της γραμμής και η εικόνα της κάρτας</string>
+    <string name="remixer_now_playing_note">Το εξώφυλλο του άλμπουμ εμφανίζεται λίγο μετά από κάθε αντιστοίχιση. Μέχρι να εμφανιστεί, ή όταν ένα τραγούδι δεν έχει εξώφυλλο, εμφανίζεται το εικονίδιο Pixel 2026.</string>
+</resources>

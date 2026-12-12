@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Өшпейтін экран"</string>
+    <string name="aod_mode">Қашан көрсетіледі</string>
+    <string name="aod_mode_settings">Параметрлерде орнатылғандай</string>
+    <string name="aod_mode_all_day">Күні бойы</string>
+    <string name="aod_mode_scheduled">"Жоспарланған"</string>
+    <string name="aod_mode_tap_lift">Басу немесе көтеру</string>
+    <string name="aod_mode_notifications">Тек жаңа хабарландырулар</string>
+    <string name="aod_mode_scheduled_window">Жоспарланған · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Басталады</string>
+    <string name="aod_to">Аяқталады</string>
+    <string name="aod_face">"Бет"</string>
+    <string name="aod_minmode_title">Минималды үнемі қосулы режим</string>
+    <string name="aod_minmode_summary">Google Maps сияқты қолдау көрсетілетін қолданбаларға үнемі қосулы экранның орнына аз қуатты экранды көрсетуге рұқсат беру</string>
+    <string name="aod_footer">Күні бойы, Басу немесе көтеру және Тек жаңа хабарландырулар үнемі қосулы экран параметрлерін бір рет қана өзгертеді; кейін Параметрлерде өзгертуге болады. Жоспарланған режим басталғанда экранды келесі өшкен сәттен бастап қосады, ал аяқталғанда өшіреді. Түнгі үстел іске қосылған немесе Батарея үнемдеу үнемі қосулы экранды кідіртсе, ол күтеді.</string>
+</resources>

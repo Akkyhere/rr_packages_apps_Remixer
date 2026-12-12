@@ -3,4 +3,23 @@
     <string name="volume_page_title">Панел за јачина на звук</string>
     <string name="volume_page_summary">Неон, стакло, пилула или класичен RR</string>
     <string name="volume_timeout_title">Скриј по</string>
+    <string name="volume_previous">Претходен изглед</string>
+    <string name="volume_next">Следен изглед</string>
+    <string name="volume_try">Пробај</string>
+    <string name="volume_chip_left">"Лево"</string>
+    <string name="volume_chip_ringer">Јачина на ѕвонењето</string>
+    <string name="volume_chip_ticks">Ознаки</string>
+    <string name="volume_chip_percent">Процент</string>
+    <string-array name="volume_style_descriptions">
+        <item>Стандардниот панел</item>
+        <item>Темно, со светлечки акцентен раб</item>
+        <item>Матирано и провидно</item>
+        <item>Една широка лента што ја влечете, без рачка</item>
+        <item>На врвот, со акцентна лента</item>
+        <item>Како брзите поставки Bento</item>
+        <item>Како брзите поставки Shapes</item>
+        <item>Тенки контури и линиски икони</item>
+        <item>Ѕвонење и лизгачи во две нијанси</item>
+        <item>Цврсто, со меки контури</item>
+    </string-array>
 </resources>

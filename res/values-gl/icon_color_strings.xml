@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Cores das iconas</string>
+    <string name="icon_colors_default">"Predeterminado"</string>
+    <string name="icon_colors_accent">Acento</string>
+    <string name="icon_colors_custom">Personalizado</string>
+    <string name="icon_colors_wallpaper">"Fondo de pantalla"</string>
+    <string name="icon_colors_app">Aplicación en branco</string>
+    <string name="icon_colors_lock">"Pantalla de bloqueo"</string>
+    <string name="icon_colors_lock_summary">Iconas, nome da operadora e batería na pantalla de bloqueo</string>
+    <string name="icon_colors_shade">Cabeceira do panel</string>
+    <string name="icon_colors_shade_summary">Reloxo, iconas e batería por riba da Configuración rápida</string>
+    <string name="icon_colors_warnings">Avisos da batería</string>
+    <string name="icon_colors_warnings_summary">Verde ao cargar, vermello con batería baixa, ámbar con aforro</string>
+    <string name="icon_colors_hue">"Tonalidade"</string>
+    <string name="icon_colors_pick">Escoller calquera cor</string>
+    <string name="icon_colors_pick_summary">Funciona calquera cor. As barras claras e escuras reciben cada unha un ton dela que segue sendo fácil de ler.</string>
+    <string name="icon_colors_parts">Colorear estas</string>
+    <string name="icon_colors_clock">"Reloxo"</string>
+    <string name="icon_colors_notifications">"Notificacións"</string>
+    <string name="icon_colors_signal">Sinal móbil</string>
+    <string name="icon_colors_wifi">"Wifi"</string>
+    <string name="icon_colors_battery">"Batería"</string>
+    <string name="icon_colors_other">Outras iconas</string>
+    <string name="icon_colors_traffic">Tráfico de rede</string>
+    <string name="icon_colors_note">Aplícase en directo, sen reiniciar a IU do sistema. A sinal e o Wi-Fi conservan o estilo escollido en Iconas de sinal e Wi-Fi.</string>
+</resources>

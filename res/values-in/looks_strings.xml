@@ -71,4 +71,8 @@
         <item>Tampilan berbeda setiap membuka kunci</item>
         <item>Tampilan berbeda setiap hari</item>
     </string-array>
+    <string name="looks_rename">"Ganti nama"</string>
+    <string name="looks_part_shortcuts">Pintasan layar kunci</string>
+    <string name="looks_shortcuts_swipe">Geser ke atas atau tekan lama untuk menggunakan</string>
+    <string name="looks_shortcuts_hold">Tekan lama untuk menggunakan</string>
 </resources>

@@ -3,4 +3,23 @@
     <string name="volume_page_title">לוח עוצמת קול</string>
     <string name="volume_page_summary">ניאון, זכוכית, כדור או RR קלאסי</string>
     <string name="volume_timeout_title">הסתר אחרי</string>
+    <string name="volume_previous">המראה הקודם</string>
+    <string name="volume_next">המראה הבא</string>
+    <string name="volume_try">נסה את זה</string>
+    <string name="volume_chip_left">"שמאל"</string>
+    <string name="volume_chip_ringer">צלצול</string>
+    <string name="volume_chip_ticks">סימונים</string>
+    <string name="volume_chip_percent">אחוזים</string>
+    <string-array name="volume_style_descriptions">
+        <item>הלוח המקורי</item>
+        <item>כהה, עם מתאר הדגשה זוהר</item>
+        <item>מכווץ ושקוף</item>
+        <item>כדור רחב אחד שאפשר לגרור, ללא ידית</item>
+        <item>לאורך החלק העליון, עם פס הדגשה</item>
+        <item>תואם להגדרות המהירות של Bento</item>
+        <item>תואם להגדרות המהירות של Shapes</item>
+        <item>מתארים דקים וסמלי קו</item>
+        <item>עוצמת הצלצול והמחוונים בשתי גוונים</item>
+        <item>מלא, עם מתארים רכים</item>
+    </string-array>
 </resources>

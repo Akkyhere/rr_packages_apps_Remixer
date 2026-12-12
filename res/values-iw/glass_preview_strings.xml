@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"טפט"</string>
+    <string name="glass_preview_background_light">בהיר</string>
+    <string name="glass_preview_background_lines">קווים</string>
+    <string name="glass_preview_buttons">מקשים</string>
+    <string name="glass_preview_panels">"חלוניות"</string>
+    <string name="glass_preview_now_playing">"מציג כעת"</string>
+    <string name="glass_preview_tile_internet">"אינטרנט"</string>
+    <string name="glass_preview_channel">תצוגה מקדימה של Liquid Glass</string>
+    <string name="glass_preview_sample_text">זוהי התראה לדוגמה</string>
+    <string name="glass_melt_try_title">נסה להמיס</string>
+    <string name="glass_melt_try_hint">גרור את הטיפות זו לתוך זו. לחזרה בסיום</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Үргэлж дэлгэцэд байх"</string>
+    <string name="aod_mode">Хэзээ харагдах вэ</string>
+    <string name="aod_mode_settings">Тохиргоонд заасны дагуу</string>
+    <string name="aod_mode_all_day">Өдөржин</string>
+    <string name="aod_mode_scheduled">"Хуваарьт"</string>
+    <string name="aod_mode_tap_lift">Товш эсвэл өргө</string>
+    <string name="aod_mode_notifications">Зөвхөн шинэ мэдэгдэл</string>
+    <string name="aod_mode_scheduled_window">Товлосон · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Эхлэх</string>
+    <string name="aod_to">Дуусах</string>
+    <string name="aod_face">"Царай"</string>
+    <string name="aod_minmode_title">Хамгийн бага байнгын горим</string>
+    <string name="aod_minmode_summary">Google Maps зэрэг дэмжигдсэн аппуудад байнга асаалттай дэлгэцийн оронд бага эрчим хүчний дэлгэц харуулахыг зөвшөөрнө</string>
+    <string name="aod_footer">Бүх өдөр, Товших эсвэл өргөх ба Шинэ мэдэгдэл нь байнга асаалттай дэлгэцийн тохиргоог зөвхөн нэг удаа өөрчилнө; дараа нь Тохиргоонд өөрчилж болно. Төлөвлөсөн нь эхлэх үед байнга асаалттай дэлгэцийг асааж, дараагийн дэлгэц унтарснаас эхлэн, төгсгөлд унтраана. Nightstand ажиллаж байх эсвэл Батарейг хэмнэгч байнга асаалттай дэлгэцийг түр зогсоох үед хүлээнэ.</string>
+</resources>

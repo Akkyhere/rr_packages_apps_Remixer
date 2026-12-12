@@ -3,4 +3,23 @@
     <string name="volume_page_title">Volume panel</string>
     <string name="volume_page_summary">Neon, Salamin, Pill, o Classic RR</string>
     <string name="volume_timeout_title">Itago pagkatapos ng</string>
+    <string name="volume_previous">Nakaraang look</string>
+    <string name="volume_next">Susunod na look</string>
+    <string name="volume_try">Subukan</string>
+    <string name="volume_chip_left">"Kaliwa"</string>
+    <string name="volume_chip_ringer">Ringer</string>
+    <string name="volume_chip_ticks">Mga tick</string>
+    <string name="volume_chip_percent">Porsyento</string>
+    <string-array name="volume_style_descriptions">
+        <item>Ang stock na panel</item>
+        <item>Madilim, may kumikinang na accent na outline</item>
+        <item>Frosted at may transparency</item>
+        <item>Isang malapad na pill na maaari mong i-drag, walang handle</item>
+        <item>Sa itaas, may accent bar</item>
+        <item>Tugma sa Bento quick settings</item>
+        <item>Tugma sa Shapes quick settings</item>
+        <item>Manipis na outline at line icon</item>
+        <item>Ringer at mga slider sa dalawang shade</item>
+        <item>Solid, may malambot na outline</item>
+    </string-array>
 </resources>

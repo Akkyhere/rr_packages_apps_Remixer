@@ -69,4 +69,8 @@
         <item>Citu skatu katrā atbloķēšanas reizē</item>
         <item>Citu skatu katru dienu</item>
     </string-array>
+    <string name="looks_rename">"Pārdēvēt"</string>
+    <string name="looks_part_shortcuts">Bloķēšanas ekrāna saīsnes</string>
+    <string name="looks_shortcuts_swipe">Velciet augšup vai turiet nospiestu, lai izmantotu</string>
+    <string name="looks_shortcuts_hold">Turiet nospiestu, lai izmantotu</string>
 </resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Isibonisi esihlala sivulekile"</string>
+    <string name="aod_mode">Lapho ikhombisa</string>
+    <string name="aod_mode_settings">Njengoba kusethwe kuMasethingi</string>
+    <string name="aod_mode_all_day">"Usuku Lonke"</string>
+    <string name="aod_mode_scheduled">"Kushejuliwe"</string>
+    <string name="aod_mode_tap_lift">Thepha noma uphakamise</string>
+    <string name="aod_mode_notifications">Izaziso ezintsha kuphela</string>
+    <string name="aod_mode_scheduled_window">Ihlelelwe · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Iqala</string>
+    <string name="aod_to">Iphela</string>
+    <string name="aod_face">"Ubuso"</string>
+    <string name="aod_minmode_title">Imodi encane ye-always-on</string>
+    <string name="aod_minmode_summary">Vumela izinhlelo zokusebenza ezisekelwayo njengeGoogle Maps ukuthi zibonise isikrini esisebenzisa amandla amancane esikhundleni sesikrini esihlala sivulekile</string>
+    <string name="aod_footer">Yonke imini, Thinta noma phakamisa kanye Izaziso ezintsha kuphela kushintsha izilungiselelo zesikrini esihlala sivulekile kanye; ungazishintsha kuMasethingi kamuva. Okuhlelelwe kuvula isikrini esihlala sivulekile ekuqaleni, kusukela ekukhanyeni okulandelayo lapho isikrini sivala, bese kuyacisha ekupheleni. Ilinda uma i-Nightstand isebenza noma Isilondolozi sebhethri simisa isikrini esihlala sivulekile.</string>
+</resources>

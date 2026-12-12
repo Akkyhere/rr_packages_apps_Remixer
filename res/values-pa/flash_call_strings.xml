@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"ਇਨਕਮਿੰਗ ਕਾਲਾਂ"</string>
+    <string name="flashlight_on_call_title">ਆਉਂਦੀ ਕਾਲ ʼਤੇ ਫਲੈਸ਼ਲਾਈਟ ਝਪਕਾਓ</string>
+    <string name="flashlight_on_call_ignore_dnd_title">ਪਰੇਸ਼ਾਨ ਨਾ ਕਰੋ ਨੂੰ ਅਣਡਿੱਠਾ ਕਰੋ</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">ਪਰੇਸ਼ਾਨ ਨਾ ਕਰੋ ਕਿਰਿਆਸ਼ੀਲ ਹੋਣ ʼਤੇ ਵੀ ਝਪਕਾਓ</string>
+    <string name="flashlight_on_call_rate_title">ਝਪਕਣ ਦੀ ਦਰ</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"ਬੰਦ ਕੀਤਾ ਗਿਆ"</item>
+        <item>ਘੰਟੀ ਵੱਜਣ ਸਮੇਂ</item>
+        <item>ਰਿੰਗਰ ਚੁੱਪ ਹੋਣ ਸਮੇਂ</item>
+        <item>ਪੂਰੀ ਤਰ੍ਹਾਂ ਚੁੱਪ ਹੋਣ ਸਮੇਂ (ਨਾ ਰਿੰਗਰ ਨਾ ਵਾਈਬ੍ਰੇਸ਼ਨ)</item>
+        <item>"ਹਮੇਸ਼ਾਂ"</item>
+    </string-array>
+</resources>

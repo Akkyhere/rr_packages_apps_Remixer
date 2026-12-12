@@ -107,4 +107,11 @@
     <string name="now_bar_show_page_summary">音乐和视频、计时器、通话等</string>
     <string name="now_bar_where">其他位置</string>
     <string name="now_bar_pin_change">"更改"</string>
+    <string name="now_bar_modes">勿扰和模式</string>
+    <string name="now_bar_modes_summary">当前已开启的模式及其结束时间</string>
+    <string name="now_bar_above_fingerprint">位于指纹传感器上方</string>
+    <string name="now_bar_above_fingerprint_summary">让状态栏避开指纹图标</string>
+    <string name="now_bar_show_activities">活动</string>
+    <string name="now_bar_show_live">实时</string>
+    <string name="now_bar_show_device">"设备"</string>
 </resources>

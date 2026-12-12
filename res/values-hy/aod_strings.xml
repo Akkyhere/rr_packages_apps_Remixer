@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"Մշտապես ակտիվ էկրան"</string>
+    <string name="aod_mode">Երբ է ցուցադրվում</string>
+    <string name="aod_mode_settings">Ինչպես է սահմանված Կարգավորումներում</string>
+    <string name="aod_mode_all_day">Ամբողջ օրը</string>
+    <string name="aod_mode_scheduled">"Պլանավորված"</string>
+    <string name="aod_mode_tap_lift">Հպում կամ բարձրացում</string>
+    <string name="aod_mode_notifications">New notifications only</string>
+    <string name="aod_mode_scheduled_window">Scheduled · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">Սկսվում է</string>
+    <string name="aod_to">Ավարտվում է</string>
+    <string name="aod_face">"Դեմք"</string>
+    <string name="aod_minmode_title">Minimal always-on mode</string>
+    <string name="aod_minmode_summary">Թույլատրել աջակցվող հավելվածներին, օրինակ՝ Google Maps-ին, ցույց տալ ցածր էներգիայի էկրան՝ մշտապես միացված էկրանի փոխարեն</string>
+    <string name="aod_footer">Ամբողջ օրը, Հպել կամ բարձրացնել և Միայն նոր ծանուցումներ փոխում են մշտապես միացված էկրանի կարգավորումները միայն մեկ անգամ․ հետագայում կարող եք փոխել դրանք Կարգավորումներում։ Ժամանակացույց-ը միացնում է մշտապես միացված էկրանը սկզբում, էկրանը անջատվելուց հետո հաջորդ անգամից, և անջատում՝ վերջում։ Այն սպասում է, երբ աշխատում է Գիշերային ռեժիմը կամ Մարտկոցի խնայումը դադարեցնում է մշտապես միացված էկրանը։</string>
+</resources>

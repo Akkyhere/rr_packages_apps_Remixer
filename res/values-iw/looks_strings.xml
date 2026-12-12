@@ -73,4 +73,8 @@
         <item>Look אחר בכל פתיחת נעילה</item>
         <item>Look אחר בכל יום</item>
     </string-array>
+    <string name="looks_rename">"שינוי שם"</string>
+    <string name="looks_part_shortcuts">קיצורים במסך הנעילה</string>
+    <string name="looks_shortcuts_swipe">החלק למעלה או לחץ לחיצה ארוכה לשימוש</string>
+    <string name="looks_shortcuts_hold">לחיצה ארוכה לשימוש</string>
 </resources>

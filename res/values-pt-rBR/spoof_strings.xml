@@ -186,4 +186,8 @@
     <string name="hide_developer_status_none">"Nenhum app selecionado"</string>
     <string name="hide_developer_status_empty">Escolha os apps que não funcionam enquanto as opções do desenvolvedor ou a depuração USB estão ativadas</string>
     <string name="hide_developer_status_clear">Limpar</string>
+    <string name="ts_import_keybox_summary">Importe um arquivo XML de keybox ou extraia um de uma captura</string>
+    <string name="ts_keybox_extract_failed">Não foi possível ler uma keybox desse arquivo: %s</string>
+    <string name="ts_auto_target">Adicionar novos aplicativos automaticamente</string>
+    <string name="ts_auto_target_summary">Adicione automaticamente à lista de destino os aplicativos recém-instalados. Lojas, ferramentas de root e de sistema, bem como clientes de proxy, são sempre ignorados.</string>
 </resources>

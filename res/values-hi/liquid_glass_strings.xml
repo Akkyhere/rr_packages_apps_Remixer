@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">बैटरी सेवर में सॉलिड</string>
     <string name="liquid_glass_battery_saver_summary">बैटरी सेवर चालू होने पर ग्लास बंद कर देता है</string>
     <string name="liquid_glass_footer">फ़ोन बहुत गर्म होने पर भी ग्लास बंद हो जाता है।</string>
+    <string name="liquid_glass_island_title">RR आइलैंड</string>
+    <string name="liquid_glass_island_summary">पिल और उसके कार्ड, जब आइलैंड का रूप ग्लास हो</string>
+    <string name="liquid_glass_folders_title">होम स्क्रीन फ़ोल्डर</string>
+    <string name="liquid_glass_folders_summary">खुले होने पर फ़ोल्डर</string>
+    <string name="liquid_glass_folder_cards_title">होम स्क्रीन फ़ोल्डर कार्ड</string>
+    <string name="liquid_glass_folder_cards_summary">होम स्क्रीन और डॉक पर बंद फ़ोल्डर</string>
+    <string name="liquid_glass_folder_cards_category">फ़ोल्डर कार्ड</string>
+    <string name="liquid_glass_folder_card_opacity_title">अपारदर्शिता</string>
+    <string name="liquid_glass_folder_card_opacity_summary">कार्ड वॉलपेपर को कितना ढकें, ग्लास के साथ या उसके बिना</string>
 </resources>

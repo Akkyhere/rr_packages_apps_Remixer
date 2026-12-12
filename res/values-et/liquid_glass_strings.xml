@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Tahke akusäästurežiimis</string>
     <string name="liquid_glass_battery_saver_summary">Lülitab klaasi välja, kui akusäästja on sees</string>
     <string name="liquid_glass_footer">Klaas lülitub välja ka siis, kui telefon on väga kuum.</string>
+    <string name="liquid_glass_island_title">RR-i saar</string>
+    <string name="liquid_glass_island_summary">Pilliriba ja selle kaardid, kui saare välimus on Klaas</string>
+    <string name="liquid_glass_folders_title">Avakuva kaustad</string>
+    <string name="liquid_glass_folders_summary">Kaustad avatuna</string>
+    <string name="liquid_glass_folder_cards_title">Avakuva kaustakaardid</string>
+    <string name="liquid_glass_folder_cards_summary">Suletud kaustad avakuval ja dokis</string>
+    <string name="liquid_glass_folder_cards_category">Kaustakaardid</string>
+    <string name="liquid_glass_folder_card_opacity_title">Läbipaistmatus</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Kui palju kaardid katavad taustapilti, kas klaasiga või ilma</string>
 </resources>

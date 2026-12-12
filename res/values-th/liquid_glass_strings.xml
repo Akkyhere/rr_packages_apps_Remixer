@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">ทึบเมื่อเปิดโหมดประหยัดแบตเตอรี่</string>
     <string name="liquid_glass_battery_saver_summary">ปิดกระจกขณะเปิดโหมดประหยัดแบตเตอรี่</string>
     <string name="liquid_glass_footer">กระจกจะปิดด้วยเมื่อโทรศัพท์ร้อนจัด</string>
+    <string name="liquid_glass_island_title">ไอแลนด์ RR</string>
+    <string name="liquid_glass_island_summary">แถบและการ์ดของแถบ เมื่อรูปลักษณ์ของไอแลนด์เป็น Glass</string>
+    <string name="liquid_glass_folders_title">โฟลเดอร์บนหน้าจอหลัก</string>
+    <string name="liquid_glass_folders_summary">โฟลเดอร์ขณะเปิดอยู่</string>
+    <string name="liquid_glass_folder_cards_title">การ์ดโฟลเดอร์บนหน้าจอหลัก</string>
+    <string name="liquid_glass_folder_cards_summary">โฟลเดอร์ที่ปิดอยู่บนหน้าจอหลักและแถบด็อก</string>
+    <string name="liquid_glass_folder_cards_category">การ์ดโฟลเดอร์</string>
+    <string name="liquid_glass_folder_card_opacity_title">ความทึบ</string>
+    <string name="liquid_glass_folder_card_opacity_summary">การ์ดปิดวอลเปเปอร์มากน้อยเพียงใด ทั้งแบบมีหรือไม่มีกระจก</string>
 </resources>

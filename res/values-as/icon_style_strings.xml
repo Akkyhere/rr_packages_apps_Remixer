@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">সংকেত আৰু Wi-Fi আইকন</string>
+    <string name="remixer_signal_icon">মোবাইল সংকেত</string>
+    <string name="remixer_wifi_icon">"ৱাই-ফাই"</string>
+    <string name="remixer_icon_deck_signal">সংকেত</string>
+    <string name="remixer_icon_style_stock">ষ্টক</string>
+    <string name="remixer_icon_style_signal_deck">সংকেতৰ ডেক</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi ডেক</string>
+    <string name="remixer_icon_style_deck_description">%1$s ডেক: %2$s</string>
+    <string name="remixer_icon_style_previous">পূৰ্বৰ শৈলী</string>
+    <string name="remixer_icon_style_next">পৰৱৰ্তী শৈলী</string>
+    <string name="remixer_icon_style_matched">মিল থকা যোৰ</string>
+    <string name="remixer_icon_style_mixed">মিশ্ৰণ আৰু মিল</string>
+    <string name="remixer_icon_style_link">সংকেত আৰু Wi-Fi মিলাই ৰাখক</string>
+    <string name="remixer_icon_style_unlink">সংকেত আৰু Wi-Fi শৈলী মিশ্ৰিত কৰক</string>
+    <string name="remixer_icon_style_level">শক্তি %1$d</string>
+    <string name="remixer_icon_style_weaker">দুৰ্বল সংকেত</string>
+    <string name="remixer_icon_style_stronger">শক্তিশালী সংকেত</string>
+    <string name="remixer_icon_style_no_internet">ইন্টাৰনেট নথকা দেখুৱাওক</string>
+    <string name="remixer_icon_style_apply">"প্ৰয়োগ কৰক"</string>
+    <string name="remixer_icon_style_applied">প্ৰয়োগ কৰা হ\'ল</string>
+    <string name="remixer_icon_style_restart_title">System UI পুনৰ আৰম্ভ কৰিবনে?</string>
+    <string name="remixer_icon_style_restart_message">নতুন আইকন লোড কৰিবলৈ স্থিতি দণ্ড পুনৰ আৰম্ভ হ\'ব।</string>
+    <string name="remixer_icon_style_sims_title">পৃথক SIM আইকন</string>
+    <string name="remixer_icon_style_sims_summary">Android-ৰ একত্ৰিত আইকনৰ সলনি, প্ৰতিটো SIMএ আপোনাৰ শৈলীত নিজা আইকন পায়</string>
+    <string name="remixer_icon_style_restart">"ৰিষ্টাৰ্ট কৰক"</string>
+    <string name="remixer_icon_style_failed">আইকন সলনি কৰিব পৰা নগ\'ল</string>
+</resources>

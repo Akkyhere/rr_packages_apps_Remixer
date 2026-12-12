@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"‏תצוגה תמידית (AOD)"</string>
+    <string name="aod_mode">מתי מוצג</string>
+    <string name="aod_mode_settings">כמו שמוגדר בהגדרות</string>
+    <string name="aod_mode_all_day">"כל היום"</string>
+    <string name="aod_mode_scheduled">"מתוזמנת"</string>
+    <string name="aod_mode_tap_lift">הקשה או הרמה</string>
+    <string name="aod_mode_notifications">התראות חדשות בלבד</string>
+    <string name="aod_mode_scheduled_window">מתוזמן · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">התחלה</string>
+    <string name="aod_to">סיום</string>
+    <string name="aod_face">"זיהוי הפנים"</string>
+    <string name="aod_minmode_title">מצב מינימלי תמיד פעיל</string>
+    <string name="aod_minmode_summary">מאפשר לאפליקציות נתמכות כמו Google Maps להציג מסך חסכוני במקום התצוגה התמידית</string>
+    <string name="aod_footer">כל היום, הקשה או הרמה והתראות חדשות בלבד משנים את הגדרות התצוגה התמידית פעם אחת; אפשר לשנות אותן בהגדרות בהמשך. מתוזמן מפעיל את התצוגה התמידית בתחילת הזמן, מהפעם הבאה שהמסך כבה, וכבה בסופו. היא ממתינה בזמן שנא לא להפריע פועל, או כשחיסכון בסוללה משהה את התצוגה התמידית.</string>
+</resources>

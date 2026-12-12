@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">სიგნალისა და Wi-Fi ხატულები</string>
+    <string name="remixer_signal_icon">მობილური სიგნალი</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">სიგნალი</string>
+    <string name="remixer_icon_style_stock">სტანდარტული</string>
+    <string name="remixer_icon_style_signal_deck">სიგნალის დასტა</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi დასტა</string>
+    <string name="remixer_icon_style_deck_description">%1$s-ის დასტა: %2$s</string>
+    <string name="remixer_icon_style_previous">წინა სტილი</string>
+    <string name="remixer_icon_style_next">შემდეგი სტილი</string>
+    <string name="remixer_icon_style_matched">შესაბამისი წყვილი</string>
+    <string name="remixer_icon_style_mixed">შერევა და შეხამება</string>
+    <string name="remixer_icon_style_link">სიგნალისა და Wi-Fi-ის შეხამებულად შენარჩუნება</string>
+    <string name="remixer_icon_style_unlink">სიგნალისა და Wi-Fi-ის სტილების შერევა</string>
+    <string name="remixer_icon_style_level">სიძლიერე %1$d</string>
+    <string name="remixer_icon_style_weaker">სუსტი სიგნალი</string>
+    <string name="remixer_icon_style_stronger">ძლიერი სიგნალი</string>
+    <string name="remixer_icon_style_no_internet">ინტერნეტის გარეშედ ჩვენება</string>
+    <string name="remixer_icon_style_apply">"გამოყენება"</string>
+    <string name="remixer_icon_style_applied">გამოყენებულია</string>
+    <string name="remixer_icon_style_restart_title">გადაიტვირთოს სისტემის UI?</string>
+    <string name="remixer_icon_style_restart_message">სტატუსის ზოლი გადაიტვირთება ახალი ხატულების ჩასატვირთად.</string>
+    <string name="remixer_icon_style_sims_title">SIM-ების ცალკე ხატულები</string>
+    <string name="remixer_icon_style_sims_summary">თითოეულ SIM-ს საკუთარი ხატულა აქვს თქვენს სტილში, Android-ის გაერთიანებული ხატულის ნაცვლად</string>
+    <string name="remixer_icon_style_restart">"გადატვირთვა"</string>
+    <string name="remixer_icon_style_failed">ხატულების შეცვლა ვერ მოხერხდა</string>
+</resources>

@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Keine Apps ausgewählt"</string>
     <string name="hide_developer_status_empty">Apps auswählen, die nicht funktionieren, wenn Entwickleroptionen oder USB-Debugging aktiviert sind</string>
     <string name="hide_developer_status_clear">Löschen</string>
+    <string name="ts_import_keybox_summary">Eine Keybox-XML-Datei importieren oder aus einem Mitschnitt extrahieren</string>
+    <string name="ts_keybox_extract_failed">Aus dieser Datei konnte keine Keybox gelesen werden: %s</string>
+    <string name="ts_auto_target">Neue Apps automatisch hinzufügen</string>
+    <string name="ts_auto_target_summary">Neu installierte Apps werden automatisch zur Zielliste hinzugefügt. Stores, Root- und Systemwerkzeuge sowie Proxy-Clients werden immer übersprungen.</string>
 </resources>

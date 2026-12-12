@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Hulpmiddelenrij</string>
     <string name="sidebar_tools_summary">Screenshot en zaklamp onder je apps</string>
     <string name="sidebar_footer">Het handvat is een dunne lijn in je accentkleur; sleep het om het langs de rand te verplaatsen. Met gebaarnavigatie beslaat het alleen zijn eigen deel van de rand, en terug werkt overal anders.</string>
+    <string name="pie_category_where">Waar het opent</string>
+    <string name="pie_category_look">Look</string>
+    <string name="three_finger_swipe_title">Met drie vingers omlaag vegen</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Geen actie</item>
+        <item>"Screenshot"</item>
+        <item>Gedeeltelijke screenshot</item>
+        <item>"Recente apps"</item>
+        <item>Vorige app</item>
+        <item>"Gesplitst scherm"</item>
+        <item>"Camera openen"</item>
+        <item>Muziek afspelen of pauzeren</item>
+        <item>Beltoonmodus wijzigen</item>
+        <item>"Scherm uitzetten"</item>
+        <item>"Assistent"</item>
+    </string-array>
 </resources>

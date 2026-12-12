@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Meja kerja</string>
+    <string name="workbench_settings_summary">Hingga lima aplikasi terbaru dalam satu layar</string>
+    <string name="workbench_feature">Meja kerja</string>
+    <string name="workbench_feature_summary">Gunakan aplikasi terbaru bersamaan dalam satu layar</string>
+    <string name="workbench_stage_off">Workbench nonaktif</string>
+    <string name="workbench_stage_left">Jalur di sisi kiri</string>
+    <string name="workbench_stage_top">Jalur di atas</string>
+    <string name="workbench_stage_flat">Jendela kecil datar</string>
+    <string name="workbench_stage_clipped">Jendela kecil terpotong</string>
+    <string name="workbench_stage_tilted">Jendela kecil miring</string>
+    <string name="workbench_layout">Tata letak default</string>
+    <string name="workbench_layout_left">Di sebelah kiri</string>
+    <string name="workbench_layout_left_summary">Jendela kecil dalam kolom</string>
+    <string name="workbench_layout_top">Di atas</string>
+    <string name="workbench_layout_top_summary">Jendela kecil dalam baris</string>
+    <string name="workbench_windows">Jendela kecil</string>
+    <string name="workbench_windows_flat">Datar</string>
+    <string name="workbench_windows_clipped">Terpotong</string>
+    <string name="workbench_windows_tilted">Miring</string>
+    <string name="workbench_ways_in">Cara masuk</string>
+    <string name="workbench_recents_menu">Menu terbaru</string>
+    <string name="workbench_recents_menu_summary">Kirim ke workbench lewat menu aplikasi</string>
+    <string name="workbench_tile_title">Kartu setelan cepat</string>
+    <string name="workbench_tile_summary">Kartu Workbench di setelan cepat</string>
+    <string name="workbench_shortcut_title">Pintasan layar utama</string>
+    <string name="workbench_shortcut_summary">Ikon Workbench di layar utama</string>
+    <string name="workbench_shortcut_unavailable">Peluncur ini tidak dapat menyematkan pintasan</string>
+    <string name="workbench_add">Tambahkan</string>
+    <string name="workbench_added">Bertambah</string>
+    <string name="workbench_tile_adding">Menambahkan Workbench ke setelan cepat</string>
+    <string name="workbench_shortcut_off">Workbench nonaktif</string>
+    <string name="workbench_shortcut_request">Pilih tempat untuk pintasan Workbench</string>
+    <string name="workbench_add_failed">Tidak dapat menambahkan cara masuk itu</string>
+    <string name="workbench_save_failed">Tidak dapat menyimpan pengaturan Workbench itu</string>
+</resources>

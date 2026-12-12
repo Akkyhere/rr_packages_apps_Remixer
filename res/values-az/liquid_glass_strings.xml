@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Batareya qənaəti zamanı sabit</string>
     <string name="liquid_glass_battery_saver_summary">Qənaət rejimi aktiv olanda şüşəni söndürür</string>
     <string name="liquid_glass_footer">Telefon çox isinəndə də şüşə söndürülür.</string>
+    <string name="liquid_glass_island_title">RR ada</string>
+    <string name="liquid_glass_island_summary">Ada üslubu Şüşə olduqda həb və onun kartları</string>
+    <string name="liquid_glass_folders_title">Əsas ekran qovluqları</string>
+    <string name="liquid_glass_folders_summary">Açıq olduqda qovluqlar</string>
+    <string name="liquid_glass_folder_cards_title">Əsas ekranda qovluq kartları</string>
+    <string name="liquid_glass_folder_cards_summary">Əsas ekranda və dokda bağlı qovluqlar</string>
+    <string name="liquid_glass_folder_cards_category">Qovluq kartları</string>
+    <string name="liquid_glass_folder_card_opacity_title">Şəffaflıq</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Kartlar divar kağızını nə qədər örtür, şüşə ilə və ya şüşəsiz</string>
 </resources>

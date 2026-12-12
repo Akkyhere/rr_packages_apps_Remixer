@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Şarj animasyonu</string>
+    <string name="charging_animation_summary">Takıldığında bir kez oynatılır</string>
+    <string name="charging_animation_switch">Takıldığında canlandır</string>
+    <string name="charging_previous">Önceki stil</string>
+    <string name="charging_next">Sonraki stil</string>
+    <string name="charging_try">Kilit ekranında dene</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Markalar</string>
+    <string name="charging_tab_roms">Diğer ROM\'lar</string>
+    <string name="charging_apply">"Uygula"</string>
+    <string name="charging_applied">Uygulandı</string>
+    <string name="charging_off">"Kapalı"</string>
+    <string name="charging_off_source">Takıldığında hiçbir şey oynatılmaz</string>
+    <string name="charging_style_rr_neon">Neon canlanması</string>
+    <string name="charging_style_rr_defib">Defibrilatör</string>
+    <string name="charging_style_rr_pulse">Nabız halkası</string>
+    <string name="charging_style_pixel">Pixel dalgası</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">One UI kapsülü</string>
+    <string name="charging_style_hyperos">HyperOS baloncukları</string>
+    <string name="charging_style_originos">OriginOS küresi</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Glyph dalgası</string>
+    <string name="charging_style_bliss_flash">"Flaş"</string>
+    <string name="charging_style_bliss_glow">Parlama nabzı</string>
+    <string name="charging_style_bliss_battery">Pil dolumu</string>
+    <string name="charging_source_rr">RR özgün</string>
+    <string name="charging_source_oneplus">OnePlus · sahne bir taslak gösterir</string>
+    <string name="charging_source_samsung">Samsung stili</string>
+    <string name="charging_source_xiaomi">Xiaomi stili</string>
+    <string name="charging_source_vivo">vivo stili</string>
+    <string name="charging_source_huawei">Huawei stili</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"Hiçbiri"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Normal</string>
+    <string name="charging_speed_fast">Hızlı</string>
+    <string name="charging_speed_super">Süper hızlı</string>
+    <string name="charging_label_normal">"Şarj oluyor"</string>
+    <string name="charging_label_fast">"Hızlı şarj"</string>
+    <string name="charging_label_super">Süper hızlı şarj</string>
+    <string name="charging_effects_title">Kilit ekranı efektleri</string>
+    <string name="charging_effects_switch">Şarj sırasında efektler</string>
+    <string name="charging_effects_off">"Kapalı"</string>
+    <string name="charging_effects_on">Açık · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Lunaris AOSP efektleri · <xliff:g id="number" example="4">%1$d</xliff:g> / <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Şarj oluyor · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Kilit ekranı"</string>
+    <string name="charging_effects_aod">Her zaman açık</string>
+    <string name="charging_effects_color">Renk</string>
+    <string name="charging_effects_green">"Yeşil"</string>
+    <string name="charging_effects_accent">Vurgu</string>
+    <string name="charging_effects_rainbow">Gökkuşağı</string>
+    <string name="charging_effects_opacity">Opaklık</string>
+    <string name="charging_effects_glow">Parlama</string>
+    <string name="charging_effects_image_opacity">Görüntü opaklığı</string>
+    <string name="charging_effects_image_strength">Görüntü akışı</string>
+    <string name="charging_effects_image_n">Görüntü <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Baloncuk akışı</string>
+    <string name="charging_effect_neon">Neon sprey</string>
+    <string name="charging_effect_beams">Işınlar</string>
+    <string name="charging_effect_plasma">"Plazma"</string>
+    <string name="charging_effect_sparks">Kuantum kıvılcımları</string>
+    <string name="charging_effect_nebula">Bulutsu</string>
+    <string name="charging_effect_matrix">Dijital matris</string>
+    <string name="charging_effect_geoflow">Geoakış</string>
+    <string name="charging_effect_image_flow">Görüntü akışı</string>
+    <string name="charging_effect_image_lines">Görüntü çizgileri</string>
+</resources>

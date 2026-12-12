@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="icon_colors_title">Χρώματα εικονιδίων</string>
+    <string name="icon_colors_default">"Προεπιλογή"</string>
+    <string name="icon_colors_accent">Έμφαση</string>
+    <string name="icon_colors_custom">Προσαρμογή</string>
+    <string name="icon_colors_wallpaper">"Ταπετσαρία"</string>
+    <string name="icon_colors_app">Λευκή εφαρμογή</string>
+    <string name="icon_colors_lock">"Οθόνη κλειδώματος"</string>
+    <string name="icon_colors_lock_summary">Εικονίδια, όνομα παρόχου και μπαταρία στην οθόνη κλειδώματος</string>
+    <string name="icon_colors_shade">Κεφαλίδα πίνακα ειδοποιήσεων</string>
+    <string name="icon_colors_shade_summary">Ρολόι, εικονίδια και μπαταρία πάνω από τις Γρήγορες ρυθμίσεις</string>
+    <string name="icon_colors_warnings">Προειδοποιήσεις μπαταρίας</string>
+    <string name="icon_colors_warnings_summary">Πράσινο για φόρτιση, κόκκινο για χαμηλή, κεχριμπαρί για εξοικονόμηση</string>
+    <string name="icon_colors_hue">"Απόχρωση"</string>
+    <string name="icon_colors_pick">Επιλέξτε οποιοδήποτε χρώμα</string>
+    <string name="icon_colors_pick_summary">Λειτουργεί οποιοδήποτε χρώμα. Οι σκούρες και οι ανοιχτές γραμμές παίρνουν η καθεμία μια απόχρωσή του, που παραμένει ευανάγνωστη.</string>
+    <string name="icon_colors_parts">Χρωματισμός αυτών</string>
+    <string name="icon_colors_clock">Ρολόι</string>
+    <string name="icon_colors_notifications">"Ειδοποιήσεις"</string>
+    <string name="icon_colors_signal">Σήμα κινητής τηλεφωνίας</string>
+    <string name="icon_colors_wifi">"Wi-Fi"</string>
+    <string name="icon_colors_battery">"Μπαταρία"</string>
+    <string name="icon_colors_other">Άλλα εικονίδια</string>
+    <string name="icon_colors_traffic">Κίνηση δικτύου</string>
+    <string name="icon_colors_note">Εφαρμόζεται άμεσα, χωρίς επανεκκίνηση του SystemUI. Το σήμα και το Wi-Fi διατηρούν το στυλ που επιλέχθηκε στα εικονίδια Σήματος &amp; Wi-Fi.</string>
+</resources>

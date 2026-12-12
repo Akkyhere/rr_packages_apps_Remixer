@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Vaqt yonida Flatline</string>
     <string name="sb_clock_flatline_summary">Chipda RR yurak chizig‘i: musiqa bilan uradi, bildirishnoma kelganda cho‘qqi hosil qiladi</string>
+    <string name="sb_privacy_indicators_category">Maxfiylik ko‘rsatkichlari</string>
+    <string name="sb_mic_camera_indicator_title">Mikrofon va kamera ko‘rsatkichi</string>
+    <string name="sb_mic_camera_indicator_summary">Ilova mikrofon yoki kameradan foydalanganda ko‘rsatkichni chiqarish</string>
+    <string name="sb_location_indicator_title">Joylashuv ko‘rsatkichi</string>
+    <string name="sb_location_indicator_summary">Ilova joylashuvdan foydalanganda ko‘rsatkichni chiqarish</string>
+    <string name="sb_projection_indicator_title">Ekran ulashish ko‘rsatkichi</string>
+    <string name="sb_projection_indicator_summary">Ekran ulashilganda yoki yozib olinganda ko‘rsatkichni chiqarish</string>
 </resources>

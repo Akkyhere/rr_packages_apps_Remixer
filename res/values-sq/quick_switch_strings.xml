@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_launcher">Launcher</string>
+    <string name="quick_switch_title">Ndërrim i shpejtë</string>
+    <string name="quick_switch_intro">Ekrani bazë dhe të fundit vijnë nga një launcher në çdo kohë.</string>
+    <string name="quick_switch_rr_launcher">RR Launcher</string>
+    <string name="quick_switch_pixel_launcher">Pixel Launcher</string>
+    <string name="quick_switch_in_use">"Në përdorim"</string>
+    <string name="quick_switch_selected">"Zgjedhur"</string>
+    <string name="quick_switch_double_tap_title">Trokit dy herë për të fjetur</string>
+    <string name="quick_switch_double_tap_summary">Në hapësirën boshe të ekranit bazë</string>
+    <string name="quick_switch_hide_pill_title">Fshih shiritin e gjesteve</string>
+    <string name="quick_switch_foot">Çdo launcher mban ekranin e vet bazë. Ikonat Neon dhe Slim dhe Spin për të fundit mbeten me RR Launcher.</string>
+    <string name="quick_switch_restart_into">Rinis dhe përdor <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g></string>
+    <string name="quick_switch_confirm_title">Të kalohet te <xliff:g id="launcher" example="Pixel Launcher">%1$s</xliff:g>?</string>
+    <string name="quick_switch_confirm_message">Telefoni rinis sistemin për të ndërruar. Aplikacionet e hapura mbyllen. Ekrani yt bazë i <xliff:g id="launcher" example="RR Launcher">%1$s</xliff:g> ruhet për kur të kthehesh.</string>
+    <string name="quick_switch_confirm_restart">"Rinis"</string>
+</resources>

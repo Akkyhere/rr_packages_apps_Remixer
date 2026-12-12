@@ -3,4 +3,23 @@
     <string name="volume_page_title">Panel kontrole zvuka</string>
     <string name="volume_page_summary">Neon, Staklo, Pilula ili Klasični RR</string>
     <string name="volume_timeout_title">Sakrij posle</string>
+    <string name="volume_previous">Претходни изглед</string>
+    <string name="volume_next">Следећи изглед</string>
+    <string name="volume_try">Isprobaj</string>
+    <string name="volume_chip_left">"Лево"</string>
+    <string name="volume_chip_ringer">Звоно</string>
+    <string name="volume_chip_ticks">Ознаке</string>
+    <string name="volume_chip_percent">Проценат</string>
+    <string-array name="volume_style_descriptions">
+        <item>Стандардни панел</item>
+        <item>Тамно, са светлећим оквиром у боји акцента</item>
+        <item>Матирано и провидно</item>
+        <item>Једна широка пилула коју превлачите, без ручке</item>
+        <item>Преко врха, са траком акцента</item>
+        <item>Усклађено са Bento брзим подешавањима</item>
+        <item>Усклађено са брзим подешавањима Shapes</item>
+        <item>Танки оквири и линијске иконе</item>
+        <item>Звоно и клизачи у две нијансе</item>
+        <item>Пуно, са меким оквирима</item>
+    </string-array>
 </resources>

@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">时间旁的 Flatline</string>
     <string name="sb_clock_flatline_summary">标签内的 RR 心跳线：随音乐跳动，收到通知时跳升</string>
+    <string name="sb_privacy_indicators_category">隐私指示器</string>
+    <string name="sb_mic_camera_indicator_title">麦克风和摄像头指示器</string>
+    <string name="sb_mic_camera_indicator_summary">应用使用麦克风或摄像头时显示指示器</string>
+    <string name="sb_location_indicator_title">位置指示器</string>
+    <string name="sb_location_indicator_summary">应用使用位置时显示指示器</string>
+    <string name="sb_projection_indicator_title">屏幕共享指示器</string>
+    <string name="sb_projection_indicator_summary">屏幕被共享或录制时显示指示器</string>
 </resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Restartēt bloķēšanas ekrānu?</string>
     <string name="clock_faces_restart_message">Pārslēdzoties starp sistēmas pulksteni un pielāgotām ciparnīcām, SystemUI tiek restartēts. Ekrāns uz sekundi kļūst tumšs.</string>
     <string name="clock_faces_note">Priekšskatījumus SystemUI zīmē uz jūsu bloķēšanas ekrāna fona tapetes. Krāsa, izmērs un novietojums bloķēšanas ekrānā mainās uzreiz.</string>
+    <string name="clock_faces_grid">Režģa pulksteņi</string>
+    <string name="clock_faces_grid_tower">Datums virs viena garas līnijas.</string>
+    <string name="clock_faces_grid_pillar">Stunda virs minūtes. Minūtes izmanto otro krāsu.</string>
+    <string name="clock_faces_grid_stagger">Četri cipari, labais pāris pacelts par 46 dp.</string>
+    <string name="clock_faces_grid_block">Kā Tower, bez kola un ar kvadrātveida stūriem.</string>
+    <string name="clock_faces_grid_gala">Stundas virs minūtēm platiem serifu cipariem.</string>
+    <string name="clock_faces_grid_column">Četri sakrauti cipari ar datumu vidū.</string>
+    <string name="clock_faces_grid_marquee">Datums virs lielas centrētas laika vērtības.</string>
+    <string name="clock_faces_grid_ledger">Datums, informācijas rinda un laiks, viss vienā malā.</string>
+    <string name="clock_faces_grid_stack">Stunda virs minūtes vienā malā.</string>
+    <string name="clock_faces_grid_ticker">Viena rinda: laiks, diena un informācija, liels viegls datums.</string>
+    <string name="clock_faces_grid_card">Diena un informācija, pēc tam laiks un liels datums.</string>
+    <string name="clock_faces_color_hue">"Nokrāsa"</string>
+    <string name="clock_faces_brightness">"Spilgtums"</string>
+    <string name="clock_faces_brightness_value">Spilgtums · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">"Sūtīt īsziņu"</string>
+    <string name="clock_faces_weight">Svars</string>
+    <string name="clock_faces_weight_value">Svars · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Svars · Fonta paša</string>
+    <string name="clock_faces_weight_drawn">Svars nosaka zīmēto ciparu līnijas platumu.</string>
+    <string name="clock_faces_typeface">Burtu veids</string>
+    <string name="clock_faces_grid_size_hint">Kolonnas × rindas bloķēšanas ekrāna režģī</string>
+    <string name="clock_faces_grid_position">Novietojums</string>
+    <string name="clock_faces_grid_left">"Pa kreisi"</string>
+    <string name="clock_faces_grid_center">Centrs</string>
+    <string name="clock_faces_grid_right">"Pa labi"</string>
+    <string name="clock_faces_info">Informācijas rinda</string>
+    <string name="clock_faces_info_off">"Izslēgts"</string>
+    <string name="clock_faces_info_own">Jūsu teksts</string>
+    <string name="clock_faces_info_countdown">Atpakaļskaitīšana</string>
+    <string name="clock_faces_info_text">"Sūtīt īsziņu"</string>
+    <string name="clock_faces_info_text_empty">Pieskarieties, lai pulksteņa zemē uzrakstītu rindu</string>
+    <string name="clock_faces_info_label">Uzraksts</string>
+    <string name="clock_faces_info_label_empty">"Nav"</string>
+    <string name="clock_faces_info_date">"Datums"</string>
+    <string name="clock_faces_info_date_empty">Izvēlieties dienu, līdz kurai skaitīt</string>
+    <string name="clock_faces_give_way">Atstāt vietu paziņojumiem</string>
+    <string name="clock_faces_give_way_summary">Sarūk, kamēr rādās paziņojumi vai multivides atskaņotājs, un vienmērīgi pāriet uz vides displeju</string>
+    <string name="clock_faces_give_way_size">Izmērs ar paziņojumiem</string>
+    <string name="clock_faces_give_way_size_value">Izmērs ar paziņojumiem · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Režģa pulksteņi pāriet uz nākamo mazāko izmēru, ja tāds ir.</string>
+    <string name="clock_faces_aod_title">Vides displeja sejas</string>
+    <string name="clock_faces_aod_same">Tāpat kā bloķēšanas ekrānā</string>
+    <string name="clock_faces_aod_same_desc">Jūsu bloķēšanas ekrāna sejas tā, kā tās rāda vides displejs</string>
+    <string name="clock_faces_aod_system">Sistēmas pulkstenis saglabā savu vides displeja izskatu. Lai šeit izmantotu pielāgotu seju, izvēlieties to sadaļā Pulksteņu sejas.</string>
+    <string name="clock_faces_aod_note">Katra seja tiek rādīta tā, kā to rāda vides displejs: balta un nedaudz pieblāvēta. Izmērs, novietojums, svars un informācijas rinda tiek ņemti no Pulksteņu sejām. Seja pārslēdzas, kad ekrāns pāriet uz vides displeju, un atpakaļ, kad tas pamostas.</string>
 </resources>

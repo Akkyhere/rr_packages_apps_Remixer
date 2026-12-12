@@ -184,4 +184,8 @@
     <string name="hide_developer_status_none">"Ямар ч аппыг сонгоогүй"</string>
     <string name="hide_developer_status_empty">Хөгжүүлэгчийн тохиргоо эсвэл USB дебаг асаалттай үед ажиллахаас татгалздаг аппуудыг сонгоно уу</string>
     <string name="hide_developer_status_clear">Цэвэрлэх</string>
+    <string name="ts_import_keybox_summary">Keybox XML файл импорт хийх, эсвэл барилтаас гаргаж авах</string>
+    <string name="ts_keybox_extract_failed">Тэр файлаас keybox уншиж чадсангүй: %s</string>
+    <string name="ts_auto_target">Шинэ аппуудыг автоматаар нэмэх</string>
+    <string name="ts_auto_target_summary">Шинээр суулгасан аппуудыг автоматаар зорилтот жагсаалтад нэмнэ. Дэлгүүр, root ба системийн хэрэгслүүд болон проксины клиентүүдийг үргэлж алгасна.</string>
 </resources>

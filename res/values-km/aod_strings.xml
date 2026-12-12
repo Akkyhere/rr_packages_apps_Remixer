@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"អេក្រង់បើកជានិច្ច"</string>
+    <string name="aod_mode">នៅពេលបង្ហាញ</string>
+    <string name="aod_mode_settings">តាមការកំណត់ក្នុងការកំណត់</string>
+    <string name="aod_mode_all_day">ពេញ​មួយ​ថ្ងៃ</string>
+    <string name="aod_mode_scheduled">"បាន​កំណត់ពេល"</string>
+    <string name="aod_mode_tap_lift">ចុច ឬលើក</string>
+    <string name="aod_mode_notifications">តែការជូនដំណឹងថ្មី</string>
+    <string name="aod_mode_scheduled_window">កំណត់ពេល · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">ចាប់ផ្តើម</string>
+    <string name="aod_to">បញ្ចប់</string>
+    <string name="aod_face">"មុខ"</string>
+    <string name="aod_minmode_title">របៀបបង្ហាញជានិច្ចអប្បបរមា</string>
+    <string name="aod_minmode_summary">អនុញ្ញាតឱ្យកម្មវិធីដែលគាំទ្រដូចជា Google Maps បង្ហាញអេក្រង់ថាមពលទាបជំនួសអេក្រង់បង្ហាញជានិច្ច</string>
+    <string name="aod_footer">ទាំងថ្ងៃ, ចុច ឬលើក និងតែការជូនដំណឹងថ្មី នឹងផ្លាស់ប្តូរការកំណត់អេក្រង់បង្ហាញជានិច្ចតែមួយដង; អ្នកអាចផ្លាស់ប្តូរវានៅក្នុងការកំណត់ពេលក្រោយ។ កំណត់ពេលនឹងបើកអេក្រង់បង្ហាញជានិច្ចនៅពេលចាប់ផ្តើម ចាប់ពីពេលអេក្រង់បិទលើកក្រោយ ហើយបិទនៅពេលបញ្ចប់។ វានឹងរង់ចាំពេល Nightstand ដំណើរការ ឬ Battery Saver ផ្អាកអេក្រង់បង្ហាញជានិច្ច។</string>
+</resources>

@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Hanay ng mga tool</string>
     <string name="sidebar_tools_summary">Screenshot at flashlight sa ilalim ng iyong mga app</string>
     <string name="sidebar_footer">Manipis na linya sa kulay ng iyong accent ang handle; i-drag ito para ilipat sa gilid. Sa gesture navigation, sakop lang nito ang sarili nitong bahagi ng gilid, at gumagana ang back sa iba pang bahagi.</string>
+    <string name="pie_category_where">Saan ito bubukas</string>
+    <string name="pie_category_look">Look</string>
+    <string name="three_finger_swipe_title">Tatlong-daliring swipe pababa</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Walang aksyon</item>
+        <item>"Screenshot"</item>
+        <item>Partial na screenshot</item>
+        <item>"Mga kamakailang app"</item>
+        <item>Huling app</item>
+        <item>Split screen</item>
+        <item>"Buksan ang camera"</item>
+        <item>I-play o i-pause ang musika</item>
+        <item>Palitan ang ringer mode</item>
+        <item>"I-off ang screen"</item>
+        <item>Assistant</item>
+    </string-array>
 </resources>

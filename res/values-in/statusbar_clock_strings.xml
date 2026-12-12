@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Flatline di samping waktu</string>
     <string name="sb_clock_flatline_summary">Garis detak RR di dalam chip: berdetak mengikuti musik, melonjak saat notifikasi masuk</string>
+    <string name="sb_privacy_indicators_category">Indikator privasi</string>
+    <string name="sb_mic_camera_indicator_title">Indikator mikrofon dan kamera</string>
+    <string name="sb_mic_camera_indicator_summary">Tampilkan indikator saat aplikasi menggunakan mikrofon atau kamera</string>
+    <string name="sb_location_indicator_title">Indikator lokasi</string>
+    <string name="sb_location_indicator_summary">Tampilkan indikator saat aplikasi menggunakan lokasi</string>
+    <string name="sb_projection_indicator_title">Indikator berbagi layar</string>
+    <string name="sb_projection_indicator_summary">Tampilkan indikator saat layar dibagikan atau direkam</string>
 </resources>

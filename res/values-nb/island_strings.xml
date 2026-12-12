@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Øy</string>
+    <string name="island_summary">Aktiviteter rundt kameraet</string>
+    <string name="island_show">Vis øya</string>
+    <string name="island_preview">Forhåndsvisning: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Alle"</string>
+    <string name="island_size">"Størrelse"</string>
+    <string name="island_pill">Pille</string>
+    <string name="island_pill_summary">Hvor lang øya er. 100 er standard</string>
+    <string name="island_thickness">Tykkelse</string>
+    <string name="island_thickness_summary">Hvor høy øya er. Lavere gir en tynnere øy</string>
+    <string name="island_lens">Kamerautskjæring</string>
+    <string name="island_lens_summary">Sirkelen rundt kamerautskjæringen. 100 samsvarer med utskjæringen, og den forblir dekket</string>
+    <string name="island_look">Utseende</string>
+    <string name="island_rim">Kantfarge</string>
+    <string name="island_apply">"Bruk"</string>
+    <string name="island_applied">Brukt</string>
+    <string name="island_sweep">Feie</string>
+    <string name="island_surface">Overflate</string>
+    <string name="island_rim_strength">Styrke på kantglød</string>
+    <string name="island_rim_strength_summary">Konturintensitet rundt pillen og det åpne kortet</string>
+    <string name="island_card_density">Kortets tetthet</string>
+    <string name="island_motion">Bevegelser og animasjon</string>
+    <string name="island_motion_summary">Når du går hjem fra appen</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Et andre aktivitetsvindu skilles ut som en boble</string>
+    <string name="island_card_swipe">Sidelengs sveip på kortet</string>
+    <string name="island_bubble_swipe">Sidelengs sveip på boblen</string>
+    <string name="island_tap_action">Trykkhandling</string>
+    <string name="island_hold_action">Handling ved langt trykk</string>
+    <string name="island_card_timeout">Automatisk sammenfolding av kort</string>
+    <string name="island_sweep_category">Kantfeiing</string>
+    <string name="island_sweep_glow">Glød ved feiing i statusraden</string>
+    <string name="island_sweep_glow_summary">Kort lysbane rundt kanten ved valgte øyhendelser</string>
+    <string name="island_sweep_color">Feiefarge</string>
+    <string name="island_sweep_style">Feiestil</string>
+    <string name="island_sweep_events">Utløsere for feiing</string>
+    <string name="island_shows">Hva som vises</string>
+    <string name="island_shows_ringer">Ringevolum</string>
+    <string name="island_calls_messages">Anrop og meldinger</string>
+    <string name="island_photo_first">Bilde først</string>
+    <string name="island_photo_first_summary">En ringers eller avsenders bilde i 3 s, deretter appikonet</string>
+    <string name="island_messages_popup">Meldinger i stedet for sprettvinduer</string>
+    <string name="island_messages_popup_summary">Samtaler vises i øya, ikke som hodevarsel</string>
+    <string name="island_message_preview">Meldingsforhåndsvisning</string>
+    <string name="island_message_preview_summary">Vis hva meldingen sier, ikke bare hvem som sendte den</string>
+    <string name="island_all_popups">Alle sprettvarsler</string>
+    <string name="island_all_popups_summary">Send hodevarsler til øya med det sikre filteret</string>
+    <string name="island_extras">Ekstra på kortet</string>
+    <string name="island_music_art_blur">Uskarpt albumbakteppe</string>
+    <string name="island_music_art_blur_summary">Myk fargetone fra omslaget bak musikkortet</string>
+    <string name="island_charging_persistent">Behold under lading</string>
+    <string name="island_charging_persistent_summary">Bli i statusraden til den kobles fra</string>
+    <string name="island_buds_persistent">Behold øretelefoner i øya</string>
+    <string name="island_buds_persistent_summary">Av viser en kort tilkoblingsmelding; på forblir så lenge den er tilkoblet</string>
+    <string name="island_battery">"Batteri"</string>
+    <string name="island_calm_bars">Rolige søyler</string>
+    <string name="island_calm_bars_summary">Musikksøylene står stille i albumfargen</string>
+    <string name="island_hide_fullscreen">Skjul i fullskjermapper</string>
+    <string name="island_hide_fullscreen_summary">Spill og video bruker hele skjermen</string>
+    <string name="island_fullscreen_mode">Oppførsel i fullskjerm</string>
+    <string name="island_hide_landscape">Skjul i liggende modus</string>
+    <string name="island_footer">Ingenting tegnes når ingenting endrer seg. Tidtakere tikker én gang i sekundet, og bare når du kan se dem.</string>
+    <string-array name="island_looks">
+        <item>Glorie</item>
+        <item>Glass</item>
+        <item>Neon</item>
+        <item>Spøkelse</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Aktivitet"</item>
+        <item>Aksent</item>
+        <item>"Grå"</item>
+        <item>"Av"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Dynamisk Monet-toning</item>
+        <item>Ren AMOLED-svart</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Kompakt</item>
+        <item>Standard</item>
+        <item>Romslig</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Fly inn</item>
+        <item>Løft</item>
+        <item>Absorber</item>
+        <item>"Av"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Smart (avvis enkelt, sider flere)</item>
+        <item>Avvis alltid</item>
+        <item>Bytt bare kort</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Lukk"</item>
+        <item>Bytt med hovedpillen</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Åpent kort</item>
+        <item>"Åpne appen"</item>
+        <item>Primærhandling (spill/pause)</item>
+        <item>Minimer til ring</item>
+        <item>"Lukk"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Av"</item>
+        <item>"5 sekunder"</item>
+        <item>8 sekunder</item>
+        <item>"15 sekunder"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Aktivitet / albumfarge</item>
+        <item>Aksentfarge</item>
+        <item>Prisme-spektrum</item>
+        <item>Ren hvit</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Skarp (0,9 s)</item>
+        <item>Balansert (1,2 s)</item>
+        <item>Silkemyk (1,8 s)</item>
+        <item>Dobbel bane</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Nye varsler"</item>
+        <item>Sangskifte</item>
+        <item>"Lader"</item>
+        <item>Kort åpnet</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Skjul alle</item>
+        <item>Bare anrop og kritiske varsler</item>
+        <item>Bare spøkelseskamerasirkel</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Musikk"</item>
+        <item>Melding</item>
+        <item>Tidtaker</item>
+        <item>Anrop</item>
+        <item>"Lader"</item>
+        <item>Poeng</item>
+        <item>"Lås opp"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Musikk"</item>
+        <item>"Meldinger"</item>
+        <item>"Anrop"</item>
+        <item>Tidtakere</item>
+        <item>Stoppeklokke</item>
+        <item>"Skjermopptak"</item>
+        <item>"Lader"</item>
+        <item>Live-resultater</item>
+        <item>Navigasjon</item>
+        <item>Live-oppdateringer</item>
+        <item>Taleopptak</item>
+        <item>"Lås opp"</item>
+        <item>Varselbryter</item>
+        <item>"Lommelykt"</item>
+        <item>"Nedlastinger"</item>
+        <item>Øretelefoner</item>
+        <item>"Wifi-sone"</item>
+        <item>VPN</item>
+        <item>"Spilles nå"</item>
+        <item>Cast</item>
+        <item>"Lavt batteri"</item>
+        <item>"Ikke forstyrr"</item>
+        <item>"Utklippstavle"</item>
+    </string-array>
+</resources>

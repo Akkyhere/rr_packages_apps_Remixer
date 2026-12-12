@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"ສາຍໂທເຂົ້າ"</string>
+    <string name="flashlight_on_call_title">ໃຫ້ໄຟສາຍກະພິບເມື່ອມີສາຍເຂົ້າ</string>
+    <string name="flashlight_on_call_ignore_dnd_title">ບໍ່ສົນໃຈໂໝດຫ້າມລົບກວນ</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">ກະພິບເຖິງແມ່ນເມື່ອໂໝດຫ້າມລົບກວນເປີດຢູ່</string>
+    <string name="flashlight_on_call_rate_title">ອັດຕາການກະພິບ</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"ປິດນຳໃຊ້ແລ້ວ"</item>
+        <item>ເມື່ອມີສຽງລິງ</item>
+        <item>ເມື່ອໂໝດລິງປິດສຽງ</item>
+        <item>ເມື່ອປິດສຽງທັງໝົດ (ບໍ່ມີທັງສຽງລິງ ແລະ ການສັ່ນ)</item>
+        <item>"ທຸກເທື່ອ"</item>
+    </string-array>
+</resources>

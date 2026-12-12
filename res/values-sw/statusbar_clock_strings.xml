@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">Mstari wa Flatline karibu na saa</string>
     <string name="sb_clock_flatline_summary">Mstari wa mapigo ya moyo wa RR ndani ya kigae: hupiga na muziki, hupanda arifa inapofika</string>
+    <string name="sb_privacy_indicators_category">Viashiria vya faragha</string>
+    <string name="sb_mic_camera_indicator_title">Kiashiria cha maikrofoni na kamera</string>
+    <string name="sb_mic_camera_indicator_summary">Onyesha kiashiria programu inapotumia maikrofoni au kamera</string>
+    <string name="sb_location_indicator_title">Kiashiria cha eneo</string>
+    <string name="sb_location_indicator_summary">Onyesha kiashiria programu inapotumia eneo</string>
+    <string name="sb_projection_indicator_title">Kiashiria cha kushiriki skrini</string>
+    <string name="sb_projection_indicator_summary">Onyesha kiashiria skrini inaposhirikiwa au kurekodiwa</string>
 </resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Kilit ekranı yeniden başlatılsın mı?</string>
     <string name="clock_faces_restart_message">Sistem saati ile özel kadranlar arasında geçiş SystemUI\'yi yeniden başlatır. Ekran bir saniye kararır.</string>
     <string name="clock_faces_note">Önizlemeler SystemUI tarafından kilit ekranı duvar kağıdınızda çizilir. Renk, boyut ve konum kilit ekranını hemen değiştirir.</string>
+    <string name="clock_faces_grid">Izgara saatleri</string>
+    <string name="clock_faces_grid_tower">Tarih, tek ve uzun bir çizginin üzerinde.</string>
+    <string name="clock_faces_grid_pillar">Saat, dakikanın üzerinde. Dakika ikinci rengi alır.</string>
+    <string name="clock_faces_grid_stagger">Dört basamak, sağdaki çift 46 dp daha yukarıda.</string>
+    <string name="clock_faces_grid_block">Tower gibi, iki nokta üst üste yok ve köşeler kare.</string>
+    <string name="clock_faces_grid_gala">Saatler, geniş serif rakamlarla dakikaların üzerinde.</string>
+    <string name="clock_faces_grid_column">Tarihin ortada olduğu dört üst üste basamak.</string>
+    <string name="clock_faces_grid_marquee">Tarih, büyük ve ortalanmış saatin üzerinde.</string>
+    <string name="clock_faces_grid_ledger">Tarih, bilgi satırı ve saat, hepsi tek kenarda.</string>
+    <string name="clock_faces_grid_stack">Saat, dakikanın üzerinde, tek kenarda.</string>
+    <string name="clock_faces_grid_ticker">Tek satır: saat, gün ve bilgi, büyük ve hafif bir tarih.</string>
+    <string name="clock_faces_grid_card">Gün ve bilgi, saat, ardından büyük bir tarih.</string>
+    <string name="clock_faces_color_hue">Renk tonu</string>
+    <string name="clock_faces_brightness">"Parlaklık"</string>
+    <string name="clock_faces_brightness_value">Parlaklık · <xliff:g id="percent" example="50">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_text">Metin</string>
+    <string name="clock_faces_weight">Kalınlık</string>
+    <string name="clock_faces_weight_value">Kalınlık · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Kalınlık · Yüz kendi değeri</string>
+    <string name="clock_faces_weight_drawn">Kalınlık, çizilen rakamların çizgi genişliğini belirler.</string>
+    <string name="clock_faces_typeface">Yazı biçimi</string>
+    <string name="clock_faces_grid_size_hint">Kilit ekranı ızgarasında sütun × satır</string>
+    <string name="clock_faces_grid_position">Konum</string>
+    <string name="clock_faces_grid_left">"Sol"</string>
+    <string name="clock_faces_grid_center">Ortala</string>
+    <string name="clock_faces_grid_right">"Sağ"</string>
+    <string name="clock_faces_info">Bilgi satırı</string>
+    <string name="clock_faces_info_off">"Kapalı"</string>
+    <string name="clock_faces_info_own">Metniniz</string>
+    <string name="clock_faces_info_countdown">Geri sayım</string>
+    <string name="clock_faces_info_text">Metin</string>
+    <string name="clock_faces_info_text_empty">Saatin altına bir satır yazmak için dokunun</string>
+    <string name="clock_faces_info_label">Etiket</string>
+    <string name="clock_faces_info_label_empty">"Yok"</string>
+    <string name="clock_faces_info_date">"Tarih"</string>
+    <string name="clock_faces_info_date_empty">Sayılacak günü seçin</string>
+    <string name="clock_faces_give_way">Bildirimlere yer açın</string>
+    <string name="clock_faces_give_way_summary">Bildirimler veya medya oynatıcı göründüğünde küçülür ve her zaman açık ekrana kayarak geçer</string>
+    <string name="clock_faces_give_way_size">Bildirimlerle boyut</string>
+    <string name="clock_faces_give_way_size_value">Bildirimlerle boyut · <xliff:g id="percent" example="75">%1$d</xliff:g>%%</string>
+    <string name="clock_faces_give_way_grid">Izgara saatleri, varsa bir sonraki daha küçük boyuta geçer.</string>
+    <string name="clock_faces_aod_title">Her zaman açık yüz</string>
+    <string name="clock_faces_aod_same">Kilit ekranıyla aynı</string>
+    <string name="clock_faces_aod_same_desc">Her zaman açık ekranın çizdiği şekliyle kilit ekranı yüzünüz</string>
+    <string name="clock_faces_aod_system">Sistem saati kendi her zaman açık görünümünü korur. Burada kullanmak için Saat yüzleri bölümünden özel bir yüz seçin.</string>
+    <string name="clock_faces_aod_note">Her yüz, her zaman açık ekranda gösterildiği gibi çizilir: beyaz ve biraz soluk. Boyut, konum, kalınlık ve bilgi satırı Saat yüzlerinden gelir. Ekran her zaman açık moda geçerken yüz yerine geçer, uyanınca tekrar döner.</string>
 </resources>

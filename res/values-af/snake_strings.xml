@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Slang"</string>
+    <string name="snake_new_game">Nuwe spel</string>
+    <string name="snake_level">Vlak</string>
+    <string name="snake_maze">Doolhof</string>
+    <string name="snake_screen">"Skerm"</string>
+    <string name="snake_top_score">Hoogste telling</string>
+    <string name="snake_maze_none">Geen doolhof nie</string>
+    <string name="snake_maze_box">Boks</string>
+    <string name="snake_maze_tunnel">Tonnel</string>
+    <string name="snake_screen_classic">Klassiek</string>
+    <string name="snake_screen_blue">"Blou"</string>
+    <string name="snake_screen_night">Nag</string>
+    <string name="snake_paused">"Onderbreek"</string>
+    <string name="snake_continue">"Gaan voort"</string>
+    <string name="snake_game_over">Spel verby!</string>
+    <string name="snake_your_score">Jou telling</string>
+    <string name="snake_new_top">Nuwe hoogste telling</string>
+    <string name="snake_top">Boonste <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Speel weer</string>
+    <string name="snake_menu">"Kieslys"</string>
+    <string name="snake_info">Vlak <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Swiep op die skerm om te stuur, of gebruik 2 4 6 8</string>
+    <string name="snake_back">Terug na Ring sync</string>
+    <string name="snake_key_up">Op</string>
+    <string name="snake_key_down">Af</string>
+    <string name="snake_key_left">"Links"</string>
+    <string name="snake_key_right">"Regs"</string>
+    <string name="snake_key_ok">OK</string>
+</resources>

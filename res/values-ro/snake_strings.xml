@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="snake_title">"Șarpe"</string>
+    <string name="snake_new_game">Joc nou</string>
+    <string name="snake_level">Nivel</string>
+    <string name="snake_maze">Labirint</string>
+    <string name="snake_screen">"Ecran"</string>
+    <string name="snake_top_score">Cel mai bun scor</string>
+    <string name="snake_maze_none">Fără labirint</string>
+    <string name="snake_maze_box">Cutie</string>
+    <string name="snake_maze_tunnel">Tunel</string>
+    <string name="snake_screen_classic">Clasic</string>
+    <string name="snake_screen_blue">"Albastru"</string>
+    <string name="snake_screen_night">Noapte</string>
+    <string name="snake_paused">În pauză</string>
+    <string name="snake_continue">"Continuă"</string>
+    <string name="snake_game_over">Joc terminat!</string>
+    <string name="snake_your_score">Scorul tău</string>
+    <string name="snake_new_top">Scor nou maxim</string>
+    <string name="snake_top">Top <xliff:g id="score" example="120">%1$d</xliff:g></string>
+    <string name="snake_play_again">Joacă din nou</string>
+    <string name="snake_menu">"Meniu"</string>
+    <string name="snake_info">Nivelul <xliff:g id="level" example="5">%1$d</xliff:g> · <xliff:g id="maze" example="No maze">%2$s</xliff:g></string>
+    <string name="snake_hint">Glisează pe ecran pentru a conduce sau folosește 2 4 6 8</string>
+    <string name="snake_back">Înapoi la Ring sync</string>
+    <string name="snake_key_up">Sus</string>
+    <string name="snake_key_down">Jos</string>
+    <string name="snake_key_left">"Stânga"</string>
+    <string name="snake_key_right">"Dreapta"</string>
+    <string name="snake_key_ok">OK</string>
+</resources>

@@ -37,4 +37,50 @@
     <string name="clock_faces_restart_title">Redémarrer l\'écran de verrouillage ?</string>
     <string name="clock_faces_restart_message">Passer de l\'horloge du système aux cadrans personnalisés redémarre SystemUI. L\'écran s\'assombrit une seconde.</string>
     <string name="clock_faces_note">Les aperçus sont dessinés par SystemUI sur le fond de votre écran de verrouillage. La couleur, la taille et la position changent l\'écran de verrouillage tout de suite.</string>
+    <string name="clock_faces_grid">Horloges en grille</string>
+    <string name="clock_faces_grid_tower">La date au-dessus d\'une ligne haute.</string>
+    <string name="clock_faces_grid_pillar">Heure au-dessus des minutes. Les minutes prennent la deuxième couleur.</string>
+    <string name="clock_faces_grid_stagger">Quatre chiffres, la paire de droite décalée de 46 dp vers le haut.</string>
+    <string name="clock_faces_grid_block">Comme Tower sans deux-points et avec des angles carrés.</string>
+    <string name="clock_faces_grid_gala">Heures au-dessus des minutes en chiffres à empattements larges.</string>
+    <string name="clock_faces_grid_column">Quatre chiffres empilés avec la date au milieu.</string>
+    <string name="clock_faces_grid_marquee">La date au-dessus d\'une grande heure centrée.</string>
+    <string name="clock_faces_grid_ledger">Date, ligne d\'informations et heure, le tout sur un même bord.</string>
+    <string name="clock_faces_grid_stack">Heure au-dessus des minutes sur un même bord.</string>
+    <string name="clock_faces_grid_ticker">Une seule ligne : heure, jour et infos, une grande date en light.</string>
+    <string name="clock_faces_grid_card">Jour et infos, l\'heure, puis une grande date.</string>
+    <string name="clock_faces_color_hue">"Teinte"</string>
+    <string name="clock_faces_brightness">"Luminosité"</string>
+    <string name="clock_faces_brightness_value">Luminosité · <xliff:g id="percent" example="50">%1$d</xliff:g> %%</string>
+    <string name="clock_faces_text">Texte</string>
+    <string name="clock_faces_weight">Graisse</string>
+    <string name="clock_faces_weight_value">Graisse · <xliff:g id="weight" example="500">%1$d</xliff:g></string>
+    <string name="clock_faces_weight_face">Graisse · Celle du cadran</string>
+    <string name="clock_faces_weight_drawn">La graisse définit l\'épaisseur du trait des chiffres dessinés.</string>
+    <string name="clock_faces_typeface">Police de caractères</string>
+    <string name="clock_faces_grid_size_hint">Colonnes × lignes sur la grille de l\'écran de verrouillage</string>
+    <string name="clock_faces_grid_position">Position</string>
+    <string name="clock_faces_grid_left">"Gauche"</string>
+    <string name="clock_faces_grid_center">Centrer</string>
+    <string name="clock_faces_grid_right">"Droite"</string>
+    <string name="clock_faces_info">Ligne d\'informations</string>
+    <string name="clock_faces_info_off">"Désactivé"</string>
+    <string name="clock_faces_info_own">Votre texte</string>
+    <string name="clock_faces_info_countdown">Compte à rebours</string>
+    <string name="clock_faces_info_text">Texte</string>
+    <string name="clock_faces_info_text_empty">Appuyez pour écrire une ligne sous l\'horloge</string>
+    <string name="clock_faces_info_label">Libellé</string>
+    <string name="clock_faces_info_label_empty">"Aucun"</string>
+    <string name="clock_faces_info_date">Date</string>
+    <string name="clock_faces_info_date_empty">Choisissez le jour à atteindre</string>
+    <string name="clock_faces_give_way">Laisser de la place aux notifications</string>
+    <string name="clock_faces_give_way_summary">Se réduit pendant l\'affichage des notifications ou du lecteur multimédia, puis glisse vers l\'écran permanent</string>
+    <string name="clock_faces_give_way_size">Taille avec les notifications</string>
+    <string name="clock_faces_give_way_size_value">Taille avec les notifications · <xliff:g id="percent" example="75">%1$d</xliff:g> %%</string>
+    <string name="clock_faces_give_way_grid">Les horloges en grille passent à leur taille inférieure suivante, lorsqu\'elle existe.</string>
+    <string name="clock_faces_aod_title">Cadran de l\'écran permanent</string>
+    <string name="clock_faces_aod_same">Identique à l\'écran de verrouillage</string>
+    <string name="clock_faces_aod_same_desc">Votre cadran de l\'écran de verrouillage, tel que l\'écran permanent l\'affiche</string>
+    <string name="clock_faces_aod_system">L\'horloge système conserve son propre aspect en écran permanent. Choisissez un cadran personnalisé dans Cadrans d\'horloge pour en utiliser un ici.</string>
+    <string name="clock_faces_aod_note">Chaque cadran est affiché comme l\'écran permanent le montre : blanc et légèrement atténué. La taille, la position, la graisse et la ligne d\'informations proviennent de Cadrans d\'horloge. Le cadran apparaît lorsque l\'écran passe en écran permanent, puis revient au réveil.</string>
 </resources>

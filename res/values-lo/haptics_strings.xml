@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">ເພີ່ມການແຈ້ງເຕືອນຂອງແອັບ</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · ແຕະເພື່ອປ່ຽນ, ກົດຄ້າງເພື່ອສີຂອບ</string>
     <string name="haptic_remix_no_contacts">ບໍ່ໄດ້ຮັບໝາຍເລກຈາກ Contacts</string>
+    <string name="haptic_remix_app_edge_color">ແສງຂອບສຳລັບ <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>

@@ -30,4 +30,13 @@
     <string name="liquid_glass_battery_saver_title">Opaco con il risparmio energia</string>
     <string name="liquid_glass_battery_saver_summary">Disattiva il vetro quando il risparmio energia è attivo</string>
     <string name="liquid_glass_footer">Il vetro si disattiva anche quando il telefono è molto caldo.</string>
+    <string name="liquid_glass_island_title">Isola RR</string>
+    <string name="liquid_glass_island_summary">La pillola e le sue schede, quando lo stile dell\'isola è Vetro</string>
+    <string name="liquid_glass_folders_title">Cartelle della schermata Home</string>
+    <string name="liquid_glass_folders_summary">Cartelle mentre sono aperte</string>
+    <string name="liquid_glass_folder_cards_title">Schede delle cartelle nella schermata Home</string>
+    <string name="liquid_glass_folder_cards_summary">Cartelle chiuse sulla schermata Home e nel dock</string>
+    <string name="liquid_glass_folder_cards_category">Schede delle cartelle</string>
+    <string name="liquid_glass_folder_card_opacity_title">Opacità</string>
+    <string name="liquid_glass_folder_card_opacity_summary">Quanto le schede coprono lo sfondo, con o senza vetro</string>
 </resources>

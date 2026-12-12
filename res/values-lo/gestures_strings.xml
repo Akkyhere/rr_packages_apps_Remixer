@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">ແຖວເຄື່ອງມື</string>
     <string name="sidebar_tools_summary">ຮູບໜ້າຈໍ ແລະ ໄຟສາຍຢູ່ໃຕ້ແອັບຂອງທ່ານ</string>
     <string name="sidebar_footer">ຕົວຈັບເປັນເສັ້ນບາງໆໃນສີເນັ້ນຂອງທ່ານ; ລາກເພື່ອຍ້າຍຕາມຂອບ. ເມື່ອໃຊ້ການນຳທາງດ້ວຍທ່າທາງ ມັນຈະຄອບຄຸມສະເພາະສ່ວນຂອງຕົນເອງ ແລະ ປຸ່ມກັບຈະໃຊ້ໄດ້ທຸກບ່ອນອື່ນ.</string>
+    <string name="pie_category_where">ເປີດຢູ່ໃສ</string>
+    <string name="pie_category_look">ຮູບແບບ</string>
+    <string name="three_finger_swipe_title">ປັດລົງດ້ວຍ 3 ນິ້ວ</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>ບໍ່ມີການກະທຳ</item>
+        <item>"ຮູບໜ້າຈໍ"</item>
+        <item>ຮູບໜ້າຈໍບາງສ່ວນ</item>
+        <item>"ແອັບຫຼ້າສຸດ"</item>
+        <item>ແອັບສຸດທ້າຍ</item>
+        <item>"ແບ່ງໜ້າຈໍ"</item>
+        <item>"ເປີດກ້ອງ"</item>
+        <item>ຫຼິ້ນ ຫຼື ຢຸດເພງ</item>
+        <item>ປ່ຽນໂໝດສຽງໂທລະສັບ</item>
+        <item>"ປິດໜ້າຈໍ"</item>
+        <item>"ຜູ້ຊ່ວຍ"</item>
+    </string-array>
 </resources>

@@ -73,4 +73,8 @@
         <item>Un aspecto distinto en cada desbloqueo</item>
         <item>Un aspecto distinto cada día</item>
     </string-array>
+    <string name="looks_rename">"Cambiar nombre"</string>
+    <string name="looks_part_shortcuts">Accesos directos de la pantalla de bloqueo</string>
+    <string name="looks_shortcuts_swipe">Desliza hacia arriba o mantén pulsado para usar</string>
+    <string name="looks_shortcuts_hold">Mantén pulsado para usar</string>
 </resources>

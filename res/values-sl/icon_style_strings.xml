@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Ikone signala in Wi-Fi</string>
+    <string name="remixer_signal_icon">Mobilni signal</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Signal</string>
+    <string name="remixer_icon_style_stock">Privzeto</string>
+    <string name="remixer_icon_style_signal_deck">Signalni nabor</string>
+    <string name="remixer_icon_style_wifi_deck">Nabor Wi-Fi</string>
+    <string name="remixer_icon_style_deck_description">%1$s nabor: %2$s</string>
+    <string name="remixer_icon_style_previous">Prejšnji slog</string>
+    <string name="remixer_icon_style_next">Naslednji slog</string>
+    <string name="remixer_icon_style_matched">Ujemajoč par</string>
+    <string name="remixer_icon_style_mixed">Mešanje in ujemanje</string>
+    <string name="remixer_icon_style_link">Ohrani ujemanje signala in Wi-Fi</string>
+    <string name="remixer_icon_style_unlink">Mešaj sloge signala in Wi-Fi</string>
+    <string name="remixer_icon_style_level">Moč %1$d</string>
+    <string name="remixer_icon_style_weaker">Šibkejši signal</string>
+    <string name="remixer_icon_style_stronger">Močnejši signal</string>
+    <string name="remixer_icon_style_no_internet">Prikaži brez internetne povezave</string>
+    <string name="remixer_icon_style_apply">"Uporabi"</string>
+    <string name="remixer_icon_style_applied">Uporabljeno</string>
+    <string name="remixer_icon_style_restart_title">Ponovno zaženem sistemski uporabniški vmesnik?</string>
+    <string name="remixer_icon_style_restart_message">Vrstica stanja se bo ponovno zagnala, da naloži nove ikone.</string>
+    <string name="remixer_icon_style_sims_title">Ločene ikone SIM-a</string>
+    <string name="remixer_icon_style_sims_summary">Vsak SIM dobi svojo ikono v tvojem slogu, namesto Androidove zložene</string>
+    <string name="remixer_icon_style_restart">"Znova zaženi"</string>
+    <string name="remixer_icon_style_failed">Ikon ni bilo mogoče spremeniti</string>
+</resources>

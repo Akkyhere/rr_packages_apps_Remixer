@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="workbench_settings_title">Workbench</string>
+    <string name="workbench_settings_summary">Fino a cinque app recenti su un\'unica schermata</string>
+    <string name="workbench_feature">Workbench</string>
+    <string name="workbench_feature_summary">Usa le app recenti insieme su un\'unica schermata</string>
+    <string name="workbench_stage_off">Il workbench è disattivato</string>
+    <string name="workbench_stage_left">Striscia a sinistra</string>
+    <string name="workbench_stage_top">Striscia in alto</string>
+    <string name="workbench_stage_flat">Finestre piccole piatte</string>
+    <string name="workbench_stage_clipped">Finestre piccole ritagliate</string>
+    <string name="workbench_stage_tilted">Finestre piccole inclinate</string>
+    <string name="workbench_layout">Disposizione predefinita</string>
+    <string name="workbench_layout_left">A sinistra</string>
+    <string name="workbench_layout_left_summary">Finestre piccole in colonna</string>
+    <string name="workbench_layout_top">In alto</string>
+    <string name="workbench_layout_top_summary">Finestre piccole in riga</string>
+    <string name="workbench_windows">Finestre piccole</string>
+    <string name="workbench_windows_flat">Piatto</string>
+    <string name="workbench_windows_clipped">Ritagliate</string>
+    <string name="workbench_windows_tilted">Inclinate</string>
+    <string name="workbench_ways_in">Modi di accesso</string>
+    <string name="workbench_recents_menu">Menu Recenti</string>
+    <string name="workbench_recents_menu_summary">Invia al workbench dal menu di un\'app</string>
+    <string name="workbench_tile_title">Riquadro delle Impostazioni rapide</string>
+    <string name="workbench_tile_summary">Un riquadro Workbench nelle Impostazioni rapide</string>
+    <string name="workbench_shortcut_title">Scorciatoia nella schermata Home</string>
+    <string name="workbench_shortcut_summary">Un\'icona Workbench nella schermata Home</string>
+    <string name="workbench_shortcut_unavailable">Questo launcher non può fissare scorciatoie</string>
+    <string name="workbench_add">Aggiungi</string>
+    <string name="workbench_added">Aggiunti</string>
+    <string name="workbench_tile_adding">Aggiunta di Workbench alle Impostazioni rapide</string>
+    <string name="workbench_shortcut_off">Il workbench è disattivato</string>
+    <string name="workbench_shortcut_request">Scegli dove inserire la scorciatoia di Workbench</string>
+    <string name="workbench_add_failed">Impossibile aggiungere in quel modo</string>
+    <string name="workbench_save_failed">Impossibile salvare questa impostazione di Workbench</string>
+</resources>

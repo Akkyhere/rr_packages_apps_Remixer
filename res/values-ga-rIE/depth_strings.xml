@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_legend_clock">Clog</string>
+    <string name="depth_clock">Clog</string>
+    <string name="depth_adjust_done">Déanta</string>
+    <string name="depth_adjust_size">Méid</string>
+    <string name="depth_tilt_off">As</string>
+    <string name="depth_retry">Bain triail eile as</string>
+    <string name="depth_reset">Athshocraigh</string>
+    <string name="depth_tool_erase">Scrios</string>
+    <string name="depth_tool_move">Bog</string>
+    <string name="depth_tool_undo">Cealaigh</string>
+    <string name="depth_smaller">Níos lú</string>
+    <string name="depth_import_image">Íomhá</string>
+    <string name="depth_pick">Roghnaigh</string>
+    <string name="depth_replace">Ionadaigh</string>
+    <string name="depth_apply">Cuir isteach</string>
+</resources>

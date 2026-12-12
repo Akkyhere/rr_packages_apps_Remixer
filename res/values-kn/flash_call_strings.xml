@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"ಒಳಬರುವ ಕರೆಗಳು"</string>
+    <string name="flashlight_on_call_title">ಒಳಬರುವ ಕರೆಯಲ್ಲಿ ಫ್ಲ್ಯಾಶ್‌ಲೈಟ್ ಮಿನುಗಿಸಿ</string>
+    <string name="flashlight_on_call_ignore_dnd_title">ಅಡಚಣೆ ಮಾಡಬೇಡಿ ಅನ್ನು ನಿರ್ಲಕ್ಷಿಸಿ</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">ಅಡಚಣೆ ಮಾಡಬೇಡಿ ಸಕ್ರಿಯವಾಗಿದ್ದರೂ ಮಿನುಗಿಸಿ</string>
+    <string name="flashlight_on_call_rate_title">ಮಿನುಗುವ ವೇಗ</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ"</item>
+        <item>ರಿಂಗ್ ಆಗುತ್ತಿರುವಾಗ</item>
+        <item>ರಿಂಗರ್ ಮೌನವಾಗಿದ್ದಾಗ</item>
+        <item>ಸಂಪೂರ್ಣ ಮೌನವಿದ್ದಾಗ (ರಿಂಗರ್ ಅಥವಾ ವೈಬ್ರೇಷನ್ ಇಲ್ಲ)</item>
+        <item>"ಯಾವಾಗಲೂ"</item>
+    </string-array>
+</resources>

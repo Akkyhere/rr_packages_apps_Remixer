@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="glass_preview_background_wallpaper">"Háttérkép"</string>
+    <string name="glass_preview_background_light">Világos</string>
+    <string name="glass_preview_background_lines">Vonalak</string>
+    <string name="glass_preview_buttons">Gombok</string>
+    <string name="glass_preview_panels">"Panelek"</string>
+    <string name="glass_preview_now_playing">"Most hallható"</string>
+    <string name="glass_preview_tile_internet">"Internet"</string>
+    <string name="glass_preview_channel">Liquid Glass előnézet</string>
+    <string name="glass_preview_sample_text">Ez egy mintaértesítés</string>
+    <string name="glass_melt_try_title">Próbáld ki az olvasztást</string>
+    <string name="glass_melt_try_hint">Húzd a cseppeket egymásba. Kész vagy, vissza</string>
+</resources>

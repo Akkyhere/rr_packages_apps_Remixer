@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">Chamadas recebidas</string>
+    <string name="flashlight_on_call_title">Piscar a lanterna ao receber uma chamada</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Ignorar Não perturbe</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Piscar mesmo com o Não perturbe ativo</string>
+    <string name="flashlight_on_call_rate_title">Taxa de intermitência</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Desativado"</item>
+        <item>Ao tocar</item>
+        <item>Quando o toque estiver silenciado</item>
+        <item>Quando totalmente silencioso (sem toque ou vibração)</item>
+        <item>"Sempre"</item>
+    </string-array>
+</resources>

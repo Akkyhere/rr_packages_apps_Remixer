@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">የመሙያ እነማ</string>
+    <string name="charging_animation_summary">ሲሰኩ አንድ ጊዜ ይጫወታል</string>
+    <string name="charging_animation_switch">ሲሰካ አሳይ</string>
+    <string name="charging_previous">ቀዳሚ ዘይቤ</string>
+    <string name="charging_next">ቀጣይ ዘይቤ</string>
+    <string name="charging_try">በማያ ገጽ ቁልፍ ላይ ሞክር</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">ኩባንያዎች</string>
+    <string name="charging_tab_roms">ሌሎች ROMs</string>
+    <string name="charging_apply">"ተግብር"</string>
+    <string name="charging_applied">ተተግብሯል</string>
+    <string name="charging_off">"ጠፍቷል"</string>
+    <string name="charging_off_source">ሲሰኩ ምንም አይጫወትም</string>
+    <string name="charging_style_rr_neon">ኒዮን ትንሳኤ</string>
+    <string name="charging_style_rr_defib">ዴፊብሪሌተር</string>
+    <string name="charging_style_rr_pulse">የPulse ቀለበት</string>
+    <string name="charging_style_pixel">Pixel ሞገድ</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">One UI ካፕሱል</string>
+    <string name="charging_style_hyperos">HyperOS አረፋዎች</string>
+    <string name="charging_style_originos">OriginOS ኦርብ</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Glyph ሞገድ</string>
+    <string name="charging_style_bliss_flash">"ፍላሽ"</string>
+    <string name="charging_style_bliss_glow">ብርሃን ምት</string>
+    <string name="charging_style_bliss_battery">የባትሪ መሙያ</string>
+    <string name="charging_source_rr">RR ኦሪጅናል</string>
+    <string name="charging_source_oneplus">OnePlus · መድረኩ ንድፍ ያሳያል</string>
+    <string name="charging_source_samsung">Samsung ዘይቤ</string>
+    <string name="charging_source_xiaomi">Xiaomi ዘይቤ</string>
+    <string name="charging_source_vivo">vivo ዘይቤ</string>
+    <string name="charging_source_huawei">Huawei ዘይቤ</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"ምንም"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">መደበኛ</string>
+    <string name="charging_speed_fast">"ፈጣን"</string>
+    <string name="charging_speed_super">እጅግ በጣም ፈጣን</string>
+    <string name="charging_label_normal">"ኃይል በመሙላት ላይ"</string>
+    <string name="charging_label_fast">"ፈጣን መሙያ"</string>
+    <string name="charging_label_super">እጅግ ፈጣን መሙላት</string>
+    <string name="charging_effects_title">የማያ ገጽ ቁልፍ ተፅዕኖዎች</string>
+    <string name="charging_effects_switch">በመሙላት ጊዜ ተፅዕኖዎች</string>
+    <string name="charging_effects_off">"ጠፍቷል"</string>
+    <string name="charging_effects_on">በርቷል · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">በLunaris AOSP የተሰሩ ተፅዕኖዎች · <xliff:g id="number" example="4">%1$d</xliff:g> ከ <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">በመሙላት ላይ · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"ማያ ገጽ ቁልፍ"</string>
+    <string name="charging_effects_aod">ሁልጊዜ በርቶ</string>
+    <string name="charging_effects_color">ቀለም</string>
+    <string name="charging_effects_green">"አረንጓዴ"</string>
+    <string name="charging_effects_accent">ማድመቂያ</string>
+    <string name="charging_effects_rainbow">ቀስተ ደመና</string>
+    <string name="charging_effects_opacity">ግልጽነት</string>
+    <string name="charging_effects_glow">ብርሃን</string>
+    <string name="charging_effects_image_opacity">የምስል ግልጽነት</string>
+    <string name="charging_effects_image_strength">የምስል ፍሰት</string>
+    <string name="charging_effects_image_n">ምስል <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">የአረፋ ዥረት</string>
+    <string name="charging_effect_neon">ኒዮን ርጭት</string>
+    <string name="charging_effect_beams">ጨረሮች</string>
+    <string name="charging_effect_plasma">"ፕላዝማ"</string>
+    <string name="charging_effect_sparks">ኳንተም ብልጭታዎች</string>
+    <string name="charging_effect_nebula">ኔቡላ</string>
+    <string name="charging_effect_matrix">ዲጂታል ማትሪክስ</string>
+    <string name="charging_effect_geoflow">Geoflow</string>
+    <string name="charging_effect_image_flow">የምስል ፍሰት</string>
+    <string name="charging_effect_image_lines">የምስል መስመሮች</string>
+</resources>

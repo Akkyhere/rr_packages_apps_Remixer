@@ -33,4 +33,11 @@
     </string-array>
     <string name="sb_clock_flatline_title">時刻の横に Flatline</string>
     <string name="sb_clock_flatline_summary">チップ内の RR のハートビート ライン。音楽に合わせて脈打ち、通知が届くと跳ね上がります</string>
+    <string name="sb_privacy_indicators_category">プライバシー インジケーター</string>
+    <string name="sb_mic_camera_indicator_title">マイクとカメラのインジケーター</string>
+    <string name="sb_mic_camera_indicator_summary">アプリがマイクやカメラを使用している際にインジケーターを表示</string>
+    <string name="sb_location_indicator_title">位置情報インジケーター</string>
+    <string name="sb_location_indicator_summary">アプリが位置情報を使用している際にインジケーターを表示</string>
+    <string name="sb_projection_indicator_title">画面共有インジケーター</string>
+    <string name="sb_projection_indicator_summary">画面が共有または録画されている際にインジケーターを表示</string>
 </resources>

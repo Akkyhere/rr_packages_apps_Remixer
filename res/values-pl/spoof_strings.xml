@@ -185,4 +185,7 @@
     <string name="hide_developer_status_none">"Brak wybranych aplikacji"</string>
     <string name="hide_developer_status_empty">Wybierz aplikacje, które nie działają, gdy opcje dewelopera lub debugowanie USB są włączone</string>
     <string name="hide_developer_status_clear">Wyczyść</string>
+    <string name="ts_import_keybox_summary">Zaimportuj plik XML z kluczem keybox albo wyodrębnij go z przechwycenia</string>
+    <string name="ts_keybox_extract_failed">Nie można odczytać zestawu kluczy z tego pliku: %s</string>
+    <string name="ts_auto_target">Autododawanie nowych aplikacji</string>
 </resources>

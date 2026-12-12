@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_apply">جێبەجێکردن</string>
+    <string name="charging_off">ناچالاک</string>
+    <string name="charging_style_bliss_flash">فلاش</string>
+    <string name="charging_source_nothing">هیچ</string>
+    <string name="charging_speed_fast">خێرا</string>
+    <string name="charging_speed_super">زۆر خێرا</string>
+    <string name="charging_label_normal">بارگاوی دەبێتەوە</string>
+    <string name="charging_label_fast">بارگاویکردنەوەی خێرا</string>
+    <string name="charging_effects_off">ناچالاک</string>
+    <string name="charging_effects_lockscreen">قوفڵی ڕوونما</string>
+    <string name="charging_effects_green">سەوز</string>
+    <string name="charging_effect_plasma">پلازما</string>
+</resources>

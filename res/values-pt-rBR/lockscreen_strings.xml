@@ -6,4 +6,15 @@
     <string name="pocket_mode_summary">Enquanto o sensor de proximidade estiver coberto, a tela não acende e ignora toques</string>
     <string name="screen_on_time_title">Tempo de tela ativa</string>
     <string name="screen_on_time_summary">Mostra o tempo de tela ativa desde a última carga completa na tela de bloqueio durante o carregamento e no bloco de Economia de bateria</string>
+    <string name="lockscreen_shortcut_swipe_title">Deslizar para cima nos atalhos</string>
+    <string name="lockscreen_shortcut_swipe_summary">Arraste um atalho da tela de bloqueio para cima para usá-lo</string>
+    <string name="lockscreen_tap_ambient_title">Toque para mostrar o modo ambiente</string>
+    <string name="lockscreen_tap_ambient_summary">Um toque com a tela desligada mostra o modo ambiente em vez de acordar o celular</string>
+    <string name="lock_category_unlock">Desbloqueando</string>
+    <string name="unlock_to_home_title">Após desbloquear</string>
+    <string-array name="unlock_to_home_entries">
+        <item>Voltar ao último app</item>
+        <item>Ir para a tela inicial após PIN, padrão ou senha</item>
+        <item>Sempre ir para a tela inicial</item>
+    </string-array>
 </resources>

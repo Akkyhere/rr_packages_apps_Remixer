@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="island_title">Арал</string>
+    <string name="island_summary">Камеранын айланасындагы түздөн-түз иш-чаралар</string>
+    <string name="island_show">Аралдын көрүнүшү</string>
+    <string name="island_preview">Алдын ала көрүү: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
+    <string name="island_preview_all">"Бардыгы"</string>
+    <string name="island_size">"Өлчөмү"</string>
+    <string name="island_pill">Таблетка</string>
+    <string name="island_pill_summary">Островоктун узундугу. 100 — стандарттык</string>
+    <string name="island_thickness">Калыңдыгы</string>
+    <string name="island_thickness_summary">Островоктун бийиктиги. Кичирейтсе, жука болот</string>
+    <string name="island_lens">Камера оюгу</string>
+    <string name="island_lens_summary">Камера оюгунун тегерек чети. 100 оюкка туура келет жана ал толук жабылып турат</string>
+    <string name="island_look">Көрүнүш</string>
+    <string name="island_rim">Четинин түсү</string>
+    <string name="island_apply">"Колдонуу"</string>
+    <string name="island_applied">Колдонулду</string>
+    <string name="island_sweep">Айлануу</string>
+    <string name="island_surface">Беттик</string>
+    <string name="island_rim_strength">Четтин жаркырашынын күчү</string>
+    <string name="island_rim_strength_summary">Таблетканын жана ачык картанын тегерегиндеги контур күчү</string>
+    <string name="island_card_density">Картанын тыгыздыгы</string>
+    <string name="island_motion">Кыймыл жана жаңсоолор</string>
+    <string name="island_motion_summary">Ал колдонмосунан башкы экранга өткөндө</string>
+    <string name="island_duo">Duo</string>
+    <string name="island_duo_summary">Экинчи аракет бульбул катары бөлүнөт</string>
+    <string name="island_card_swipe">Картаны каптал тарапка сүрүү</string>
+    <string name="island_bubble_swipe">Бульбулду каптал тарапка сүрүү</string>
+    <string name="island_tap_action">Басуу аракети</string>
+    <string name="island_hold_action">Узакка басуу аракети</string>
+    <string name="island_card_timeout">Картаны автоматтык жыйыштыруу</string>
+    <string name="island_sweep_category">Четти айлантуу</string>
+    <string name="island_sweep_glow">Абал тилкесинин жаркыроосу</string>
+    <string name="island_sweep_glow_summary">Тандалган островок окуяларында четтин жарыгы кыскача айланат</string>
+    <string name="island_sweep_color">Айлануунун түсү</string>
+    <string name="island_sweep_style">Айлануунун стили</string>
+    <string name="island_sweep_events">Айлануу козгоочулары</string>
+    <string name="island_shows">Эмне көрүнөт</string>
+    <string name="island_shows_ringer">Үнүн катуулугу</string>
+    <string name="island_calls_messages">Чалуулар жана билдирүүлөр</string>
+    <string name="island_photo_first">Адегенде сүрөт</string>
+    <string name="island_photo_first_summary">Чалуучунун же жөнөтүүчүнүн сүрөтү 3 секунд, андан кийин колдонмонун сүрөтчөсү</string>
+    <string name="island_messages_popup">Калкыма терезелердин ордуна билдирүүлөр</string>
+    <string name="island_messages_popup_summary">Сүйлөшүүлөр калкыма билдирменин ордуна островокто көрүнөт</string>
+    <string name="island_message_preview">Билдирүүнүн алдын ала көрүнүшү</string>
+    <string name="island_message_preview_summary">Жөн гана кимден экенин эмес, билдирүүдө эмне жазылганын көрсөтүү</string>
+    <string name="island_all_popups">Бардык калкыма билдирмелер</string>
+    <string name="island_all_popups_summary">Коопсуз чыпка аркылуу калкыма эскертмелерди островокко багыттоо</string>
+    <string name="island_extras">Картанын кошумча маалыматы</string>
+    <string name="island_music_art_blur">Бүдөмүк альбом фону</string>
+    <string name="island_music_art_blur_summary">Music картасынын артында албомдун мукаба сүрөтүнөн жумшак түс</string>
+    <string name="island_charging_persistent">Кубатташууда сактоо</string>
+    <string name="island_charging_persistent_summary">Зарядка уланмайынча абал тилкесинде калат</string>
+    <string name="island_buds_persistent">Гарнитураны островокто сактоо</string>
+    <string name="island_buds_persistent_summary">Өчүк болсо, кыска туташуу билдирүүсү көрүнөт; күйүк болсо, туташкан учурда калат</string>
+    <string name="island_battery">"Батарея"</string>
+    <string name="island_calm_bars">Тынч тилкелер</string>
+    <string name="island_calm_bars_summary">Музыка тилкелери альбом түсүндө кыймылсыз турат</string>
+    <string name="island_hide_fullscreen">Толук экрандагы колдонмолордо жашыруу</string>
+    <string name="island_hide_fullscreen_summary">Оюндар жана видеолор бүтүн экранды сактайт</string>
+    <string name="island_fullscreen_mode">Толук экрандын жүрүм-туруму</string>
+    <string name="island_hide_landscape">Горизонталда жашыруу</string>
+    <string name="island_footer">Эч нерсе өзгөрбөсө, эч нерсе тартылбайт. Таймерлер секундасына бир жолу, сен көргөн учурда гана жанат.</string>
+    <string-array name="island_looks">
+        <item>Halo</item>
+        <item>Айнек</item>
+        <item>Неон</item>
+        <item>Элес</item>
+    </string-array>
+    <string-array name="island_rims">
+        <item>"Көнүгүү"</item>
+        <item>Акцент</item>
+        <item>"БОЗ"</item>
+        <item>"Өчүк"</item>
+    </string-array>
+    <string-array name="island_surface_entries">
+        <item>Liquid Glass</item>
+        <item>Динамикалык Monet түс тону</item>
+        <item>Таза AMOLED кара</item>
+    </string-array>
+    <string-array name="island_card_density_entries">
+        <item>Ихчам</item>
+        <item>Стандарттуу</item>
+        <item>Кенен</item>
+    </string-array>
+    <string-array name="island_motions">
+        <item>Учуп кирүү</item>
+        <item>Көтөрүү</item>
+        <item>Сиңирүү</item>
+        <item>"Өчүк"</item>
+    </string-array>
+    <string-array name="island_card_swipe_entries">
+        <item>Акылдуу (бирөөнү жабуу, бир нечөөнү барактоо)</item>
+        <item>Ар дайым жабуу</item>
+        <item>Тек карталарды алмаштыруу</item>
+    </string-array>
+    <string-array name="island_bubble_swipe_entries">
+        <item>"Жабуу"</item>
+        <item>Негизги таблетка менен алмаштыруу</item>
+    </string-array>
+    <string-array name="island_action_entries">
+        <item>Ачык карта</item>
+        <item>"Колдонмону ачуу"</item>
+        <item>Негизги аракет (ойнотуу/токтотуу)</item>
+        <item>Шакекке кичирейтүү</item>
+        <item>"Жабуу"</item>
+    </string-array>
+    <string-array name="island_card_timeout_entries">
+        <item>"Өчүк"</item>
+        <item>"5 секунд"</item>
+        <item>8 секунд</item>
+        <item>"15 секунд"</item>
+    </string-array>
+    <string-array name="island_sweep_color_entries">
+        <item>Активдүүлүк / альбом түсү</item>
+        <item>Акцент түсү</item>
+        <item>Призма спектри</item>
+        <item>Таза ак</item>
+    </string-array>
+    <string-array name="island_sweep_style_entries">
+        <item>Так (0,9 с)</item>
+        <item>Тең салмактуу (1,2 с)</item>
+        <item>Жумшак (1,8 с)</item>
+        <item>Кош орбита</item>
+    </string-array>
+    <string-array name="island_sweep_events_entries">
+        <item>"Жаңы шашылыш билдирүүлөр"</item>
+        <item>Трек өзгөртүү</item>
+        <item>"Кубатталууда"</item>
+        <item>Карта ачык</item>
+    </string-array>
+    <string-array name="island_fullscreen_mode_entries">
+        <item>Баарын жашыруу</item>
+        <item>Чалуулар жана критикалык эскертмелер гана</item>
+        <item>Жашыруун камера шакеги гана</item>
+    </string-array>
+    <string-array name="island_samples">
+        <item>"Музыка"</item>
+        <item>Билдирүү</item>
+        <item>Таймер</item>
+        <item>Чалуу</item>
+        <item>"Кубатталууда"</item>
+        <item>Упай</item>
+        <item>"Кулпусун ачуу"</item>
+        <item>Duo</item>
+    </string-array>
+    <string-array name="island_shows_entries">
+        <item>"Музыка"</item>
+        <item>"Билдирүүлөр"</item>
+        <item>"Чалуулар"</item>
+        <item>Таймерлер</item>
+        <item>Секундомер</item>
+        <item>"Экранды жаздыруу"</item>
+        <item>"Кубатталууда"</item>
+        <item>Жандуу упайлар</item>
+        <item>Чабыттоо</item>
+        <item>Жандуу жаңылыктар</item>
+        <item>Үн таануу</item>
+        <item>"Кулпусун ачуу"</item>
+        <item>Эскертме слайдери</item>
+        <item>"Кол чырак"</item>
+        <item>"Жүктөлүп алынгандар"</item>
+        <item>Кулакчындар</item>
+        <item>"Байланыш түйүнү"</item>
+        <item>VPN</item>
+        <item>"Эмне ойноп жатат?"</item>
+        <item>"Тышкы экранга чыгаруу"</item>
+        <item>"Батареянын кубаты төмөн"</item>
+        <item>"Тынчымды алба"</item>
+        <item>"Алмашуу буфери"</item>
+    </string-array>
+</resources>

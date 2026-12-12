@@ -54,4 +54,20 @@
     <string name="sidebar_tools_title">Red alata</string>
     <string name="sidebar_tools_summary">Snimak ekrana i svjetiljka ispod aplikacija</string>
     <string name="sidebar_footer">Ručka je tanka linija u akcentnoj boji; prevucite je da je pomjerite duž ivice. Uz navigaciju pokretima pokriva samo svoj dio ivice, a nazad radi svuda drugdje.</string>
+    <string name="pie_category_where">Gdje se otvara</string>
+    <string name="pie_category_look">Izgled</string>
+    <string name="three_finger_swipe_title">Prevlačenje tri prsta nadolje</string>
+    <string-array name="three_finger_swipe_entries">
+        <item>Bez radnje</item>
+        <item>"Snimak ekrana"</item>
+        <item>Djelimičan snimak ekrana</item>
+        <item>"Nedavne aplikacije"</item>
+        <item>Posljednja aplikacija</item>
+        <item>"Podijeljeni ekran"</item>
+        <item>"Otvaranje kamere"</item>
+        <item>Pusti ili pauziraj muziku</item>
+        <item>Promijeni režim zvona</item>
+        <item>"Isključi ekran"</item>
+        <item>"Asistent"</item>
+    </string-array>
 </resources>

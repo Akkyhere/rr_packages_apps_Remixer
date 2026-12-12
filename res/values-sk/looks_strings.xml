@@ -65,4 +65,8 @@
         <item>Pri každom odomknutí iný vzhľad</item>
         <item>Každý deň iný vzhľad</item>
     </string-array>
+    <string name="looks_rename">"Premenovať"</string>
+    <string name="looks_part_shortcuts">Skratky na uzamknutej obrazovke</string>
+    <string name="looks_shortcuts_swipe">Potiahnutím nahor alebo podržaním sa použije</string>
+    <string name="looks_shortcuts_hold">Podržte na použitie</string>
 </resources>

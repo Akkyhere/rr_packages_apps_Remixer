@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_flash_call">"Dohodni klici"</string>
+    <string name="flashlight_on_call_title">Utripaj svetilko ob dohodnem klicu</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Prezri način Ne moti</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Utripaj tudi, ko je aktiven način Ne moti</string>
+    <string name="flashlight_on_call_rate_title">Hitrost utripa</string>
+    <string name="flashlight_on_call_rate_value">%1$d Hz</string>
+    <string-array name="flashlight_on_call_entries">
+        <item>"Onemogočeno"</item>
+        <item>Ob zvonjenju</item>
+        <item>Ob utišanem zvoncu</item>
+        <item>Ko je popolnoma tiho (brez zvonjenja ali vibriranja)</item>
+        <item>"Vedno"</item>
+    </string-array>
+</resources>

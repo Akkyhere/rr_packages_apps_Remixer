@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="depth_title">کاغذدیواری عمقی</string>
+    <string name="depth_summary">سوژه عکست را جلوی ساعت قرار بده</string>
+    <string name="depth_use">استفاده از کاغذدیواری عمقی</string>
+    <string name="depth_stage_description">پیش‌نمایش صفحه قفل. برای پخش دوباره بیداری لمس کن</string>
+    <string name="depth_remix">آن را ریمیکس کنید</string>
+    <string name="depth_wake">بیداری</string>
+    <string name="depth_tilt_stepper">کج کردن <xliff:g id="level" example="Subtle">%1$s</xliff:g></string>
+    <string name="depth_tilt_less">کج‌کردن کمتر</string>
+    <string name="depth_tilt_more">کج‌کردن بیشتر</string>
+    <string name="depth_live">زنده</string>
+    <string name="depth_legend_clock">ساعت</string>
+    <string name="depth_legend_subject">سوژه</string>
+    <string name="depth_legend_wall">دیوار</string>
+    <string name="depth_legend_unit">dp در کج‌کردن کامل</string>
+    <string name="depth_clock">ساعت</string>
+    <string name="depth_clock_summary">هر ساعت صفحه قفل، متناسب با سوژه</string>
+    <string name="depth_clock_behind">پشت سوژه</string>
+    <string name="depth_tag_depth">عمق</string>
+    <string name="depth_tag_yours">خودت</string>
+    <string name="depth_stage_in_front"><xliff:g id="face" example="Tower">%1$s</xliff:g> · جلوتر</string>
+    <string name="depth_adjust">تنظیم ساعت</string>
+    <string name="depth_adjust_none">جایی که صفحه ساعت معمولاً قرار دارد</string>
+    <string name="depth_adjust_down">به پایین <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_up">به بالا <xliff:g id="dp" example="12">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_right">به راست <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_left">به چپ <xliff:g id="dp" example="4">%1$d</xliff:g> dp</string>
+    <string name="depth_adjust_done">"تمام"</string>
+    <string name="depth_adjust_size">"اندازه"</string>
+    <string name="depth_adjust_fit">تطبیق با سوژه</string>
+    <string name="depth_adjust_canvas">ساعت صفحه قفل. برای جابه‌جایی بکشید، یا دستگیره گوشه را برای تغییر اندازه بکشید</string>
+    <string name="depth_adjust_move_up">ساعت را بالا ببر</string>
+    <string name="depth_adjust_move_down">ساعت را پایین ببر</string>
+    <string name="depth_adjust_move_left">ساعت را به چپ ببر</string>
+    <string name="depth_adjust_move_right">ساعت را به راست ببر</string>
+    <string name="depth_framing_stacked">روی هم</string>
+    <string name="depth_framing_framed">قاب‌دار</string>
+    <string name="depth_framing_in_front">جلوتر</string>
+    <string name="depth_depth">عمق</string>
+    <string name="depth_tilt">کج‌کردن سه‌بعدی</string>
+    <string name="depth_tilt_summary">ژیروسکوپ ساعت را پشت سوژه می‌لغزاند</string>
+    <string name="depth_tilt_value">ساعت ±<xliff:g id="dp" example="6">%1$d</xliff:g> dp</string>
+    <string name="depth_tilt_off">"خاموش"</string>
+    <string name="depth_tilt_subtle">ملایم</string>
+    <string name="depth_tilt_strong">قوی</string>
+    <string name="depth_fade">محو شدن پایین</string>
+    <string name="depth_fade_summary">سوژه را با ناحیه ویجت‌ها ترکیب می‌کند · <xliff:g id="dp" example="138">%1$d</xliff:g> dp</string>
+    <string name="depth_fade_off">خاموش · سوژه تا پایین ادامه می‌یابد</string>
+    <string name="depth_opacity">کدورت سوژه</string>
+    <string name="depth_opacity_summary">کمترش کن تا ساعت دیده شود · <xliff:g id="percent" example="100">%1$d</xliff:g> %%</string>
+    <string name="depth_motion">حرکت</string>
+    <string name="depth_aod_reveal">نمایش AOD</string>
+    <string name="depth_aod_reveal_summary">سوژه به‌صورت جوهر کم‌نور با خط باریک تأکیدی می‌ماند؛ بیدار شدن، عکس اطرافش را نشان می‌دهد</string>
+    <string name="depth_unlock_lift">بالا رفتن هنگام باز کردن قفل</string>
+    <string name="depth_unlock_lift_summary">هنگام باز کردن قفل، برش بالا می‌رود و محو می‌شود</string>
+    <string name="depth_subject">سوژه</string>
+    <string name="depth_subject_ready">برش برای این کاغذدیواری</string>
+    <string name="depth_subject_stale">برش برای کاغذدیواری قدیمی‌تر</string>
+    <string name="depth_subject_none">انتخاب تصویر برش‌خورده</string>
+    <string name="depth_remove">حذف سوژه</string>
+    <string name="depth_remove_summary">صفحه قفل به عکس ساده برمی‌گردد</string>
+    <string name="depth_remove_title">سوژه حذف شود؟</string>
+    <string name="depth_remove_message">کاغذدیواری عمقی تا وقتی دوباره سوژه‌ای را برش ندهی خاموش می‌ماند.</string>
+    <string name="depth_footer">ویجت‌ها، Now Bar و اعلان‌ها همیشه بالای سوژه می‌مانند. سوژه هنگام پایین کشیدن پرده محو می‌شود.</string>
+    <string name="depth_notice_none_title">ابتدا یک سوژه انتخاب کن</string>
+    <string name="depth_notice_none">سوژه را از عکس صفحه قفلت برش بده تا جلوی ساعت قرار گیرد.</string>
+    <string name="depth_notice_stale_title">کاغذدیواری تغییر کرد.</string>
+    <string name="depth_notice_stale">دوباره سوژه را برش بده.</string>
+    <string name="depth_notice_unsupported_title">عمق در دسترس نیست</string>
+    <string name="depth_notice_service_title">بارگذاری صفحه قفل ناموفق بود</string>
+    <string name="depth_retry">"امتحان مجدد"</string>
+    <string name="depth_studio_title">ویرایش سوژه</string>
+    <string name="depth_share_label">تنظیم به‌عنوان سوژه عمقی</string>
+    <string name="depth_studio_canvas">ویرایشگر سوژه. دستگیره را بکش تا قبل و بعد را مقایسه کنی</string>
+    <string name="depth_close">بستن</string>
+    <string name="depth_reset">"بازنشانی"</string>
+    <string name="depth_before">قبل</string>
+    <string name="depth_after">بعد</string>
+    <string name="depth_tool_auto">برش خودکار</string>
+    <string name="depth_tool_add">افزودن</string>
+    <string name="depth_tool_erase">"پاک‌سازی"</string>
+    <string name="depth_tool_soft">نرمی</string>
+    <string name="depth_tool_move">"انتقال"</string>
+    <string name="depth_tool_undo">"واگرد"</string>
+    <string name="depth_move_hint">برای تراز کردن بکش</string>
+    <string name="depth_lined_up">با عکس تراز شد</string>
+    <string name="depth_move_detail">X <xliff:g id="x" example="14">%1$d</xliff:g> · Y <xliff:g id="y" example="-12">%2$d</xliff:g> dp · به‌طور خودکار تطبیق می‌یابد</string>
+    <string name="depth_move_empty">برای قرار دادنش، یک برش از پایین انتخاب کن</string>
+    <string name="depth_smaller">"کوچک‌تر"</string>
+    <string name="depth_bigger">بزرگ‌تر</string>
+    <string name="depth_dp"><xliff:g id="dp" example="22">%1$d</xliff:g> dp</string>
+    <string name="depth_add_brush">قلم افزودن</string>
+    <string name="depth_erase_brush">قلم پاک‌کن</string>
+    <string name="depth_softness">نرمی لبه</string>
+    <string name="depth_import">استفاده از تصویر برش‌خورده</string>
+    <string name="depth_import_none">یک PNG با پس‌زمینه شفاف</string>
+    <string name="depth_import_found"><xliff:g id="name" example="subject.png">%1$s</xliff:g> · کانال آلفا یافت شد</string>
+    <string name="depth_import_current">سوژه فعلی</string>
+    <string name="depth_import_image">"تصویر"</string>
+    <string name="depth_pick">انتخاب</string>
+    <string name="depth_replace">"جایگزین کردن"</string>
+    <string name="depth_apply">"اعمال"</string>
+    <string name="depth_saving">در حال ذخیره…</string>
+    <string name="depth_saved">سوژه ذخیره شد</string>
+    <string name="depth_loading">در حال بارگذاری کاغذدیواری…</string>
+    <string name="depth_canvas_empty">یک تصویر برش‌خورده از پایین انتخاب کن، یا با قلم افزودن سوژه را رنگ‌آمیزی کن</string>
+    <string name="depth_canvas_empty_auto">برش خودکار را بزن یا از پایین یک تصویر برش‌خورده انتخاب کن</string>
+    <string name="depth_auto_working">در حال یافتن سوژه…</string>
+    <string name="depth_auto_none">سوژه‌ای یافت نشد. یک تصویر برش‌خورده را امتحان کن.</string>
+    <string name="depth_auto_failed">برش خودکار کار نکرد. یک تصویر برش‌خورده را امتحان کن.</string>
+    <string name="depth_no_alpha">این تصویر پس‌زمینه شفاف ندارد. از یک برش استفاده کن: سوژه را در Photos یا Gallery کپی کن، یا پس‌زمینه را در هر ویرایشگری حذف کن</string>
+    <string name="depth_bad_image">باز کردن آن تصویر ممکن نشد</string>
+    <string name="depth_empty_image">آن تصویر کاملاً شفاف است</string>
+    <string name="depth_error_invalid">ذخیره سوژه ممکن نشد. دوباره امتحان کن</string>
+    <string name="depth_error_empty">چیزی انتخاب نشده است. ابتدا بخشی از عکس را اضافه کن</string>
+    <string name="depth_error_stale">کاغذدیواری هنگام ویرایش تغییر کرد. دوباره ویرایش سوژه را باز کن</string>
+    <string name="depth_error_unsupported">عمق به یک عکس به‌عنوان کاغذدیواری صفحه قفل نیاز دارد</string>
+    <string name="depth_error_service">SystemUI پاسخ نداد. دوباره امتحان کن</string>
+</resources>

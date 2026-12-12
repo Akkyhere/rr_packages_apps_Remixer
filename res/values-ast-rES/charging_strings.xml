@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_apply">Aplicar</string>
+    <string name="charging_off">Non</string>
+    <string name="charging_source_nothing">Nada</string>
+    <string name="charging_speed_fast">Rápida</string>
+    <string name="charging_speed_super">Mui rápida</string>
+    <string name="charging_label_normal">En carga</string>
+    <string name="charging_label_fast">Carga rápida</string>
+    <string name="charging_effects_off">Non</string>
+    <string name="charging_effects_lockscreen">Pantalla de bloquéu</string>
+    <string name="charging_effects_green">Verde</string>
+</resources>

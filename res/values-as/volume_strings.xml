@@ -3,4 +3,23 @@
     <string name="volume_page_title">ভলিউম পেনেল</string>
     <string name="volume_page_summary">নিয়ন, কাচ, পাইল বা ক্লাছিক RR</string>
     <string name="volume_timeout_title">ইয়াৰ পিছত লুকুৱাওক</string>
+    <string name="volume_previous">পূৰ্বৰ ৰূপ</string>
+    <string name="volume_next">পৰৱৰ্তী ৰূপ</string>
+    <string name="volume_try">চেষ্টা কৰক</string>
+    <string name="volume_chip_left">"বাওঁ"</string>
+    <string name="volume_chip_ringer">ৰিংগাৰ</string>
+    <string name="volume_chip_ticks">টিক</string>
+    <string name="volume_chip_percent">শতাংশ</string>
+    <string-array name="volume_style_descriptions">
+        <item>ষ্টক পেনেল</item>
+        <item>ক’লা, জ্বলজ্বলীয়া এক্সেণ্ট ৰূপৰেখাৰে</item>
+        <item>হিমাংকিত আৰু স্বচ্ছ</item>
+        <item>এটা বহল পিল, যি টানি নিব পাৰি, কোনো হেণ্ডেল নাই</item>
+        <item>ওপৰত, এক্সেণ্ট বাৰৰ সৈতে</item>
+        <item>Bento ক্ষিপ্ৰ ছেটিঙৰ স�ৈতে মিলে</item>
+        <item>Shapes ক্ষিপ্ৰ ছেটিঙৰ সৈতে মিলে</item>
+        <item>পাতল ৰূপৰেখা আৰু ৰেখা আইকন</item>
+        <item>ৰিংগাৰ আৰু স্লাইডাৰ দুটা ৰঙত</item>
+        <item>কঠিন, কোমল ৰূপৰেখাৰে</item>
+    </string-array>
 </resources>

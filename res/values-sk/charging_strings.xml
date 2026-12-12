@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_animation_title">Animácia nabíjania</string>
+    <string name="charging_animation_summary">Prehrá sa raz pri pripojení nabíjačky</string>
+    <string name="charging_animation_switch">Animovať pri pripojení</string>
+    <string name="charging_previous">Predchádzajúci štýl</string>
+    <string name="charging_next">Ďalší štýl</string>
+    <string name="charging_try">Vyskúšať na uzamknutej obrazovke</string>
+    <string name="charging_tab_rr">RR</string>
+    <string name="charging_tab_makers">Výrobcovia</string>
+    <string name="charging_tab_roms">Iné ROM</string>
+    <string name="charging_apply">"Použiť"</string>
+    <string name="charging_applied">Použité</string>
+    <string name="charging_off">"Vypnuté"</string>
+    <string name="charging_off_source">Pri pripojení nabíjačky sa nič neprehrá</string>
+    <string name="charging_style_rr_neon">Neónové oživenie</string>
+    <string name="charging_style_rr_defib">Defibrilátor</string>
+    <string name="charging_style_rr_pulse">Pulzujúci kruh</string>
+    <string name="charging_style_pixel">Pixelové vlnenie</string>
+    <string name="charging_style_oneplus">SuperVOOC</string>
+    <string name="charging_style_oneui">Kapsula One UI</string>
+    <string name="charging_style_hyperos">Bubliny HyperOS</string>
+    <string name="charging_style_originos">Guľa OriginOS</string>
+    <string name="charging_style_supercharge">SuperCharge</string>
+    <string name="charging_style_moto">TurboPower</string>
+    <string name="charging_style_nothing">Vlnenie Glyph</string>
+    <string name="charging_style_bliss_flash">"Blesk"</string>
+    <string name="charging_style_bliss_glow">Žiarivý pulz</string>
+    <string name="charging_style_bliss_battery">Výplň batérie</string>
+    <string name="charging_source_rr">Pôvodné RR</string>
+    <string name="charging_source_oneplus">OnePlus · scéna zobrazuje náčrt</string>
+    <string name="charging_source_samsung">Štýl Samsung</string>
+    <string name="charging_source_xiaomi">Štýl Xiaomi</string>
+    <string name="charging_source_vivo">Štýl vivo</string>
+    <string name="charging_source_huawei">Štýl Huawei</string>
+    <string name="charging_source_moto">Motorola</string>
+    <string name="charging_source_nothing">"Nič"</string>
+    <string name="charging_source_bliss">BlissRoms</string>
+    <string name="charging_speed_normal">Normálny</string>
+    <string name="charging_speed_fast">"Rýchla"</string>
+    <string name="charging_speed_super">Superrýchle</string>
+    <string name="charging_label_normal">"Nabíja sa"</string>
+    <string name="charging_label_fast">"Nabíja sa rýchlo"</string>
+    <string name="charging_label_super">Rýchle nabíjanie</string>
+    <string name="charging_effects_title">Efekty na uzamknutej obrazovke</string>
+    <string name="charging_effects_switch">Efekty pri nabíjaní</string>
+    <string name="charging_effects_off">"Vypnuté"</string>
+    <string name="charging_effects_on">Zapnuté · <xliff:g id="effect" example="Plasma">%1$s</xliff:g></string>
+    <string name="charging_effects_credit">Efekty od Lunaris AOSP · <xliff:g id="number" example="4">%1$d</xliff:g> z <xliff:g id="count" example="10">%2$d</xliff:g></string>
+    <string name="charging_effects_status">Nabíjanie · <xliff:g id="level" example="47">%1$d</xliff:g>%%</string>
+    <string name="charging_effects_lockscreen">"Uzamknutá obrazovka"</string>
+    <string name="charging_effects_aod">Vždy zapnuté</string>
+    <string name="charging_effects_color">Farba</string>
+    <string name="charging_effects_green">"Zelená"</string>
+    <string name="charging_effects_accent">Zvýraznenie</string>
+    <string name="charging_effects_rainbow">Dúha</string>
+    <string name="charging_effects_opacity">Krytie</string>
+    <string name="charging_effects_glow">Žiara</string>
+    <string name="charging_effects_image_opacity">Nepriehľadnosť obrázka</string>
+    <string name="charging_effects_image_strength">Tok obrázka</string>
+    <string name="charging_effects_image_n">Obrázok <xliff:g id="number" example="3">%1$d</xliff:g></string>
+    <string name="charging_effect_bubbles">Prúd bublín</string>
+    <string name="charging_effect_neon">Neónový sprej</string>
+    <string name="charging_effect_beams">Lúče</string>
+    <string name="charging_effect_plasma">"Plazma"</string>
+    <string name="charging_effect_sparks">Kvantové iskry</string>
+    <string name="charging_effect_nebula">Hmlovina</string>
+    <string name="charging_effect_matrix">Digitálna matica</string>
+    <string name="charging_effect_geoflow">Geotok</string>
+    <string name="charging_effect_image_flow">Tok obrázka</string>
+    <string name="charging_effect_image_lines">Čiary obrázka</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="aod_title">"ସର୍ବଦା-ଚାଲୁ ଡିସପ୍ଲେ"</string>
+    <string name="aod_mode">କେବେ ଦେଖାଯିବ</string>
+    <string name="aod_mode_settings">ସେଟିଂସରେ ଯେପରି ସେଟ ହୋଇଛି</string>
+    <string name="aod_mode_all_day">ସମସ୍ତ ଦିନ</string>
+    <string name="aod_mode_scheduled">"ସିଡୁଲ କରାଯାଇଛି"</string>
+    <string name="aod_mode_tap_lift">ଟ୍ୟାପ କିମ୍ବା ଉଠାନ୍ତୁ</string>
+    <string name="aod_mode_notifications">କେବଳ ନୂଆ ବିଜ୍ଞପ୍ତି</string>
+    <string name="aod_mode_scheduled_window">ନିର୍ଧାରିତ · <xliff:g id="start" example="7:00 AM">%1$s</xliff:g> – <xliff:g id="end" example="11:00 PM">%2$s</xliff:g></string>
+    <string name="aod_from">ଆରମ୍ଭ</string>
+    <string name="aod_to">ଶେଷ</string>
+    <string name="aod_face">"ଫେସ"</string>
+    <string name="aod_minmode_title">ନ୍ୟୂନତମ ସର୍ବଦା-ଅନ ମୋଡ</string>
+    <string name="aod_minmode_summary">ଗୁଗୁଲ ମ୍ୟାପ ଭଳି ସମର୍ଥିତ ଆପକୁ ସର୍ବଦା-ଅନ ଡିସ୍ପ୍ଲେ ବଦଳରେ କମ ପାୱାରର ସ୍କ୍ରିନ ଦେଖାଇବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="aod_footer">ସମସ୍ତ ଦିନ, ଟ୍ୟାପ କିମ୍ବା ଉଠାନ୍ତୁ ଏବଂ କେବଳ ନୂଆ ବିଜ୍ଞପ୍ତି ସର୍ବଦା-ଅନ ଡିସ୍ପ୍ଲେ ସେଟିଂସ୍ ଏକଥର ବଦଳାଇବ; ଆପଣ ପରେ ସେଟିଂସରେ ବଦଳାଇ ପାରିବେ। ନିର୍ଧାରିତ ମୋଡ ଆରମ୍ଭରେ ସର୍ବଦା-ଅନ ଡିସ୍ପ୍ଲେ ଚାଲୁ କରେ, ପରବର୍ତ୍ତୀ ସ୍କ୍ରିନ ବନ୍ଦ ହେବା ସମୟରୁ, ଏବଂ ଶେଷରେ ବନ୍ଦ କରେ। ନାଇଟସ୍ଟାଣ୍ଡ ଚାଲିଥିଲେ କିମ୍ବା ବ୍ୟାଟେରୀ ସେଭର ସର୍ବଦା-ଅନ ଡିସ୍ପ୍ଲେକୁ ବିରାମ ଦେଲେ ଅପେକ୍ଷା କରେ।</string>
+</resources>

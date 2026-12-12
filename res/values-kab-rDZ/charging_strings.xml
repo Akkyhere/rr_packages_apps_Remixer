@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="charging_apply">Snes</string>
+    <string name="charging_off">Insa</string>
+    <string name="charging_source_nothing">Ulac</string>
+    <string name="charging_speed_fast">Arurad</string>
+    <string name="charging_label_normal">Ittɛemmiṛ</string>
+    <string name="charging_effects_off">Insa</string>
+    <string name="charging_effects_lockscreen">Agdil usewḥel</string>
+    <string name="charging_effects_green">Adal</string>
+</resources>

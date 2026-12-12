@@ -65,4 +65,8 @@
         <item>Et andet look ved hver oplåsning</item>
         <item>Et andet look hver dag</item>
     </string-array>
+    <string name="looks_rename">"Omdøb"</string>
+    <string name="looks_part_shortcuts">Genveje på låseskærm</string>
+    <string name="looks_shortcuts_swipe">Stryg op eller tryk længe for at bruge</string>
+    <string name="looks_shortcuts_hold">Tryk længe for at bruge</string>
 </resources>

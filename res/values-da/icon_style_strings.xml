@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sb_icons_category">Signal- og Wi-Fi-ikoner</string>
+    <string name="remixer_signal_icon">Mobilsignal</string>
+    <string name="remixer_wifi_icon">"Wi-Fi"</string>
+    <string name="remixer_icon_deck_signal">Signal</string>
+    <string name="remixer_icon_style_stock">Standard</string>
+    <string name="remixer_icon_style_signal_deck">Signalsæt</string>
+    <string name="remixer_icon_style_wifi_deck">Wi-Fi-sæt</string>
+    <string name="remixer_icon_style_deck_description">%1$s-sæt: %2$s</string>
+    <string name="remixer_icon_style_previous">Forrige stil</string>
+    <string name="remixer_icon_style_next">Næste stil</string>
+    <string name="remixer_icon_style_matched">Matchende par</string>
+    <string name="remixer_icon_style_mixed">Bland og match</string>
+    <string name="remixer_icon_style_link">Hold signal og Wi-Fi matchet</string>
+    <string name="remixer_icon_style_unlink">Bland signal- og Wi-Fi-stilarter</string>
+    <string name="remixer_icon_style_level">Styrke %1$d</string>
+    <string name="remixer_icon_style_weaker">Svagere signal</string>
+    <string name="remixer_icon_style_stronger">Stærkere signal</string>
+    <string name="remixer_icon_style_no_internet">Vis ingen internetforbindelse</string>
+    <string name="remixer_icon_style_apply">"Anvend"</string>
+    <string name="remixer_icon_style_applied">Anvendt</string>
+    <string name="remixer_icon_style_restart_title">Genstart SystemUI?</string>
+    <string name="remixer_icon_style_restart_message">Statuslinjen genstarter for at indlæse de nye ikoner.</string>
+    <string name="remixer_icon_style_sims_title">Separate SIM-ikoner</string>
+    <string name="remixer_icon_style_sims_summary">Hvert SIM får sit eget ikon i din stil i stedet for Androids samlede ikon</string>
+    <string name="remixer_icon_style_restart">"Genstart"</string>
+    <string name="remixer_icon_style_failed">Ikonerne kunne ikke ændres</string>
+</resources>

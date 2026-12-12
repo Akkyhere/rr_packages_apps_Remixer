@@ -39,4 +39,5 @@
     <string name="haptic_remix_add_app">Lisa rakenduse märguanded</string>
     <string name="haptic_remix_contact_summary"><xliff:g id="pattern" example="Heartbeat">%1$s</xliff:g> · koputa muutmiseks, hoia all serva värvi jaoks</string>
     <string name="haptic_remix_no_contacts">Kontaktidest ei saadud ühtegi numbrit</string>
+    <string name="haptic_remix_app_edge_color">Servavalgus: <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
 </resources>
