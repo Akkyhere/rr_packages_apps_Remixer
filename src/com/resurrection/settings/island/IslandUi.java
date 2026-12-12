@@ -14,8 +14,10 @@ import android.text.TextUtils;
 import android.util.TypedValue;
 import android.view.Gravity;
 import android.view.View;
+import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.CheckBox;
+import android.widget.LinearLayout;
 import android.widget.RadioButton;
 import android.widget.TextView;
 
@@ -123,6 +125,38 @@ final class IslandUi {
                 selected(accent, outline), selected(onAccent, text), 38, 600);
         chip.setAccessibilityDelegate(RADIO);
         return chip;
+    }
+
+    /** A deck's tile and name; the whole column is the button. */
+    View deckColumn(Context context, View tile, CharSequence name, int index) {
+        final LinearLayout column = new LinearLayout(context);
+        column.setOrientation(LinearLayout.VERTICAL);
+        column.setGravity(Gravity.CENTER_HORIZONTAL);
+        final LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0,
+                ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
+        lp.setMarginStart(index == 0 ? 0 : Math.round(4 * density));
+        column.setLayoutParams(lp);
+        final GradientDrawable mask = new GradientDrawable();
+        mask.setColor(Color.WHITE);
+        mask.setCornerRadius(18 * density);
+        column.setBackground(new RippleDrawable(ColorStateList.valueOf(ripple), null, mask));
+        column.addView(tile, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
+                Math.round(62 * density)));
+        final TextView label = new TextView(context);
+        label.setText(name);
+        label.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        label.setTypeface(Typeface.create(Typeface.DEFAULT, 600, false));
+        label.setTextColor(text);
+        label.setSingleLine(true);
+        label.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+        final LinearLayout.LayoutParams labelLp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        labelLp.topMargin = Math.round(4 * density);
+        labelLp.bottomMargin = Math.round(4 * density);
+        column.addView(label, labelLp);
+        column.setContentDescription(name);
+        column.setAccessibilityDelegate(RADIO);
+        return column;
     }
 
     private static View.AccessibilityDelegate checkable(Class<?> role) {

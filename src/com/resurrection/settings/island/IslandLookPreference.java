@@ -10,19 +10,14 @@ import android.content.res.ColorStateList;
 import android.database.ContentObserver;
 import android.graphics.Color;
 import android.graphics.Typeface;
-import android.graphics.drawable.GradientDrawable;
-import android.graphics.drawable.RippleDrawable;
 import android.net.Uri;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.UserHandle;
 import android.provider.Settings;
 import android.util.AttributeSet;
-import android.util.TypedValue;
-import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import androidx.preference.Preference;
@@ -272,11 +267,14 @@ public class IslandLookPreference extends Preference {
         looks.removeAllViews();
         mLookViews.clear();
         for (int i = 0; i < COUNT; i++) {
-            final View look = lookColumn(context, ui, i, accent);
-            look.setEnabled(enabled);
-            look.setAlpha(enabled ? 1f : 0.5f);
-            looks.addView(look);
-            mLookViews.add(look);
+            final int look = i;
+            final View column = ui.deckColumn(context,
+                    new IslandLookView(context, ui, look, accent), mLooks[look], look);
+            column.setOnClickListener(v -> pick(look, mRim));
+            column.setEnabled(enabled);
+            column.setAlpha(enabled ? 1f : 0.5f);
+            looks.addView(column);
+            mLookViews.add(column);
         }
 
         final ViewGroup rims = (ViewGroup) holder.findViewById(R.id.island_rims);
@@ -317,41 +315,6 @@ public class IslandLookPreference extends Preference {
         } else {
             itemView.post(() -> syncStage(resolvePreview(itemView), false));
         }
-    }
-
-    /** A look's tile and name; the whole column is the button. */
-    private View lookColumn(Context context, IslandUi ui, int look, int accent) {
-        final float d = ui.density;
-        final LinearLayout column = new LinearLayout(context);
-        column.setOrientation(LinearLayout.VERTICAL);
-        column.setGravity(Gravity.CENTER_HORIZONTAL);
-        final LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0,
-                ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
-        lp.setMarginStart(look == 0 ? 0 : Math.round(4 * d));
-        column.setLayoutParams(lp);
-        final GradientDrawable mask = new GradientDrawable();
-        mask.setColor(Color.WHITE);
-        mask.setCornerRadius(18 * d);
-        column.setBackground(new RippleDrawable(ColorStateList.valueOf(ui.ripple), null, mask));
-        column.addView(new IslandLookView(context, ui, look, accent),
-                new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
-                        Math.round(62 * d)));
-        final TextView name = new TextView(context);
-        name.setText(mLooks[look]);
-        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
-        name.setTypeface(Typeface.create(Typeface.DEFAULT, 600, false));
-        name.setTextColor(ui.text);
-        name.setSingleLine(true);
-        name.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
-        final LinearLayout.LayoutParams nameLp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        nameLp.topMargin = Math.round(4 * d);
-        nameLp.bottomMargin = Math.round(4 * d);
-        column.addView(name, nameLp);
-        column.setContentDescription(mLooks[look]);
-        column.setAccessibilityDelegate(IslandUi.RADIO);
-        column.setOnClickListener(v -> pick(look, mRim));
-        return column;
     }
 
     /** Marks the picks and Apply in place; no view is rebuilt for a pick. */

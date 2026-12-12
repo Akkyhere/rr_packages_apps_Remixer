@@ -221,12 +221,6 @@
         <item>Emerald</item>
         <item>Mono</item>
     </string-array>
-    <string-array name="island_battery_ring_style_values" translatable="false">
-        <item>0</item>
-        <item>1</item>
-        <item>2</item>
-        <item>3</item>
-    </string-array>
     <!-- The stage's samples, in the order of IslandPreviewView's SAMPLE_ constants -->
     <string-array name="island_samples">
         <item>Music</item>

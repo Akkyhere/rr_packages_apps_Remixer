@@ -67,6 +67,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
         }
     };
     private IslandLookPreference mLook;
+    private IslandRingStylePreference mRingStyle;
     private IslandPreviewView mPreview;
     private TextView mSample;
     private String[] mSampleNames;
@@ -78,6 +79,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
         addPreferencesFromResource(R.xml.remixer_island);
         mLook = findPreference("island_look");
         mLook.setOnPicked(this::updateStage);
+        mRingStyle = findPreference(RING_STYLE);
         final SystemSettingSeekBarPreference offset = findPreference(OFFSET_Y);
         final int[] range = IslandLens.offsetRange(getContext());
         offset.setVisible(range[0] < range[1]);
@@ -157,12 +159,15 @@ public class IslandSettings extends SettingsPreferenceFragment {
     /** Plays the picked look and rim, and the switches that change what the island does. */
     private void updateStage() {
         final int ring = get(RING, IslandRenderer.BATTERY_OFF);
+        final int width = get(RING_WIDTH, IslandRenderer.BATTERY_WIDTH_DEFAULT);
+        final int gap = get(RING_GAP, IslandRenderer.BATTERY_GAP_DEFAULT);
         for (String key : RING_OPTIONS) {
             final Preference option = findPreference(key);
             if (option != null) {
                 option.setEnabled(ring != IslandRenderer.BATTERY_OFF);
             }
         }
+        mRingStyle.setRing(ring, width, gap);
         if (mPreview == null) {
             return;
         }
@@ -173,9 +178,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mPreview.setPhotoFirst(get(PHOTO_FIRST, 1) != 0);
         mPreview.setSize(get(PILL, 100), get(LENS, 100));
         mPreview.setOffset(get(OFFSET_Y, 0));
-        mPreview.setBatteryRing(ring, get(RING_STYLE, IslandRenderer.BATTERY_LEVEL),
-                get(RING_WIDTH, IslandRenderer.BATTERY_WIDTH_DEFAULT),
-                get(RING_GAP, IslandRenderer.BATTERY_GAP_DEFAULT));
+        mPreview.setBatteryRing(ring, get(RING_STYLE, IslandRenderer.BATTERY_LEVEL), width, gap);
         mPreview.setAlpha(get(ENABLED, 1) != 0 ? 1f : 0.4f);
     }
 
