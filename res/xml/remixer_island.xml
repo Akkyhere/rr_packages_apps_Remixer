@@ -44,6 +44,16 @@
             app:min="70"
             app:updatesContinuously="true"
             app:showSeekBarValue="true" />
+        <com.resurrection.settings.preferences.SystemSettingSeekBarPreference
+            android:key="rr_island_offset_y"
+            android:title="@string/island_offset"
+            android:summary="@string/island_offset_summary"
+            android:defaultValue="0"
+            android:max="12"
+            app:min="-12"
+            app:valueFormat="@string/island_dp_value"
+            app:updatesContinuously="true"
+            app:showSeekBarValue="true" />
     </PreferenceCategory>
 
     <PreferenceCategory

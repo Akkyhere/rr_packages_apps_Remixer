@@ -24,7 +24,9 @@ import android.widget.TextView;
 import com.android.internal.logging.nano.MetricsProto.MetricsEvent;
 import com.android.settings.R;
 import com.android.settings.SettingsPreferenceFragment;
+import com.android.systemui.rr.island.render.IslandLens;
 import com.android.systemui.rr.island.render.IslandPreviewView;
+import com.resurrection.settings.preferences.SystemSettingSeekBarPreference;
 
 import java.util.Random;
 
@@ -38,8 +40,9 @@ public class IslandSettings extends SettingsPreferenceFragment {
     private static final String PHOTO_FIRST = "rr_island_photo_first";
     private static final String PILL = "rr_island_pill";
     private static final String LENS = "rr_island_lens";
+    private static final String OFFSET_Y = "rr_island_offset_y";
     private static final String[] STAGE_KEYS = {
-            ENABLED, LOOK, RIM, DUO, CALM_BARS, PHOTO_FIRST, PILL, LENS};
+            ENABLED, LOOK, RIM, DUO, CALM_BARS, PHOTO_FIRST, PILL, LENS, OFFSET_Y};
     /** The sample menu's first id, for all of them; each sample follows in order. */
     private static final int MENU_ALL = 1;
     private static final int STAGE_RIPPLE = 0x33FFFFFF;
@@ -65,6 +68,12 @@ public class IslandSettings extends SettingsPreferenceFragment {
         addPreferencesFromResource(R.xml.remixer_island);
         mLook = findPreference("island_look");
         mLook.setOnPicked(this::updateStage);
+        final SystemSettingSeekBarPreference offset = findPreference(OFFSET_Y);
+        final int[] range = IslandLens.offsetRange(getContext());
+        offset.setVisible(range[0] < range[1]);
+        offset.setMin(range[0]);
+        offset.setMax(range[1]);
+        offset.setValue(Math.max(range[0], Math.min(range[1], offset.getValue())));
     }
 
     @Override
@@ -143,6 +152,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mPreview.setCalmBars(get(CALM_BARS, 0) != 0);
         mPreview.setPhotoFirst(get(PHOTO_FIRST, 1) != 0);
         mPreview.setSize(get(PILL, 100), get(LENS, 100));
+        mPreview.setOffset(get(OFFSET_Y, 0));
         mPreview.setAlpha(get(ENABLED, 1) != 0 ? 1f : 0.4f);
     }
 
