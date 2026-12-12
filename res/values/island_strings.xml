@@ -66,7 +66,7 @@
     <string name="island_charging_persistent_summary">Stay in the status bar until unplugged</string>
     <string name="island_buds_persistent">Keep earbuds in island</string>
     <string name="island_buds_persistent_summary">Off shows a brief connect toast; on stays while connected</string>
-    <string name="island_battery">Battery</string>
+    <string name="island_battery">Saving power</string>
     <string name="island_calm_bars">Calm bars</string>
     <string name="island_calm_bars_summary">Music bars hold still in the album colour</string>
     <string name="island_hide_fullscreen">Hide in fullscreen apps</string>
