@@ -75,6 +75,11 @@
             android:defaultValue="false"
             android:dependency="edge_light_enabled" />
 
+        <Preference
+            android:key="edge_light_moment_play"
+            android:title="@string/edge_light_moment_play_title"
+            android:summary="@string/edge_light_moment_play_summary" />
+
         <com.android.settingslib.widget.FooterPreference
             android:key="edge_light_moments_footer"
             android:title="@string/edge_light_moments_footer"

@@ -77,6 +77,8 @@
     <string name="edge_light_moment_unlock">Unlocked</string>
     <string name="edge_light_moment_media">A new track</string>
     <string name="edge_light_moment_color">Change color</string>
+    <string name="edge_light_moment_play_title">Preview a moment</string>
+    <string name="edge_light_moment_play_summary">Pick a moment to play it once</string>
     <string name="edge_light_moments_footer">Tap a moment\'s dot to change its color. Calls and alarms light up while they ring, even in silent mode. The other moments don\'t play in Do Not Disturb.</string>
     <string name="edge_light_moments_footer_preset">To pick a color for each moment, set Moment colors to Each moment\'s own color. Calls and alarms light up while they ring, even in silent mode. The other moments don\'t play in Do Not Disturb.</string>
     <string name="edge_light_palette_title">Moment colors</string>
