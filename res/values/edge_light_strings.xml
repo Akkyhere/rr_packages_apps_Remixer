@@ -78,6 +78,24 @@
     <string name="edge_light_moment_media">A new track</string>
     <string name="edge_light_moment_color">Change color</string>
     <string name="edge_light_moments_footer">Tap a moment\'s dot to change its color. Calls and alarms light up while they ring, even in silent mode. The other moments don\'t play in Do Not Disturb.</string>
+    <string name="edge_light_moments_footer_preset">To pick a color for each moment, set Moment colors to Each moment\'s own color. Calls and alarms light up while they ring, even in silent mode. The other moments don\'t play in Do Not Disturb.</string>
+    <string name="edge_light_palette_title">Moment colors</string>
+    <string name="edge_light_palette_activity">Each moment\'s own color</string>
+    <string name="edge_light_palette_crimson">RR Crimson</string>
+    <string name="edge_light_palette_monet">Dynamic color</string>
+    <string name="edge_light_palette_prism">Prism</string>
+    <string-array name="edge_light_palette_entries" translatable="false">
+        <item>@string/edge_light_palette_activity</item>
+        <item>@string/edge_light_palette_crimson</item>
+        <item>@string/edge_light_palette_monet</item>
+        <item>@string/edge_light_palette_prism</item>
+    </string-array>
+    <string-array name="edge_light_palette_values" translatable="false">
+        <item>activity</item>
+        <item>crimson</item>
+        <item>monet</item>
+        <item>prism</item>
+    </string-array>
     <string name="edge_light_look_title">Look</string>
     <string name="remixer_color_default">Default</string>
 </resources>

@@ -24,9 +24,26 @@ import lineageos.preference.SystemSettingSwitchPreference;
  */
 public class MomentPreference extends SystemSettingSwitchPreference {
     private static final String NOTIFICATIONS = "edge_light_moment_notifications";
+    private static final String CRIMSON = "crimson";
+    private static final String MONET = "monet";
+    private static final String PRISM = "prism";
+    private static final int CRIMSON_COLOR = 0xFFFF003F;
+    private static final int[] SPECTRUM = {0xFFFF003F, 0xFFFFB02E, 0xFF3DDC84, 0xFF3FA0FF,
+            0xFFB45CFF, 0xFFFF003F};
+
+    private String mPalette;
 
     public MomentPreference(Context context, AttributeSet attrs) {
         super(context, attrs);
+        updateDot();
+    }
+
+    public static boolean isPreset(String palette) {
+        return CRIMSON.equals(palette) || MONET.equals(palette) || PRISM.equals(palette);
+    }
+
+    public void setPalette(String palette) {
+        mPalette = palette;
         updateDot();
     }
 
@@ -37,12 +54,15 @@ public class MomentPreference extends SystemSettingSwitchPreference {
         if (frame == null) {
             frame = holder.findViewById(androidx.preference.R.id.icon_frame);
         }
-        if (frame == null || !hasColor()) {
+        if (frame == null) {
             return;
         }
-        frame.setOnClickListener(v -> SystemSettingColorPreference.showDialog(getContext(),
-                getTitle(), color(), () -> store(0), this::store));
-        frame.setContentDescription(getContext().getString(R.string.edge_light_moment_color));
+        boolean pick = hasColor() && !isPreset(mPalette);
+        frame.setOnClickListener(pick ? v -> SystemSettingColorPreference.showDialog(getContext(),
+                getTitle(), color(), () -> store(0), this::store) : null);
+        frame.setClickable(pick);
+        frame.setContentDescription(pick
+                ? getContext().getString(R.string.edge_light_moment_color) : null);
     }
 
     /** Notifications keep the color chosen under Look. */
@@ -76,7 +96,15 @@ public class MomentPreference extends SystemSettingSwitchPreference {
     }
 
     private void updateDot() {
-        GradientDrawable dot = SystemSettingColorPreference.dot(getContext(), color());
+        boolean preset = hasColor() && isPreset(mPalette);
+        int color = !preset ? color()
+                : CRIMSON.equals(mPalette) ? CRIMSON_COLOR
+                : Utils.getColorAccentDefaultColor(getContext());
+        GradientDrawable dot = SystemSettingColorPreference.dot(getContext(), color);
+        if (preset && PRISM.equals(mPalette)) {
+            dot.setGradientType(GradientDrawable.SWEEP_GRADIENT);
+            dot.setColors(SPECTRUM);
+        }
         int size = Math.round(18 * getContext().getResources().getDisplayMetrics().density);
         dot.setSize(size, size);
         setIcon(dot);
