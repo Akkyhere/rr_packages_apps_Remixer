@@ -59,13 +59,10 @@
     <PreferenceCategory
         android:key="island_battery_ring_category"
         android:title="@string/island_battery_ring">
-        <com.resurrection.settings.preferences.SystemSettingListPreference
+        <com.resurrection.settings.island.IslandSegmentsPreference
             android:key="rr_island_battery_ring"
-            android:title="@string/island_battery_ring_show"
-            android:entries="@array/island_battery_ring_entries"
-            android:entryValues="@array/island_battery_ring_values"
-            android:summary="%s"
-            android:defaultValue="0" />
+            android:summary="@string/island_battery_ring_summary"
+            android:entries="@array/island_battery_ring_entries" />
         <com.resurrection.settings.preferences.SystemSettingListPreference
             android:key="rr_island_battery_ring_style"
             android:title="@string/island_battery_ring_style"
@@ -128,9 +125,10 @@
         android:key="island_motion_category"
         android:title="@string/island_motion"
         android:dependency="rr_island">
-        <com.resurrection.settings.island.IslandMotionPreference
+        <com.resurrection.settings.island.IslandSegmentsPreference
             android:key="rr_island_motion"
-            android:summary="@string/island_motion_summary" />
+            android:summary="@string/island_motion_summary"
+            android:entries="@array/island_motions" />
         <lineageos.preference.SystemSettingSwitchPreference
             android:key="rr_island_duo"
             android:title="@string/island_duo"

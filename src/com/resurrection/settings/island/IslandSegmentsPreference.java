@@ -5,6 +5,7 @@
 package com.resurrection.settings.island;
 
 import android.content.Context;
+import android.content.res.TypedArray;
 import android.graphics.Color;
 import android.graphics.drawable.GradientDrawable;
 import android.os.UserHandle;
@@ -18,17 +19,20 @@ import androidx.preference.PreferenceViewHolder;
 
 import com.android.settings.R;
 
-/** How an app goes into the island when you go home, one segment each. Kept as an int. */
-public class IslandMotionPreference extends Preference {
-    private final CharSequence[] mMotions;
+/** One segment per entry, kept as an int. */
+public class IslandSegmentsPreference extends Preference {
+    private final CharSequence[] mEntries;
     private TextView[] mSegments = new TextView[0];
 
-    public IslandMotionPreference(Context context, AttributeSet attrs) {
+    public IslandSegmentsPreference(Context context, AttributeSet attrs) {
         super(context, attrs);
-        setLayoutResource(R.layout.remixer_island_motion);
+        setLayoutResource(R.layout.remixer_island_segments);
         setSelectable(false);
         setPersistent(false);
-        mMotions = context.getResources().getTextArray(R.array.island_motions);
+        final TypedArray a = context.obtainStyledAttributes(attrs,
+                new int[] {android.R.attr.entries});
+        mEntries = a.getTextArray(0);
+        a.recycle();
     }
 
     private int value() {
@@ -36,11 +40,11 @@ public class IslandMotionPreference extends Preference {
                 UserHandle.USER_CURRENT);
     }
 
-    private void pick(int motion) {
-        Settings.System.putIntForUser(getContext().getContentResolver(), getKey(), motion,
+    private void pick(int entry) {
+        Settings.System.putIntForUser(getContext().getContentResolver(), getKey(), entry,
                 UserHandle.USER_CURRENT);
         for (int i = 0; i < mSegments.length; i++) {
-            mSegments[i].setSelected(i == motion);
+            mSegments[i].setSelected(i == entry);
         }
     }
 
@@ -50,7 +54,7 @@ public class IslandMotionPreference extends Preference {
         final Context context = getContext();
         final IslandUi ui = new IslandUi(context);
         final boolean enabled = isEnabled();
-        final LinearLayout track = (LinearLayout) holder.findViewById(R.id.island_motions);
+        final LinearLayout track = (LinearLayout) holder.findViewById(R.id.island_segments);
         final GradientDrawable shape = new GradientDrawable();
         shape.setColor(ui.track);
         shape.setStroke(Math.round(ui.density), ui.outline);
@@ -58,11 +62,11 @@ public class IslandMotionPreference extends Preference {
         track.setBackground(shape);
         track.setAlpha(enabled ? 1f : 0.5f);
         track.removeAllViews();
-        mSegments = new TextView[mMotions.length];
+        mSegments = new TextView[mEntries.length];
         final int value = value();
-        for (int i = 0; i < mMotions.length; i++) {
-            final int motion = i;
-            final TextView segment = ui.pill(context, mMotions[i],
+        for (int i = 0; i < mEntries.length; i++) {
+            final int entry = i;
+            final TextView segment = ui.pill(context, mEntries[i],
                     IslandUi.selected(ui.accent, Color.TRANSPARENT), null,
                     IslandUi.selected(ui.onAccent, ui.muted), 38, 700);
             final LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0,
@@ -71,7 +75,7 @@ public class IslandMotionPreference extends Preference {
             segment.setPadding(0, 0, 0, 0);
             segment.setSelected(i == value);
             segment.setEnabled(enabled);
-            segment.setOnClickListener(v -> pick(motion));
+            segment.setOnClickListener(v -> pick(entry));
             segment.setAccessibilityDelegate(IslandUi.RADIO);
             track.addView(segment, lp);
             mSegments[i] = segment;
