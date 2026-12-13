@@ -18,10 +18,6 @@ import com.android.settings.R;
 import com.android.settings.SettingsPreferenceFragment;
 import com.resurrection.settings.preferences.SystemSettingSeekBarPreference;
 
-import lineageos.hardware.LineageHardwareManager;
-
-import java.io.File;
-
 /** Remixer > Display > Circadian eye comfort: solar Kelvin ramp, low-nit curve and PWM bridge. */
 public class EyeComfortSettings extends SettingsPreferenceFragment {
     public static final String KEY_CIRCADIAN = "rr_circadian_eye_comfort";
@@ -35,15 +31,6 @@ public class EyeComfortSettings extends SettingsPreferenceFragment {
     private static final String KEY_PREVIEW = "eye_comfort_preview";
     private static final String KEY_PWM_CATEGORY = "eye_comfort_pwm_category";
     private static final String KEY_PWM_SUPPORTED_GLOBAL = "rr_display_pwm_supported";
-    private static final String[] PWM_SYSFS_NODES = {
-            "/sys/kernel/oplus_display/dimlayer_bl_en",
-            "/sys/kernel/oplus_display/pwm_onepulse",
-            "/sys/class/drm/card0-DSI-1/dimlayer_bl_en",
-            "/sys/devices/platform/soc/soc:qcom,dsi-display-primary/msm_fb_ea_enable",
-            "/sys/class/panel/img_tune/dc_dimming",
-            "/sys/devices/virtual/mi_display/disp_feature/disp-DSI-0/disp_param",
-            "/sys/class/backlight/panel0-backlight/dc_dimming",
-    };
 
     private final ContentObserver mObserver = new ContentObserver(
             new Handler(Looper.getMainLooper())) {
@@ -69,29 +56,10 @@ public class EyeComfortSettings extends SettingsPreferenceFragment {
         return context.getString(R.string.eye_comfort_summary);
     }
 
-    /** True only when the device exposes a hardware PWM/anti-flicker control path. */
+    /** ColorDisplayService sets it when it found an anti-flicker node it can write. */
     public static boolean isPwmSupported(Context context) {
-        if (Settings.Global.getInt(context.getContentResolver(),
-                KEY_PWM_SUPPORTED_GLOBAL, 0) == 1) {
-            return true;
-        }
-        try {
-            final LineageHardwareManager hardware = LineageHardwareManager.getInstance(context);
-            if (hardware != null
-                    && hardware.isSupported(LineageHardwareManager.FEATURE_ANTI_FLICKER)) {
-                return true;
-            }
-        } catch (RuntimeException ignored) {
-        }
-        for (String path : PWM_SYSFS_NODES) {
-            try {
-                if (new File(path).exists()) {
-                    return true;
-                }
-            } catch (SecurityException ignored) {
-            }
-        }
-        return false;
+        return Settings.Global.getInt(context.getContentResolver(),
+                KEY_PWM_SUPPORTED_GLOBAL, 0) == 1;
     }
 
     @Override
