@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The Resurrected Remix Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misc_category_display">Display</string>
+    <string name="eye_comfort_title">Circadian eye comfort</string>
+    <string name="eye_comfort_summary">Smooth solar warmth ramp and low-nit eye protection</string>
+    <string name="eye_comfort_summary_active">Circadian active · <xliff:g id="kelvin" example="3000">%1$d</xliff:g> K night floor</string>
+    <string name="eye_comfort_curve_title">24-hour color warmth ramp</string>
+    <string name="eye_comfort_axis_dawn">06:00</string>
+    <string name="eye_comfort_axis_noon">12:00</string>
+    <string name="eye_comfort_axis_night">23:00</string>
+    <string name="eye_comfort_circadian_category">Circadian schedule</string>
+    <string name="eye_comfort_circadian_title">Circadian eye comfort</string>
+    <string name="eye_comfort_circadian_summary">Smoothly warms display color temperature from 6500 K daytime down to your night floor</string>
+    <string name="eye_comfort_kelvin_title">Night color temperature</string>
+    <string name="eye_comfort_kelvin_value"><xliff:g id="kelvin" example="3000">%1$d</xliff:g> K</string>
+    <string name="eye_comfort_kelvin_warm">2700 K</string>
+    <string name="eye_comfort_kelvin_neutral">4500 K</string>
+    <string name="eye_comfort_curve_category">Low-brightness comfort</string>
+    <string name="eye_comfort_health_curve_title">Low-nit eye curve</string>
+    <string name="eye_comfort_health_curve_summary">Applies a gentler gamma and warmth curve at dim indoor brightness levels</string>
+    <string name="eye_comfort_pwm_category">Anti-flicker</string>
+    <string name="eye_comfort_pwm_title">High-frequency PWM / anti-flicker</string>
+    <string name="eye_comfort_pwm_summary">Uses the panel\'s hardware anti-flicker dimming mode to reduce low-brightness flicker</string>
+    <string name="eye_comfort_footer">Circadian eye comfort updates on 15-minute system alarms with zero background rendering. Hardware anti-flicker only appears on devices whose display panel exposes a supported control node.</string>
+</resources>

@@ -286,6 +286,11 @@ public class RemixerSection extends SettingsPreferenceFragment {
         if (volumePage != null) {
             volumePage.setSummary(VolumePanelActivity.currentName(getContext()));
         }
+        final Preference eyeComfort = findPreference("eye_comfort_page");
+        if (eyeComfort != null) {
+            eyeComfort.setSummary(com.resurrection.settings.display.EyeComfortSettings
+                    .summary(getContext()));
+        }
         final Preference chargingEffects = findPreference("remixer_charging_effects");
         if (chargingEffects != null) {
             chargingEffects.setSummary(ChargingEffectsActivity.summary(getContext()));

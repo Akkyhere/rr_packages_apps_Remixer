@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The Resurrected Remix Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/eye_comfort_title">
+
+    <com.resurrection.settings.display.CircadianPreviewPreference
+        android:key="eye_comfort_preview"
+        android:selectable="false" />
+
+    <PreferenceCategory
+        android:key="eye_comfort_circadian_category"
+        android:title="@string/eye_comfort_circadian_category">
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_circadian_eye_comfort"
+            android:title="@string/eye_comfort_circadian_title"
+            android:summary="@string/eye_comfort_circadian_summary"
+            android:defaultValue="false" />
+
+        <com.resurrection.settings.preferences.SystemSettingSeekBarPreference
+            android:key="rr_circadian_kelvin_min"
+            android:title="@string/eye_comfort_kelvin_title"
+            android:defaultValue="3000"
+            android:max="4500"
+            app:min="2700"
+            app:seekBarIncrement="100"
+            app:showSeekBarValue="true"
+            app:valueFormat="@string/eye_comfort_kelvin_value"
+            app:textStart="@string/eye_comfort_kelvin_warm"
+            app:textEnd="@string/eye_comfort_kelvin_neutral"
+            app:updatesContinuously="true"
+            android:dependency="rr_circadian_eye_comfort" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="eye_comfort_curve_category"
+        android:title="@string/eye_comfort_curve_category">
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_eye_health_curve"
+            android:title="@string/eye_comfort_health_curve_title"
+            android:summary="@string/eye_comfort_health_curve_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="eye_comfort_pwm_category"
+        android:title="@string/eye_comfort_pwm_category">
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_display_pwm_mode"
+            android:title="@string/eye_comfort_pwm_title"
+            android:summary="@string/eye_comfort_pwm_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="eye_comfort_footer"
+        android:title="@string/eye_comfort_footer"
+        android:selectable="false" />
+</PreferenceScreen>

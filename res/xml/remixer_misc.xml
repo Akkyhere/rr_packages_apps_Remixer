@@ -15,6 +15,18 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="misc_display"
+        android:title="@string/misc_category_display">
+
+        <Preference
+            android:key="eye_comfort_page"
+            android:icon="@drawable/ic_misc_display"
+            android:title="@string/eye_comfort_title"
+            android:summary="@string/eye_comfort_summary"
+            android:fragment="com.resurrection.settings.display.EyeComfortSettings" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="misc_volume"
         android:title="@string/misc_category_volume">
 
