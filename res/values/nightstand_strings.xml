@@ -25,5 +25,19 @@
     <string name="nightstand_brightness_summary">How bright the always-on display may get while Nightstand is on</string>
     <string name="nightstand_face">Clock face</string>
     <string name="nightstand_face_keep">Keep the current face</string>
+    <string name="nightstand_style">Nightstand style</string>
+    <string-array name="nightstand_style_entries">
+        <item>Classic</item>
+        <item>Standby Motto</item>
+        <item>Modernist Split</item>
+    </string-array>
+    <string-array name="nightstand_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string name="nightstand_motto">Standby motto</string>
+    <string name="nightstand_motto_hint">RESURRECTED REMIX</string>
+    <string name="nightstand_motto_reset">Reset</string>
     <string name="nightstand_footer">Nightstand turns the always-on display on while it runs and puts it back after. It ends when the charger goes, the alarm rings or the night ends. The face only swaps between two custom faces; the system clock stays.</string>
 </resources>

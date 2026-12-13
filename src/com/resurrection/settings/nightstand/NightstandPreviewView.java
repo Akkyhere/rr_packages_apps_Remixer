@@ -25,6 +25,7 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.UserHandle;
 import android.provider.Settings;
+import android.text.TextUtils;
 import android.text.format.DateFormat;
 import android.util.AttributeSet;
 import android.util.DisplayMetrics;
@@ -43,6 +44,12 @@ public class NightstandPreviewView extends View {
     private static final String AUTHORITY = "com.android.systemui.clockfaces";
     private static final String KEY_FACE = "rr_nightstand_face";
     private static final String KEY_BRIGHTNESS = "rr_nightstand_brightness";
+    private static final String KEY_STYLE = "rr_nightstand_style";
+    private static final String KEY_MOTTO = "rr_nightstand_motto";
+    private static final int STYLE_CLASSIC = 0;
+    private static final int STYLE_STANDBY_MOTTO = 1;
+    private static final int STYLE_MODERNIST_SPLIT = 2;
+    private static final String DEFAULT_MOTTO = "RESURRECTED REMIX";
     private static final float SCREEN_RATIO = 19.5f / 9f;
     private static final float CLOCK_TOP = 0.12f;
     private static final float ALARM_TOP = 0.46f;
@@ -53,6 +60,7 @@ public class NightstandPreviewView extends View {
     private final Paint mFill = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint mStroke = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint mText = new Paint(Paint.ANTI_ALIAS_FLAG);
+    private final android.text.TextPaint mEllipsizePaint = new android.text.TextPaint();
     private final Paint mBitmap = new Paint(Paint.FILTER_BITMAP_FLAG);
     private final Path mBolt = new Path();
     private final RectF mRect = new RectF();
@@ -62,6 +70,8 @@ public class NightstandPreviewView extends View {
 
     private Bitmap mFace;
     private int mStyle = Integer.MIN_VALUE;
+    private int mNightstandStyle = STYLE_CLASSIC;
+    private String mMotto = DEFAULT_MOTTO;
     private float mDim = 1f;
     private String mAlarm;
     private int mLevel = 100;
@@ -93,6 +103,10 @@ public class NightstandPreviewView extends View {
                 UserHandle.USER_ALL);
         cr.registerContentObserver(Settings.System.getUriFor(KEY_BRIGHTNESS), false, mObserver,
                 UserHandle.USER_ALL);
+        cr.registerContentObserver(Settings.System.getUriFor(KEY_STYLE), false, mObserver,
+                UserHandle.USER_ALL);
+        cr.registerContentObserver(Settings.System.getUriFor(KEY_MOTTO), false, mObserver,
+                UserHandle.USER_ALL);
         cr.registerContentObserver(
                 Settings.Secure.getUriFor(Settings.Secure.LOCK_SCREEN_CUSTOM_CLOCK_STYLE), false,
                 mObserver, UserHandle.USER_ALL);
@@ -113,6 +127,11 @@ public class NightstandPreviewView extends View {
         ContentResolver cr = getContext().getContentResolver();
         int cap = Settings.System.getIntForUser(cr, KEY_BRIGHTNESS, 40, UserHandle.USER_CURRENT);
         mDim = 0.45f + 0.55f * Math.max(1, Math.min(255, cap)) / 255f;
+        int nsStyle = Settings.System.getIntForUser(cr, KEY_STYLE, STYLE_CLASSIC,
+                UserHandle.USER_CURRENT);
+        mNightstandStyle = Math.max(STYLE_CLASSIC, Math.min(STYLE_MODERNIST_SPLIT, nsStyle));
+        String motto = Settings.System.getStringForUser(cr, KEY_MOTTO, UserHandle.USER_CURRENT);
+        mMotto = TextUtils.isEmpty(motto) ? DEFAULT_MOTTO : motto;
         int night = Settings.System.getIntForUser(cr, KEY_FACE, -1, UserHandle.USER_CURRENT);
         int current = Settings.Secure.getIntForUser(cr,
                 Settings.Secure.LOCK_SCREEN_CUSTOM_CLOCK_STYLE, 0, UserHandle.USER_CURRENT);
@@ -217,10 +236,80 @@ public class NightstandPreviewView extends View {
         float s = width / (dm.widthPixels / dm.density);
         int layer = canvas.saveLayerAlpha(mScreen, Math.round(255 * mDim));
         canvas.clipRect(mScreen);
-        float clockBottom = drawClock(canvas, s);
-        drawAlarm(canvas, s, clockBottom);
-        drawBattery(canvas, s);
+        if (mNightstandStyle == STYLE_MODERNIST_SPLIT) {
+            drawModernistSplit(canvas, s);
+        } else {
+            float clockBottom = drawClock(canvas, s);
+            if (mNightstandStyle == STYLE_STANDBY_MOTTO) {
+                clockBottom = drawMotto(canvas, s, clockBottom);
+            }
+            drawAlarm(canvas, s, clockBottom);
+            drawBattery(canvas, s);
+        }
         canvas.restoreToCount(layer);
+    }
+
+    /** Standby Motto band under the clock. */
+    private float drawMotto(Canvas canvas, float s, float clockBottom) {
+        final String label = mMotto != null ? mMotto : DEFAULT_MOTTO;
+        final float maxWidth = mScreen.width() * 0.84f;
+        final float y = clockBottom + 22 * s;
+        mText.setColor(getContext().getColor(android.R.color.system_accent1_200));
+        mText.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
+        mText.setLetterSpacing(0.14f);
+        mText.setTextSize(12 * s);
+        mEllipsizePaint.set(mText);
+        final String fitted = TextUtils.ellipsize(label, mEllipsizePaint,
+                maxWidth, TextUtils.TruncateAt.END).toString();
+        canvas.drawText(fitted, mScreen.centerX(), y - mText.ascent(), mText);
+        mText.setLetterSpacing(0f);
+        return y - mText.ascent() + mText.descent() + 10 * s;
+    }
+
+    /** Modernist Split: large left-aligned clock + vertical accent divider + motto & battery. */
+    private void drawModernistSplit(Canvas canvas, float s) {
+        final float pad = mScreen.width() * 0.1f;
+        final float splitX = mScreen.left + mScreen.width() * 0.56f;
+        final float topY = mScreen.top + mScreen.height() * 0.22f;
+        final Calendar now = Calendar.getInstance();
+        final String hours = DateFormat.format(DateFormat.is24HourFormat(getContext())
+                ? "HH" : "hh", now).toString();
+        final String mins = DateFormat.format("mm", now).toString();
+
+        mText.setTextAlign(Paint.Align.LEFT);
+        mText.setColor(Color.WHITE);
+        mText.setTypeface(Typeface.create("sans-serif-light", Typeface.NORMAL));
+        mText.setTextSize(mScreen.width() * 0.26f);
+        float hourBase = topY - mText.ascent();
+        canvas.drawText(hours, mScreen.left + pad, hourBase, mText);
+        float minBase = hourBase + mText.getTextSize() * 0.92f;
+        mText.setColor(getContext().getColor(android.R.color.system_accent1_200));
+        canvas.drawText(mins, mScreen.left + pad, minBase, mText);
+
+        // Accent vertical divider rule
+        mFill.setColor(getContext().getColor(android.R.color.system_accent1_300));
+        canvas.drawRect(splitX, topY, splitX + Math.max(1.5f, 2f * s), minBase + 8 * s, mFill);
+
+        // Right column: motto + alarm + battery readout
+        final float rightX = splitX + 10 * s;
+        final float rightMax = mScreen.right - pad - rightX;
+        mText.setColor(0xCCFFFFFF);
+        mText.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
+        mText.setLetterSpacing(0.1f);
+        mText.setTextSize(10 * s);
+        final String label = mMotto != null ? mMotto : DEFAULT_MOTTO;
+        mEllipsizePaint.set(mText);
+        final String fitted = TextUtils.ellipsize(label, mEllipsizePaint,
+                Math.max(1f, rightMax), TextUtils.TruncateAt.END).toString();
+        canvas.drawText(fitted, rightX, topY + 14 * s, mText);
+        mText.setLetterSpacing(0f);
+
+        mText.setColor(Color.WHITE);
+        mText.setTextSize(14 * s);
+        canvas.drawText(mLevel + "%", rightX, minBase - 4 * s, mText);
+        mText.setTextAlign(Paint.Align.CENTER);
+
+        drawAlarm(canvas, s, minBase + 24 * s);
     }
 
     /** The face, or the system clock's big digits; returns where it ends. */

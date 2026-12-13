@@ -65,7 +65,7 @@ public class DepthSettings extends SettingsPreferenceFragment {
     private static final String KEY_ADJUST = "depth_adjust_clock";
     private static final String[] LOOK_KEYS = {DepthClient.ENABLED, DepthClient.FRAMING,
             DepthClient.PARALLAX, DepthClient.FADE, DepthClient.OPACITY, DepthClient.CLOCK_SIZE,
-            DepthClient.CLOCK_X, DepthClient.CLOCK_Y};
+            DepthClient.CLOCK_X, DepthClient.CLOCK_Y, DepthClient.AOD_FULLSCREEN};
     private static final int NO_PICK = Integer.MIN_VALUE;
     /** The fade band per step, in dp, as the lock screen draws it. */
     private static final float FADE_DP = 4.6f;

@@ -58,6 +58,11 @@
             android:summary="@string/depth_aod_reveal_summary"
             android:defaultValue="true" />
         <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_depth_aod_fullscreen"
+            android:title="@string/depth_aod_fullscreen"
+            android:summary="@string/depth_aod_fullscreen_summary"
+            android:defaultValue="false" />
+        <lineageos.preference.SystemSettingSwitchPreference
             android:key="rr_depth_unlock_lift"
             android:title="@string/depth_unlock_lift"
             android:summary="@string/depth_unlock_lift_summary"

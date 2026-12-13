@@ -9,10 +9,16 @@ import android.content.Context;
 import android.os.Bundle;
 import android.os.UserHandle;
 import android.provider.Settings;
+import android.text.InputFilter;
+import android.text.InputType;
+import android.text.TextUtils;
 import android.text.format.DateFormat;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.EditText;
+import android.widget.FrameLayout;
 
+import androidx.appcompat.app.AlertDialog;
 import androidx.preference.ListPreference;
 import androidx.preference.Preference;
 
@@ -27,10 +33,15 @@ public class NightstandSettings extends SettingsPreferenceFragment {
     static final String KEY_FROM = "rr_nightstand_from";
     static final String KEY_TO = "rr_nightstand_to";
     static final String KEY_FACE = "rr_nightstand_face";
+    static final String KEY_STYLE = "rr_nightstand_style";
+    static final String KEY_MOTTO = "rr_nightstand_motto";
+    static final String DEFAULT_MOTTO = "RESURRECTED REMIX";
+    private static final int MOTTO_MAX_LENGTH = 48;
     private static final int DEFAULT_FROM = 22 * 60;
     private static final int DEFAULT_TO = 7 * 60;
 
     private NightstandPreviewView mPreview;
+    private Preference mMotto;
 
     @Override
     public void onCreate(Bundle icicle) {
@@ -52,6 +63,62 @@ public class NightstandSettings extends SettingsPreferenceFragment {
         face.setEntries(entries);
         face.setEntryValues(values);
         if (face.getValue() == null) face.setValue("-1");
+
+        mMotto = findPreference(KEY_MOTTO);
+        if (mMotto != null) {
+            updateMottoSummary();
+            mMotto.setOnPreferenceClickListener(p -> {
+                showMottoDialog();
+                return true;
+            });
+        }
+    }
+
+    private String currentMotto() {
+        String value = Settings.System.getStringForUser(getContentResolver(), KEY_MOTTO,
+                UserHandle.USER_CURRENT);
+        return TextUtils.isEmpty(value) ? DEFAULT_MOTTO : value;
+    }
+
+    private void updateMottoSummary() {
+        if (mMotto != null) {
+            mMotto.setSummary(currentMotto());
+        }
+    }
+
+    private void showMottoDialog() {
+        Context context = getPrefContext();
+        int pad = Math.round(24f * getResources().getDisplayMetrics().density);
+        FrameLayout container = new FrameLayout(context);
+        container.setPadding(pad, pad / 2, pad, 0);
+        EditText input = new EditText(context);
+        input.setSingleLine(true);
+        input.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_CHARACTERS);
+        input.setFilters(new InputFilter[] {new InputFilter.LengthFilter(MOTTO_MAX_LENGTH)});
+        input.setHint(R.string.nightstand_motto_hint);
+        String current = currentMotto();
+        input.setText(current);
+        input.setSelection(current.length());
+        container.addView(input, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        new AlertDialog.Builder(context)
+                .setTitle(R.string.nightstand_motto)
+                .setView(container)
+                .setPositiveButton(android.R.string.ok, (d, w) -> {
+                    String next = input.getText().toString().trim();
+                    saveMotto(TextUtils.isEmpty(next) ? DEFAULT_MOTTO : next);
+                })
+                .setNeutralButton(R.string.nightstand_motto_reset,
+                        (d, w) -> saveMotto(DEFAULT_MOTTO))
+                .setNegativeButton(android.R.string.cancel, null)
+                .show();
+    }
+
+    private void saveMotto(String motto) {
+        Settings.System.putStringForUser(getContentResolver(), KEY_MOTTO, motto,
+                UserHandle.USER_CURRENT);
+        updateMottoSummary();
+        if (mPreview != null) mPreview.refresh();
     }
 
     @Override
@@ -68,6 +135,7 @@ public class NightstandSettings extends SettingsPreferenceFragment {
     @Override
     public void onResume() {
         super.onResume();
+        updateMottoSummary();
         if (mPreview != null) mPreview.refresh();
     }
 

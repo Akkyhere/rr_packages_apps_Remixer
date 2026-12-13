@@ -60,6 +60,8 @@
     <string name="depth_motion">Motion</string>
     <string name="depth_aod_reveal">AOD reveal</string>
     <string name="depth_aod_reveal_summary">Subject stays as dim ink with an accent hairline; waking reveals the photo around it</string>
+    <string name="depth_aod_fullscreen">Full-screen depth AOD</string>
+    <string name="depth_aod_fullscreen_summary">Keep the dimmed full-screen wallpaper and depth subject visible on the always-on display</string>
     <string name="depth_unlock_lift">Unlock lift</string>
     <string name="depth_unlock_lift_summary">The cut-out lifts off and fades as you unlock</string>
     <string name="depth_subject">Subject</string>
