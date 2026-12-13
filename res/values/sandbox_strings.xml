@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remixer_sandbox">Sandbox</string>
+    <string name="remixer_sandbox_summary">Isolate apps, storage, and notifications</string>
+    <string name="sandbox_header_title">Sandbox Apps</string>
+    <string name="sandbox_status_idle">Idle. Nothing is sandboxed, so the system does no extra work.</string>
+    <string name="sandbox_status_active">Active</string>
+    <string name="sandbox_stat_apps">%1$d sandboxed</string>
+    <string name="sandbox_stat_storage">%1$d storage isolated</string>
+    <string name="sandbox_stat_quiet">%1$d notifications private</string>
+    <string name="sandbox_search">Search apps</string>
+    <string name="sandbox_unavailable">Sandbox is not running on this build.</string>
+    <string name="sandbox_row_summary_off">Uses the main profile</string>
+    <string name="sandbox_row_summary_on">Sandboxed</string>
+    <string name="sandbox_detail_share">Cross-profile sharing</string>
+    <string name="sandbox_detail_share_summary">Let this app read shared storage outside the sandbox</string>
+    <string name="sandbox_detail_notifications">Notifications</string>
+    <string name="sandbox_detail_notifications_summary">Show notifications on the shade. Off keeps them private.</string>
+    <string name="sandbox_detail_lock">Biometric or PIN lock</string>
+    <string name="sandbox_detail_lock_summary">Ask for the sandbox lock before the app opens</string>
+    <string name="sandbox_launch">Open app</string>
+    <string name="sandbox_no_launch">This app has no screen to open</string>
+</resources>
