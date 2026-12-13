@@ -72,10 +72,6 @@
     <string name="island_charging_persistent_summary">Stay in the status bar until unplugged</string>
     <string name="island_buds_persistent">Keep earbuds in island</string>
     <string name="island_buds_persistent_summary">Off shows a brief connect toast; on stays while connected</string>
-    <string name="island_hotspot_pill">Hotspot live pill</string>
-    <string name="island_hotspot_pill_summary">Show active Wi-Fi hotspot and client count in the island</string>
-    <string name="island_recorder_pill">Screen recorder pill</string>
-    <string name="island_recorder_pill_summary">Show live recording timer and stop control in the island</string>
     <string name="island_battery">Saving power</string>
     <string name="island_calm_bars">Calm bars</string>
     <string name="island_calm_bars_summary">Music bars hold still in the album colour</string>

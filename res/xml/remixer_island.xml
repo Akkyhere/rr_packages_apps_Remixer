@@ -267,16 +267,6 @@
             android:title="@string/island_buds_persistent"
             android:summary="@string/island_buds_persistent_summary"
             android:defaultValue="false" />
-        <lineageos.preference.SystemSettingSwitchPreference
-            android:key="rr_island_hotspot_pill"
-            android:title="@string/island_hotspot_pill"
-            android:summary="@string/island_hotspot_pill_summary"
-            android:defaultValue="true" />
-        <lineageos.preference.SystemSettingSwitchPreference
-            android:key="rr_island_recorder_pill"
-            android:title="@string/island_recorder_pill"
-            android:summary="@string/island_recorder_pill_summary"
-            android:defaultValue="true" />
     </PreferenceCategory>
 
     <PreferenceCategory

@@ -43,8 +43,6 @@ public class IslandSettings extends SettingsPreferenceFragment {
     private static final String STACK_SWIPE = "rr_island_stack_swipe";
     private static final String KEEP_EXPANDED = "rr_island_keep_expanded";
     private static final String PRESS_STRETCH = "rr_island_press_stretch";
-    private static final String HOTSPOT_PILL = "rr_island_hotspot_pill";
-    private static final String RECORDER_PILL = "rr_island_recorder_pill";
     private static final String GLASS_REFRACTION = "rr_glass_refraction";
     private static final String GLASS_DISPERSION = "rr_glass_dispersion";
     private static final String GLASS_EDGE_THICKNESS = "rr_glass_edge_thickness";
@@ -67,7 +65,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
     private static final String[] RING_OPTIONS = {RING_STYLE, RING_WIDTH, RING_GAP};
     private static final String[] STAGE_KEYS = {
             ENABLED, LOOK, RIM, DUO, STACK_SWIPE, KEEP_EXPANDED, PRESS_STRETCH,
-            HOTSPOT_PILL, RECORDER_PILL, GLASS_REFRACTION, GLASS_DISPERSION, GLASS_EDGE_THICKNESS,
+            GLASS_REFRACTION, GLASS_DISPERSION, GLASS_EDGE_THICKNESS,
             CALM_BARS, PHOTO_FIRST, PILL, THICKNESS, LENS, OFFSET_Y,
             SURFACE, RIM_STRENGTH, SWEEP_GLOW, SWEEP_COLOR, SWEEP_STYLE,
             RING, RING_STYLE, RING_WIDTH, RING_GAP};
@@ -206,8 +204,6 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mPreview.setStackSwipe(get(STACK_SWIPE, 0) != 0);
         mPreview.setKeepExpanded(keepExpanded);
         mPreview.setPressStretch(get(PRESS_STRETCH, 1) != 0);
-        mPreview.setHotspotPill(get(HOTSPOT_PILL, 1) != 0);
-        mPreview.setRecorderPill(get(RECORDER_PILL, 1) != 0);
         mPreview.setGlassOptics(get(GLASS_REFRACTION, 50), get(GLASS_DISPERSION, 35),
                 get(GLASS_EDGE_THICKNESS, 50));
         mPreview.setCalmBars(get(CALM_BARS, 0) != 0);
