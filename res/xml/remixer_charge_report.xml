@@ -4,7 +4,34 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:title="@string/charge_report_title">
+
+    <com.resurrection.settings.chargereport.BatteryHealthPreference
+        android:key="charge_report_health"
+        android:selectable="false" />
+
+    <PreferenceCategory
+        android:key="charge_report_soc_limit_category"
+        android:title="@string/charge_report_soc_limit_category">
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_charge_soc_limit_enabled"
+            android:title="@string/charge_report_soc_limit_enabled_title"
+            android:summary="@string/charge_report_soc_limit_enabled_summary"
+            android:defaultValue="false" />
+
+        <com.resurrection.settings.preferences.SystemSettingSeekBarPreference
+            android:key="rr_charge_soc_limit"
+            android:title="@string/charge_report_soc_limit_title"
+            android:defaultValue="100"
+            android:max="100"
+            app:min="70"
+            app:seekBarIncrement="10"
+            app:showSeekBarValue="true"
+            app:valueFormat="@string/charge_report_soc_limit_value"
+            android:dependency="rr_charge_soc_limit_enabled" />
+    </PreferenceCategory>
 
     <lineageos.preference.SystemSettingMainSwitchPreference
         android:key="charge_report"

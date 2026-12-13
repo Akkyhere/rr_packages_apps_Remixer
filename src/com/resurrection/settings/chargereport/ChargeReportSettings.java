@@ -22,8 +22,10 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 
 import com.android.internal.logging.nano.MetricsProto.MetricsEvent;
+import com.android.internal.rr.BypassChargeController;
 import com.android.settings.R;
 import com.android.settings.SettingsPreferenceFragment;
+import com.android.settingslib.utils.ThreadUtils;
 
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -36,15 +38,23 @@ import java.util.Locale;
 public class ChargeReportSettings extends SettingsPreferenceFragment {
     private static final String KEY_HISTORY = "charge_report_history";
     private static final String KEY_KEEP = "charge_report_keep";
+    private static final String KEY_HEALTH = "charge_report_health";
+    private static final String KEY_SOC_LIMIT_CATEGORY = "charge_report_soc_limit_category";
     /** From the report notification: the charge to open. */
     private static final String EXTRA_START = "charge_report_start";
 
+    private BatteryHealthPreference mHealth;
     private long mOpenStart;
 
     @Override
     public void onCreate(Bundle icicle) {
         super.onCreate(icicle);
         addPreferencesFromResource(R.xml.remixer_charge_report);
+        final Context context = getPrefContext();
+        mHealth = findPreference(KEY_HEALTH);
+        if (!BypassChargeController.isSupported(context)) {
+            removePreference(KEY_SOC_LIMIT_CATEGORY);
+        }
         if (icicle == null && getActivity() != null && getActivity().getIntent() != null) {
             mOpenStart = getActivity().getIntent().getLongExtra(EXTRA_START, 0);
         }
@@ -57,7 +67,24 @@ public class ChargeReportSettings extends SettingsPreferenceFragment {
     @Override
     public void onResume() {
         super.onResume();
+        refreshHealth();
         fill();
+    }
+
+    private void refreshHealth() {
+        if (mHealth == null) {
+            return;
+        }
+        final Context appContext = requireContext().getApplicationContext();
+        ThreadUtils.postOnBackgroundThread(() -> {
+            final BatteryHealthPreference.Snapshot snapshot =
+                    BatteryHealthPreference.readSnapshot(appContext);
+            ThreadUtils.postOnMainThread(() -> {
+                if (mHealth != null && isAdded()) {
+                    mHealth.setMetrics(snapshot.health, snapshot.cycles, snapshot.detail);
+                }
+            });
+        });
     }
 
     private void fill() {

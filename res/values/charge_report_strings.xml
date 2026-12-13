@@ -53,5 +53,15 @@
     <string name="charge_report_usb">USB</string>
     <string name="charge_report_dock">Dock</string>
     <string name="charge_report_empty">No charges yet</string>
+    <string name="charge_report_health_title">Battery cycle health</string>
+    <string name="charge_report_health_capacity">Estimated health</string>
+    <string name="charge_report_health_cycles">Charge cycles</string>
+    <string name="charge_report_health_percent"><xliff:g id="percent" example="97">%1$d</xliff:g>%%</string>
+    <string name="charge_report_health_capacity_detail"><xliff:g id="full" example="4850">%1$d</xliff:g> / <xliff:g id="design" example="5000">%2$d</xliff:g> mAh</string>
+    <string name="charge_report_soc_limit_category">Charge limit</string>
+    <string name="charge_report_soc_limit_enabled_title">Limit charging level</string>
+    <string name="charge_report_soc_limit_enabled_summary">Hold battery charge at the target level below to reduce long-term wear</string>
+    <string name="charge_report_soc_limit_title">Stop charging at</string>
+    <string name="charge_report_soc_limit_value"><xliff:g id="limit" example="80">%1$d</xliff:g>%%</string>
     <string name="charge_report_footer">SystemUI reads the battery\'s current, voltage and temperature every 30 seconds while plugged in. The watts are what the phone measures, so they can differ from the number on the charger. Reports stay on the phone; nothing is uploaded.</string>
 </resources>
