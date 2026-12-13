@@ -344,9 +344,15 @@ class LiquidGlassSettings : SettingsPreferenceFragment() {
 
         paintCards(materialCards, material, true)
         paintCards(styleCards, edge, hasRim)
-        val refraction = GlassSettings.getInt(resolver, GlassSettings.BEND, DEFAULT_REFRACTION)
-        val dispersion = GlassSettings.getInt(resolver, KEY_DISPERSION, DEFAULT_DISPERSION)
-        val edgeThickness = GlassSettings.getInt(resolver, KEY_EDGE_THICKNESS, DEFAULT_EDGE_THICKNESS)
+        val refraction =
+            GlassSettings.getInt(resolver, GlassSettings.BEND, GlassSettings.DEFAULT_BEND)
+        val dispersion =
+            GlassSettings.getInt(resolver, GlassSettings.RAINBOW, GlassSettings.DEFAULT_RAINBOW)
+        val rimWidth =
+            GlassSettings.getInt(resolver, GlassSettings.RIM_WIDTH, GlassSettings.DEFAULT_RIM_WIDTH)
+        val edgeThickness =
+            (rimWidth - GlassSettings.MIN_RIM_WIDTH) * 100 /
+                (GlassSettings.MAX_RIM_WIDTH - GlassSettings.MIN_RIM_WIDTH)
         materialCards
             .getOrNull(GlassSettings.MATERIAL_LIQUID)
             ?.findViewById<GlassPreviewView>(R.id.liquid_glass_swatch)
@@ -447,12 +453,6 @@ class LiquidGlassSettings : SettingsPreferenceFragment() {
         val STYLE_SUMMARIES =
             intArrayOf(R.string.glass_style_rr_summary, R.string.glass_style_catalyxx_summary)
 
-        const val KEY_DISPERSION = "rr_glass_dispersion"
-        const val KEY_EDGE_THICKNESS = "rr_glass_edge_thickness"
-        const val DEFAULT_REFRACTION = 50
-        const val DEFAULT_DISPERSION = 35
-        const val DEFAULT_EDGE_THICKNESS = 50
-
         // What the page's rows wait on
         val WATCHED =
             arrayOf(
@@ -461,8 +461,8 @@ class LiquidGlassSettings : SettingsPreferenceFragment() {
                 GlassSettings.COLOR,
                 GlassSettings.MORPH,
                 GlassSettings.BEND,
-                KEY_DISPERSION,
-                KEY_EDGE_THICKNESS,
+                GlassSettings.RAINBOW,
+                GlassSettings.RIM_WIDTH,
             )
 
         // What only glass with a curved rim has
@@ -471,8 +471,6 @@ class LiquidGlassSettings : SettingsPreferenceFragment() {
                 KEY_STYLE,
                 GlassSettings.STYLE,
                 GlassSettings.BEND,
-                KEY_DISPERSION,
-                KEY_EDGE_THICKNESS,
                 GlassSettings.RIM_WIDTH,
                 GlassSettings.RIM_LIGHT,
                 GlassSettings.RAINBOW,
@@ -510,8 +508,6 @@ class LiquidGlassSettings : SettingsPreferenceFragment() {
                 GlassSettings.BLUR_STRENGTH to GlassPreviewBackdrop.BACKGROUND_LINES,
                 GlassSettings.STYLE to GlassPreviewBackdrop.BACKGROUND_LINES,
                 GlassSettings.BEND to GlassPreviewBackdrop.BACKGROUND_LINES,
-                KEY_DISPERSION to GlassPreviewBackdrop.BACKGROUND_LINES,
-                KEY_EDGE_THICKNESS to GlassPreviewBackdrop.BACKGROUND_LINES,
                 GlassSettings.RAINBOW to GlassPreviewBackdrop.BACKGROUND_LINES,
             )
     }

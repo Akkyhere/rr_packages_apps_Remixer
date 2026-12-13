@@ -39,14 +39,6 @@
     <string name="glass_rainbow_title">Rainbow edges</string>
     <string name="glass_rainbow_none">None</string>
     <string name="glass_rainbow_vivid">Vivid</string>
-    <string name="glass_dispersion_title">Chromatic dispersion</string>
-    <string name="glass_dispersion_summary">Splits bent edge light across red, green and blue channels</string>
-    <string name="glass_dispersion_none">None</string>
-    <string name="glass_dispersion_strong">Strong</string>
-    <string name="glass_edge_thickness_title">Edge thickness</string>
-    <string name="glass_edge_thickness_summary">Optical bezel depth along the glass border</string>
-    <string name="glass_edge_thickness_thin">Thin</string>
-    <string name="glass_edge_thickness_thick">Thick</string>
     <string name="glass_shadow_title">Shadow</string>
     <string name="glass_shadow_none">None</string>
     <string name="glass_shadow_dark">Dark</string>
