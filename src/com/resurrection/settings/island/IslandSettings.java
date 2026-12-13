@@ -203,7 +203,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mPreview.setSweepColor(get(SWEEP_COLOR, 0));
         mPreview.setSweepStyle(get(SWEEP_STYLE, 1));
         mPreview.setDuo(get(DUO, 1) != 0);
-        mPreview.setStackSwipe(get(STACK_SWIPE, 1) != 0);
+        mPreview.setStackSwipe(get(STACK_SWIPE, 0) != 0);
         mPreview.setKeepExpanded(keepExpanded);
         mPreview.setPressStretch(get(PRESS_STRETCH, 1) != 0);
         mPreview.setHotspotPill(get(HOTSPOT_PILL, 1) != 0);

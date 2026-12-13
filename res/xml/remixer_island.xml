@@ -135,7 +135,7 @@
             android:key="rr_island_stack_swipe"
             android:title="@string/island_stack_swipe"
             android:summary="@string/island_stack_swipe_summary"
-            android:defaultValue="true" />
+            android:defaultValue="false" />
         <lineageos.preference.SystemSettingSwitchPreference
             android:key="rr_island_keep_expanded"
             android:title="@string/island_keep_expanded"

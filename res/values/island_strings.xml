@@ -38,7 +38,7 @@
     <string name="island_duo">Duo</string>
     <string name="island_duo_summary">A second activity splits off as a bubble</string>
     <string name="island_stack_swipe">Stack swipe</string>
-    <string name="island_stack_swipe_summary">Swipe sideways on the pill to cycle through stacked live activities</string>
+    <string name="island_stack_swipe_summary">A sideways swipe on the pill switches between live activities instead of dismissing the top one</string>
     <string name="island_keep_expanded">Keep expanded</string>
     <string name="island_keep_expanded_summary">Hold open cards on screen until you dismiss them or tap outside</string>
     <string name="island_press_stretch">Press stretch</string>
