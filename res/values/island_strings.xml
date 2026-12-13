@@ -37,6 +37,12 @@
     <string name="island_motion_summary">When you go home from its app</string>
     <string name="island_duo">Duo</string>
     <string name="island_duo_summary">A second activity splits off as a bubble</string>
+    <string name="island_stack_swipe">Stack swipe</string>
+    <string name="island_stack_swipe_summary">Swipe sideways on the pill to cycle through stacked live activities</string>
+    <string name="island_keep_expanded">Keep expanded</string>
+    <string name="island_keep_expanded_summary">Hold open cards on screen until you dismiss them or tap outside</string>
+    <string name="island_press_stretch">Press stretch</string>
+    <string name="island_press_stretch_summary">Elastic spring stretch under your finger when pressing the pill</string>
     <string name="island_card_swipe">Card sideways swipe</string>
     <string name="island_bubble_swipe">Bubble sideways swipe</string>
     <string name="island_tap_action">Tap action</string>
@@ -66,6 +72,10 @@
     <string name="island_charging_persistent_summary">Stay in the status bar until unplugged</string>
     <string name="island_buds_persistent">Keep earbuds in island</string>
     <string name="island_buds_persistent_summary">Off shows a brief connect toast; on stays while connected</string>
+    <string name="island_hotspot_pill">Hotspot live pill</string>
+    <string name="island_hotspot_pill_summary">Show active Wi-Fi hotspot and client count in the island</string>
+    <string name="island_recorder_pill">Screen recorder pill</string>
+    <string name="island_recorder_pill_summary">Show live recording timer and stop control in the island</string>
     <string name="island_battery">Saving power</string>
     <string name="island_calm_bars">Calm bars</string>
     <string name="island_calm_bars_summary">Music bars hold still in the album colour</string>

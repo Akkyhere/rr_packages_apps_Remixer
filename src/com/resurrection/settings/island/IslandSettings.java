@@ -40,18 +40,36 @@ public class IslandSettings extends SettingsPreferenceFragment {
     static final String RIM = "rr_island_rim";
     private static final String ENABLED = "rr_island";
     private static final String DUO = "rr_island_duo";
+    private static final String STACK_SWIPE = "rr_island_stack_swipe";
+    private static final String KEEP_EXPANDED = "rr_island_keep_expanded";
+    private static final String PRESS_STRETCH = "rr_island_press_stretch";
+    private static final String HOTSPOT_PILL = "rr_island_hotspot_pill";
+    private static final String RECORDER_PILL = "rr_island_recorder_pill";
+    private static final String GLASS_REFRACTION = "rr_glass_refraction";
+    private static final String GLASS_DISPERSION = "rr_glass_dispersion";
+    private static final String GLASS_EDGE_THICKNESS = "rr_glass_edge_thickness";
+    private static final String CARD_TIMEOUT = "rr_island_card_timeout";
     private static final String CALM_BARS = "rr_island_calm_bars";
     private static final String PHOTO_FIRST = "rr_island_photo_first";
     private static final String PILL = "rr_island_pill";
+    private static final String THICKNESS = "rr_island_thickness";
     private static final String LENS = "rr_island_lens";
     private static final String OFFSET_Y = "rr_island_offset_y";
+    private static final String SURFACE = "rr_island_surface";
+    private static final String RIM_STRENGTH = "rr_island_rim_strength";
+    private static final String SWEEP_GLOW = "rr_island_sweep_glow";
+    private static final String SWEEP_COLOR = "rr_island_sweep_color";
+    private static final String SWEEP_STYLE = "rr_island_sweep_style";
     private static final String RING = "rr_island_battery_ring";
     private static final String RING_STYLE = "rr_island_battery_ring_style";
     private static final String RING_WIDTH = "rr_island_battery_ring_width";
     private static final String RING_GAP = "rr_island_battery_ring_gap";
     private static final String[] RING_OPTIONS = {RING_STYLE, RING_WIDTH, RING_GAP};
     private static final String[] STAGE_KEYS = {
-            ENABLED, LOOK, RIM, DUO, CALM_BARS, PHOTO_FIRST, PILL, LENS, OFFSET_Y,
+            ENABLED, LOOK, RIM, DUO, STACK_SWIPE, KEEP_EXPANDED, PRESS_STRETCH,
+            HOTSPOT_PILL, RECORDER_PILL, GLASS_REFRACTION, GLASS_DISPERSION, GLASS_EDGE_THICKNESS,
+            CALM_BARS, PHOTO_FIRST, PILL, THICKNESS, LENS, OFFSET_Y,
+            SURFACE, RIM_STRENGTH, SWEEP_GLOW, SWEEP_COLOR, SWEEP_STYLE,
             RING, RING_STYLE, RING_WIDTH, RING_GAP};
     /** The sample menu's first id, for all of them; each sample follows in order. */
     private static final int MENU_ALL = 1;
@@ -168,18 +186,37 @@ public class IslandSettings extends SettingsPreferenceFragment {
             }
         }
         mRingStyle.setRing(ring, width, gap);
+        final boolean islandOn = get(ENABLED, 1) != 0;
+        final boolean keepExpanded = get(KEEP_EXPANDED, 0) != 0;
+        final Preference timeout = findPreference(CARD_TIMEOUT);
+        if (timeout != null) {
+            timeout.setEnabled(islandOn && !keepExpanded);
+        }
         if (mPreview == null) {
             return;
         }
         mPreview.setLook(mLook.getLook());
         mPreview.setRim(mLook.getRim());
+        mPreview.setSurface(get(SURFACE, IslandRenderer.SURFACE_GLASS));
+        mPreview.setRimStrength(get(RIM_STRENGTH, 100));
+        mPreview.setSweepGlow(get(SWEEP_GLOW, 1) != 0);
+        mPreview.setSweepColor(get(SWEEP_COLOR, 0));
+        mPreview.setSweepStyle(get(SWEEP_STYLE, 1));
         mPreview.setDuo(get(DUO, 1) != 0);
+        mPreview.setStackSwipe(get(STACK_SWIPE, 1) != 0);
+        mPreview.setKeepExpanded(keepExpanded);
+        mPreview.setPressStretch(get(PRESS_STRETCH, 1) != 0);
+        mPreview.setHotspotPill(get(HOTSPOT_PILL, 1) != 0);
+        mPreview.setRecorderPill(get(RECORDER_PILL, 1) != 0);
+        mPreview.setGlassOptics(get(GLASS_REFRACTION, 50), get(GLASS_DISPERSION, 35),
+                get(GLASS_EDGE_THICKNESS, 50));
         mPreview.setCalmBars(get(CALM_BARS, 0) != 0);
         mPreview.setPhotoFirst(get(PHOTO_FIRST, 1) != 0);
         mPreview.setSize(get(PILL, 100), get(LENS, 100));
+        mPreview.setThickness(get(THICKNESS, 100));
         mPreview.setOffset(get(OFFSET_Y, 0));
         mPreview.setBatteryRing(ring, get(RING_STYLE, IslandRenderer.BATTERY_LEVEL), width, gap);
-        mPreview.setAlpha(get(ENABLED, 1) != 0 ? 1f : 0.4f);
+        mPreview.setAlpha(islandOn ? 1f : 0.4f);
     }
 
     private int get(String key, int def) {

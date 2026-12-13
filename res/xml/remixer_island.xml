@@ -131,6 +131,21 @@
             android:title="@string/island_duo"
             android:summary="@string/island_duo_summary"
             android:defaultValue="true" />
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_island_stack_swipe"
+            android:title="@string/island_stack_swipe"
+            android:summary="@string/island_stack_swipe_summary"
+            android:defaultValue="true" />
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_island_keep_expanded"
+            android:title="@string/island_keep_expanded"
+            android:summary="@string/island_keep_expanded_summary"
+            android:defaultValue="false" />
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_island_press_stretch"
+            android:title="@string/island_press_stretch"
+            android:summary="@string/island_press_stretch_summary"
+            android:defaultValue="true" />
         <com.resurrection.settings.preferences.SystemSettingListPreference
             android:key="rr_island_card_swipe"
             android:title="@string/island_card_swipe"
@@ -252,6 +267,16 @@
             android:title="@string/island_buds_persistent"
             android:summary="@string/island_buds_persistent_summary"
             android:defaultValue="false" />
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_island_hotspot_pill"
+            android:title="@string/island_hotspot_pill"
+            android:summary="@string/island_hotspot_pill_summary"
+            android:defaultValue="true" />
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_island_recorder_pill"
+            android:title="@string/island_recorder_pill"
+            android:summary="@string/island_recorder_pill_summary"
+            android:defaultValue="true" />
     </PreferenceCategory>
 
     <PreferenceCategory
