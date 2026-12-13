@@ -133,6 +133,18 @@
             app:updatesContinuously="true" />
 
         <com.resurrection.settings.preferences.SystemSettingSeekBarPreference
+            android:key="rr_glass_edge_thickness"
+            android:title="@string/glass_edge_thickness_title"
+            android:summary="@string/glass_edge_thickness_summary"
+            android:defaultValue="50"
+            android:max="100"
+            app:min="0"
+            app:seekBarIncrement="5"
+            app:textStart="@string/glass_edge_thickness_thin"
+            app:textEnd="@string/glass_edge_thickness_thick"
+            app:updatesContinuously="true" />
+
+        <com.resurrection.settings.preferences.SystemSettingSeekBarPreference
             android:key="rr_glass_rim_light"
             android:title="@string/glass_rim_light_title"
             android:defaultValue="70"
@@ -184,6 +196,18 @@
             app:seekBarIncrement="5"
             app:textStart="@string/glass_bend_flat"
             app:textEnd="@string/glass_bend_strong"
+            app:updatesContinuously="true" />
+
+        <com.resurrection.settings.preferences.SystemSettingSeekBarPreference
+            android:key="rr_glass_dispersion"
+            android:title="@string/glass_dispersion_title"
+            android:summary="@string/glass_dispersion_summary"
+            android:defaultValue="35"
+            android:max="100"
+            app:min="0"
+            app:seekBarIncrement="5"
+            app:textStart="@string/glass_dispersion_none"
+            app:textEnd="@string/glass_dispersion_strong"
             app:updatesContinuously="true" />
 
         <com.resurrection.settings.preferences.SystemSettingSeekBarPreference

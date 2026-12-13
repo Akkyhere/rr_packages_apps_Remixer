@@ -22,6 +22,7 @@ import android.graphics.RenderNode;
 import android.graphics.RuntimeShader;
 import android.graphics.Shader;
 import android.graphics.drawable.Drawable;
+import android.os.Build;
 import android.util.AttributeSet;
 import android.util.Log;
 import android.view.View;
@@ -39,7 +40,9 @@ public class GlassPreviewView extends View {
 
     private static final float LIGHT_X = -0.5f;
     private static final float LIGHT_Y = -0.866f;
-    private static final float REFRACTION = 0.6f;
+    private static final float DEFAULT_REFRACTION = 0.5f;
+    private static final float DEFAULT_DISPERSION = 0.35f;
+    private static final float DEFAULT_EDGE_THICKNESS = 0.5f;
 
     // A lens like the rim SurfaceFlinger draws, enough for a chip.
     private static final String SHADER = ""
@@ -48,6 +51,8 @@ public class GlassPreviewView extends View {
             + "uniform float4 rect;\n"
             + "uniform float cornerRadius;\n"
             + "uniform float refraction;\n"
+            + "uniform float dispersion;\n"
+            + "uniform float edgeThickness;\n"
             + "uniform float lens;\n"
             + "uniform float2 lightDir;\n"
             + "float boxSdf(float2 p, float2 halfSize, float r) {\n"
@@ -62,11 +67,12 @@ public class GlassPreviewView extends View {
             + "    float2 s = float2(p.x < 0.0 ? -1.0 : 1.0, p.y < 0.0 ? -1.0 : 1.0);\n"
             + "    float2 a = clamp(abs(p) / halfSize, float2(0.0), float2(1.0));\n"
             + "    float2 n = normalize(s * pow(a, float2(6.0)) + float2(0.00001));\n"
-            + "    float band = clamp(min(halfSize.x, halfSize.y) * 0.5, 6.0, 96.0);\n"
+            + "    float thicknessScale = mix(0.28, 0.72, clamp(edgeThickness, 0.0, 1.0));\n"
+            + "    float band = clamp(min(halfSize.x, halfSize.y) * thicknessScale, 4.0, 96.0);\n"
             + "    float edge = 1.0 - clamp(-d / band, 0.0, 1.0);\n"
             + "    float bend = edge * edge * edge;\n"
-            + "    float2 uv = xy - n * (bend * band * refraction * 0.9);\n"
-            + "    float split = bend * refraction * 4.0;\n"
+            + "    float2 uv = xy - n * (bend * band * refraction * 1.1);\n"
+            + "    float split = bend * (0.25 + 0.75 * refraction) * dispersion * 8.0;\n"
             + "    float3 soft = float3(blurred.eval(uv).rgb);\n"
             + "    soft.r = float(blurred.eval(uv + n * split).r);\n"
             + "    soft.b = float(blurred.eval(uv - n * split).b);\n"
@@ -76,7 +82,7 @@ public class GlassPreviewView extends View {
             + "    float3 color = mix(soft, crisp, smoothstep(0.35, 1.0, edge) * 0.8 * lens);\n"
             + "    float luma = dot(color, float3(0.2126, 0.7152, 0.0722));\n"
             + "    color = mix(float3(luma), color, 1.0 + 0.2 * lens) * (1.0 + 0.03 * lens);\n"
-            + "    float rim = 1.0 - smoothstep(0.0, 1.5 + 3.5 * refraction, -d);\n"
+            + "    float rim = 1.0 - smoothstep(0.0, 1.5 + 4.0 * edgeThickness, -d);\n"
             + "    float light = dot(n, lightDir);\n"
             + "    color += rim * (0.08 + 0.5 * max(light, 0.0) + 0.18 * max(-light, 0.0)) *\n"
             + "            (0.5 + 0.5 * refraction) + edge * edge * (0.04 + 0.1 * max(light, 0.0));\n"
@@ -100,10 +106,29 @@ public class GlassPreviewView extends View {
     private int mMaterial = GlassSettings.MATERIAL_FROSTED;
     private boolean mLens = true;
     private boolean mLarge;
+    private float mRefraction = DEFAULT_REFRACTION;
+    private float mDispersion = DEFAULT_DISPERSION;
+    private float mEdgeThickness = DEFAULT_EDGE_THICKNESS;
 
     public GlassPreviewView(Context context, AttributeSet attrs) {
         super(context, attrs);
         mDp = getResources().getDisplayMetrics().density;
+    }
+
+    /** Updates optical uniforms (0..100) for the AGSL liquid glass preview chip. */
+    public void setOpticalParams(int refraction, int dispersion, int edgeThickness) {
+        final float nextRefraction = Math.max(0, Math.min(100, refraction)) / 100f;
+        final float nextDispersion = Math.max(0, Math.min(100, dispersion)) / 100f;
+        final float nextEdgeThickness = Math.max(0, Math.min(100, edgeThickness)) / 100f;
+        if (mRefraction == nextRefraction && mDispersion == nextDispersion
+                && mEdgeThickness == nextEdgeThickness) {
+            return;
+        }
+        mRefraction = nextRefraction;
+        mDispersion = nextDispersion;
+        mEdgeThickness = nextEdgeThickness;
+        mNodeDirty = true;
+        invalidate();
     }
 
     /** The material the chip is drawn in, one of GlassSettings' MATERIAL_ values. */
@@ -262,7 +287,8 @@ public class GlassPreviewView extends View {
     private RenderEffect effect(float radius, Shader sharp) {
         final RenderEffect blur = RenderEffect.createBlurEffect(radius, radius,
                 Shader.TileMode.CLAMP);
-        if (mMaterial != GlassSettings.MATERIAL_LIQUID) {
+        if (mMaterial != GlassSettings.MATERIAL_LIQUID
+                || Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
             return blur;
         }
         final RuntimeShader shader = shader();
@@ -272,7 +298,9 @@ public class GlassPreviewView extends View {
         shader.setInputShader("sharp", sharp);
         shader.setFloatUniform("rect", mShape.left, mShape.top, mShape.right, mShape.bottom);
         shader.setFloatUniform("cornerRadius", mCorner);
-        shader.setFloatUniform("refraction", REFRACTION);
+        shader.setFloatUniform("refraction", mRefraction);
+        shader.setFloatUniform("dispersion", mDispersion);
+        shader.setFloatUniform("edgeThickness", mEdgeThickness);
         shader.setFloatUniform("lens", mLens ? 1f : 0f);
         shader.setFloatUniform("lightDir", LIGHT_X, LIGHT_Y);
         return RenderEffect.createChainEffect(

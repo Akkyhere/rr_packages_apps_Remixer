@@ -180,6 +180,12 @@ class GlassPreview(private val fragment: Fragment) {
         activity.findViewById<AppBarLayout>(R.id.app_bar)?.setExpanded(false, false)
         val resolver = activity.contentResolver
         GlassSettings.observe(resolver, settingsObserver, *GlassSettings.KEYS)
+        GlassSettings.observe(
+            resolver,
+            settingsObserver,
+            KEY_DISPERSION,
+            KEY_EDGE_THICKNESS,
+        )
         resolver.registerContentObserver(
             Settings.Global.getUriFor(Settings.Global.DISABLE_WINDOW_BLURS),
             false,
@@ -373,6 +379,8 @@ class GlassPreview(private val fragment: Fragment) {
                 R.id.glass_backdrop_light,
                 R.id.glass_backdrop_lines,
             )
+        private const val KEY_DISPERSION = "rr_glass_dispersion"
+        private const val KEY_EDGE_THICKNESS = "rr_glass_edge_thickness"
         private const val SAMPLE_CHANNEL = "glass_preview"
         private const val SAMPLE_ID = 1
         private const val SAMPLE_TIMEOUT_MS = 60_000L
