@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"ਕੋਈ ਐਪ ਨਹੀਂ ਚੁਣੀ ਗਈ"</string>
     <string name="hide_developer_status_empty">ਉਹ ਐਪਾਂ ਚੁਣੋ ਜੋ ਡਿਵੈਲਪਰ ਵਿਕਲਪ ਜਾਂ USB ਡੀਬੱਗਿੰਗ ਚਾਲੂ ਹੋਣ ਤੇ ਕੰਮ ਕਰਨ ਤੋਂ ਇਨਕਾਰ ਕਰਦੀਆਂ ਹਨ</string>
     <string name="hide_developer_status_clear">ਸਾਫ਼ ਕਰੋ</string>
-    <string name="ts_import_keybox_summary">ਇੱਕ ਕੀਬਾਕਸ XML ਫਾਈਲ ਆਯਾਤ ਕਰੋ, ਜਾਂ ਕੈਪਚਰ ਤੋਂ ਕੱਢੋ</string>
-    <string name="ts_keybox_extract_failed">ਉਸ ਫਾਈਲ ਤੋਂ ਕੀਬਾਕਸ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: %s</string>
     <string name="ts_auto_target">ਨਵੀਆਂ ਐਪਾਂ ਆਪਣੇ-ਆਪ ਸ਼ਾਮਲ ਕਰੋ</string>
     <string name="ts_auto_target_summary">ਨਵੀਆਂ ਇੰਸਟਾਲ ਹੋਈਆਂ ਐਪਾਂ ਆਪਣੇ-ਆਪ ਟਾਰਗੇਟ ਸੂਚੀ ਵਿੱਚ ਜੋੜੋ। ਸਟੋਰ, ਰੂਟ ਅਤੇ ਸਿਸਟਮ ਟੂਲ ਅਤੇ ਪ੍ਰੌਕਸੀ ਕਲਾਇੰਟ ਹਮੇਸ਼ਾ ਛੱਡ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ।</string>
 </resources>

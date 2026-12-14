@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"ไม่ได้เลือกแอป"</string>
     <string name="hide_developer_status_empty">เลือกแอปที่ไม่ทำงานเมื่อเปิดตัวเลือกสำหรับนักพัฒนาหรือการดีบัก USB</string>
     <string name="hide_developer_status_clear">ล้าง</string>
-    <string name="ts_import_keybox_summary">นำเข้าไฟล์ XML ของ keybox หรือดึงออกจากการจับภาพ</string>
-    <string name="ts_keybox_extract_failed">ไม่สามารถอ่าน keybox จากไฟล์นั้นได้: %s</string>
     <string name="ts_auto_target">เพิ่มแอปใหม่อัตโนมัติ</string>
     <string name="ts_auto_target_summary">เพิ่มแอปที่เพิ่งติดตั้งลงในรายการเป้าหมายโดยอัตโนมัติ แอปร้านค้า เครื่องมือ root และระบบ และไคลเอนต์พร็อกซีจะถูกข้ามเสมอ</string>
 </resources>

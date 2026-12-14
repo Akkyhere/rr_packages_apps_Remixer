@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"कोई ऐप्लिकेशन नहीं चुना गया"</string>
     <string name="hide_developer_status_empty">वे ऐप्स चुनें जो डेवलपर विकल्प या USB डीबगिंग चालू होने पर काम करने से मना करते हैं</string>
     <string name="hide_developer_status_clear">साफ़ करें</string>
-    <string name="ts_import_keybox_summary">keybox XML फ़ाइल आयात करें, या किसी कैप्चर से निकालें</string>
-    <string name="ts_keybox_extract_failed">उस फ़ाइल से keybox नहीं पढ़ा जा सका: %s</string>
     <string name="ts_auto_target">नए ऐप्स अपने-आप जोड़ें</string>
     <string name="ts_auto_target_summary">नए इंस्टॉल किए गए ऐप्स अपने-आप टारगेट सूची में जुड़ेंगे। स्टोर, root और सिस्टम टूल्स और proxy क्लाइंट हमेशा छोड़े जाते हैं।</string>
 </resources>

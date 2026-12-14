@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"ஆப்ஸ் எதுவும் தேர்ந்தெடுக்கப்படவில்லை"</string>
     <string name="hide_developer_status_empty">மேம்பாட்டாளர் விருப்பங்கள் அல்லது USB பிழைதிருத்தம் இயக்கத்தில் இருக்கும்போது செயல்பட மறுக்கும் ஆப்ஸைத் தேர்ந்தெடு</string>
     <string name="hide_developer_status_clear">அழி</string>
-    <string name="ts_import_keybox_summary">keybox XML கோப்பை இறக்குமதி செய் அல்லது ஒரு பிடிப்பிலிருந்து எடு</string>
-    <string name="ts_keybox_extract_failed">அந்தக் கோப்பிலிருந்து keybox ஐப் படிக்க முடியவில்லை: %s</string>
     <string name="ts_auto_target">புதிய ஆப்களை தானாகச் சேர்</string>
     <string name="ts_auto_target_summary">புதிதாக நிறுவப்பட்ட ஆப்களை இலக்கு பட்டியலில் தானாகச் சேர்க்கும். ஸ்டோர்கள், ரூட் மற்றும் சிஸ்டம் கருவிகள், ப்ராக்ஸி கிளையன்ட்கள் எப்போதும் தவிர்க்கப்படும்.</string>
 </resources>

@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"ആപ്പുകളൊന്നും തിരഞ്ഞെടുത്തിട്ടില്ല"</string>
     <string name="hide_developer_status_empty">ഡെവലപ്പർ ഓപ്‌ഷനോ USB ഡീബഗ്ഗിംഗോ ഓണായിരിക്കുമ്പോൾ പ്രവർത്തിക്കാത്ത ആപ്പുകൾ തിരഞ്ഞെടുക്കുക</string>
     <string name="hide_developer_status_clear">മായ്ക്കുക</string>
-    <string name="ts_import_keybox_summary">ഒരു keybox XML ഫയൽ ഇമ്പോർട്ട് ചെയ്യുക, അല്ലെങ്കിൽ ഒരു ക്യാപ്ചറിൽ നിന്ന് എടുക്കുക</string>
-    <string name="ts_keybox_extract_failed">ആ ഫയലിൽ നിന്ന് keybox വായിക്കാനായില്ല: %s</string>
     <string name="ts_auto_target">പുതിയ ആപ്പുകൾ സ്വയം ചേർക്കുക</string>
     <string name="ts_auto_target_summary">പുതുതായി ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകൾ ടാർഗെറ്റ് പട്ടികയിൽ സ്വയമേവ ചേർക്കും. സ്റ്റോറുകൾ, റൂട്ട്, സിസ്റ്റം ടൂളുകൾ, പ്രോക്സി ക്ലയന്റുകൾ എന്നിവ എപ്പോഴും ഒഴിവാക്കപ്പെടും.</string>
 </resources>

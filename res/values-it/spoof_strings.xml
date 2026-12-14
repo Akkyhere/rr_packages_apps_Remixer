@@ -183,8 +183,6 @@
     <string name="hide_developer_status_none">"Nessuna app selezionata"</string>
     <string name="hide_developer_status_empty">Scegli le app che non funzionano con le opzioni sviluppatore o il debug USB attivi</string>
     <string name="hide_developer_status_clear">Cancella</string>
-    <string name="ts_import_keybox_summary">Importa un file XML keybox o estraine uno da una cattura</string>
-    <string name="ts_keybox_extract_failed">Impossibile leggere una keybox da quel file: %s</string>
     <string name="ts_auto_target">Aggiungi automaticamente le nuove app</string>
     <string name="ts_auto_target_summary">Aggiunge automaticamente alla lista delle destinazioni le app appena installate. Store, strumenti di root e di sistema e client proxy vengono sempre esclusi.</string>
 </resources>

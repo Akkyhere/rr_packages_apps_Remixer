@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Nav atlasīta neviena lietotne"</string>
     <string name="hide_developer_status_empty">Atlasiet lietotnes, kuras nedarbojas, kamēr ir ieslēgtas izstrādātāja opcijas vai USB atkļūdošana</string>
     <string name="hide_developer_status_clear">Notīrīt</string>
-    <string name="ts_import_keybox_summary">Importējiet keybox XML failu vai izvelciet to no ierakstīta</string>
-    <string name="ts_keybox_extract_failed">Neizdevās nolasīt keybox no šī faila: %s</string>
     <string name="ts_auto_target">Automātiski pievienot jaunas lietotnes</string>
     <string name="ts_auto_target_summary">Automātiski pievienot jauninstalētās lietotnes mērķu sarakstam. Veikalus, root un sistēmas rīkus un starpniekserveru klientus vienmēr izlaiž.</string>
 </resources>

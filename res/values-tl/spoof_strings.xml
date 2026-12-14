@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Walang napiling app"</string>
     <string name="hide_developer_status_empty">Piliin ang mga app na hindi gumagana kapag naka-on ang developer options o USB debugging</string>
     <string name="hide_developer_status_clear">Burahin</string>
-    <string name="ts_import_keybox_summary">Mag-import ng keybox XML file, o kumuha ng isa mula sa capture</string>
-    <string name="ts_keybox_extract_failed">Hindi mabasa ang keybox mula sa file na iyon: %s</string>
     <string name="ts_auto_target">Awtomatikong idagdag ang mga bagong app</string>
     <string name="ts_auto_target_summary">Awtomatikong idagdag sa target list ang mga bagong na-install na app. Laging nilalaktawan ang mga store, root at system tool, at proxy client.</string>
 </resources>

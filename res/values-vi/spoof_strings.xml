@@ -183,8 +183,6 @@
     <string name="hide_developer_status_empty">Chọn các ứng dụng không hoạt động khi tùy chọn nhà phát triển hoặc gỡ lỗi USB đang bật</string>
     <string name="hide_developer_status_clear">Xoá</string>
     <string name="ts_footer_body">Khóa giải mã được tự động tải về và luôn hợp lệ. Trạng thái thu hồi được kiểm tra mỗi 24 giờ, và một khóa mới sẽ được tải từ nguồn chính thức nếu khóa hiện tại bị thu hồi hoặc tạm ngưng.\n\nCài đặt thủ công:\n1. Chạm \"Tải khóa chính thức\" để tự động tải xuống, hoặc nhập khóa của riêng bạn từ nguồn đáng tin cậy.\n2. Mở \"Quản lý ứng dụng mục tiêu\" và chọn các ứng dụng cần kiểm tra tính toàn vẹn.\n3. Đặt chế độ mục tiêu thành \"Leaf\" nếu thiết bị có TEE hoạt động; nếu không, giữ ở chế độ Auto.\n4. Kiểm tra lại trạng thái Play Integrity của bạn.\n\nLưu ý: Nếu không có khóa chính thức hợp lệ, việc tự động tải sẽ tạm dừng 24 giờ trước khi thử lại. Luôn xoá khóa hiện có trước khi nhập khóa mới.</string>
-    <string name="ts_import_keybox_summary">Nhập tệp keybox XML, hoặc trích xuất từ bản ghi</string>
-    <string name="ts_keybox_extract_failed">Không thể đọc keybox từ tệp này: %s</string>
     <string name="ts_auto_target">Tự động thêm ứng dụng mới</string>
     <string name="ts_auto_target_summary">Tự động thêm ứng dụng mới cài đặt vào danh sách mục tiêu. Cửa hàng, công cụ root và hệ thống, cùng ứng dụng proxy luôn bị bỏ qua.</string>
 </resources>

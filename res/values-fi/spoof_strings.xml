@@ -183,8 +183,6 @@
     <string name="hide_developer_status_none">"Ei valittuja sovelluksia"</string>
     <string name="hide_developer_status_empty">Valitse sovellukset, jotka eivät toimi, kun kehittäjäasetukset tai USB-virheenkorjaus ovat päällä</string>
     <string name="hide_developer_status_clear">Tyhjennä</string>
-    <string name="ts_import_keybox_summary">Tuo keybox-XML-tiedosto tai poimi se kaappauksesta</string>
-    <string name="ts_keybox_extract_failed">Keyboxia ei voitu lukea tiedostosta: %s</string>
     <string name="ts_auto_target">Lisää uudet sovellukset automaattisesti</string>
     <string name="ts_auto_target_summary">Lisää äsken asennetut sovellukset kohdelistalle automaattisesti. Kaupat, juuri- ja järjestelmätyökalut sekä välityspalvelinasiakkaat ohitetaan aina.</string>
 </resources>

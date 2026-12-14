@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Нема изабраних апликација"</string>
     <string name="hide_developer_status_empty">Изаберите апликације које не раде док су опције програмера или USB отклањање грешака укључени</string>
     <string name="hide_developer_status_clear">Обриши</string>
-    <string name="ts_import_keybox_summary">Увезите XML датотеку keybox-а или је издвојите из снимка</string>
-    <string name="ts_keybox_extract_failed">Није могуће прочитати keybox из те датотеке: %s</string>
     <string name="ts_auto_target">Аутоматски додај нове апликације</string>
     <string name="ts_auto_target_summary">Аутоматски додаје новоинсталиране апликације на листу циљева. Продавнице, root и системски алати и прокси клијенти се увек прескачу.</string>
 </resources>

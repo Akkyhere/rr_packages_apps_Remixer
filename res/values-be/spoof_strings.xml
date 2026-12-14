@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Праграмы не выбраны"</string>
     <string name="hide_developer_status_empty">Выберыце праграмы, якія не працуюць, калі ўключаны параметры распрацоўніка або адладка па USB</string>
     <string name="hide_developer_status_clear">Ачысціць</string>
-    <string name="ts_import_keybox_summary">Імпартуйце файл keybox XML або вылучыце яго з захопу</string>
-    <string name="ts_keybox_extract_failed">Не ўдалося прачытаць keybox з гэтага файла: %s</string>
     <string name="ts_auto_target">Аўтададаванне новых праграм</string>
     <string name="ts_auto_target_summary">Дадаваць новыя ўсталяваныя праграмы ў спіс мэтаў аўтаматычна. Крамы, інструменты root і сістэмныя, а таксама проксі-кліенты заўсёды прапускаюцца.</string>
 </resources>

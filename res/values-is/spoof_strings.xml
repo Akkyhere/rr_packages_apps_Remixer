@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Engin forrit valin"</string>
     <string name="hide_developer_status_empty">Veldu forritin sem neita að virka meðan þróunarvalkostir eða USB-villuleit eru kveikt</string>
     <string name="hide_developer_status_clear">Hreinsa</string>
-    <string name="ts_import_keybox_summary">Flytja inn keybox XML-skrá eða draga hana út úr upptöku</string>
-    <string name="ts_keybox_extract_failed">Ekki tókst að lesa keybox úr þessari skrá: %s</string>
     <string name="ts_auto_target">Bæta sjálfkrafa við nýjum forritum</string>
     <string name="ts_auto_target_summary">Bæta nýuppsettum forritum sjálfkrafa við markalistann. Verslanir, rótar- og kerfisverkfæri og umboðsbiðlarar eru alltaf sleppt.</string>
 </resources>

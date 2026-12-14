@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"No s\'ha seleccionat cap aplicació"</string>
     <string name="hide_developer_status_empty">Tria les aplicacions que no funcionen mentre les opcions de desenvolupador o la depuració USB estan activades</string>
     <string name="hide_developer_status_clear">Esborra</string>
-    <string name="ts_import_keybox_summary">Importa un fitxer XML de keybox o extreu-ne un d\'una captura</string>
-    <string name="ts_keybox_extract_failed">No s\'ha pogut llegir una keybox d\'aquest fitxer: %s</string>
     <string name="ts_auto_target">Afegeix automàticament les aplicacions noves</string>
     <string name="ts_auto_target_summary">Afegeix automàticament a la llista d\'objectius les aplicacions instal·lades recentment. Les botigues, les eines de root i del sistema i els clients proxy s\'ometen sempre.</string>
 </resources>

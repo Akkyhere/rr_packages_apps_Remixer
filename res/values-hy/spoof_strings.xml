@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Ոչ մի հավելված չի ընտրվել"</string>
     <string name="hide_developer_status_empty">Ընտրեք այն հավելվածները, որոնք չեն աշխատում, երբ մշակողի ընտրանքները կամ USB վրիպազերծումը միացված են</string>
     <string name="hide_developer_status_clear">Մաքրել</string>
-    <string name="ts_import_keybox_summary">Ներմուծեք keybox XML ֆայլ կամ հանեք այն գրավումից</string>
-    <string name="ts_keybox_extract_failed">Այդ ֆայլից keybox-ը կարդալ հնարավոր չէ՝ %s</string>
     <string name="ts_auto_target">Auto-add new apps</string>
     <string name="ts_auto_target_summary">Նոր տեղադրված հավելվածները ավտոմատ կավելացվեն թիրախների ցանկին։ Խանութները, root և համակարգային գործիքները և պրոքսի հաճախորդները միշտ բաց են թողնվում։</string>
 </resources>

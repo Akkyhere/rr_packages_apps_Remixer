@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Ni izbranih aplikacij"</string>
     <string name="hide_developer_status_empty">Izberi aplikacije, ki ne delujejo, dokler so možnosti za razvijalce ali odpravljanje napak prek USB vklopljene</string>
     <string name="hide_developer_status_clear">Počisti</string>
-    <string name="ts_import_keybox_summary">Uvozite datoteko XML s ključnico ali jo izvlecite iz zajema</string>
-    <string name="ts_keybox_extract_failed">Ključnice ni bilo mogoče prebrati iz te datoteke: %s</string>
     <string name="ts_auto_target">Samodejno dodaj nove aplikacije</string>
     <string name="ts_auto_target_summary">Nove nameščene aplikacije samodejno dodaj na seznam ciljev. Trgovine, orodja za root in sistem ter odjemalci posredniških strežnikov so vedno izpuščeni.</string>
 </resources>

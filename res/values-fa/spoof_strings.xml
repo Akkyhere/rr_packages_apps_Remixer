@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"برنامه‌ای انتخاب نشده است"</string>
     <string name="hide_developer_status_empty">برنامه‌هایی را انتخاب کن که هنگام روشن بودن گزینه‌های توسعه‌دهنده یا اشکال‌زدایی USB کار نمی‌کنند</string>
     <string name="hide_developer_status_clear">پاک کردن</string>
-    <string name="ts_import_keybox_summary">فایل XML کلید جعبه را وارد کن، یا از یک ضبط استخراج کن</string>
-    <string name="ts_keybox_extract_failed">کلید جعبه از این فایل خوانده نشد: %s</string>
     <string name="ts_auto_target">افزودن خودکار برنامه‌های جدید</string>
     <string name="ts_auto_target_summary">برنامه‌های تازه نصب‌شده را خودکار به فهرست هدف اضافه کن. فروشگاه‌ها، ابزارهای ریشه و سیستم و کلاینت‌های پراکسی همیشه نادیده گرفته می‌شوند.</string>
 </resources>

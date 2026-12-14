@@ -185,8 +185,6 @@
     <string name="hide_developer_status_none">"Додатки не вибрано"</string>
     <string name="hide_developer_status_empty">Виберіть застосунки, які не працюють, коли ввімкнено параметри розробника або налагодження через USB</string>
     <string name="hide_developer_status_clear">Очистити</string>
-    <string name="ts_import_keybox_summary">Імпортуйте XML-файл keybox або витягніть його із захоплення</string>
-    <string name="ts_keybox_extract_failed">Не вдалося зчитати keybox із цього файлу: %s</string>
     <string name="ts_auto_target">Автоматично додавати нові додатки</string>
     <string name="ts_auto_target_summary">Автоматично додавати щойно встановлені додатки до цільового списку. Магазини додатків, root- та системні інструменти, а також проксі-клієнти завжди пропускаються.</string>
 </resources>

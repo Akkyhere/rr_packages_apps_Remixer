@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"لم يتم اختيار أي تطبيقات"</string>
     <string name="hide_developer_status_empty">اختر التطبيقات التي ترفض العمل عند تفعيل خيارات المطوّر أو تصحيح USB</string>
     <string name="hide_developer_status_clear">مسح</string>
-    <string name="ts_import_keybox_summary">استورد ملف keybox بصيغة XML، أو استخرجه من التقاط</string>
-    <string name="ts_keybox_extract_failed">تعذّرت قراءة keybox من هذا الملف: %s</string>
     <string name="ts_auto_target">إضافة التطبيقات الجديدة تلقائيًا</string>
     <string name="ts_auto_target_summary">أضف التطبيقات المثبّتة حديثًا إلى قائمة الأهداف تلقائيًا. تُستثنى دائمًا متاجر التطبيقات وأدوات الجذر وأدوات النظام وعملاء الوكيل.</string>
 </resources>

@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"לא נבחרו אפליקציות"</string>
     <string name="hide_developer_status_empty">בחירת האפליקציות שמסרבות לפעול כשאפשרויות המפתח או ניפוי הבאגים דרך USB פועלים</string>
     <string name="hide_developer_status_clear">נקה</string>
-    <string name="ts_import_keybox_summary">ייבוא קובץ keybox בפורמט XML, או חילוץ כזה מתוך הקלטה</string>
-    <string name="ts_keybox_extract_failed">לא ניתן לקרוא keybox מהקובץ הזה: %s</string>
     <string name="ts_auto_target">הוספה אוטומטית של אפליקציות חדשות</string>
     <string name="ts_auto_target_summary">הוספת אפליקציות שהותקנו לאחרונה לרשימת היעד באופן אוטומטי. חנויות, כלי root ומערכת ולקוחות פרוקסי מדולגים תמיד.</string>
 </resources>

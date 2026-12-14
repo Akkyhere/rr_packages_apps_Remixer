@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Nuk u përzgjodh asnjë aplikacion"</string>
     <string name="hide_developer_status_empty">Zgjidh aplikacionet që refuzojnë të punojnë kur opsionet e zhvilluesit ose korrigjimi USB janë të aktivizuara</string>
     <string name="hide_developer_status_clear">Pastro</string>
-    <string name="ts_import_keybox_summary">Importo një skedar XML keybox ose nxirre nga një capture</string>
-    <string name="ts_keybox_extract_failed">Nuk u lexua dot një keybox nga ai skedar: %s</string>
     <string name="ts_auto_target">Shto automatikisht aplikacionet e reja</string>
     <string name="ts_auto_target_summary">Shto automatikisht aplikacionet e sapoinstaluara në listën e synimeve. Dyqanet, mjetet root dhe të sistemit dhe klientët proxy kalohen gjithmonë.</string>
 </resources>

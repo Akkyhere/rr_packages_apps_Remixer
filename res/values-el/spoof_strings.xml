@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Δεν επιλέχτηκαν εφαρμογές"</string>
     <string name="hide_developer_status_empty">Επιλέξτε τις εφαρμογές που αρνούνται να λειτουργήσουν όταν είναι ενεργοποιημένες οι επιλογές προγραμματιστή ή ο εντοπισμός σφαλμάτων USB</string>
     <string name="hide_developer_status_clear">Εκκαθάριση</string>
-    <string name="ts_import_keybox_summary">Εισαγωγή αρχείου keybox XML ή εξαγωγή από καταγραφή</string>
-    <string name="ts_keybox_extract_failed">Δεν ήταν δυνατή η ανάγνωση keybox από αυτό το αρχείο: %s</string>
     <string name="ts_auto_target">Αυτόματη προσθήκη νέων εφαρμογών</string>
     <string name="ts_auto_target_summary">Προσθήκη αυτόματα των νέων εγκατεστημένων εφαρμογών στη λίστα στόχων. Οι εφαρμογές καταστημάτων, root και εργαλείων συστήματος και οι πελάτες διακομιστή μεσολάβησης παραλείπονται πάντα.</string>
 </resources>

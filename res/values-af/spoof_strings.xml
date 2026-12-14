@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Geen apps gekies nie"</string>
     <string name="hide_developer_status_empty">Kies die programme wat weier om te werk terwyl ontwikkelaarsopsies of USB-ontfouting aan is</string>
     <string name="hide_developer_status_clear">Maak skoon</string>
-    <string name="ts_import_keybox_summary">Voer \'n keybox-XML-lêer in, of onttrek een uit \'n opname</string>
-    <string name="ts_keybox_extract_failed">Kon nie \'n keybox uit daardie lêer lees nie: %s</string>
     <string name="ts_auto_target">Voeg nuwe programme outomaties by</string>
     <string name="ts_auto_target_summary">Voeg nuut geïnstalleerde programme outomaties by die teikenlys. Winkels, wortel- en stelselgereedskap en proxy-kliënte word altyd oorgeslaan.</string>
 </resources>

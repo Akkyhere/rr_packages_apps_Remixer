@@ -181,8 +181,6 @@
     <string name="user_selectable_app_spoofing_title">ການປອມແປງແອັບ &amp; ເກມ</string>
     <string name="hide_developer_status_none">"ບໍ່ໄດ້ເລືອກແອັບ"</string>
     <string name="hide_developer_status_clear">ລ້າງ</string>
-    <string name="ts_import_keybox_summary">ນຳເຂົ້າໄຟລ໌ XML ຂອງ keybox ຫຼືດຶງອອກຈາກການບັນທຶກ</string>
-    <string name="ts_keybox_extract_failed">ບໍ່ສາມາດອ່ານ keybox ຈາກໄຟລ໌ນີ້ໄດ້: %s</string>
     <string name="ts_auto_target">ເພີ່ມແອັບໃໝ່ອັດຕະໂນມັດ</string>
     <string name="ts_auto_target_summary">ເພີ່ມແອັບທີ່ຕິດຕັ້ງໃໝ່ເຂົ້າໃນລາຍການເປົ້າໝາຍໂດຍອັດຕະໂນມັດ. ແອັບຮ້ານຄ້າ, ເຄື່ອງມືຣູດ ແລະ ລະບົບ ແລະ ໂປຣແກຣມ proxy ຈະຖືກຂ້າມສະເໝີ.</string>
     <string name="hide_developer_status_title">ເຊື່ອງສະຖານະນັກພັດທະນາ</string>

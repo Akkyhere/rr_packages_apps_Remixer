@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Не се избрани апликации"</string>
     <string name="hide_developer_status_empty">Одберете апликации што одбиваат да работат додека опциите за програмери или USB дебагирањето се вклучени</string>
     <string name="hide_developer_status_clear">Исчисти</string>
-    <string name="ts_import_keybox_summary">Увезете XML датотека со keybox или извлечете ја од снимка</string>
-    <string name="ts_keybox_extract_failed">Не можеше да се прочита keybox од таа датотека: %s</string>
     <string name="ts_auto_target">Автоматски додавај нови апликации</string>
     <string name="ts_auto_target_summary">Автоматски додавај новоинсталирани апликации на списокот на цели. Продавници, root и системски алатки и прокси клиенти секогаш се прескокнуваат.</string>
 </resources>

@@ -183,8 +183,6 @@
     <string name="hide_developer_status_none">"ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗಿಲ್ಲ"</string>
     <string name="hide_developer_status_empty">ಡೆವಲಪರ್ ಆಯ್ಕೆಗಳು ಅಥವಾ USB ಡಿಬಗ್ಗಿಂಗ್ ಆನ್ ಆಗಿದ್ದಾಗ ಕೆಲಸ ಮಾಡದ ಆ್ಯಪ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
     <string name="hide_developer_status_clear">ತೆರವುಗೊಳಿಸಿ</string>
-    <string name="ts_import_keybox_summary">keybox XML ಫೈಲ್ ಆಮದು ಮಾಡಿ, ಅಥವಾ ಕ್ಯಾಪ್ಚರ್‌ನಿಂದ ಒಂದನ್ನು ಹೊರತೆಗೆಯಿರಿ</string>
-    <string name="ts_keybox_extract_failed">ಆ ಫೈಲ್‌ನಿಂದ ಕೀಬಾಕ್ಸ್ ಓದಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ: %s</string>
     <string name="ts_auto_target">ಹೊಸ ಆ್ಯಪ್‌ಗಳನ್ನು ಸ್ವಯಂ ಸೇರಿಸಿ</string>
     <string name="ts_auto_target_summary">ಹೊಸದಾಗಿ ಇನ್‌ಸ್ಟಾಲ್ ಆದ ಆ್ಯಪ್‌ಗಳನ್ನು ಗುರಿ ಪಟ್ಟಿಗೆ ಸ್ವಯಂ ಸೇರಿಸಿ. ಸ್ಟೋರ್‌ಗಳು, ರೂಟ್ ಮತ್ತು ಸಿಸ್ಟಂ ಉಪಕರಣಗಳು ಮತ್ತು ಪ್ರಾಕ್ಸಿ ಕ್ಲೈಂಟ್‌ಗಳನ್ನು ಯಾವಾಗಲೂ ಬಿಡಲಾಗುತ್ತದೆ.</string>
 </resources>

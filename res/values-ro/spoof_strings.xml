@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Nicio aplicație selectată"</string>
     <string name="hide_developer_status_empty">Alege aplicațiile care refuză să funcționeze când opțiunile pentru dezvoltatori sau depanarea USB sunt activate</string>
     <string name="hide_developer_status_clear">Golește</string>
-    <string name="ts_import_keybox_summary">Importă un fișier keybox XML sau extrage unul dintr-o captură</string>
-    <string name="ts_keybox_extract_failed">Nu s-a putut citi un keybox din fișierul acela: %s</string>
     <string name="ts_auto_target">Adaugă automat aplicațiile noi</string>
     <string name="ts_auto_target_summary">Adaugă automat în lista țintă aplicațiile nou instalate. Magazinele, instrumentele root și de sistem și clienții proxy sunt mereu ignorate.</string>
 </resources>

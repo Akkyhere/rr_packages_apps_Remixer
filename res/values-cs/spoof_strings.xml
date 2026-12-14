@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Nebyly vybrány žádné aplikace"</string>
     <string name="hide_developer_status_empty">Vyberte aplikace, které odmítají fungovat, když jsou zapnuté možnosti pro vývojáře nebo ladění USB</string>
     <string name="hide_developer_status_clear">Vymazat</string>
-    <string name="ts_import_keybox_summary">Importujte soubor keybox XML nebo ho získejte z výpisu</string>
-    <string name="ts_keybox_extract_failed">Z tohoto souboru nelze načíst keybox: %s</string>
     <string name="ts_auto_target">Automaticky přidávat nové aplikace</string>
     <string name="ts_auto_target_summary">Nově nainstalované aplikace se automaticky přidají do seznamu cílů. Obchody, nástroje root a systémové nástroje a proxy klienti se vždy přeskočí.</string>
 </resources>

@@ -185,8 +185,6 @@
     <string name="hide_developer_status_none">"アプリが選択されていません"</string>
     <string name="hide_developer_status_empty">開発者オプションまたはUSB デバッグがオンの間は動作しないアプリを選択</string>
     <string name="hide_developer_status_clear">クリア</string>
-    <string name="ts_import_keybox_summary">キーボックスXMLファイルをインポートするか、キャプチャから抽出する</string>
-    <string name="ts_keybox_extract_failed">そのファイルからキーボックスを読み込めませんでした: %s</string>
     <string name="ts_auto_target">アプリを自動的に追加</string>
     <string name="ts_auto_target_summary">新しくインストールされたアプリをターゲットリストに自動的に追加します。ただし、ストア、Root関連ツール、システムツール、およびプロキシクライアントは常に除外されます。</string>
 </resources>

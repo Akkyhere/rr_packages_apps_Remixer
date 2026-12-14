@@ -186,8 +186,6 @@
     <string name="hide_developer_status_clear">지우기</string>
     <string name="pif_footer_body">Canary 지문은 하루에 최대 한 번 확인되며, 만료일까지 약 2주 이내로 남으면 자동으로 교체됩니다. Canary 설정은 출시일로부터 약 6주 후 만료되며, 만료일은 활성 설정 요약에 표시됩니다.\n\n수동 설정 방법:\n1. \"Pixel Canary 지문 가져오기(Fetch Pixel Canary fingerprint)\"를 누른 다음 기기를 선택합니다.\n2. 기기가 검색되지 않으면 신뢰할 수 있는 출처에서 정상 작동하는 PIF 설정을 가져옵니다. 설정 파일은 제공되지 않습니다.\n3. Play Integrity 상태를 다시 확인합니다.\n\n새 설정을 가져오기 전에 항상 활성 설정을 삭제하세요. 만료된 PIF 설정을 불러오면 유효한 keybox가 있더라도 TrickyStore의 강한 무결성(Strong Integrity) 검증이 실패합니다.\n\n고급 스푸핑 설정:\n• Play Store 지문 스푸핑(Play Store fingerprint spoof) — 별도의 안내가 없다면 비활성화 상태로 두세요. FINGERPRINT 값을 Play Store에 맞춰 스푸핑할 필요는 거의 없으며, 문제를 일으킬 수 있습니다.\n• Play Store에 SDK 스푸핑(Spoof SDK to Play Store) — Play Store에 SDK 32로 표시하여 Android 13 이전의 기존 판정 경로를 강제로 사용하게 합니다. Play Store 동작에 문제가 생길 수 있으므로 테스트 목적이 아니라면 비활성화 상태로 두세요.\n• 빌드 필드 및 시스템 속성 스푸핑(Spoof build fields and system properties) — 활성화 상태로 두세요. 이 설정은 DroidGuard에 지문 정보를 제공합니다.\n• 키스토어 제공자 스푸핑(Spoof keystore provider) — keybox를 사용 중이라면 비활성화 상태로 두세요. 이 설정은 keybox 증명(attestation)을 우회하기 때문입니다.\n• ROM 서명 스푸핑(Spoof ROM signature) — 실험적 기능입니다.
 </string>
-    <string name="ts_import_keybox_summary">Keybox XML 파일을 가져오거나 캡처에서 추출하세요</string>
-    <string name="ts_keybox_extract_failed">해당 파일에서 키박스를 읽을 수 없었습니다: %s</string>
     <string name="ts_auto_target">새 앱 자동 추가</string>
     <string name="ts_auto_target_summary">새로 설치된 앱을 대상 목록에 자동으로 추가합니다. 스토어, 루트 및 시스템 도구, 프록시 클라이언트는 항상 제외됩니다.</string>
 </resources>

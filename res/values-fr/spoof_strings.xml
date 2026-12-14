@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Aucune application sélectionnée"</string>
     <string name="hide_developer_status_empty">Choisir les applications qui refusent de fonctionner lorsque les options pour les développeurs ou le débogage USB sont activés</string>
     <string name="hide_developer_status_clear">Effacer</string>
-    <string name="ts_import_keybox_summary">Importer un fichier keybox XML, ou en extraire un depuis une capture</string>
-    <string name="ts_keybox_extract_failed">Impossible de lire une keybox depuis ce fichier : %s</string>
     <string name="ts_auto_target">Ajouter automatiquement les nouvelles applis</string>
     <string name="ts_auto_target_summary">Ajoute automatiquement les applis nouvellement installées à la liste des cibles. Les boutiques, les outils root et système et les clients proxy sont toujours ignorés.</string>
 </resources>

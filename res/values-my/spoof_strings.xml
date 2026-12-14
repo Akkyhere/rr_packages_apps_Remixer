@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"မည်သည့်အက်ပ်မျှ ရွေးချယ်ထားခြင်းမရှိပါ"</string>
     <string name="hide_developer_status_empty">developer options သို့မဟုတ် USB debugging ဖွင့်ထားချိန်တွင် အလုပ်မလုပ်သော အက်ပ်များကို ရွေးချယ်ပါ</string>
     <string name="hide_developer_status_clear">ရှင်းရန်</string>
-    <string name="ts_import_keybox_summary">keybox XML ဖိုင်ကို သွင်းပါ သို့မဟုတ် capture မှ ထုတ်ယူပါ</string>
-    <string name="ts_keybox_extract_failed">ထိုဖိုင်မှ keybox ကို ဖတ်၍ မရပါ: %s</string>
     <string name="ts_auto_target">အက်ပ်အသစ်များကို အလိုအလျောက်ထည့်ရန်</string>
     <string name="ts_auto_target_summary">ထည့်သွင်းပြီးသော အက်ပ်အသစ်များကို ပစ်မှတ်စာရင်းသို့ အလိုအလျောက်ထည့်သည်။ စတိုးများ၊ root နှင့် စနစ်ကိရိယာများ၊ ပရောက္စီ client များကို အမြဲကျော်သည်။</string>
 </resources>

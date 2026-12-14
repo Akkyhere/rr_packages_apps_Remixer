@@ -185,8 +185,6 @@
     <string name="hide_developer_status_empty">Válaszd ki azokat az alkalmazásokat, amelyek nem működnek, ha a fejlesztői beállítások vagy az USB-hibakeresés be van kapcsolva</string>
     <string name="hide_developer_status_clear">Törlés</string>
     <string name="ts_footer_body">A keybox automatikusan letöltődik és érvényes marad. A visszavonási állapotot 24 óránként ellenőrzik, és ha az aktuális keybox visszavonásra vagy felfüggesztésre került, a hivatalos forrásból új keybox töltődik le.\n\nKézi beállítás:\n1. Koppintson a „Hivatalos keybox letöltése” gombra az automatikus letöltéshez, vagy importáljon saját keyboxot megbízható forrásból.\n2. Nyissa meg a „Célalkalmazások kezelése” menüpontot, és válassza ki azokat az alkalmazásokat, amelyekhez integritásellenőrzés szükséges.\n3. Ha az eszköze működő TEE-vel rendelkezik, állítsa a célmódot „Leaf” értékre; ellenkező esetben hagyja „Auto” értéken.\n4. Ellenőrizze újra a Play Integrity állapotát.\n\nMegjegyzés: Ha nincs érvényes hivatalos keybox, az automatikus letöltés 24 órára szünetel, mielőtt újra próbálkozna. Új keybox importálása előtt mindig törölje a meglévőt.</string>
-    <string name="ts_import_keybox_summary">Importálj egy keybox XML-fájlt, vagy nyerd ki egy felvételből</string>
-    <string name="ts_keybox_extract_failed">Nem sikerült beolvasni a keyboxot ebből a fájlból: %s</string>
     <string name="ts_auto_target">Új alkalmazások automatikus hozzáadása</string>
     <string name="ts_auto_target_summary">Az újonnan telepített alkalmazások automatikusan hozzáadódnak a célok listájához. Az áruházak, a root és rendszereszközök, valamint a proxy-kliensek mindig kimaradnak.</string>
 </resources>

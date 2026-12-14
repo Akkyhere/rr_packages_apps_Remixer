@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"کوئی ایپ منتخب نہیں ہے"</string>
     <string name="hide_developer_status_empty">وہ ایپس منتخب کریں جو ڈیولپر آپشنز یا USB ڈی بگنگ آن ہونے پر کام کرنے سے انکار کرتی ہیں</string>
     <string name="hide_developer_status_clear">صاف کریں</string>
-    <string name="ts_import_keybox_summary">keybox XML فائل درآمد کریں، یا کیپچر سے نکالیں</string>
-    <string name="ts_keybox_extract_failed">اس فائل سے keybox نہیں پڑھا جا سکا: %s</string>
     <string name="ts_auto_target">نئی ایپس خودکار طور پر شامل کریں</string>
     <string name="ts_auto_target_summary">نئی انسٹال شدہ ایپس خود بخود ہدف فہرست میں شامل ہو جائیں۔ اسٹورز، روٹ اور سسٹم ٹولز اور پراکسی کلائنٹس ہمیشہ چھوڑ دیے جاتے ہیں۔</string>
 </resources>

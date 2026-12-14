@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"Tiada apl yang dipilih"</string>
     <string name="hide_developer_status_empty">Pilih apl yang enggan berfungsi semasa pilihan pembangun atau nyahpepijat USB dihidupkan</string>
     <string name="hide_developer_status_clear">Kosongkan</string>
-    <string name="ts_import_keybox_summary">Import fail XML keybox, atau ekstrak daripada tangkapan</string>
-    <string name="ts_keybox_extract_failed">Tidak dapat membaca keybox daripada fail itu: %s</string>
     <string name="ts_auto_target">Tambah aplikasi baharu secara automatik</string>
     <string name="ts_auto_target_summary">Tambahkan aplikasi yang baru dipasang ke senarai sasaran secara automatik. Kedai, alatan root dan sistem serta klien proksi sentiasa diabaikan.</string>
 </resources>

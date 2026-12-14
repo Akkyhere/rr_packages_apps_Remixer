@@ -184,8 +184,6 @@
     <string name="hide_developer_status_none">"ምንም መተግበሪያዎች አልተመረጡም"</string>
     <string name="hide_developer_status_empty">ገንቢ አማራጮች ወይም የUSB ማረም ሲበሩ የማይሰሩ መተግበሪያዎችን ምረጥ</string>
     <string name="hide_developer_status_clear">አጽዳ</string>
-    <string name="ts_import_keybox_summary">የkeybox XML ፋይል አስገባ ወይም ከቀረጻ አውጣው</string>
-    <string name="ts_keybox_extract_failed">ከዚህ ፋይል keybox ማንበብ አልተቻለም፦ %s</string>
     <string name="ts_auto_target">አዲስ መተግበሪያዎችን በራስ-ሰር ጨምር</string>
     <string name="ts_auto_target_summary">አዲስ የተጫኑ መተግበሪያዎችን ወደ ዒላማ ዝርዝሩ በራስ-ሰር ያክላል። መደብሮች፣ ሥር እና የሥርዓት መሣሪያዎች እና ፕሮክሲ ደንበኞች ሁልጊዜ ይዘለላሉ።</string>
 </resources>
