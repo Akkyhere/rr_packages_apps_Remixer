@@ -24,27 +24,27 @@ import android.widget.TextView;
 import androidx.core.graphics.ColorUtils;
 
 /** Colours and pills the Island page shares, from the accent's hue like Remixer's other stages. */
-final class IslandUi {
+public final class IslandUi {
     /** Read as a radio button, checked while selected. */
     static final View.AccessibilityDelegate RADIO = checkable(RadioButton.class);
     /** Read as a check box, checked while selected. */
     static final View.AccessibilityDelegate CHECKABLE = checkable(CheckBox.class);
 
-    final float density;
+    public final float density;
     /** Filled pills, the chosen look's ring and chosen chips. */
-    final int accent;
+    public final int accent;
     /** Text and icons on {@link #accent}. */
-    final int onAccent;
-    final int text;
-    final int muted;
-    final int outline;
-    final int track;
+    public final int onAccent;
+    public final int text;
+    public final int muted;
+    public final int outline;
+    public final int track;
     /** Pressed, over the page's own surfaces. */
-    final int ripple;
+    public final int ripple;
     private final float mHue;
     private final float mSat;
 
-    IslandUi(Context context) {
+    public IslandUi(Context context) {
         density = context.getResources().getDisplayMetrics().density;
         final float[] hsl = new float[3];
         ColorUtils.colorToHSL(context.getColor(android.R.color.system_accent1_500), hsl);
@@ -60,12 +60,12 @@ final class IslandUi {
     }
 
     /** The accent's hue at this saturation and lightness; grey for a grey accent. */
-    int hsl(float saturation, float lightness) {
+    public int hsl(float saturation, float lightness) {
         return ColorUtils.HSLToColor(new float[] {mHue, saturation * mSat, lightness});
     }
 
     /** The stage: dark at the top for the status bar, lit by the accent from below. */
-    GradientDrawable stage() {
+    public GradientDrawable stage() {
         final GradientDrawable bg = new GradientDrawable();
         bg.setGradientType(GradientDrawable.RADIAL_GRADIENT);
         bg.setGradientCenter(0.5f, 1.25f);
@@ -120,7 +120,7 @@ final class IslandUi {
     }
 
     /** A one-of-a-few chip: accent with dark text when chosen, an outline otherwise. */
-    TextView choiceChip(Context context, CharSequence label) {
+    public TextView choiceChip(Context context, CharSequence label) {
         final TextView chip = pill(context, label, selected(accent, Color.TRANSPARENT),
                 selected(accent, outline), selected(onAccent, text), 38, 600);
         chip.setAccessibilityDelegate(RADIO);
