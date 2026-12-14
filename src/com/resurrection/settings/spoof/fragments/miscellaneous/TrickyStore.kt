@@ -10,6 +10,7 @@ import android.app.ActivityManager
 import android.content.Context
 import android.content.Intent
 import android.os.Bundle
+import android.os.SystemProperties
 import android.provider.Settings
 import android.security.trickystore.KeyBoxManager
 import android.security.trickystore.TrickyStoreService
@@ -107,6 +108,7 @@ class TrickyStore : SettingsPreferenceFragment() {
         private val CACHE_TRUST_WINDOW_MS = TimeUnit.DAYS.toMillis(7)
 
         private const val TRICKYSTORE_ENABLED_KEY    = "spoof_trickystore_enabled"
+        private const val TRICKYSTORE_DEFAULT_PROP   = "ro.rr.spoof.trickystore"
 
         private const val VENDING_PACKAGE            = "com.android.vending"
         private const val DROIDGUARD_PACKAGE         = "com.google.android.gms.unstable"
@@ -156,7 +158,10 @@ class TrickyStore : SettingsPreferenceFragment() {
 
     private val isTrickyStoreEnabled: Boolean
         get() = Settings.System.getInt(
-            requireContext().contentResolver, TRICKYSTORE_ENABLED_KEY, 1) != 0
+            requireContext().contentResolver,
+            TRICKYSTORE_ENABLED_KEY,
+            if (SystemProperties.getBoolean(TRICKYSTORE_DEFAULT_PROP, true)) 1 else 0,
+        ) != 0
 
     // ---- Activity-result launchers ------------------------------------------
 
