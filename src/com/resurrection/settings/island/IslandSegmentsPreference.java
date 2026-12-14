@@ -22,6 +22,7 @@ import com.android.settings.R;
 /** One segment per entry, kept as an int. */
 public class IslandSegmentsPreference extends Preference {
     private final CharSequence[] mEntries;
+    private final int[] mValues;
     private TextView[] mSegments = new TextView[0];
 
     public IslandSegmentsPreference(Context context, AttributeSet attrs) {
@@ -30,19 +31,30 @@ public class IslandSegmentsPreference extends Preference {
         setSelectable(false);
         setPersistent(false);
         final TypedArray a = context.obtainStyledAttributes(attrs,
-                new int[] {android.R.attr.entries});
+                new int[] {android.R.attr.entries, android.R.attr.entryValues});
         mEntries = a.getTextArray(0);
+        final CharSequence[] values = a.getTextArray(1);
         a.recycle();
+        mValues = new int[mEntries.length];
+        for (int i = 0; i < mValues.length; i++) {
+            mValues[i] = values == null ? i : Integer.parseInt(values[i].toString());
+        }
     }
 
     private int value() {
-        return Settings.System.getIntForUser(getContext().getContentResolver(), getKey(), 0,
-                UserHandle.USER_CURRENT);
+        final int value = Settings.System.getIntForUser(getContext().getContentResolver(),
+                getKey(), mValues[0], UserHandle.USER_CURRENT);
+        for (int i = 0; i < mValues.length; i++) {
+            if (mValues[i] == value) {
+                return i;
+            }
+        }
+        return -1;
     }
 
     private void pick(int entry) {
-        Settings.System.putIntForUser(getContext().getContentResolver(), getKey(), entry,
-                UserHandle.USER_CURRENT);
+        Settings.System.putIntForUser(getContext().getContentResolver(), getKey(),
+                mValues[entry], UserHandle.USER_CURRENT);
         for (int i = 0; i < mSegments.length; i++) {
             mSegments[i].setSelected(i == entry);
         }
