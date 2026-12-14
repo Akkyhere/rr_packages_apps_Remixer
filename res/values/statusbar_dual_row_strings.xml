@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Dual row statusbar mod -->
-    <string name="use_statusbar_dual_row_mod_title">Dual row</string>
-    <string name="use_statusbar_dual_row_mod_summary">Enables dual row in the statusbar</string>
+    <string name="use_statusbar_dual_row_mod_title">Two rows</string>
+    <string name="use_statusbar_dual_row_mod_summary">Clock and battery above the notification and status icons, in portrait</string>
 </resources>
