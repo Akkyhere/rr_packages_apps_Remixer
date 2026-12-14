@@ -9,6 +9,12 @@
     <string name="sandbox_stat_storage">%1$d storage isolated</string>
     <string name="sandbox_stat_quiet">%1$d notifications private</string>
     <string name="sandbox_search">Search apps</string>
+    <string name="sandbox_filter_all">All</string>
+    <string name="sandbox_filter_on">Sandboxed</string>
+    <string name="sandbox_badge_on">On</string>
+    <string name="sandbox_badge_lock">Lock</string>
+    <string name="sandbox_badge_quiet">Quiet</string>
+    <string name="sandbox_badge_share">Shared</string>
     <string name="sandbox_unavailable">Sandbox is not running on this build.</string>
     <string name="sandbox_row_summary_off">Uses the main profile</string>
     <string name="sandbox_row_summary_on">Sandboxed</string>

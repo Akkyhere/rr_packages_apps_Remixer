@@ -13,17 +13,21 @@ import android.content.pm.LauncherApps;
 import android.database.ContentObserver;
 import android.graphics.Bitmap;
 import android.graphics.Canvas;
+import android.graphics.Typeface;
 import android.graphics.drawable.BitmapDrawable;
 import android.graphics.drawable.Drawable;
+import android.graphics.drawable.GradientDrawable;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.UserHandle;
 import android.provider.Settings;
+import android.util.TypedValue;
 import android.text.Editable;
 import android.text.TextWatcher;
 import android.view.Gravity;
+import android.view.View;
 import android.view.ViewGroup;
 import android.widget.CompoundButton;
 import android.widget.EditText;
@@ -32,12 +36,14 @@ import android.widget.Switch;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import androidx.core.graphics.ColorUtils;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 import androidx.preference.PreferenceViewHolder;
 
 import com.android.settings.R;
 import com.android.settings.SettingsPreferenceFragment;
+import com.resurrection.settings.RemixerChipRow;
 
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -75,8 +81,12 @@ public class SandboxSettings extends SettingsPreferenceFragment {
     private boolean mWatching;
     private boolean mWriting;
     private String mQuery = "";
+    private boolean mOnlySandboxed;
+    private Flags mFlags = new Flags();
     private TextView mStatus;
-    private TextView mStats;
+    private RemixerChipRow mChips;
+    private TextView mFilterAll;
+    private TextView mFilterOn;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -135,14 +145,21 @@ public class SandboxSettings extends SettingsPreferenceFragment {
         public void onBindViewHolder(PreferenceViewHolder holder) {
             super.onBindViewHolder(holder);
             mStatus = (TextView) holder.findViewById(R.id.sandbox_status);
-            mStats = (TextView) holder.findViewById(R.id.sandbox_stats);
+            mChips = (RemixerChipRow) holder.findViewById(R.id.sandbox_chips);
+            mFilterAll = (TextView) holder.findViewById(R.id.sandbox_filter_all);
+            mFilterOn = (TextView) holder.findViewById(R.id.sandbox_filter_on);
             if (mManager == null && mStatus != null) {
                 mStatus.setText(R.string.sandbox_unavailable);
             }
+            bindHeader(mFlags);
+            paintFilters();
             EditText search = (EditText) holder.findViewById(R.id.sandbox_search);
+            search.setBackground(chipDrawable(getContext(), false));
             if (search.getTag() == null) {
                 search.setTag(Boolean.TRUE);
                 search.setText(mQuery);
+                mFilterAll.setOnClickListener(v -> setFilter(false));
+                mFilterOn.setOnClickListener(v -> setFilter(true));
                 search.addTextChangedListener(new TextWatcher() {
                     @Override
                     public void beforeTextChanged(CharSequence s, int start, int count, int after) {
@@ -190,7 +207,10 @@ public class SandboxSettings extends SettingsPreferenceFragment {
             }
             models.sort(Comparator.comparing(model -> model.label.toLowerCase(Locale.ROOT)));
             Flags flags = readFlags();
-            mMain.post(() -> publish(context, models, flags));
+            mMain.post(() -> {
+                mFlags = flags;
+                publish(context, models, flags);
+            });
         });
     }
 
@@ -212,6 +232,7 @@ public class SandboxSettings extends SettingsPreferenceFragment {
             Flags flags = readFlags();
             mMain.post(() -> {
                 if (!isAdded()) return;
+                mFlags = flags;
                 for (AppRow row : mRows) row.apply(flags);
                 bindHeader(flags);
             });
@@ -234,17 +255,56 @@ public class SandboxSettings extends SettingsPreferenceFragment {
     }
 
     private void bindHeader(Flags flags) {
-        if (mStatus == null || mStats == null) return;
+        if (mStatus == null || mChips == null) return;
         int apps = flags.sandboxed.size();
         mStatus.setText(apps == 0 ? getString(R.string.sandbox_status_idle)
                 : getString(R.string.sandbox_status_active));
-        mStats.setText(statsText(apps, flags.isolated.size(), flags.quiet.size()));
+        mChips.removeAllViews();
+        heroChip(getString(R.string.sandbox_stat_apps, apps));
+        heroChip(getString(R.string.sandbox_stat_storage, flags.isolated.size()));
+        heroChip(getString(R.string.sandbox_stat_quiet, flags.quiet.size()));
     }
 
-    private String statsText(int apps, int isolated, int quiet) {
-        return getString(R.string.sandbox_stat_apps, apps) + "  ·  "
-                + getString(R.string.sandbox_stat_storage, isolated) + "  ·  "
-                + getString(R.string.sandbox_stat_quiet, quiet);
+    private void heroChip(String text) {
+        TextView chip = new TextView(mChips.getContext());
+        chip.setText(text);
+        chip.setTextColor(0xFFFFFFFF);
+        chip.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        chip.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
+        chip.setGravity(Gravity.CENTER_VERTICAL);
+        chip.setSingleLine(true);
+        chip.setMinHeight(dp(mChips.getContext(), 32));
+        chip.setPaddingRelative(dp(mChips.getContext(), 12), 0, dp(mChips.getContext(), 12), 0);
+        GradientDrawable bg = new GradientDrawable();
+        bg.setColor(0x1FFFFFFF);
+        bg.setCornerRadius(dp(mChips.getContext(), 16));
+        chip.setBackground(bg);
+        mChips.addView(chip);
+    }
+
+    private void setFilter(boolean sandboxedOnly) {
+        mOnlySandboxed = sandboxedOnly;
+        paintFilters();
+        applyFilter();
+    }
+
+    private void paintFilters() {
+        if (mFilterAll == null || mFilterOn == null) return;
+        mFilterAll.setBackground(chipDrawable(mFilterAll.getContext(), !mOnlySandboxed));
+        mFilterOn.setBackground(chipDrawable(mFilterOn.getContext(), mOnlySandboxed));
+    }
+
+    private static GradientDrawable chipDrawable(Context context, boolean selected) {
+        int fill = context.getColor(
+                com.android.internal.R.color.materialColorSurfaceContainerHigh);
+        if (selected) {
+            int accent = context.getColor(android.R.color.system_accent1_500);
+            fill = ColorUtils.setAlphaComponent(accent, 0x33);
+        }
+        GradientDrawable bg = new GradientDrawable();
+        bg.setColor(fill);
+        bg.setCornerRadius(dp(context, 16));
+        return bg;
     }
 
     private void applyFilter() {
@@ -256,6 +316,7 @@ public class SandboxSettings extends SettingsPreferenceFragment {
             }
         }
         for (AppRow row : mRows) {
+            if (mOnlySandboxed && !row.mSandboxed) continue;
             if (mQuery.isEmpty() || row.mModel.label.toLowerCase(Locale.ROOT).contains(mQuery)
                     || row.mModel.packageName.toLowerCase(Locale.ROOT).contains(mQuery)) {
                 screen.addPreference(row);
@@ -299,6 +360,7 @@ public class SandboxSettings extends SettingsPreferenceFragment {
     private final class AppRow extends Preference {
         private final AppModel mModel;
         private boolean mSandboxed;
+        private String mBadge;
 
         AppRow(Context context, AppModel model) {
             super(context);
@@ -321,10 +383,20 @@ public class SandboxSettings extends SettingsPreferenceFragment {
             boolean quiet = flags.quiet.contains(mModel.packageName);
             boolean locked = flags.locked.contains(mModel.packageName);
             if (!mSandboxed) {
+                mBadge = null;
                 setSummary(R.string.sandbox_row_summary_off);
             } else {
                 StringBuilder summary = new StringBuilder(getContext().getString(
                         R.string.sandbox_row_summary_on));
+                if (locked) {
+                    mBadge = getContext().getString(R.string.sandbox_badge_lock);
+                } else if (quiet) {
+                    mBadge = getContext().getString(R.string.sandbox_badge_quiet);
+                } else if (share) {
+                    mBadge = getContext().getString(R.string.sandbox_badge_share);
+                } else {
+                    mBadge = getContext().getString(R.string.sandbox_badge_on);
+                }
                 if (share) summary.append(" · ").append(getContext().getString(
                         R.string.sandbox_detail_share));
                 if (!quiet) summary.append(" · ").append(getContext().getString(
@@ -339,6 +411,11 @@ public class SandboxSettings extends SettingsPreferenceFragment {
         @Override
         public void onBindViewHolder(PreferenceViewHolder holder) {
             super.onBindViewHolder(holder);
+            TextView badge = (TextView) holder.findViewById(R.id.sandbox_badge);
+            if (badge != null) {
+                badge.setText(mBadge);
+                badge.setVisibility(mBadge == null ? View.GONE : View.VISIBLE);
+            }
             Switch toggle = (Switch) holder.findViewById(R.id.sandbox_switch);
             if (toggle == null) return;
             toggle.setOnCheckedChangeListener(null);
@@ -365,7 +442,7 @@ public class SandboxSettings extends SettingsPreferenceFragment {
 
         private void showDetails() {
             Context context = getContext();
-            Flags flags = readFlags();
+            Flags flags = mFlags;
             boolean sandboxed = flags.sandboxed.contains(mModel.packageName);
             LinearLayout layout = new LinearLayout(context);
             layout.setOrientation(LinearLayout.VERTICAL);
