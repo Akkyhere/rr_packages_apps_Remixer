@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The Resurrected Remix Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/use_statusbar_dual_row_mod_title">
+
+    <com.resurrection.settings.statusbar.DualRowStagePreference
+        android:key="dual_row_stage" />
+
+    <lineageos.preference.SystemSettingMainSwitchPreference
+        android:key="use_dual_statusbar_mod"
+        android:title="@string/dual_row_use"
+        android:defaultValue="false" />
+
+    <PreferenceCategory
+        android:key="dual_row_layout_category"
+        android:title="@string/dual_row_layout"
+        android:dependency="use_dual_statusbar_mod">
+        <com.resurrection.settings.island.IslandSegmentsPreference
+            android:key="dual_statusbar_sides"
+            android:title="@string/dual_row_sides"
+            android:summary="@string/dual_row_sides_summary"
+            android:entries="@array/dual_row_sides_entries" />
+        <com.resurrection.settings.island.IslandSegmentsPreference
+            android:key="dual_statusbar_left_top"
+            android:title="@string/dual_row_left_top"
+            android:entries="@array/dual_row_left_top_entries" />
+        <com.resurrection.settings.island.IslandSegmentsPreference
+            android:key="dual_statusbar_right_top"
+            android:title="@string/dual_row_right_top"
+            android:entries="@array/dual_row_right_top_entries" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="dual_row_fit_category"
+        android:title="@string/dual_row_fit"
+        android:dependency="use_dual_statusbar_mod">
+        <com.resurrection.settings.island.IslandSegmentsPreference
+            android:key="dual_statusbar_notif_icons"
+            android:title="@string/dual_row_notif_icons"
+            android:summary="@string/dual_row_notif_icons_summary"
+            android:entries="@array/dual_row_notif_icons_values"
+            android:entryValues="@array/dual_row_notif_icons_values" />
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="dual_statusbar_corners"
+            android:title="@string/dual_row_corners"
+            android:summary="@string/dual_row_corners_summary"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="dual_row_also_category"
+        android:title="@string/dual_row_also"
+        android:dependency="use_dual_statusbar_mod">
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="dual_statusbar_lockscreen"
+            android:title="@string/dual_row_lockscreen"
+            android:defaultValue="true" />
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="dual_statusbar_landscape"
+            android:title="@string/dual_row_landscape"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="dual_row_footer"
+        android:title="@string/dual_row_footer"
+        android:selectable="false" />
+</PreferenceScreen>

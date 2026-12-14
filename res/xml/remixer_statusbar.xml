@@ -17,11 +17,11 @@
             android:fragment="com.resurrection.settings.island.IslandSettings" />
 
         <!-- Dual statusbar row mod -->
-        <lineageos.preference.SystemSettingSwitchPreference
-            android:key="use_dual_statusbar_mod"
+        <Preference
+            android:key="dual_row_page"
             android:title="@string/use_statusbar_dual_row_mod_title"
             android:summary="@string/use_statusbar_dual_row_mod_summary"
-            android:defaultValue="false" />
+            android:fragment="com.resurrection.settings.statusbar.DualRowSettings" />
     </PreferenceCategory>
 
     <PreferenceCategory
