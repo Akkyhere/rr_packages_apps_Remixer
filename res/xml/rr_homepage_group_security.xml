@@ -34,6 +34,14 @@
         settings:controller="com.android.settings.privacy.TopLevelPrivacyEntryPreferenceController"/>
 
     <com.resurrection.settings.homepage.LiveHomepagePreference
+        android:fragment="com.resurrection.settings.sandbox.SandboxSettings"
+        android:icon="@drawable/ic_homepage_sandbox"
+        android:key="top_level_sandbox"
+        android:order="-25"
+        android:title="@string/sandbox_header_title"
+        android:summary="@string/remixer_sandbox_summary"/>
+
+    <com.resurrection.settings.homepage.LiveHomepagePreference
         android:fragment="com.android.settings.location.LocationSettings"
         android:icon="@drawable/ic_homepage_location"
         android:key="top_level_location"

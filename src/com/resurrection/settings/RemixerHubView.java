@@ -28,7 +28,6 @@ import com.android.settings.R;
 import com.android.settings.core.SubSettingLauncher;
 import com.android.settingslib.utils.ThreadUtils;
 import com.resurrection.settings.gaming.GamingSettings;
-import com.resurrection.settings.sandbox.SandboxSettings;
 
 /**
  * Remixer hub body: a row of quick shortcuts, then every section as a card with a live preview.
@@ -56,10 +55,7 @@ public class RemixerHubView extends LinearLayout {
             GamingSettings.class.getName());
     private static final Section MISC = new Section("misc", R.string.remixer_misc,
             R.string.remixer_misc_summary, HubPreviewView.MISC, 128);
-    private static final Section SANDBOX = new Section("sandbox", R.string.remixer_sandbox,
-            R.string.remixer_sandbox_summary, HubPreviewView.LOCK_SCREEN, SandboxSettings.HUE_OFFSET,
-            SandboxSettings.class.getName());
-    private static final Section[] WIDE = {SANDBOX, GAMING, MISC};
+    private static final Section[] WIDE = {GAMING, MISC};
 
     private final boolean mNight;
     private final int mSurface;

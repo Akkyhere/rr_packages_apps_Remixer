@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="remixer_sandbox">Sandbox</string>
     <string name="remixer_sandbox_summary">Isolate apps, storage, and notifications</string>
     <string name="sandbox_header_title">Sandbox Apps</string>
     <string name="sandbox_status_idle">Idle. Nothing is sandboxed, so the system does no extra work.</string>

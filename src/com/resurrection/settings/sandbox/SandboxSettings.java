@@ -59,8 +59,6 @@ import java.util.concurrent.Executors;
  * The settings observer is removed when the page is left.
  */
 public class SandboxSettings extends SettingsPreferenceFragment {
-    public static final float HUE_OFFSET = 18f;
-
     private final Handler mMain = new Handler(Looper.getMainLooper());
     private final ExecutorService mLoader = Executors.newSingleThreadExecutor(runnable -> {
         Thread thread = new Thread(runnable, "rr-sandbox-icons");
