@@ -522,8 +522,6 @@ class TrickyStore : SettingsPreferenceFragment() {
         when (status) {
             RevocationStatus.REVOKED, RevocationStatus.SUSPENDED -> {
                 // Never wipe here: a revoked keybox may still be better than none.
-                // A user import stays even if the public list marks it revoked.
-                if (isUserImportedKeybox()) return
                 // fetchOfficialKeybox swaps it only once a non-revoked, unexpired
                 // replacement has been fetched.
                 toast(getString(
@@ -925,9 +923,6 @@ class TrickyStore : SettingsPreferenceFragment() {
 
         val existing = Settings.Secure.getString(requireContext().contentResolver, KEYBOX_KEY)
         if (!existing.isNullOrEmpty()) {
-            // A keybox the user imported is theirs. Do not replace it with the
-            // official download, even when a revocation check dislikes it.
-            if (isUserImportedKeybox()) return
             // Only replace when we have a definitively non-functional keybox
             if (currentRevocationStatus == RevocationStatus.REVOKED ||
                 currentRevocationStatus == RevocationStatus.SUSPENDED) {
@@ -941,7 +936,6 @@ class TrickyStore : SettingsPreferenceFragment() {
     // ---- Official keybox fetch ----------------------------------------------
 
     private fun fetchOfficialKeybox(silent: Boolean = false) {
-        if (silent && isUserImportedKeybox()) return
         val pref = findPreference<Preference>("ts_fetch_keybox")
         if (!silent) {
             pref?.isEnabled = false
@@ -1041,12 +1035,6 @@ class TrickyStore : SettingsPreferenceFragment() {
                         }
 
                         clearNoValidKeyboxCooldown()
-
-                        // Import can finish while this download is in flight.
-                        // Do not replace the keybox the user just stored.
-                        if (silent && isUserImportedKeybox()) {
-                            return@fold
-                        }
 
                         val encoded = Base64.encodeToString(
                             xml.toByteArray(Charsets.UTF_8), Base64.NO_WRAP)
