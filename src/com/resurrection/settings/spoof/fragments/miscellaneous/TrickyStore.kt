@@ -119,6 +119,8 @@ class TrickyStore : SettingsPreferenceFragment() {
         private const val CONTACT_KEYS_PACKAGE       = "com.google.android.contactkeys"
         private const val SAFETY_CORE_PACKAGE        = "com.google.android.safetycore"
         private const val VELVET_PACKAGE             = "com.google.android.googlequicksearchbox"
+        private const val MESSAGING_PACKAGE          = "com.google.android.apps.messaging"
+        private const val CARRIER_SERVICES_PACKAGE   = "com.google.android.ims"
 
         private const val REVOCATION_URL     =
             "https://android.googleapis.com/attestation/status?encrypted=0"
@@ -323,9 +325,17 @@ class TrickyStore : SettingsPreferenceFragment() {
         )
         val targetCount = targets.count { it.value != TargetMode.SKIP }
 
-        findPreference<Preference>("ts_import_keybox")?.summary =
-            if (keyboxExists) getString(R.string.ts_keybox_installed)
-            else getString(R.string.ts_no_keybox)
+        val attestationMode = Settings.Secure.getInt(
+            requireContext().contentResolver,
+            Settings.Secure.SPOOF_ATTESTATION_MODE,
+            0,
+        )
+
+        findPreference<Preference>("ts_import_keybox")?.summary = when {
+            attestationMode == 1 -> getString(R.string.ts_suppressed_pif_only_banner)
+            keyboxExists -> getString(R.string.ts_keybox_installed)
+            else -> getString(R.string.ts_no_keybox)
+        }
 
         findPreference<Preference>("ts_delete_keybox")?.isEnabled = keyboxExists
 
@@ -1312,7 +1322,8 @@ class TrickyStore : SettingsPreferenceFragment() {
             listOf(
                 VENDING_PACKAGE, DROIDGUARD_PACKAGE, GMS_PACKAGE,
                 GMS_PERSISTENT_PACKAGE, RKPD_PACKAGE, GSF_PACKAGE,
-                CONTACT_KEYS_PACKAGE, SAFETY_CORE_PACKAGE, VELVET_PACKAGE
+                CONTACT_KEYS_PACKAGE, SAFETY_CORE_PACKAGE, VELVET_PACKAGE,
+                MESSAGING_PACKAGE, CARRIER_SERVICES_PACKAGE
             ).forEach { am.forceStopPackage(it) }
             // Force-stop only, like RrSpoofManager.killGmsFamily(). Clearing Play Store data
             // on every keybox import/fetch (including the silent auto-replace) signed users out.

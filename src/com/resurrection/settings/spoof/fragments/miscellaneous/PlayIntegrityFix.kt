@@ -627,6 +627,8 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             am.forceStopPackage(CONTACT_KEYS_PACKAGE)
             am.forceStopPackage(SAFETY_CORE_PACKAGE)
             am.forceStopPackage(VELVET_PACKAGE)
+            am.forceStopPackage(MESSAGING_PACKAGE)
+            am.forceStopPackage(CARRIER_SERVICES_PACKAGE)
         } catch (_: Exception) {}
     }
 
@@ -677,6 +679,8 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
         private const val CONTACT_KEYS_PACKAGE      = "com.google.android.contactkeys"
         private const val SAFETY_CORE_PACKAGE       = "com.google.android.safetycore"
         private const val VELVET_PACKAGE            = "com.google.android.googlequicksearchbox"
+        private const val MESSAGING_PACKAGE         = "com.google.android.apps.messaging"
+        private const val CARRIER_SERVICES_PACKAGE  = "com.google.android.ims"
         private const val PIF_ENABLED_KEY = "spoof_pif_enabled"
         private const val PIF_DEFAULT_PROP = "ro.rr.spoof.pif"
         internal const val LAST_AUTO_FETCH_KEY = "spoof_pif_last_auto_fetch"

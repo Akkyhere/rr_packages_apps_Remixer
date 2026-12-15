@@ -401,4 +401,23 @@
 <string name="hide_developer_status_empty">Pick the apps that refuse to work while developer options or USB debugging are on</string>
 
 <string name="hide_developer_status_clear">Clear</string>
+
+<string name="spoof_attestation_mode_title">Attestation mode</string>
+<string name="spoof_attestation_mode_keybox_pif">Keybox + PIF</string>
+<string name="spoof_attestation_mode_pif_only">PIF Only (No Keybox)</string>
+<string name="spoof_attestation_mode_applied">Attestation mode updated and Play Services restarted</string>
+<string name="spoof_reset_playstore_title">Reset Play Store certification</string>
+<string name="spoof_reset_playstore_summary">Clear Play Store app data and restart Play Services so certification refreshes</string>
+<string name="spoof_reset_playstore_dialog_title">Reset Play Store certification?</string>
+<string name="spoof_reset_playstore_dialog_message">This clears Google Play Store app data and restarts Play Services so Play Store re-checks device certification. Reopen Play Store and wait ~30 seconds after resetting.</string>
+<string name="spoof_reset_playstore_confirm">Reset Play Store</string>
+<string name="spoof_reset_playstore_done">Play Store data cleared and Play Services restarted</string>
+<string name="spoof_reset_playstore_failed">Failed to clear Play Store data</string>
+<string name="spoof_reset_wallet_rcs_title">Reset Wallet &amp; RCS</string>
+<string name="spoof_reset_wallet_rcs_summary">Clear stuck Wallet attestation and restart Wallet, Messages &amp; Carrier Services</string>
+<string name="spoof_reset_wallet_rcs_dialog_title">Reset Wallet &amp; RCS?</string>
+<string name="spoof_reset_wallet_rcs_dialog_message">This clears stuck tap-to-pay attestation records in Play Services, clears Wallet and Messages caches, and restarts Wallet, Google Messages, Carrier Services, and Play Services. Your SMS/MMS messages are kept intact.</string>
+<string name="spoof_reset_wallet_rcs_confirm">Reset Wallet &amp; RCS</string>
+<string name="spoof_reset_wallet_rcs_done">Wallet attestation cleared and RCS/GMS services restarted</string>
+<string name="ts_suppressed_pif_only_banner">Suppressed by PIF Only mode</string>
 </resources>

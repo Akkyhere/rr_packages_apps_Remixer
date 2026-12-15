@@ -28,6 +28,29 @@
             android:summary="@string/play_integrity_fix_summary"
             android:fragment="com.resurrection.settings.spoof.fragments.miscellaneous.PlayIntegrityFix"
             android:defaultValue="true" />
+
+        <!-- Attestation Mode -->
+        <ListPreference
+            android:key="spoof_attestation_mode"
+            android:title="@string/spoof_attestation_mode_title"
+            android:entries="@array/spoof_attestation_mode_entries"
+            android:entryValues="@array/spoof_attestation_mode_values"
+            android:defaultValue="0"
+            android:persistent="false" />
+
+        <!-- Reset Play Store certification -->
+        <Preference
+            android:key="spoof_reset_playstore"
+            android:title="@string/spoof_reset_playstore_title"
+            android:summary="@string/spoof_reset_playstore_summary"
+            android:persistent="false" />
+
+        <!-- Reset Wallet & RCS -->
+        <Preference
+            android:key="spoof_reset_wallet_rcs"
+            android:title="@string/spoof_reset_wallet_rcs_title"
+            android:summary="@string/spoof_reset_wallet_rcs_summary"
+            android:persistent="false" />
     </PreferenceCategory>
 
     <!-- Device Identity -->

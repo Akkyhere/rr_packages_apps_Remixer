@@ -68,4 +68,14 @@
         <item>com.android.systemui</item>
         <item>com.google.android.apps.photos</item>
     </string-array>
+
+<string-array name="spoof_attestation_mode_entries">
+        <item>@string/spoof_attestation_mode_keybox_pif</item>
+        <item>@string/spoof_attestation_mode_pif_only</item>
+    </string-array>
+
+<string-array name="spoof_attestation_mode_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
 </resources>
