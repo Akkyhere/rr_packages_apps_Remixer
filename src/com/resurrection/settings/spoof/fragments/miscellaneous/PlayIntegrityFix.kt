@@ -241,9 +241,13 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             val expiryStr = activeConfigData["_canary_month"]?.let { month ->
                 getCanaryExpiryString(month, activeConfigData["_canary_release_date"])
             }?.let { " · $it" } ?: ""
-            val channelStr = if (activeChannel() == PixelDeviceRepository.CHANNEL_BETA) {
-                " · ${getString(R.string.pif_channel_beta)}"
-            } else ""
+            val channelStr = when (activeChannel()) {
+                PixelDeviceRepository.CHANNEL_DEV ->
+                    " · ${getString(R.string.pif_channel_dev)}"
+                PixelDeviceRepository.CHANNEL_BETA ->
+                    " · ${getString(R.string.pif_channel_beta)}"
+                else -> ""
+            }
             val qpr = activeConfigData[PixelDeviceRepository.CONFIG_QPR_KEY]?.toIntOrNull() ?: 0
             val releaseStr = activeConfigData[PixelDeviceRepository.CONFIG_ANDROID_VERSION_KEY]
                 ?.toIntOrNull()?.takeIf { it > 0 }
@@ -295,11 +299,10 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
 
     /** Channel the active config was fetched from; Canary when it names none. */
     private fun activeChannel(): String =
-        if (activeConfigData[PixelDeviceRepository.CONFIG_CHANNEL_KEY] ==
-                PixelDeviceRepository.CHANNEL_BETA) {
-            PixelDeviceRepository.CHANNEL_BETA
-        } else {
-            PixelDeviceRepository.CHANNEL_CANARY
+        when (activeConfigData[PixelDeviceRepository.CONFIG_CHANNEL_KEY]) {
+            PixelDeviceRepository.CHANNEL_DEV -> PixelDeviceRepository.CHANNEL_DEV
+            PixelDeviceRepository.CHANNEL_BETA -> PixelDeviceRepository.CHANNEL_BETA
+            else -> PixelDeviceRepository.CHANNEL_CANARY
         }
 
     /** "Android 17" or "Android 17 QPR1". */
@@ -307,13 +310,15 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
         if (qpr > 0) getString(R.string.pif_android_version_qpr, version, qpr)
         else getString(R.string.pif_android_version, version)
 
-    /** Fetch channel picker (Canary, Beta), preselecting the active config's channel. */
+    /** Fetch channel picker (Developer Preview, Beta, Canary), preselecting the active channel. */
     private fun showChannelDialog() {
         val rows = arrayOf(
-            twoLineRow(getString(R.string.pif_channel_canary),
-                getString(R.string.pif_channel_canary_summary)),
+            twoLineRow(getString(R.string.pif_channel_dev),
+                getString(R.string.pif_channel_dev_summary)),
             twoLineRow(getString(R.string.pif_channel_beta),
                 getString(R.string.pif_channel_beta_summary)),
+            twoLineRow(getString(R.string.pif_channel_canary),
+                getString(R.string.pif_channel_canary_summary)),
         )
         val selected = CHANNELS.indexOf(activeChannel()).coerceAtLeast(0)
         AlertDialog.Builder(requireContext())
@@ -321,7 +326,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             .setSingleChoiceItems(rows, selected) { dialog, which ->
                 dialog.dismiss()
                 fetchDevicesForChannel(
-                    CHANNELS.getOrElse(which) { PixelDeviceRepository.CHANNEL_CANARY })
+                    CHANNELS.getOrElse(which) { PixelDeviceRepository.CHANNEL_DEV })
             }
             .setNegativeButton(android.R.string.cancel, null)
             .show()
@@ -687,8 +692,9 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
 
         /** Rows of the channel picker, in order. */
         private val CHANNELS = listOf(
-            PixelDeviceRepository.CHANNEL_CANARY,
+            PixelDeviceRepository.CHANNEL_DEV,
             PixelDeviceRepository.CHANNEL_BETA,
+            PixelDeviceRepository.CHANNEL_CANARY,
         )
 
         private data class Flag(val name: String, val default: Boolean)
