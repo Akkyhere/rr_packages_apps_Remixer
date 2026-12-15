@@ -38,6 +38,17 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="misc_power_menu"
+        android:title="@string/misc_category_power_menu">
+
+        <Preference
+            android:key="remixer_power_menu"
+            android:icon="@drawable/ic_misc_power"
+            android:title="@string/rr_power_menu_items"
+            android:summary="@string/rr_power_menu_items_summary" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="misc_backup"
         android:title="@string/misc_category_backup">
 

@@ -114,6 +114,9 @@
     <string name="remixer_misc">Miscellaneous</string>
     <string name="remixer_misc_summary">Volume, backup, spoofing, scrolling and USB</string>
     <string name="misc_category_volume">Volume</string>
+    <string name="misc_category_power_menu">Power menu</string>
+    <string name="rr_power_menu_items">Power menu items</string>
+    <string name="rr_power_menu_items_summary">Screenshot, airplane mode, advanced restart and more</string>
     <string name="misc_category_backup">Backup</string>
     <string name="misc_category_usb">USB</string>
     <string name="misc_category_scrolling">Scrolling</string>

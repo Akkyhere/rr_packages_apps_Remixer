@@ -569,6 +569,8 @@ public class RemixerSection extends SettingsPreferenceFragment {
                 return UdfpsActivity.intent(context, UdfpsActivity.KIND_ANIMATION);
             case "remixer_weather_service":
                 return external("org.omnirom.omnijaws", "org.omnirom.omnijaws.SettingsActivity");
+            case "remixer_power_menu":
+                return powerMenuIntent();
             default:
                 return null;
         }
@@ -579,6 +581,12 @@ public class RemixerSection extends SettingsPreferenceFragment {
                 .putExtra("destination", "quick_affordances");
         final String picker = context.getString(R.string.config_wallpaper_picker_package);
         return picker.isEmpty() ? intent : intent.setPackage(picker);
+    }
+
+    /** LineageParts' power menu page: which items the menu shows, advanced restart. */
+    public static Intent powerMenuIntent() {
+        return new Intent("org.lineageos.lineageparts.parts.power_menu").setClassName(
+                "org.lineageos.lineageparts", "org.lineageos.lineageparts.PartsActivity");
     }
 
     private static Intent external(String pkg, String cls) {
