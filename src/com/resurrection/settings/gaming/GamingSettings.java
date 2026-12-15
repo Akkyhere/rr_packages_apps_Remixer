@@ -206,6 +206,11 @@ public class GamingSettings extends SettingsPreferenceFragment {
         });
     }
 
+    /** Whether the panel has more than one rate to pick from. */
+    public static boolean hasRefreshChoice(Context context) {
+        return refreshRates(context).length >= 2;
+    }
+
     private static int[] refreshRates(Context context) {
         final TreeSet<Integer> rates = new TreeSet<>();
         try {

@@ -36,6 +36,8 @@ import com.resurrection.settings.volume.VolumePanelActivity;
 import lineageos.hardware.LineageHardwareManager;
 import lineageos.hardware.TouchscreenGesture;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Locale;
 import java.util.function.Consumer;
 import java.util.function.Predicate;
@@ -46,25 +48,29 @@ import java.util.function.Predicate;
  */
 public class RemixerSection extends SettingsPreferenceFragment {
 
-    private enum Section {
+    enum Section {
         STATUSBAR(R.xml.remixer_statusbar, R.string.remixer_statusbar,
-                R.string.remixer_statusbar_summary, HubPreviewView.STATUS_BAR, 0),
+                R.string.remixer_statusbar_summary, HubPreviewView.STATUS_BAR, 0, StatusBar.class),
         QS(R.xml.remixer_qs, R.string.remixer_qs, R.string.remixer_qs_summary,
-                HubPreviewView.QUICK_SETTINGS, 32),
+                HubPreviewView.QUICK_SETTINGS, 32, Qs.class),
         NOTIFICATIONS(R.xml.remixer_notifications, R.string.remixer_notifications,
-                R.string.remixer_notifications_summary, HubPreviewView.NOTIFICATIONS, -32),
+                R.string.remixer_notifications_summary, HubPreviewView.NOTIFICATIONS, -32,
+                Notifications.class),
         THEME(R.xml.remixer_theme, R.string.remixer_theme, R.string.remixer_theme_summary,
-                HubPreviewView.THEME, 64),
+                HubPreviewView.THEME, 64, Theme.class),
         LOCKSCREEN(R.xml.remixer_lockscreen, R.string.remixer_lockscreen,
-                R.string.remixer_lockscreen_summary, HubPreviewView.LOCK_SCREEN, -64),
+                R.string.remixer_lockscreen_summary, HubPreviewView.LOCK_SCREEN, -64,
+                LockScreen.class),
         NAVIGATION(R.xml.remixer_navigation, R.string.remixer_navigation,
-                R.string.remixer_navigation_summary, HubPreviewView.NAVIGATION, 96),
+                R.string.remixer_navigation_summary, HubPreviewView.NAVIGATION, 96,
+                Navigation.class),
         NAVBAR(R.xml.remixer_navbar, R.string.remixer_navbar_category,
-                R.string.remixer_navbar_summary, HubPreviewView.NAVIGATION, 96),
+                R.string.remixer_navbar_summary, HubPreviewView.NAVIGATION, 96, Navbar.class),
         WEATHER(R.xml.remixer_weather, R.string.remixer_weather,
-                R.string.remixer_weather_page_summary, HubPreviewView.LOCK_SCREEN, -64),
+                R.string.remixer_weather_page_summary, HubPreviewView.LOCK_SCREEN, -64,
+                Weather.class),
         MISC(R.xml.remixer_misc, R.string.remixer_misc, R.string.remixer_misc_summary,
-                HubPreviewView.MISC, 128);
+                HubPreviewView.MISC, 128, Misc.class);
 
         final int xml;
         final int title;
@@ -72,18 +78,115 @@ public class RemixerSection extends SettingsPreferenceFragment {
         final int kind;
         // Same offsets as the hub cards, so a page keeps the color of the card that opened it.
         final int hueOffset;
+        // What search opens, since it can't pass the section as an argument.
+        final Class<? extends RemixerSection> page;
 
-        Section(int xml, int title, int summary, int kind, int hueOffset) {
+        Section(int xml, int title, int summary, int kind, int hueOffset,
+                Class<? extends RemixerSection> page) {
             this.xml = xml;
             this.title = title;
             this.summary = summary;
             this.kind = kind;
             this.hueOffset = hueOffset;
+            this.page = page;
         }
     }
 
     private Section section() {
-        return Section.valueOf(requireArguments().getString("section").toUpperCase(Locale.ROOT));
+        return Section.valueOf(sectionKey().toUpperCase(Locale.ROOT));
+    }
+
+    /** The section to show: the hub passes it as an argument, search by subclass. */
+    protected String sectionKey() {
+        return requireArguments().getString("section");
+    }
+
+    /** Sections search can open by class name, since it passes no arguments. */
+    public static class StatusBar extends RemixerSection {
+        @Override
+        protected String sectionKey() {
+            return "statusbar";
+        }
+    }
+
+    public static class Qs extends RemixerSection {
+        @Override
+        protected String sectionKey() {
+            return "qs";
+        }
+    }
+
+    public static class Notifications extends RemixerSection {
+        @Override
+        protected String sectionKey() {
+            return "notifications";
+        }
+    }
+
+    public static class Theme extends RemixerSection {
+        @Override
+        protected String sectionKey() {
+            return "theme";
+        }
+    }
+
+    public static class LockScreen extends RemixerSection {
+        @Override
+        protected String sectionKey() {
+            return "lockscreen";
+        }
+    }
+
+    public static class Navigation extends RemixerSection {
+        @Override
+        protected String sectionKey() {
+            return "navigation";
+        }
+    }
+
+    public static class Navbar extends RemixerSection {
+        @Override
+        protected String sectionKey() {
+            return "navbar";
+        }
+    }
+
+    public static class Weather extends RemixerSection {
+        @Override
+        protected String sectionKey() {
+            return "weather";
+        }
+    }
+
+    public static class Misc extends RemixerSection {
+        @Override
+        protected String sectionKey() {
+            return "misc";
+        }
+    }
+
+    /** Entries this device has no use for, by key; a category key takes its children along. */
+    public static List<String> unavailableKeys(Context context) {
+        final List<String> keys = new ArrayList<>();
+        addUnless(keys, "misc_launcher",
+                com.resurrection.settings.quickswitch.QuickSwitchSettings.isAvailable());
+        addUnless(keys, "remixer_udfps_icon", UdfpsActivity.hasIcons(context));
+        addUnless(keys, "remixer_udfps_animation", UdfpsActivity.hasAnimations(context));
+        addUnless(keys, "pocket_judge", context.getResources().getBoolean(
+                com.android.internal.R.bool.config_pocketModeSupported));
+        addUnless(keys, "remixer_quick_launch", QuickLaunchActivity.isSupported(context));
+        addUnless(keys, "remixer_aod", AodSettings.isAvailable(context));
+        addUnless(keys, "remixer_now_playing", NowPlayingActivity.isAvailable(context));
+        addUnless(keys, "doze_tap_gesture_ambient", tapAmbientAvailable(context));
+        addUnless(keys, "misc_flash_call", context.getPackageManager()
+                .hasSystemFeature(PackageManager.FEATURE_CAMERA_FLASH));
+        return keys;
+    }
+
+    private static void addUnless(List<String> keys, String key, boolean keep) {
+        if (!keep) {
+            keys.add(key);
+        }
     }
 
     @Override
@@ -99,19 +202,10 @@ public class RemixerSection extends SettingsPreferenceFragment {
         getPreferenceScreen().addPreference(banner(context, section.title, section.summary,
                 section.kind, section.hueOffset));
 
-        removeUnless("misc_launcher",
-                com.resurrection.settings.quickswitch.QuickSwitchSettings.isAvailable());
-        removeUnless("remixer_udfps_icon", UdfpsActivity.hasIcons(context));
-        removeUnless("remixer_udfps_animation", UdfpsActivity.hasAnimations(context));
-        removeUnless("pocket_judge", context.getResources().getBoolean(
-                com.android.internal.R.bool.config_pocketModeSupported));
-        removeUnless("remixer_quick_launch", QuickLaunchActivity.isSupported(context));
-        removeUnless("remixer_aod", AodSettings.isAvailable(context));
-        removeUnless("remixer_now_playing", NowPlayingActivity.isAvailable(context));
-        removeUnless("doze_tap_gesture_ambient", tapAmbientAvailable(context));
+        for (String key : unavailableKeys(context)) {
+            remove(key);
+        }
         bindTapAmbient();
-        removeUnless("misc_flash_call", context.getPackageManager()
-                .hasSystemFeature(PackageManager.FEATURE_CAMERA_FLASH));
         bindFlashOnCall();
 
         bindVisibility("status_bar_clock_date_display", value -> !"0".equals(value),
@@ -178,9 +272,9 @@ public class RemixerSection extends SettingsPreferenceFragment {
         });
     }
 
-    private void removeUnless(String key, boolean keep) {
+    private void remove(String key) {
         final Preference preference = findPreference(key);
-        if (preference == null || keep) {
+        if (preference == null) {
             return;
         }
         final PreferenceGroup parent = preference.getParent();
@@ -311,7 +405,7 @@ public class RemixerSection extends SettingsPreferenceFragment {
 
     @Override
     public boolean onPreferenceTreeClick(Preference preference) {
-        final Intent intent = intentFor(preference.getKey());
+        final Intent intent = intentFor(getContext(), preference.getKey());
         if (intent == null) {
             return super.onPreferenceTreeClick(preference);
         }
@@ -408,70 +502,71 @@ public class RemixerSection extends SettingsPreferenceFragment {
         });
     }
 
-    private Intent intentFor(String key) {
+    /** The screen an entry opens, or null for entries handled in place. */
+    public static Intent intentFor(Context context, String key) {
         if (key == null) {
             return null;
         }
         switch (key) {
             case "remixer_fonts":
-                return new Intent(getContext(), FontActivity.class);
+                return new Intent(context, FontActivity.class);
             case "remixer_haptics":
-                return new Intent(getContext(), HapticRemixActivity.class);
+                return new Intent(context, HapticRemixActivity.class);
             case "remixer_wallpapers":
-                return new Intent(getContext(), WallpaperActivity.class);
+                return new Intent(context, WallpaperActivity.class);
             case "remixer_accents":
-                return new Intent(getContext(), AccentActivity.class);
+                return new Intent(context, AccentActivity.class);
             case "remixer_pulse":
-                return new Intent(getContext(), PulseActivity.class);
+                return new Intent(context, PulseActivity.class);
             case "remixer_settings_style":
-                return new Intent(getContext(), SettingsStyleActivity.class);
+                return new Intent(context, SettingsStyleActivity.class);
             case "remixer_qs_style":
-                return new Intent(getContext(), QsStyleActivity.class);
+                return new Intent(context, QsStyleActivity.class);
             case "remixer_qs_motion":
-                return new Intent(getContext(),
+                return new Intent(context,
                         com.resurrection.settings.qsmotion.QsMotionActivity.class);
             case "remixer_back_arrow":
-                return new Intent(getContext(),
+                return new Intent(context,
                         com.resurrection.settings.backarrow.BackArrowActivity.class);
             case "remixer_workbench":
-                return new Intent(getContext(),
+                return new Intent(context,
                         com.resurrection.settings.workbench.WorkbenchActivity.class);
             case "remixer_lock_media_style":
-                return QsStyleActivity.lockMediaIntent(getContext());
+                return QsStyleActivity.lockMediaIntent(context);
             case "remixer_now_playing":
-                return new Intent(getContext(), NowPlayingActivity.class);
+                return new Intent(context, NowPlayingActivity.class);
             case "remixer_icon_colors":
-                return new Intent(getContext(),
+                return new Intent(context,
                         com.resurrection.settings.iconcolor.IconColorsActivity.class);
             case "remixer_signal_icon":
-                return IconStyleActivity.intent(getContext(), IconStyleActivity.KIND_SIGNAL);
+                return IconStyleActivity.intent(context, IconStyleActivity.KIND_SIGNAL);
             case "remixer_wifi_icon":
-                return IconStyleActivity.intent(getContext(), IconStyleActivity.KIND_WIFI);
+                return IconStyleActivity.intent(context, IconStyleActivity.KIND_WIFI);
             case "remixer_headers":
-                return new Intent(getContext(), HeaderActivity.class);
+                return new Intent(context, HeaderActivity.class);
             case "remixer_boot_animation":
-                return new Intent(getContext(), BootAnimationActivity.class);
+                return new Intent(context, BootAnimationActivity.class);
             case "remixer_screen_off":
-                return new Intent(getContext(),
+                return new Intent(context,
                         com.resurrection.settings.screenoff.ScreenOffActivity.class);
             case "remixer_clock_faces":
-                return new Intent(getContext(), ClockFaceActivity.class);
+                return new Intent(context, ClockFaceActivity.class);
             case "remixer_looks":
-                return new Intent(getContext(), LooksActivity.class);
+                return new Intent(context, LooksActivity.class);
             case "remixer_quick_launch":
-                return new Intent(getContext(), QuickLaunchActivity.class);
+                return new Intent(context, QuickLaunchActivity.class);
             case "remixer_lockscreen_shortcuts":
-                return shortcutsIntent();
+                return shortcutsIntent(context);
             case "remixer_charging_animation":
-                return new Intent(getContext(), ChargingAnimationActivity.class);
+                return new Intent(context, ChargingAnimationActivity.class);
             case "remixer_charging_effects":
-                return new Intent(getContext(), ChargingEffectsActivity.class);
+                return new Intent(context, ChargingEffectsActivity.class);
             case "volume_page":
-                return new Intent(getContext(), VolumePanelActivity.class);
+                return new Intent(context, VolumePanelActivity.class);
             case "remixer_udfps_icon":
-                return UdfpsActivity.intent(getContext(), UdfpsActivity.KIND_ICON);
+                return UdfpsActivity.intent(context, UdfpsActivity.KIND_ICON);
             case "remixer_udfps_animation":
-                return UdfpsActivity.intent(getContext(), UdfpsActivity.KIND_ANIMATION);
+                return UdfpsActivity.intent(context, UdfpsActivity.KIND_ANIMATION);
             case "remixer_weather_service":
                 return external("org.omnirom.omnijaws", "org.omnirom.omnijaws.SettingsActivity");
             default:
@@ -479,10 +574,10 @@ public class RemixerSection extends SettingsPreferenceFragment {
         }
     }
 
-    private Intent shortcutsIntent() {
+    private static Intent shortcutsIntent(Context context) {
         final Intent intent = CustomizableLockScreenUtils.newIntent()
                 .putExtra("destination", "quick_affordances");
-        final String picker = getString(R.string.config_wallpaper_picker_package);
+        final String picker = context.getString(R.string.config_wallpaper_picker_package);
         return picker.isEmpty() ? intent : intent.setPackage(picker);
     }
 

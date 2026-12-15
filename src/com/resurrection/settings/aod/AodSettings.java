@@ -187,7 +187,7 @@ public class AodSettings extends SettingsPreferenceFragment {
         }
     }
 
-    private static boolean isMinModeSupported(Context context) {
+    public static boolean isMinModeSupported(Context context) {
         try {
             Context sysUiContext = context.createPackageContext(SYSTEMUI_PACKAGE, 0);
             Resources res = sysUiContext.getResources();
