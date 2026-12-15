@@ -61,7 +61,6 @@ class TrickyStore : SettingsPreferenceFragment() {
     private var currentRevocationStatus: RevocationStatus = RevocationStatus.UNKNOWN
     private var currentRevocationReason: String = ""   // e.g. "KEY_COMPROMISE"
     private var isCheckInProgress = false
-    private var isKeyboxPickerOpen = false
 
     // ---- Trust anchors (SHA-256 of DER-encoded cert) ------------------------
 
@@ -91,15 +90,12 @@ class TrickyStore : SettingsPreferenceFragment() {
         // Keys & setting names
         private const val KEYBOX_KEY                 = "spoof_trickystore_keybox"
         private const val KEYBOX_SOURCE_KEY          = "spoof_trickystore_keybox_source"
-        private const val KEYBOX_SOURCE_OFFICIAL     = "official"
         private const val KEYBOX_SOURCE_USER         = "user"
         private const val TARGET_KEY                 = TrickyStoreAppSettings.TARGET_KEY
         internal const val PATCH_KEY                 = "spoof_trickystore_patch"
         // The patch level keys the framework reads, in both the text and the JSON format.
         private val PATCH_KEYS = setOf("system", "vendor", "boot", "all")
-        private const val LAST_FETCHED_KEY           = "spoof_trickystore_last_fetched"
         private const val LAST_REVOCATION_CHECK_KEY  = "spoof_trickystore_last_revocation_check"
-        private const val LAST_NO_VALID_KEY          = "spoof_trickystore_last_no_valid"
         private const val LAST_REVOCATION_STATUS_KEY = "spoof_trickystore_last_revocation_status"
         private const val LAST_REVOCATION_REASON_KEY = "spoof_trickystore_last_revocation_reason"
 
@@ -124,8 +120,6 @@ class TrickyStore : SettingsPreferenceFragment() {
 
         private const val REVOCATION_URL     =
             "https://android.googleapis.com/attestation/status?encrypted=0"
-        private const val OFFICIAL_KEYBOX_URL =
-            "https://gitea.com/Evolution-X/keybox/raw/branch/main/keybox.xml"
 
         /** Warn user when the leaf cert expires within this window. */
         private val EXPIRY_WARN_MS = TimeUnit.DAYS.toMillis(7)
@@ -170,7 +164,6 @@ class TrickyStore : SettingsPreferenceFragment() {
     private val keyboxPicker = registerForActivityResult(
         ActivityResultContracts.StartActivityForResult()
     ) { result ->
-        isKeyboxPickerOpen = false
         if (result.resultCode != Activity.RESULT_OK) return@registerForActivityResult
         result.data?.data?.let { uri ->
             val ctx = requireContext()
@@ -194,7 +187,6 @@ class TrickyStore : SettingsPreferenceFragment() {
                     Settings.Secure.putString(ctx.contentResolver, KEYBOX_KEY, encoded)
                     Settings.Secure.putString(
                         ctx.contentResolver, KEYBOX_SOURCE_KEY, KEYBOX_SOURCE_USER)
-                    saveLastFetchedTimestamp()
                     killGms()
                     toast(getString(R.string.ts_keybox_imported))
                     currentRevocationStatus = RevocationStatus.UNKNOWN
@@ -233,17 +225,20 @@ class TrickyStore : SettingsPreferenceFragment() {
 
     // ---- Lifecycle ----------------------------------------------------------
 
+    private fun launchKeyboxPicker() {
+        val intent = Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
+            addCategory(Intent.CATEGORY_OPENABLE)
+            type = "*/*"
+        }
+        keyboxPicker.launch(intent)
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         addPreferencesFromResource(R.xml.tricky_store)
 
         findPreference<Preference>("ts_import_keybox")?.setOnPreferenceClickListener {
-            val intent = Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
-                addCategory(Intent.CATEGORY_OPENABLE)
-                type = "*/*"
-            }
-            isKeyboxPickerOpen = true
-            keyboxPicker.launch(intent)
+            launchKeyboxPicker()
             true
         }
 
@@ -263,11 +258,6 @@ class TrickyStore : SettingsPreferenceFragment() {
                 type = "text/*"
             }
             targetPicker.launch(intent)
-            true
-        }
-
-        findPreference<Preference>("ts_fetch_keybox")?.setOnPreferenceClickListener {
-            fetchOfficialKeybox()
             true
         }
 
@@ -306,8 +296,6 @@ class TrickyStore : SettingsPreferenceFragment() {
         val overADay = System.currentTimeMillis() - lastChecked > TimeUnit.HOURS.toMillis(24)
         if (overADay && !isCheckInProgress) {
             checkKeyboxRevocation()
-        } else {
-            autoFetchIfNoKeybox()
         }
     }
 
@@ -359,7 +347,6 @@ class TrickyStore : SettingsPreferenceFragment() {
             buildVerificationSummary(targets)
 
         applyRevocationUi(currentRevocationStatus, currentRevocationReason)
-        updateFetchButtonState(keyboxExists)
     }
 
     private fun applyRevocationUi(status: RevocationStatus, reason: String = "") {
@@ -415,24 +402,6 @@ class TrickyStore : SettingsPreferenceFragment() {
             "$summary\n${getString(R.string.ts_revocation_last_checked, lastChecked)}"
     }
 
-    private fun updateFetchButtonState(keyboxExists: Boolean) {
-        val fetchPref = findPreference<Preference>("ts_fetch_keybox") ?: return
-
-        val isBlockingStatus = currentRevocationStatus == RevocationStatus.VALID
-
-        if (isBlockingStatus) {
-            fetchPref.isEnabled = false
-            fetchPref.summary = getString(R.string.ts_fetch_keybox_blocked)
-        } else {
-            fetchPref.isEnabled = true
-            val timestamp = getLastFetchedFormatted()
-            fetchPref.summary = if (timestamp != null && keyboxExists)
-                getString(R.string.ts_fetch_keybox_last_fetched, timestamp)
-            else
-                getString(R.string.ts_fetch_keybox_summary)
-        }
-    }
-
     // ---- Revocation check ---------------------------------------------------
 
     private fun checkKeyboxRevocation() {
@@ -442,15 +411,12 @@ class TrickyStore : SettingsPreferenceFragment() {
             currentRevocationStatus = RevocationStatus.UNKNOWN
             currentRevocationReason = ""
             applyRevocationUi(RevocationStatus.UNKNOWN)
-            updateFetchButtonState(keyboxExists = false)
-            autoFetchIfNoKeybox()
             return
         }
 
         isCheckInProgress = true
         currentRevocationStatus = RevocationStatus.CHECKING
         applyRevocationUi(RevocationStatus.CHECKING)
-        updateFetchButtonState(keyboxExists = true)
 
         lifecycleScope.launch {
             val result = withContext(Dispatchers.IO) {
@@ -477,7 +443,6 @@ class TrickyStore : SettingsPreferenceFragment() {
                     }
 
                     applyRevocationUi(status, reason)
-                    updateFetchButtonState(keyboxExists = true)
                     refreshStatus()  // update keybox-info row too
 
                     handleActionableStatus(status)
@@ -502,29 +467,14 @@ class TrickyStore : SettingsPreferenceFragment() {
 
     private fun handleActionableStatus(status: RevocationStatus) {
         when (status) {
-            RevocationStatus.REVOKED, RevocationStatus.SUSPENDED -> {
-                // Never wipe here: a revoked keybox may still be better than none.
-                // fetchOfficialKeybox swaps it only once a non-revoked, unexpired
-                // replacement has been fetched.
-                toast(getString(
-                    if (status == RevocationStatus.REVOKED)
-                        R.string.ts_fetch_keybox_revoked_refetch
-                    else
-                        R.string.ts_fetch_keybox_suspended_refetch
-                ))
-                if (!isNoValidCooldownActive()) fetchOfficialKeybox(silent = true)
-            }
             RevocationStatus.EXPIRING_SOON -> {
                 showExpiringSoonDialog()
             }
             RevocationStatus.CHAIN_INVALID -> {
-                if (isUserImportedKeybox()) showChainInvalidDialog()
-                // else: official keybox with chain issues — leave it alone,
-                // strong integrity may still pass
+                showChainInvalidDialog()
             }
             RevocationStatus.UNTRUSTED_ROOT -> {
-                if (isUserImportedKeybox()) showUntrustedRootDialog()
-                // else: same, leave official keybox in place
+                showUntrustedRootDialog()
             }
             else -> Unit
         }
@@ -892,198 +842,7 @@ class TrickyStore : SettingsPreferenceFragment() {
         }
     }
 
-    // ---- Auto-fetch ---------------------------------------------------------
-
-    private fun autoFetchIfNoKeybox() {
-        if (!isTrickyStoreEnabled) return
-        if (isKeyboxPickerOpen) return
-        if (isCheckInProgress) return
-        if (isNoValidCooldownActive()) return
-
-        val existing = Settings.Secure.getString(requireContext().contentResolver, KEYBOX_KEY)
-        if (!existing.isNullOrEmpty()) {
-            // Only replace when we have a definitively non-functional keybox
-            if (currentRevocationStatus == RevocationStatus.REVOKED ||
-                currentRevocationStatus == RevocationStatus.SUSPENDED) {
-                fetchOfficialKeybox(silent = true)
-            }
-            return
-        }
-        fetchOfficialKeybox(silent = true)
-    }
-
-    // ---- Official keybox fetch ----------------------------------------------
-
-    private fun fetchOfficialKeybox(silent: Boolean = false) {
-        val pref = findPreference<Preference>("ts_fetch_keybox")
-        if (!silent) {
-            pref?.isEnabled = false
-            pref?.summary = getString(R.string.ts_fetch_keybox_fetching)
-        }
-
-        lifecycleScope.launch {
-            val result = withContext(Dispatchers.IO) {
-                runCatching {
-                    val conn = URL(OFFICIAL_KEYBOX_URL).openConnection() as HttpURLConnection
-                    try {
-                        conn.connectTimeout = 10_000
-                        conn.readTimeout = 10_000
-                        check(conn.responseCode == HttpURLConnection.HTTP_OK) {
-                            "HTTP ${conn.responseCode}"
-                        }
-                        conn.inputStream.use { it.readBytes().toString(Charsets.UTF_8) }
-                    } finally {
-                        conn.disconnect()
-                    }
-                }
-            }
-
-            if (!silent) updateFetchButtonState(keyboxExists = true)
-            if (!isAdded) return@launch
-
-            result.fold(
-                onSuccess = { xml ->
-                    if (!isTrickyStoreEnabled) return@fold
-                    try {
-                        // Deduplicate: don't install same content we already have
-                        val existing = Settings.Secure.getString(
-                            requireContext().contentResolver, KEYBOX_KEY)
-                        val existingXml = if (!existing.isNullOrEmpty())
-                            decodeKeyboxXml(existing) else null
-                        if (existingXml != null && existingXml.trim() == xml.trim()) {
-                            if (!silent) toast(getString(R.string.ts_fetch_keybox_same_file))
-                            if (currentRevocationStatus == RevocationStatus.REVOKED ||
-                                currentRevocationStatus == RevocationStatus.SUSPENDED) {
-                                markNoValidKeyboxFound()
-                            }
-                            return@fold
-                        }
-
-                        val problem = withContext(Dispatchers.IO) { KeyBoxManager.validate(xml) }
-                        if (problem != null) {
-                            if (!silent) toast(getString(R.string.ts_fetch_keybox_failed, problem))
-                            markNoValidKeyboxFound()
-                            return@fold
-                        }
-
-                        val fetchedChains = extractChains(xml)
-                        val fetchedCerts = fetchedChains.flatten()
-
-                        // Earliest-expiring leaf, same as the status check
-                        val leafExpiry = fetchedChains.minOfOrNull { it.first().notAfter.time }
-                        val now = System.currentTimeMillis()
-                        if (leafExpiry != null && leafExpiry < now) {
-                            if (!silent) toast(getString(
-                                R.string.ts_fetch_keybox_failed, "Cert already expired"))
-                            markNoValidKeyboxFound()
-                            return@fold
-                        }
-
-                        // Do not swap a keybox for one whose chain or root is bad. With
-                        // nothing installed, anything beats no keybox, so only gate a swap.
-                        if (!existing.isNullOrEmpty()) {
-                            val chainError = withContext(Dispatchers.IO) {
-                                fetchedChains.firstNotNullOfOrNull { validateChain(it) }
-                            }
-                            if (chainError != null) {
-                                if (!silent) toast(getString(
-                                    R.string.ts_fetch_keybox_failed, chainError))
-                                markNoValidKeyboxFound()
-                                return@fold
-                            }
-                        }
-
-                        val fetchedSerials = serialKeys(fetchedCerts)
-
-                        // Check revocation
-                        val revocationJson = withContext(Dispatchers.IO) { fetchRevocationJson() }
-                        val entries = revocationJson?.optJSONObject("entries")
-                        var fetchedInvalid = false
-                        if (entries != null) {
-                            fetchedInvalid = fetchedSerials.any { serial ->
-                                val e = entries.optJSONObject(serial)
-                                val s = e?.optString("status", "")?.uppercase()
-                                s == "REVOKED" || s == "SUSPENDED"
-                            }
-                        }
-
-                        if (fetchedInvalid) {
-                            toast(getString(R.string.ts_fetch_keybox_no_valid_found))
-                            markNoValidKeyboxFound()
-                            return@fold
-                        }
-
-                        clearNoValidKeyboxCooldown()
-
-                        val encoded = Base64.encodeToString(
-                            xml.toByteArray(Charsets.UTF_8), Base64.NO_WRAP)
-                        Settings.Secure.putString(
-                            requireContext().contentResolver, KEYBOX_KEY, encoded)
-                        Settings.Secure.putString(
-                            requireContext().contentResolver, KEYBOX_SOURCE_KEY, KEYBOX_SOURCE_OFFICIAL)
-                        saveLastFetchedTimestamp()
-                        killGms()
-                        toast(getString(
-                            if (silent) R.string.ts_fetch_keybox_auto_replaced
-                            else R.string.ts_fetch_keybox_success))
-                        currentRevocationStatus = RevocationStatus.UNKNOWN
-                        currentRevocationReason = ""
-                        refreshStatus()
-                        checkKeyboxRevocation()
-                    } catch (e: CancellationException) {
-                        // The page closed during the chain or revocation check.
-                        throw e
-                    } catch (e: Exception) {
-                        if (!silent && isAdded) {
-                            toast(getString(R.string.ts_fetch_keybox_failed, e.message ?: ""))
-                        }
-                    }
-                },
-                onFailure = { e ->
-                    if (!silent) toast(getString(R.string.ts_fetch_keybox_failed, e.message ?: ""))
-                    else {
-                        toast(getString(R.string.ts_fetch_keybox_no_valid_found))
-                        markNoValidKeyboxFound()
-                    }
-                }
-            )
-        }
-    }
-
-    // ---- Cooldown helpers ---------------------------------------------------
-
-    private fun isNoValidCooldownActive(): Boolean {
-        val last = Settings.Secure.getLong(
-            requireContext().contentResolver, LAST_NO_VALID_KEY, 0L)
-        return last > 0L &&
-               System.currentTimeMillis() - last < TimeUnit.HOURS.toMillis(24)
-    }
-
-    private fun markNoValidKeyboxFound() {
-        Settings.Secure.putLong(
-            requireContext().contentResolver, LAST_NO_VALID_KEY,
-            System.currentTimeMillis())
-    }
-
-    private fun clearNoValidKeyboxCooldown() {
-        Settings.Secure.putLong(
-            requireContext().contentResolver, LAST_NO_VALID_KEY, 0L)
-    }
-
     // ---- Timestamp helpers --------------------------------------------------
-
-    private fun saveLastFetchedTimestamp() {
-        Settings.Secure.putLong(
-            requireContext().contentResolver, LAST_FETCHED_KEY,
-            System.currentTimeMillis())
-    }
-
-    private fun getLastFetchedFormatted(): String? {
-        val millis = Settings.Secure.getLong(
-            requireContext().contentResolver, LAST_FETCHED_KEY, 0L)
-        if (millis == 0L) return null
-        return SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.getDefault()).format(Date(millis))
-    }
 
     private fun getLastRevocationCheckedFormatted(): String? {
         val millis = Settings.Secure.getLong(
@@ -1122,8 +881,6 @@ class TrickyStore : SettingsPreferenceFragment() {
                 try {
                     Settings.Secure.putString(
                         requireContext().contentResolver, KEYBOX_KEY, "")
-                    Settings.Secure.putLong(
-                        requireContext().contentResolver, LAST_FETCHED_KEY, 0L)
                     toast(getString(R.string.ts_keybox_deleted))
                     currentRevocationStatus = RevocationStatus.UNKNOWN
                     currentRevocationReason = ""
@@ -1133,9 +890,9 @@ class TrickyStore : SettingsPreferenceFragment() {
                         requireContext().contentResolver, LAST_REVOCATION_REASON_KEY, "")
                     Settings.Secure.putString(
                         requireContext().contentResolver, KEYBOX_SOURCE_KEY, "")
-                    clearNoValidKeyboxCooldown()
                     Settings.Secure.putLong(
                         requireContext().contentResolver, LAST_REVOCATION_CHECK_KEY, 0L)
+                    killGms()
                     refreshStatus()
                 } catch (e: Exception) {
                     toast(getString(R.string.ts_failed, e.message ?: ""))
@@ -1150,12 +907,9 @@ class TrickyStore : SettingsPreferenceFragment() {
         AlertDialog.Builder(requireContext())
             .setTitle(R.string.ts_untrusted_root_title)
             .setMessage(R.string.ts_untrusted_root_message)
-            .setPositiveButton(R.string.ts_untrusted_root_keep) { _, _ ->
-                // User acknowledges — leave keybox installed, don't refetch
-            }
+            .setPositiveButton(R.string.ts_untrusted_root_keep) { _, _ -> }
             .setNegativeButton(R.string.ts_untrusted_root_replace) { _, _ ->
-                // Explicit request: ignore the cooldown, keep the old keybox on failure
-                fetchOfficialKeybox(silent = false)
+                launchKeyboxPicker()
             }
             .setCancelable(false)
             .show()
@@ -1168,8 +922,7 @@ class TrickyStore : SettingsPreferenceFragment() {
             .setMessage(R.string.ts_chain_invalid_message)
             .setPositiveButton(R.string.ts_untrusted_root_keep) { _, _ -> }
             .setNegativeButton(R.string.ts_untrusted_root_replace) { _, _ ->
-                // Explicit request: ignore the cooldown, keep the old keybox on failure
-                fetchOfficialKeybox(silent = false)
+                launchKeyboxPicker()
             }
             .setCancelable(false)
             .show()
@@ -1183,8 +936,7 @@ class TrickyStore : SettingsPreferenceFragment() {
             .setMessage(getString(R.string.ts_expiring_soon_message, expiryStr))
             .setPositiveButton(R.string.ts_untrusted_root_keep) { _, _ -> }
             .setNegativeButton(R.string.ts_untrusted_root_replace) { _, _ ->
-                // Explicit request: ignore the cooldown, keep the old keybox on failure
-                fetchOfficialKeybox(silent = false)
+                launchKeyboxPicker()
             }
             .setCancelable(false)
             .show()
@@ -1308,10 +1060,6 @@ class TrickyStore : SettingsPreferenceFragment() {
         }
         dialog.show()
     }
-
-    private fun isUserImportedKeybox(): Boolean =
-        Settings.Secure.getString(
-            requireContext().contentResolver, KEYBOX_SOURCE_KEY) == KEYBOX_SOURCE_USER
 
     // ---- GMS kill -----------------------------------------------------------
 
