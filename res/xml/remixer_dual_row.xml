@@ -23,11 +23,11 @@
             android:title="@string/dual_row_sides"
             android:summary="@string/dual_row_sides_summary"
             android:entries="@array/dual_row_sides_entries" />
-        <com.resurrection.settings.island.IslandSegmentsPreference
+        <com.resurrection.settings.statusbar.DualRowDeckPreference
             android:key="dual_statusbar_left_top"
             android:title="@string/dual_row_left_top"
             android:entries="@array/dual_row_left_top_entries" />
-        <com.resurrection.settings.island.IslandSegmentsPreference
+        <com.resurrection.settings.statusbar.DualRowDeckPreference
             android:key="dual_statusbar_right_top"
             android:title="@string/dual_row_right_top"
             android:entries="@array/dual_row_right_top_entries" />
@@ -43,11 +43,37 @@
             android:summary="@string/dual_row_notif_icons_summary"
             android:entries="@array/dual_row_notif_icons_values"
             android:entryValues="@array/dual_row_notif_icons_values" />
+        <com.resurrection.settings.statusbar.DualRowStepperPreference
+            android:key="dual_statusbar_clearance"
+            android:title="@string/dual_row_clearance"
+            android:max="12" />
         <lineageos.preference.SystemSettingSwitchPreference
             android:key="dual_statusbar_corners"
             android:title="@string/dual_row_corners"
             android:summary="@string/dual_row_corners_summary"
             android:defaultValue="true" />
+        <com.resurrection.settings.statusbar.DualRowStepperPreference
+            android:key="statusbar_extra_padding_top"
+            android:title="@string/statusbar_extra_padding_top_title"
+            android:summary="@string/dual_row_pad_top_summary"
+            android:min="-30"
+            android:max="30" />
+        <com.resurrection.settings.statusbar.DualRowStepperPreference
+            android:key="statusbar_extra_padding_start"
+            android:title="@string/statusbar_extra_padding_start_title"
+            android:summary="@string/dual_row_pad_start_summary"
+            android:min="-30"
+            android:max="30" />
+        <com.resurrection.settings.statusbar.DualRowStepperPreference
+            android:key="statusbar_extra_padding_end"
+            android:title="@string/statusbar_extra_padding_end_title"
+            android:summary="@string/dual_row_pad_end_summary"
+            android:min="-30"
+            android:max="30" />
+        <Preference
+            android:key="dual_row_reset"
+            android:title="@string/dual_row_reset"
+            android:summary="@string/dual_row_reset_summary" />
     </PreferenceCategory>
 
     <PreferenceCategory

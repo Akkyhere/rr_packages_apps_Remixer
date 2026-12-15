@@ -5,23 +5,36 @@
     <string name="use_statusbar_dual_row_mod_summary">Clock and battery above the notification and status icons</string>
 
     <string name="dual_row_use">Use two rows</string>
-    <string name="dual_row_on">On · the bar keeps its height</string>
+    <string name="dual_row_on">On · two %1$s dp rows on this phone</string>
     <string name="dual_row_off">Off · the stock one-row bar</string>
-    <string name="dual_row_too_short">This phone\'s status bar is too short for two rows</string>
-    <string name="dual_row_layout">Layout</string>
+    <string name="dual_row_too_short">This phone\'s %1$s dp bar is too short for two rows</string>
+    <string name="dual_row_caption">This phone · %1$s dp bar</string>
+    <string name="dual_row_try">Try it</string>
+    <string name="dual_row_layout">Rows and slots</string>
     <string name="dual_row_sides">Rows on</string>
     <string name="dual_row_sides_summary">Which side of the bar splits in two</string>
-    <string name="dual_row_left_top">Top left</string>
-    <string name="dual_row_left_top_summary">What sits above on the left</string>
+    <string name="dual_row_left_top">Left side</string>
+    <string name="dual_row_left_top_summary">What sits in the upper row</string>
     <string name="dual_row_left_one">The left side keeps one row</string>
-    <string name="dual_row_right_top">Top right</string>
-    <string name="dual_row_right_top_summary">What sits above on the right</string>
+    <string name="dual_row_right_top">Right side</string>
+    <string name="dual_row_right_top_summary">What sits in the upper row</string>
     <string name="dual_row_right_one">The right side keeps one row</string>
-    <string name="dual_row_fit">Fit</string>
+    <string name="dual_row_fit">Size and spacing</string>
     <string name="dual_row_notif_icons">Notification icons</string>
     <string name="dual_row_notif_icons_summary">Most shown before the dot, room allowing</string>
+    <string name="dual_row_clearance">Camera clearance</string>
+    <string name="dual_row_clearance_summary">Extra room each side of the camera hole</string>
+    <string name="dual_row_clearance_none">No camera hole in this phone\'s bar</string>
     <string name="dual_row_corners">Step in at the corners</string>
     <string name="dual_row_corners_summary">The top row clears the screen\'s rounded corners</string>
+    <string name="dual_row_pad_top_summary">Moves everything on the bar down</string>
+    <string name="dual_row_pad_start_summary">Room at the clock\'s edge</string>
+    <string name="dual_row_pad_end_summary">Room at the battery\'s edge</string>
+    <string name="dual_row_reset">Reset spacing</string>
+    <string name="dual_row_reset_summary">Camera clearance and padding back to 0</string>
+    <string name="dual_row_value">%1$s dp</string>
+    <string name="dual_row_less">%1$s, less</string>
+    <string name="dual_row_more">%1$s, more</string>
     <string name="dual_row_also">Also on</string>
     <string name="dual_row_lockscreen">Lock screen</string>
     <string name="dual_row_lockscreen_summary">Battery and status icons in two rows there too</string>
@@ -29,10 +42,7 @@
     <string name="dual_row_landscape">Landscape</string>
     <string name="dual_row_landscape_summary">Two rows when the phone is sideways</string>
     <string name="dual_row_landscape_too_short">Too short on this phone when sideways</string>
-    <string name="dual_row_footer">Drawn to this phone\'s own sizes. Side and top padding stay under Extra padding on the Status bar page.</string>
-    <string name="dual_row_home">Home</string>
-    <string name="dual_row_up_close">Up close</string>
-    <string name="dual_row_landscape_ends">Landscape · both ends</string>
+    <string name="dual_row_footer">Sized to this phone: its corners, camera hole and bar height come from the phone itself, so each layout fits it. A bar too short for two rows keeps one. Top and side padding are the same settings as Extra padding on the Status bar page.</string>
     <string name="dual_row_both">Two rows</string>
     <string name="dual_row_left">Two rows on the left</string>
     <string name="dual_row_right">Two rows on the right</string>
@@ -40,6 +50,12 @@
     <string name="dual_row_clears">Clears the corners</string>
     <string name="dual_row_lined_up">Lined up</string>
 
+    <string-array name="dual_row_views">
+        <item>Home</item>
+        <item>Up close</item>
+        <item>Lock</item>
+        <item>Landscape</item>
+    </string-array>
     <string-array name="dual_row_scenes">
         <item>Quiet</item>
         <item>Busy</item>
@@ -51,12 +67,12 @@
         <item>Right</item>
     </string-array>
     <string-array name="dual_row_left_top_entries">
-        <item>Clock</item>
-        <item>Notifications</item>
+        <item>Clock on top</item>
+        <item>Icons on top</item>
     </string-array>
     <string-array name="dual_row_right_top_entries">
-        <item>Battery</item>
-        <item>Status icons</item>
+        <item>Battery on top</item>
+        <item>Icons on top</item>
     </string-array>
     <string-array name="dual_row_notif_icons_values" translatable="false">
         <item>4</item>

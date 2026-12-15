@@ -127,8 +127,17 @@ public final class IslandUi {
         return chip;
     }
 
+    public TextView stageChip(Context context, CharSequence label) {
+        final TextView chip = pill(context, label, selected(accent, Color.TRANSPARENT),
+                selected(accent, hsl(0.12f, 0.3f)), selected(onAccent, hsl(0.2f, 0.8f)), 38, 600);
+        chip.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        chip.setPadding(0, 0, 0, 0);
+        chip.setAccessibilityDelegate(RADIO);
+        return chip;
+    }
+
     /** A deck's tile and name; the whole column is the button. */
-    View deckColumn(Context context, View tile, CharSequence name, int index) {
+    public View deckColumn(Context context, View tile, CharSequence name, int index) {
         final LinearLayout column = new LinearLayout(context);
         column.setOrientation(LinearLayout.VERTICAL);
         column.setGravity(Gravity.CENTER_HORIZONTAL);
