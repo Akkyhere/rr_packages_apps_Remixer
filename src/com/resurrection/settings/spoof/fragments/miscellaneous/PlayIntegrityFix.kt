@@ -51,6 +51,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
 
     private var activeConfigData: Map<String, String> = emptyMap()
+    private var manualFetchInFlight: Boolean = false
 
     private val importLauncher = registerForActivityResult(
         ActivityResultContracts.StartActivityForResult()
@@ -76,6 +77,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                         PIF_CONFIG_KEY,
                         stamped
                     )
+                    markAutoFetchDone()
                     try {
                         val patch = JSONObject(normalized).optString("SECURITY_PATCH")
                         if (patch.isNotEmpty()) {
@@ -184,15 +186,16 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
     }
 
     private fun autoFetchIfStale() {
-        if (!isPifEnabled || PixelPropsUtils.isMainlinePixelDevice()) return
+        if (!isPifEnabled || manualFetchInFlight || PixelPropsUtils.isMainlinePixelDevice()) return
         val content = Settings.Secure.getString(
             requireContext().contentResolver, PIF_CONFIG_KEY
         )
         if (isManuallyImportedConfig(content)) return
-        val config = try { JSONObject(content ?: "") } catch (_: Exception) { JSONObject() }
+        val beforeNorm = content?.trim().orEmpty()
+        val config = try { JSONObject(beforeNorm) } catch (_: Exception) { JSONObject() }
 
         // Same rules as RrSpoofManager.refreshPixelFingerprintIfStale(): manual configs
-        // never, Canary once near expiry, Beta when a newer OTA is out, always on the
+        // never, Canary once near expiry, DEV/Beta when a newer OTA is out, always on the
         // config's own channel. Not due — don't burn the daily cooldown.
         if (!PixelDeviceRepository.isRefreshDue(config)) return
 
@@ -203,6 +206,13 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                 val matched = withContext(Dispatchers.IO) {
                     PixelDeviceRepository.findRefreshProfile(ctx, config)
                 } ?: return@launch
+
+                // Abort if the user started or saved a manual fetch/import while
+                // this background check was running.
+                val latestNorm = Settings.Secure.getString(
+                    requireContext().contentResolver, PIF_CONFIG_KEY
+                )?.trim().orEmpty()
+                if (manualFetchInFlight || latestNorm != beforeNorm) return@launch
 
                 // Nothing to do when it is already the current fingerprint.
                 if (matched.fingerprint == config.optString("FINGERPRINT", "")) return@launch
@@ -241,10 +251,12 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             val expiryStr = activeConfigData["_canary_month"]?.let { month ->
                 getCanaryExpiryString(month, activeConfigData["_canary_release_date"])
             }?.let { " · $it" } ?: ""
-            val channelStr = when (activeChannel()) {
-                PixelDeviceRepository.CHANNEL_DEV ->
+            val explicitChannel = activeConfigData[PixelDeviceRepository.CONFIG_CHANNEL_KEY]
+            val channelStr = when {
+                explicitChannel == PixelDeviceRepository.CHANNEL_DEV ||
+                    PixelDeviceRepository.isDevFingerprint(fingerprint) ->
                     " · ${getString(R.string.pif_channel_dev)}"
-                PixelDeviceRepository.CHANNEL_BETA ->
+                explicitChannel == PixelDeviceRepository.CHANNEL_BETA ->
                     " · ${getString(R.string.pif_channel_beta)}"
                 else -> ""
             }
@@ -297,12 +309,17 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
         findPreference<Preference>("pif_reset_advanced")?.isEnabled = exists
     }
 
-    /** Channel the active config was fetched from; Canary when it names none. */
+    /** Channel the active config was fetched from; DEV when it names none. */
     private fun activeChannel(): String =
         when (activeConfigData[PixelDeviceRepository.CONFIG_CHANNEL_KEY]) {
-            PixelDeviceRepository.CHANNEL_DEV -> PixelDeviceRepository.CHANNEL_DEV
+            PixelDeviceRepository.CHANNEL_CANARY -> PixelDeviceRepository.CHANNEL_CANARY
             PixelDeviceRepository.CHANNEL_BETA -> PixelDeviceRepository.CHANNEL_BETA
-            else -> PixelDeviceRepository.CHANNEL_CANARY
+            PixelDeviceRepository.CHANNEL_DEV -> PixelDeviceRepository.CHANNEL_DEV
+            else -> if (activeConfigData.containsKey("_canary_month")) {
+                PixelDeviceRepository.CHANNEL_CANARY
+            } else {
+                PixelDeviceRepository.CHANNEL_DEV
+            }
         }
 
     /** "Android 17" or "Android 17 QPR1". */
@@ -468,8 +485,10 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
         val fetchPref = findPreference<Preference>("pif_fetch_beta") ?: return
         fetchPref.summary = getString(R.string.pif_fetching)
         fetchPref.isEnabled = false
+        manualFetchInFlight = true
 
         scope.launch {
+            var dialogShown = false
             try {
                 val ctx = requireContext()
                 val profiles = withContext(Dispatchers.IO) {
@@ -517,20 +536,29 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                 val title = getString(R.string.pif_select_device) +
                     (newest?.let { " · ${releaseLabel(it.androidVersion, it.qpr)}" } ?: "")
 
+                dialogShown = true
                 AlertDialog.Builder(requireContext())
                     .setTitle(title)
                     .setSingleChoiceItems(rows, preselectedIndex) { dialog, which ->
                         dialog.dismiss()
                         saveProfileAsPif(sortedProfiles[which])
                     }
-                    .setNegativeButton(android.R.string.cancel, null)
+                    .setNegativeButton(android.R.string.cancel) { _, _ ->
+                        manualFetchInFlight = false
+                    }
+                    .setOnCancelListener {
+                        manualFetchInFlight = false
+                    }
                     .show()
             } catch (e: CancellationException) {
                 // The page closed mid-fetch and onDestroy cancelled the scope.
+                manualFetchInFlight = false
                 throw e
             } catch (e: Exception) {
+                manualFetchInFlight = false
                 if (isAdded) toast(getString(R.string.pif_failed, e.message ?: ""))
             } finally {
+                if (!dialogShown) manualFetchInFlight = false
                 // The fetch reads several Google pages and can outlive the page by a minute.
                 if (isAdded) {
                     fetchPref.summary = getString(R.string.pif_fetch_pixel_beta_summary)
@@ -544,6 +572,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
         val fetchPref = findPreference<Preference>("pif_fetch_beta")
         fetchPref?.summary = getString(R.string.pif_generating)
         fetchPref?.isEnabled = false
+        manualFetchInFlight = true
 
         scope.launch {
             try {
@@ -564,6 +593,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                     )
                     updatePatchDateIfSimple(requireContext().contentResolver, profile.securityPatch)
                 }
+                markAutoFetchDone()
                 killGmsWithConfirmation {
                     toast(getString(R.string.pif_fetched_model, profile.model))
                     refreshStatus()
@@ -573,6 +603,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             } catch (e: Exception) {
                 if (isAdded) toast(getString(R.string.pif_failed, e.message ?: ""))
             } finally {
+                manualFetchInFlight = false
                 if (isAdded) {
                     fetchPref?.summary = getString(R.string.pif_fetch_pixel_beta_summary)
                     fetchPref?.isEnabled = true
