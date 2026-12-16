@@ -25,7 +25,6 @@ import androidx.preference.PreferenceCategory
 import androidx.preference.SwitchPreferenceCompat
 import com.android.internal.logging.nano.MetricsProto
 import com.android.internal.util.rr.PixelDeviceRepository
-import com.android.internal.util.rr.PixelPropsUtils
 import com.android.settings.R
 import com.android.settings.SettingsPreferenceFragment
 import java.nio.charset.StandardCharsets
@@ -186,7 +185,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
     }
 
     private fun autoFetchIfStale() {
-        if (!isPifEnabled || manualFetchInFlight || PixelPropsUtils.isMainlinePixelDevice()) return
+        if (!isPifEnabled || manualFetchInFlight) return
         val content = Settings.Secure.getString(
             requireContext().contentResolver, PIF_CONFIG_KEY
         )
@@ -234,12 +233,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
 
     private fun refreshStatus() {
         val stored = Settings.Secure.getString(requireContext().contentResolver, PIF_CONFIG_KEY)
-        val content = if (PixelPropsUtils.isMainlinePixelDevice() && !isManuallyImportedConfig(stored)) {
-            runCatching { ActivityManager.getService()?.spoofPifConfig }.getOrNull() ?: stored
-        } else {
-            stored
-        }
-        activeConfigData = if (!content.isNullOrEmpty()) readConfigData(content) else emptyMap()
+        activeConfigData = if (!stored.isNullOrEmpty()) readConfigData(stored) else emptyMap()
         val exists = activeConfigData.isNotEmpty()
 
         val activePref = findPreference<Preference>("pif_active_config")
@@ -619,14 +613,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
     private fun updateConfigValue(key: String, value: String, manualEdit: Boolean = false) {
         try {
             val existing = Settings.Secure.getString(requireContext().contentResolver, PIF_CONFIG_KEY)
-            val seed = if (manualEdit && PixelPropsUtils.isMainlinePixelDevice()
-                && !isManuallyImportedConfig(existing)
-            ) {
-                runCatching { ActivityManager.getService()?.spoofPifConfig }.getOrNull() ?: existing
-            } else {
-                existing
-            }
-            val json = try { JSONObject(seed ?: "") } catch (e: Exception) { JSONObject() }
+            val json = try { JSONObject(existing ?: "") } catch (e: Exception) { JSONObject() }
             json.put(key, value)
             if (key == "FINGERPRINT") {
                 // These describe the old fingerprint. Drop them so the framework derives them
@@ -775,7 +762,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                 put("DEVICE_INITIAL_SDK_INT", PixelDeviceRepository.getInitialSdkInt(profile.device))
                 // Channel, release and canary expiry, shared with RrSpoofManager.
                 PixelDeviceRepository.putProfileMetadata(this, profile)
-                put("manually_imported", PixelPropsUtils.isMainlinePixelDevice())
+                put("manually_imported", false)
             }
         }
 
