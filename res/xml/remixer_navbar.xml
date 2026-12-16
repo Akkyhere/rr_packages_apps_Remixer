@@ -39,6 +39,12 @@
             android:summary="@string/remixer_navbar_ime_summary"
             android:defaultValue="true" />
 
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="navigationbar_key_order"
+            android:title="@string/remixer_navbar_swap"
+            android:summary="@string/remixer_navbar_swap_summary"
+            android:defaultValue="false" />
+
         <com.resurrection.settings.preferences.SecureSettingListPreference
             android:key="navbar_layout_mode"
             android:title="@string/remixer_navbar_layout"

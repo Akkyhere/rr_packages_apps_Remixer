@@ -369,6 +369,8 @@
     <string name="remixer_navbar_pill_auto_hide_summary">Hide the pill after a few seconds; it comes back when you touch the screen</string>
     <string name="remixer_navbar_ime">Keyboard buttons</string>
     <string name="remixer_navbar_ime_summary">Show back and keyboard switcher buttons under the keyboard</string>
+    <string name="remixer_navbar_swap">Swap back and recents</string>
+    <string name="remixer_navbar_swap_summary">Recents on the left, back on the right</string>
     <string name="remixer_navbar_layout">Button layout</string>
     <string-array name="remixer_navbar_pill_length_entries">
         <item>Short</item>
