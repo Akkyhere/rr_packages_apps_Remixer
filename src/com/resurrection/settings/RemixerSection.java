@@ -316,6 +316,11 @@ public class RemixerSection extends SettingsPreferenceFragment {
             backArrow.setSummary(com.resurrection.settings.backarrow.BackArrowActivity
                     .currentName(getContext()));
         }
+        final Preference navbarStyle = findPreference("remixer_navbar_style");
+        if (navbarStyle != null) {
+            navbarStyle.setSummary(com.resurrection.settings.navbar.NavBarActivity
+                    .currentName(getContext()));
+        }
         final Preference bootAnimation = findPreference("remixer_boot_animation");
         if (bootAnimation != null) {
             bootAnimation.setSummary(BootAnimationActivity.currentName(getContext()));
@@ -528,6 +533,9 @@ public class RemixerSection extends SettingsPreferenceFragment {
             case "remixer_back_arrow":
                 return new Intent(context,
                         com.resurrection.settings.backarrow.BackArrowActivity.class);
+            case "remixer_navbar_style":
+                return new Intent(context,
+                        com.resurrection.settings.navbar.NavBarActivity.class);
             case "remixer_workbench":
                 return new Intent(context,
                         com.resurrection.settings.workbench.WorkbenchActivity.class);

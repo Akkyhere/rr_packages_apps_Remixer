@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:title="@string/remixer_navbar_category">
 
     <PreferenceCategory
@@ -33,25 +34,16 @@
         android:key="navbar_buttons_category"
         android:title="@string/navbar_category_buttons">
 
+        <Preference
+            android:key="remixer_navbar_style"
+            android:title="@string/navbar_style_title"
+            settings:keywords="@string/navbar_style_keywords" />
+
         <lineageos.preference.SecureSettingSwitchPreference
             android:key="sysui_show_nav_bar_ime"
             android:title="@string/remixer_navbar_ime"
             android:summary="@string/remixer_navbar_ime_summary"
             android:defaultValue="true" />
-
-        <lineageos.preference.SecureSettingSwitchPreference
-            android:key="navigationbar_key_order"
-            android:title="@string/remixer_navbar_swap"
-            android:summary="@string/remixer_navbar_swap_summary"
-            android:defaultValue="false" />
-
-        <com.resurrection.settings.preferences.SecureSettingListPreference
-            android:key="navbar_layout_mode"
-            android:title="@string/remixer_navbar_layout"
-            android:summary="%s"
-            android:entries="@array/remixer_navbar_layout_entries"
-            android:entryValues="@array/remixer_navbar_layout_values"
-            android:defaultValue="0" />
     </PreferenceCategory>
 
 </PreferenceScreen>

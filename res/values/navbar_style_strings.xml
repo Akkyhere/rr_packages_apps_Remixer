@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="navbar_style_title">Button style</string>
+    <string name="navbar_style_keywords">navigation bar, nav bar, 3-button, three button, icons, swap, back, recents, layout, compact, height, slim, tall, accent, tint, arrow keys, cursor</string>
+    <string name="navbar_style_arrows">Arrows while typing</string>
+    <string name="navbar_style_icons">Icon style</string>
+    <string name="navbar_style_group_rr">RR</string>
+    <string name="navbar_style_group_crdroid">crDroid packs</string>
+    <string name="navbar_style_group_more">More packs</string>
+    <string name="navbar_style_short_default">Default</string>
+    <string name="navbar_style_short_rr">RR original</string>
+    <string name="navbar_style_short_other">Installed</string>
+    <string name="navbar_style_src_rr">The icons RR ships today</string>
+    <string name="navbar_style_src_remix">Rounded outlines</string>
+    <string name="navbar_style_src_rrlogo">RR mark on home, OnePlus outlines from crDroid</string>
+    <string name="navbar_style_src_crdroid">crDroid theme pack</string>
+    <string name="navbar_style_src_iconify">Iconify icon pack</string>
+    <string name="navbar_style_src_chara">CharaROM pack</string>
+    <string name="navbar_style_src_cypher">CypherOS theme</string>
+    <string name="navbar_style_src_other">Installed theme pack</string>
+    <string name="navbar_style_source"><xliff:g id="source" example="Iconify icon pack">%1$s</xliff:g> · <xliff:g id="license" example="Apache 2.0">%2$s</xliff:g></string>
+    <string name="navbar_style_tile_description"><xliff:g id="number" example="4">%1$s</xliff:g>, <xliff:g id="name" example="OnePlus">%2$s</xliff:g> icons</string>
+    <string name="navbar_style_layout_normal">Normal</string>
+    <string name="navbar_style_layout_compact">Compact</string>
+    <string name="navbar_style_layout_left">Left</string>
+    <string name="navbar_style_layout_right">Right</string>
+    <string name="navbar_style_height">Bar height</string>
+    <string name="navbar_style_height_slim">Slim</string>
+    <string name="navbar_style_height_normal">Normal</string>
+    <string name="navbar_style_height_tall">Tall</string>
+    <string name="navbar_style_height_value"><xliff:g id="height" example="48">%1$s</xliff:g> dp</string>
+    <string name="navbar_style_tint">Accent tint</string>
+    <string name="navbar_style_tint_off">Off</string>
+    <string name="navbar_style_tint_home">Home</string>
+    <string name="navbar_style_tint_all">All</string>
+    <string name="navbar_style_tint_off_value">Off</string>
+    <string name="navbar_style_tint_home_value">Home button</string>
+    <string name="navbar_style_tint_all_value">All buttons</string>
+    <string name="navbar_style_actions">Actions</string>
+    <string name="navbar_style_button_actions">Button actions</string>
+    <string name="navbar_style_button_actions_summary">Long press and double tap for back, home and recents</string>
+    <string name="navbar_style_gesture_note">You\'re using gesture navigation. These show once 3-button navigation is on.</string>
+    <string name="navbar_style_pixel_note">Pixel Launcher draws the bar right now, so only the icon style shows. Switch to RR Launcher in Quick switch for the rest.</string>
+    <string name="navbar_style_failed">Couldn\'t change the icons</string>
+    <string name="navbar_style_mock_search">Search</string>
+    <string name="navbar_style_mock_reply">Almost there</string>
+    <string name="navbar_style_mock_draft">On my way</string>
+</resources>
