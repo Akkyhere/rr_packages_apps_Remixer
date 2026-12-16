@@ -18,7 +18,6 @@
     <string name="navbar_style_src_chara">CharaROM pack</string>
     <string name="navbar_style_src_cypher">CypherOS theme</string>
     <string name="navbar_style_src_other">Installed theme pack</string>
-    <string name="navbar_style_source"><xliff:g id="source" example="Iconify icon pack">%1$s</xliff:g> · <xliff:g id="license" example="Apache 2.0">%2$s</xliff:g></string>
     <string name="navbar_style_tile_description"><xliff:g id="number" example="4">%1$s</xliff:g>, <xliff:g id="name" example="OnePlus">%2$s</xliff:g> icons</string>
     <string name="navbar_style_layout_normal">Normal</string>
     <string name="navbar_style_layout_compact">Compact</string>

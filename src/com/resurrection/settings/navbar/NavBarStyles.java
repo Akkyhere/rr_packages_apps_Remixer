@@ -37,7 +37,6 @@ final class NavBarStyles {
     private static final String PIXEL = ".pixel";
     private static final String CR = "com.android.system.navbar.";
     private static final String RR = "com.resurrection.theme.navbar.";
-    private static final String APACHE = "Apache 2.0";
 
     private static final String[] PACKAGES = {null, RR + "remix", RR + "rrlogo",
             CR + "android", CR + "asus", CR + "dora", CR + "moto", CR + "nexus", CR + "old",
@@ -56,8 +55,6 @@ final class NavBarStyles {
             R.string.navbar_style_src_crdroid, R.string.navbar_style_src_iconify,
             R.string.navbar_style_src_chara, R.string.navbar_style_src_cypher,
             R.string.navbar_style_src_other};
-    private static final String[] LICENSES = {APACHE, APACHE, APACHE, APACHE, "GPL-3.0",
-            APACHE, APACHE, null};
     private static final String[] SHORTS = {null, null, null, "crDroid", "Iconify", "CharaROM",
             "CypherOS", null};
 
@@ -80,9 +77,7 @@ final class NavBarStyles {
                         : R.string.navbar_style_short_rr);
             }
             shortLabel = label;
-            String from = context.getString(SOURCES[kind]);
-            source = LICENSES[kind] == null ? from
-                    : context.getString(R.string.navbar_style_source, from, LICENSES[kind]);
+            source = context.getString(SOURCES[kind]);
         }
     }
 

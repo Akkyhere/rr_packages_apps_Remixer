@@ -25,10 +25,13 @@ import android.text.Spanned;
 import android.text.TextUtils;
 import android.text.style.ForegroundColorSpan;
 import android.text.style.StyleSpan;
+import android.util.TypedValue;
+import android.view.Gravity;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.GridLayout;
 import android.widget.ImageButton;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.Space;
 import android.widget.TextView;
@@ -40,7 +43,6 @@ import com.android.settings.R;
 import com.android.settingslib.collapsingtoolbar.CollapsingToolbarBaseActivity;
 
 import com.google.android.material.button.MaterialButton;
-import com.google.android.material.button.MaterialButtonToggleGroup;
 import com.google.android.material.color.MaterialColors;
 
 import com.resurrection.settings.charging.ChargingUi;
@@ -63,18 +65,21 @@ public class NavBarActivity extends CollapsingToolbarBaseActivity {
     private static final int PIXEL_LAUNCHER = 1;
     private static final int GESTURAL = 2;
     private static final int COLUMNS = 3;
+    private static final int INK = 0xFF2B0710;
     private static final int[] HEIGHT_DP = {40, 48, 56};
     private static final int[] GRIDS = {R.id.navbar_style_rr, R.id.navbar_style_crdroid,
             R.id.navbar_style_more};
     private static final int[] GRID_TITLES = {R.id.navbar_style_rr_title,
             R.id.navbar_style_crdroid_title, R.id.navbar_style_more_title};
-    private static final int[] LAYOUT_IDS = {R.id.navbar_style_layout_normal,
-            R.id.navbar_style_layout_compact, R.id.navbar_style_layout_left,
-            R.id.navbar_style_layout_right};
-    private static final int[] HEIGHT_IDS = {R.id.navbar_style_height_slim,
-            R.id.navbar_style_height_normal, R.id.navbar_style_height_tall};
-    private static final int[] TINT_IDS = {R.id.navbar_style_tint_off,
-            R.id.navbar_style_tint_home, R.id.navbar_style_tint_all};
+    private static final int[] TITLES = {R.id.navbar_style_icons_title,
+            R.id.navbar_style_buttons_title, R.id.navbar_style_actions_title};
+    private static final int[] LAYOUT_LABELS = {R.string.navbar_style_layout_normal,
+            R.string.navbar_style_layout_compact, R.string.navbar_style_layout_left,
+            R.string.navbar_style_layout_right};
+    private static final int[] HEIGHT_LABELS = {R.string.navbar_style_height_slim,
+            R.string.navbar_style_height_normal, R.string.navbar_style_height_tall};
+    private static final int[] TINT_LABELS = {R.string.navbar_style_tint_off,
+            R.string.navbar_style_tint_home, R.string.navbar_style_tint_all};
     private static final int[] TINT_VALUES = {R.string.navbar_style_tint_off_value,
             R.string.navbar_style_tint_home_value, R.string.navbar_style_tint_all_value};
 
@@ -139,11 +144,15 @@ public class NavBarActivity extends CollapsingToolbarBaseActivity {
     private TextView mLayoutValue;
     private TextView mHeightValue;
     private TextView mTintValue;
+    private TextView[] mLayoutOptions;
+    private TextView[] mHeightOptions;
+    private TextView[] mTintOptions;
     private MaterialButton mApply;
     private String[] mLayouts;
     private int mSurface;
-    private int mPrimary;
     private int mMuted;
+    private int mOutline;
+    private int mRipple;
     private State mState;
     private State mApplied;
 
@@ -169,9 +178,13 @@ public class NavBarActivity extends CollapsingToolbarBaseActivity {
         stage.setClipToOutline(true);
         mSurface = MaterialColors.getColor(stage,
                 com.google.android.material.R.attr.colorSurfaceContainerHigh);
-        mPrimary = MaterialColors.getColor(stage, androidx.appcompat.R.attr.colorPrimary);
         mMuted = MaterialColors.getColor(stage,
                 com.google.android.material.R.attr.colorOnSurfaceVariant);
+        mOutline = MaterialColors.getColor(stage, com.google.android.material.R.attr.colorOutline);
+        mRipple = MaterialColors.getColor(stage, androidx.appcompat.R.attr.colorControlHighlight);
+        for (int id : TITLES) {
+            ((TextView) findViewById(id)).setTextColor(mUi.accent);
+        }
         mStage = findViewById(R.id.navbar_style_demo);
         mStage.setHighlight(mUi.accent);
         Resources stock = resources(null);
@@ -203,20 +216,19 @@ public class NavBarActivity extends CollapsingToolbarBaseActivity {
         mLayoutValue = findViewById(R.id.navbar_style_layout_value);
         mHeightValue = findViewById(R.id.navbar_style_height_value);
         mTintValue = findViewById(R.id.navbar_style_tint_value);
-        segment(R.id.navbar_style_layout_group, LAYOUT_IDS, mState.layout,
+        mLayoutOptions = segment(R.id.navbar_style_layout_group, LAYOUT_LABELS,
                 i -> mState.layout = i);
-        segment(R.id.navbar_style_height_group, HEIGHT_IDS, mState.height,
+        mHeightOptions = segment(R.id.navbar_style_height_group, HEIGHT_LABELS,
                 i -> mState.height = i);
-        segment(R.id.navbar_style_tint_group, TINT_IDS, mState.tint, i -> mState.tint = i);
+        mTintOptions = segment(R.id.navbar_style_tint_group, TINT_LABELS, i -> mState.tint = i);
 
         View actions = findViewById(R.id.navbar_style_actions);
-        actions.setBackground(new RippleDrawable(ColorStateList.valueOf(MaterialColors.getColor(
-                actions, androidx.appcompat.R.attr.colorControlHighlight)),
+        actions.setBackground(new RippleDrawable(ColorStateList.valueOf(mRipple),
                 mUi.shape(mSurface, 0, 22, 0), null));
-        findViewById(R.id.navbar_style_actions_icon).setBackground(mUi.shape(
-                MaterialColors.getColor(actions,
-                        com.google.android.material.R.attr.colorSurfaceContainerHighest),
-                0, 20, 0));
+        ImageView actionsIcon = findViewById(R.id.navbar_style_actions_icon);
+        actionsIcon.setImageTintList(ColorStateList.valueOf(mUi.accent));
+        actionsIcon.setBackground(mUi.shape(MaterialColors.getColor(actions,
+                com.google.android.material.R.attr.colorSurfaceContainerHighest), 0, 20, 0));
         actions.setOnClickListener(v -> startActivity(
                 new Intent("org.lineageos.lineageparts.parts.button_settings").setClassName(
                         "org.lineageos.lineageparts", "org.lineageos.lineageparts.PartsActivity")));
@@ -238,9 +250,14 @@ public class NavBarActivity extends CollapsingToolbarBaseActivity {
         update();
     }
 
+    private int dp(float value) {
+        return Math.round(value * mUi.density);
+    }
+
     private void deckButton(int id, int direction) {
         ImageButton button = findViewById(id);
-        button.setBackground(mUi.shape(mSurface, 0, 22, 0));
+        button.setBackground(new RippleDrawable(ColorStateList.valueOf(mRipple),
+                mUi.shape(mSurface, 0, 22, 0), null));
         button.setImageTintList(ColorStateList.valueOf(MaterialColors.getColor(button,
                 com.google.android.material.R.attr.colorOnSurface)));
         button.setOnClickListener(v -> step(direction));
@@ -279,7 +296,7 @@ public class NavBarActivity extends CollapsingToolbarBaseActivity {
     }
 
     private GridLayout.LayoutParams cell(int index) {
-        int gap = Math.round(4 * mUi.density);
+        int gap = dp(4);
         GridLayout.LayoutParams params = new GridLayout.LayoutParams(
                 GridLayout.spec(index / COLUMNS), GridLayout.spec(index % COLUMNS, 1f));
         params.width = 0;
@@ -287,20 +304,48 @@ public class NavBarActivity extends CollapsingToolbarBaseActivity {
         return params;
     }
 
-    private void segment(int groupId, int[] ids, int value, IntConsumer pick) {
-        MaterialButtonToggleGroup group = findViewById(groupId);
-        group.check(ids[value]);
-        group.addOnButtonCheckedListener((g, id, checked) -> {
-            if (!checked) {
-                return;
+    private TextView[] segment(int id, int[] labels, IntConsumer pick) {
+        LinearLayout row = findViewById(id);
+        int gap = dp(4);
+        row.setPadding(gap, gap, gap, gap);
+        row.setBackground(mUi.shape(mSurface, 0, 18, 0));
+        Typeface face = Typeface.create("sans-serif-medium", Typeface.NORMAL);
+        TextView[] options = new TextView[labels.length];
+        for (int i = 0; i < labels.length; i++) {
+            TextView option = new TextView(row.getContext());
+            option.setText(labels[i]);
+            option.setGravity(Gravity.CENTER);
+            option.setSingleLine(true);
+            option.setEllipsize(TextUtils.TruncateAt.END);
+            option.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+            option.setTypeface(face);
+            option.setPadding(gap, 0, gap, 0);
+            option.setClickable(true);
+            option.setFocusable(true);
+            int index = i;
+            option.setOnClickListener(v -> {
+                pick.accept(index);
+                update();
+            });
+            LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(0, dp(40), 1f);
+            if (i > 0) {
+                params.setMarginStart(gap);
             }
-            for (int i = 0; i < ids.length; i++) {
-                if (ids[i] == id) {
-                    pick.accept(i);
-                }
-            }
-            update();
-        });
+            row.addView(option, params);
+            options[i] = option;
+        }
+        return options;
+    }
+
+    private void select(TextView[] options, int value) {
+        for (int i = 0; i < options.length; i++) {
+            boolean on = i == value;
+            options[i].setSelected(on);
+            options[i].setTextColor(on ? INK : mMuted);
+            options[i].setBackground(new RippleDrawable(ColorStateList.valueOf(mRipple),
+                    on ? mUi.shape(mUi.accent, 0, 14, 0) : null,
+                    mUi.shape(0xFF000000, 0, 14, 0)));
+        }
     }
 
     private Resources resources(String pkg) {
@@ -350,17 +395,21 @@ public class NavBarActivity extends CollapsingToolbarBaseActivity {
         mStage.set(mState.swap, mState.arrows, mState.layout, mState.height, mState.tint);
         mUi.setStageChip(mSwapChip, mState.swap);
         mUi.setStageChip(mArrowsChip, mState.arrows);
-        mName.setText(numbered(current.number, current.name, mPrimary, false));
+        mName.setText(numbered(current.number, current.name, mUi.accent, false));
         mSource.setText(current.source);
         int glow = ColorUtils.setAlphaComponent(mUi.glow, 0x52);
         for (Tile tile : mTiles) {
             boolean on = Objects.equals(tile.style.pkg, mState.style);
-            tile.view.setBackground(on ? mUi.shape(glow, mUi.accent, 18, 2)
-                    : mUi.shape(mSurface, 0, 18, 0));
+            tile.view.setBackground(new RippleDrawable(ColorStateList.valueOf(mRipple),
+                    on ? mUi.shape(glow, mUi.accent, 18, 2) : mUi.shape(mSurface, 0, 18, 0),
+                    null));
             tile.view.setSelected(on);
             tile.tag.setText(numbered(tile.style.number, tile.style.shortLabel,
-                    on ? mPrimary : mMuted, true));
+                    on ? mUi.accent : mOutline, true));
         }
+        select(mLayoutOptions, mState.layout);
+        select(mHeightOptions, mState.height);
+        select(mTintOptions, mState.tint);
         mLayoutValue.setText(mLayouts[mState.layout]);
         mHeightValue.setText(getString(R.string.navbar_style_height_value,
                 mNumbers.format(HEIGHT_DP[mState.height])));
@@ -368,6 +417,8 @@ public class NavBarActivity extends CollapsingToolbarBaseActivity {
         boolean pending = !mState.equals(mApplied);
         mApply.setEnabled(pending);
         mApply.setText(pending ? R.string.charging_apply : R.string.charging_applied);
+        mApply.setBackgroundTintList(ColorStateList.valueOf(pending ? mUi.accent : mSurface));
+        mApply.setTextColor(pending ? INK : mMuted);
     }
 
     private static int clamp(int value, int max) {
@@ -383,11 +434,11 @@ public class NavBarActivity extends CollapsingToolbarBaseActivity {
                 user) != 0;
         state.arrows = LineageSettings.System.getIntForUser(cr, ARROWS, 0, user) != 0;
         state.layout = clamp(Settings.Secure.getIntForUser(cr, LAYOUT, 0, user),
-                LAYOUT_IDS.length - 1);
+                LAYOUT_LABELS.length - 1);
         state.height = clamp(Settings.System.getIntForUser(cr, HEIGHT, 1, user),
-                HEIGHT_IDS.length - 1);
+                HEIGHT_LABELS.length - 1);
         state.tint = clamp(Settings.System.getIntForUser(cr, TINT, 0, user),
-                TINT_IDS.length - 1);
+                TINT_LABELS.length - 1);
         return state;
     }
 

@@ -7,26 +7,6 @@
     android:clipChildren="true"
     android:orientation="vertical"
     android:theme="@style/Theme.Material3.DynamicColors.DayNight">
-    <FrameLayout
-        android:id="@+id/navbar_style_stage"
-        android:layout_width="match_parent"
-        android:layout_height="280dp"
-        android:layout_marginHorizontal="16dp"
-        android:layout_marginTop="8dp">
-        <com.resurrection.settings.navbar.NavBarStageView
-            android:id="@+id/navbar_style_demo"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:importantForAccessibility="no" />
-        <LinearLayout
-            android:id="@+id/navbar_style_chips"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="14dp"
-            android:layout_marginTop="14dp"
-            android:layout_marginEnd="8dp"
-            android:orientation="horizontal" />
-    </FrameLayout>
     <androidx.core.widget.NestedScrollView
         android:id="@+id/navbar_style_scroll"
         android:layout_width="match_parent"
@@ -36,12 +16,32 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:paddingHorizontal="16dp"
-            android:paddingTop="14dp"
-            android:paddingBottom="8dp">
+            android:paddingBottom="16dp">
+            <FrameLayout
+                android:id="@+id/navbar_style_stage"
+                android:layout_width="match_parent"
+                android:layout_height="360dp"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="4dp">
+                <com.resurrection.settings.navbar.NavBarStageView
+                    android:id="@+id/navbar_style_demo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no" />
+                <LinearLayout
+                    android:id="@+id/navbar_style_chips"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_marginTop="14dp"
+                    android:layout_marginEnd="14dp"
+                    android:orientation="horizontal" />
+            </FrameLayout>
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="14dp"
                 android:gravity="center_vertical"
                 android:orientation="horizontal">
                 <LinearLayout
@@ -88,22 +88,25 @@
                 android:id="@+id/navbar_style_note"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="10dp"
                 android:textColor="?attr/colorOnSurfaceVariant"
                 android:textSize="12sp"
                 android:visibility="gone" />
             <TextView
+                android:id="@+id/navbar_style_icons_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="22dp"
                 android:fontFamily="sans-serif-medium"
                 android:text="@string/navbar_style_icons"
-                android:textColor="?attr/colorPrimary"
                 android:textSize="14sp" />
             <TextView
                 android:id="@+id/navbar_style_rr_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="8dp"
                 android:text="@string/navbar_style_group_rr"
                 android:textColor="?attr/colorOnSurfaceVariant"
@@ -112,13 +115,15 @@
                 android:id="@+id/navbar_style_rr"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="12dp"
                 android:layout_marginTop="4dp"
                 android:columnCount="3" />
             <TextView
                 android:id="@+id/navbar_style_crdroid_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="12dp"
                 android:text="@string/navbar_style_group_crdroid"
                 android:textColor="?attr/colorOnSurfaceVariant"
                 android:textSize="13sp" />
@@ -126,13 +131,15 @@
                 android:id="@+id/navbar_style_crdroid"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="12dp"
                 android:layout_marginTop="4dp"
                 android:columnCount="3" />
             <TextView
                 android:id="@+id/navbar_style_more_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="12dp"
                 android:text="@string/navbar_style_group_more"
                 android:textColor="?attr/colorOnSurfaceVariant"
                 android:textSize="13sp" />
@@ -140,25 +147,30 @@
                 android:id="@+id/navbar_style_more"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="12dp"
                 android:layout_marginTop="4dp"
                 android:columnCount="3" />
             <TextView
+                android:id="@+id/navbar_style_buttons_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="22dp"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="18dp"
                 android:fontFamily="sans-serif-medium"
                 android:text="@string/navbar_category_buttons"
-                android:textColor="?attr/colorPrimary"
                 android:textSize="14sp" />
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="14dp"
+                android:gravity="center_vertical"
                 android:orientation="horizontal">
                 <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
                     android:text="@string/remixer_navbar_layout"
                     android:textColor="?attr/colorOnSurface"
                     android:textSize="16sp" />
@@ -170,51 +182,25 @@
                     android:textColor="?attr/colorOnSurfaceVariant"
                     android:textSize="13sp" />
             </LinearLayout>
-            <com.google.android.material.button.MaterialButtonToggleGroup
+            <LinearLayout
                 android:id="@+id/navbar_style_layout_group"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="8dp"
-                app:selectionRequired="true"
-                app:singleSelection="true">
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/navbar_style_layout_normal"
-                    style="?attr/materialButtonOutlinedStyle"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/navbar_style_layout_normal" />
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/navbar_style_layout_compact"
-                    style="?attr/materialButtonOutlinedStyle"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/navbar_style_layout_compact" />
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/navbar_style_layout_left"
-                    style="?attr/materialButtonOutlinedStyle"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/navbar_style_layout_left" />
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/navbar_style_layout_right"
-                    style="?attr/materialButtonOutlinedStyle"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/navbar_style_layout_right" />
-            </com.google.android.material.button.MaterialButtonToggleGroup>
+                android:orientation="horizontal" />
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="14dp"
+                android:gravity="center_vertical"
                 android:orientation="horizontal">
                 <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
                     android:text="@string/navbar_style_height"
                     android:textColor="?attr/colorOnSurface"
                     android:textSize="16sp" />
@@ -226,44 +212,25 @@
                     android:textColor="?attr/colorOnSurfaceVariant"
                     android:textSize="13sp" />
             </LinearLayout>
-            <com.google.android.material.button.MaterialButtonToggleGroup
+            <LinearLayout
                 android:id="@+id/navbar_style_height_group"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="8dp"
-                app:selectionRequired="true"
-                app:singleSelection="true">
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/navbar_style_height_slim"
-                    style="?attr/materialButtonOutlinedStyle"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/navbar_style_height_slim" />
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/navbar_style_height_normal"
-                    style="?attr/materialButtonOutlinedStyle"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/navbar_style_height_normal" />
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/navbar_style_height_tall"
-                    style="?attr/materialButtonOutlinedStyle"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/navbar_style_height_tall" />
-            </com.google.android.material.button.MaterialButtonToggleGroup>
+                android:orientation="horizontal" />
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="14dp"
+                android:gravity="center_vertical"
                 android:orientation="horizontal">
                 <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
                     android:text="@string/navbar_style_tint"
                     android:textColor="?attr/colorOnSurface"
                     android:textSize="16sp" />
@@ -275,47 +242,27 @@
                     android:textColor="?attr/colorOnSurfaceVariant"
                     android:textSize="13sp" />
             </LinearLayout>
-            <com.google.android.material.button.MaterialButtonToggleGroup
+            <LinearLayout
                 android:id="@+id/navbar_style_tint_group"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="8dp"
-                app:selectionRequired="true"
-                app:singleSelection="true">
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/navbar_style_tint_off"
-                    style="?attr/materialButtonOutlinedStyle"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/navbar_style_tint_off" />
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/navbar_style_tint_home"
-                    style="?attr/materialButtonOutlinedStyle"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/navbar_style_tint_home" />
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/navbar_style_tint_all"
-                    style="?attr/materialButtonOutlinedStyle"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/navbar_style_tint_all" />
-            </com.google.android.material.button.MaterialButtonToggleGroup>
+                android:orientation="horizontal" />
             <TextView
+                android:id="@+id/navbar_style_actions_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="24dp"
                 android:fontFamily="sans-serif-medium"
                 android:text="@string/navbar_style_actions"
-                android:textColor="?attr/colorPrimary"
                 android:textSize="14sp" />
             <LinearLayout
                 android:id="@+id/navbar_style_actions"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="10dp"
                 android:clickable="true"
                 android:focusable="true"
@@ -329,8 +276,7 @@
                     android:layout_height="40dp"
                     android:importantForAccessibility="no"
                     android:scaleType="center"
-                    android:src="@drawable/remixer_ic_touch"
-                    android:tint="?attr/colorPrimary" />
+                    android:src="@drawable/remixer_ic_touch" />
                 <LinearLayout
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
@@ -340,6 +286,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-medium"
                         android:text="@string/navbar_style_button_actions"
                         android:textColor="?attr/colorOnSurface"
                         android:textSize="16sp" />
@@ -347,6 +294,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
+                        android:lineSpacingExtra="2sp"
                         android:text="@string/navbar_style_button_actions_summary"
                         android:textColor="?attr/colorOnSurfaceVariant"
                         android:textSize="13sp" />
@@ -364,10 +312,13 @@
     <com.google.android.material.button.MaterialButton
         android:id="@+id/navbar_style_apply"
         android:layout_width="match_parent"
-        android:layout_height="52dp"
+        android:layout_height="56dp"
         android:layout_marginHorizontal="16dp"
-        android:layout_marginVertical="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
         android:insetTop="0dp"
         android:insetBottom="0dp"
-        android:textSize="16sp" />
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:cornerRadius="28dp" />
 </LinearLayout>
