@@ -39,4 +39,36 @@
     <string name="back_arrow_tint_theme">Wallpaper</string>
     <string name="back_arrow_tint_mono">Black &amp; white</string>
     <string name="back_arrow_tint_rr">RR red</string>
+
+    <string name="back_arrow_long">Long swipe</string>
+    <string name="back_arrow_long_summary">Swipe in from either edge and keep going past halfway. Let go there and the action runs instead of back.</string>
+    <string name="back_arrow_long_release">When you let go</string>
+    <string name="back_arrow_long_panels">Panels</string>
+    <string name="back_arrow_long_tools">Tools</string>
+    <string name="back_arrow_long_apps">Apps</string>
+    <string name="back_arrow_long_off">Off</string>
+    <string name="back_arrow_long_icon">Show the action in the bubble</string>
+    <string name="back_arrow_long_icon_summary">Its icon takes the place of the double arrow</string>
+    <string name="back_arrow_long_note">A short swipe still goes back. The swipe up from a bottom corner can use the same actions, under Buttons.</string>
+
+    <string name="back_arrow_action_volume">Volume panel</string>
+    <string name="back_arrow_action_notifications">Notifications</string>
+    <string name="back_arrow_action_qs">Quick settings</string>
+    <string name="back_arrow_action_clear">Clear notifications</string>
+    <string name="back_arrow_action_recents">Recent apps</string>
+    <string name="back_arrow_action_screenshot">Screenshot</string>
+    <string name="back_arrow_action_partial">Partial screenshot</string>
+    <string name="back_arrow_action_torch">Torch</string>
+    <string name="back_arrow_action_play">Play or pause</string>
+    <string name="back_arrow_action_ringer">Ringer mode</string>
+    <string name="back_arrow_action_sleep">Screen off</string>
+    <string name="back_arrow_action_assistant">Assistant</string>
+    <string name="back_arrow_action_voice">Voice search</string>
+    <string name="back_arrow_action_search">In-app search</string>
+    <string name="back_arrow_action_camera">Camera</string>
+    <string name="back_arrow_action_last_app">Last app</string>
+    <string name="back_arrow_action_split">Split screen</string>
+    <string name="back_arrow_action_kill">Close app</string>
+    <string name="back_arrow_action_menu">Menu</string>
+    <string name="back_arrow_action_nothing">No action</string>
 </resources>

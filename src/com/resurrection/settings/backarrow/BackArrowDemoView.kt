@@ -58,6 +58,21 @@ constructor(context: Context, attrs: AttributeSet? = null) : View(context, attrs
             stale = true
         }
 
+    var longSwipe = false
+        set(value) {
+            if (field != value) {
+                field = value
+                demo.long = value
+                restart()
+            }
+        }
+
+    var badge: Path? = null
+        set(value) {
+            field = value
+            invalidate()
+        }
+
     var slow = false
     var screen = false
     var emptyLabel = ""
@@ -74,7 +89,7 @@ constructor(context: Context, attrs: AttributeSet? = null) : View(context, attrs
     private var last = 0L
 
     fun script(cancelEvery: Int, phase: Float, period: Float, release: Float) {
-        demo = BackArrowDemo(cancelEvery, phase, period, release)
+        demo = BackArrowDemo(cancelEvery, phase, period, release).also { it.long = longSwipe }
     }
 
     fun restart() {
@@ -190,6 +205,9 @@ constructor(context: Context, attrs: AttributeSet? = null) : View(context, attrs
         val fromLeft = screen && left
         demo.sim.fill(frame)
         frame.room = 105f * 100 / size
+        frame.twin = demo.twin
+        frame.badge = badge
+        frame.mirrored = !fromLeft
         canvas.save()
         canvas.translate(x, y)
         canvas.scale(if (fromLeft) unit * dp else -unit * dp, unit * dp)

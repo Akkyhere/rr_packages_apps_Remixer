@@ -7,6 +7,7 @@ package com.resurrection.settings.backarrow
 import android.view.animation.PathInterpolator
 import com.android.systemui.rr.backarrow.BackArrowFrame
 import kotlin.math.max
+import kotlin.math.min
 import kotlin.math.pow
 import kotlin.math.sign
 import kotlin.math.sin
@@ -289,6 +290,10 @@ class BackArrowDemo(
     private val release: Float,
 ) {
     val sim = BackArrowSim()
+    var long = false
+    var twin = false
+        private set
+
     private var time = phase
     private var count = 0
     private var down = false
@@ -300,6 +305,7 @@ class BackArrowDemo(
         count = 0
         down = false
         up = false
+        twin = false
     }
 
     fun rest() {
@@ -314,8 +320,10 @@ class BackArrowDemo(
             count++
             down = false
             up = false
+            twin = false
         }
         val cancel = cancelEvery > 0 && count % cancelEvery == cancelEvery - 1
+        val stretch = long && !cancel && count % 2 == 0
         if (time >= START && !down) {
             sim.down()
             down = true
@@ -325,7 +333,14 @@ class BackArrowDemo(
                 sim.up()
                 up = true
             } else {
-                sim.move(if (cancel) backOut(time) else pull(time))
+                val x =
+                    when {
+                        cancel -> backOut(time)
+                        stretch -> longPull(time)
+                        else -> pull(time)
+                    }
+                sim.move(x)
+                twin = stretch && x >= LONG
             }
         }
         sim.step(dt)
@@ -335,6 +350,11 @@ class BackArrowDemo(
         if (t > 1.1f) return 130f + 10f * sin((t - 1.1f) * 5f)
         val a = ((t - START) / .8f).coerceIn(0f, 1f)
         return 130f * (1f - (1f - a).pow(3))
+    }
+
+    private fun longPull(t: Float): Float {
+        val b = ((t - 1.1f) / .45f).coerceIn(0f, 1f)
+        return pull(min(t, 1.1f)) + 110f * b * b * (3f - 2f * b)
     }
 
     private fun backOut(t: Float): Float {
@@ -349,5 +369,6 @@ class BackArrowDemo(
     private companion object {
         const val START = .15f
         const val RESTART = .22f
+        const val LONG = 180f
     }
 }
