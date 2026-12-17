@@ -213,7 +213,12 @@ public class SandboxSettings extends SettingsPreferenceFragment {
     }
 
     private void publish(Context context, List<AppModel> models, Flags flags) {
-        if (!isAdded()) return;
+        if (!isAdded()) {
+            for (AppModel model : models) {
+                if (model.icon != null && !model.icon.isRecycled()) model.icon.recycle();
+            }
+            return;
+        }
         mRows.clear();
         for (AppModel model : models) {
             if (model.icon != null) mOwnedIcons.add(model.icon);

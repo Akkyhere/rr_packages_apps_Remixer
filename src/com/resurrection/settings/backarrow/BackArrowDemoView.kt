@@ -113,8 +113,17 @@ constructor(context: Context, attrs: AttributeSet? = null) : View(context, attrs
         )
     }
 
+    override fun onWindowVisibilityChanged(visibility: Int) {
+        super.onWindowVisibilityChanged(visibility)
+        if (visibility == VISIBLE) {
+            last = 0L
+            invalidate()
+        }
+    }
+
     override fun onDraw(canvas: Canvas) {
-        val moving = ValueAnimator.areAnimatorsEnabled() && isShown
+        val moving = style != BackArrowStyle.NONE && ValueAnimator.areAnimatorsEnabled() &&
+            isShown && windowVisibility == VISIBLE
         val now = drawingTime
         val dt = if (last == 0L) 0f else (now - last).coerceIn(0L, 50L) / 1000f
         last = now

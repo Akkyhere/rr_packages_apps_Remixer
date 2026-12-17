@@ -90,20 +90,25 @@ public class AboutSpecsView extends LinearLayout {
         Context context = getContext();
         mBatteryCapacity = new PowerProfile(context).getBatteryCapacity();
         int cores = Runtime.getRuntime().availableProcessors();
-        long maxKhz = maxCpuKhz(cores);
-        processor.set(socName(), 18, maxKhz > 0
-                ? context.getString(R.string.rr_about_processor_sub, cores, ghz(maxKhz))
-                : context.getString(R.string.rr_about_processor_cores, cores));
+        String soc = socName();
+        processor.set(soc, 18, context.getString(R.string.rr_about_processor_cores, cores));
         memory.set(Formatter.formatShortFileSize(context, ramSize() * GB), 28,
                 context.getString(R.string.rr_about_ram));
         updateDisplay(display);
         updateKernel(kernel);
         mStorage.set(" ", 28, " ");
         ThreadUtils.postOnBackgroundThread(() -> {
+            long maxKhz = maxCpuKhz(cores);
             PrivateStorageInfo info = PrivateStorageInfo.getPrivateStorageInfo(
                     new StorageManagerVolumeProvider(
                             context.getSystemService(StorageManager.class)));
-            ThreadUtils.postOnMainThread(() -> updateStorage(info));
+            ThreadUtils.postOnMainThread(() -> {
+                if (maxKhz > 0) {
+                    processor.set(soc, 18,
+                            context.getString(R.string.rr_about_processor_sub, cores, ghz(maxKhz)));
+                }
+                updateStorage(info);
+            });
         });
     }
 
