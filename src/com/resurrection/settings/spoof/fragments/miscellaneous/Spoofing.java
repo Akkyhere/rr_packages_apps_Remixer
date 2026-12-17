@@ -32,6 +32,11 @@ import com.android.settingslib.search.SearchIndexable;
 
 import com.resurrection.settings.spoof.utils.PreferenceUtils;
 
+import java.util.ArrayList;
+import java.util.List;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicInteger;
+
 @SearchIndexable
 public class Spoofing extends SettingsPreferenceFragment implements
         Preference.OnPreferenceChangeListener {
@@ -51,10 +56,10 @@ public class Spoofing extends SettingsPreferenceFragment implements
     private static final String PHOTOS_PACKAGE = "com.google.android.apps.photos";
     private static final String SNAPCHAT_PACKAGE = "com.snapchat.android";
     private static final String VENDING_PACKAGE = "com.android.vending";
+    private static final String GMS_PACKAGE = "com.google.android.gms";
     private static final String WALLET_PACKAGE = "com.google.android.apps.walletnfcrel";
     private static final String MESSAGING_PACKAGE = "com.google.android.apps.messaging";
     private static final String CARRIER_SERVICES_PACKAGE = "com.google.android.ims";
-    private static final String WALLET_RESET_KEY = "spoof_wallet_reset";
 
     private static final int ATTESTATION_MODE_KEYBOX_AND_PIF = 0;
     private static final int ATTESTATION_MODE_PIF_ONLY = 1;
@@ -212,18 +217,73 @@ public class Spoofing extends SettingsPreferenceFragment implements
     private void resetWalletAndRcs() {
         final Context ctx = getContext();
         if (ctx == null) return;
-        // Signal RrSpoofManager in system_server to clear stuck TapAndPay records in GMS.
-        Settings.Secure.putInt(ctx.getContentResolver(), WALLET_RESET_KEY, 0);
+        forceStopPackages(ctx, WALLET_RCS_PACKAGES);
+
         final PackageManager pm = ctx.getPackageManager();
-        for (String pkg : new String[] { WALLET_PACKAGE, MESSAGING_PACKAGE, CARRIER_SERVICES_PACKAGE }) {
+        for (String pkg : new String[] { GMS_PACKAGE, MESSAGING_PACKAGE }) {
+            if (!isPackageInstalled(pm, pkg)) continue;
             try {
                 pm.deleteApplicationCacheFiles(pkg, null);
             } catch (Exception e) {
                 Log.w(TAG, "Cache clear skipped for " + pkg, e);
             }
         }
-        forceStopPackages(ctx, WALLET_RCS_PACKAGES);
-        Toast.makeText(ctx, R.string.spoof_reset_wallet_rcs_done, Toast.LENGTH_SHORT).show();
+
+        final List<String> dataClearTargets = new ArrayList<>();
+        for (String pkg : new String[] { WALLET_PACKAGE, CARRIER_SERVICES_PACKAGE }) {
+            if (isPackageInstalled(pm, pkg)) {
+                dataClearTargets.add(pkg);
+            }
+        }
+
+        if (dataClearTargets.isEmpty()) {
+            forceStopPackages(ctx, WALLET_RCS_PACKAGES);
+            Toast.makeText(ctx, R.string.spoof_reset_wallet_rcs_done, Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        final AtomicInteger remaining = new AtomicInteger(dataClearTargets.size());
+        final AtomicBoolean allSucceeded = new AtomicBoolean(true);
+        final Runnable finish = () -> {
+            if (remaining.decrementAndGet() != 0) return;
+            mHandler.post(() -> {
+                if (!isAdded()) return;
+                forceStopPackages(requireContext(), WALLET_RCS_PACKAGES);
+                Toast.makeText(requireContext(),
+                        allSucceeded.get()
+                                ? R.string.spoof_reset_wallet_rcs_done
+                                : R.string.spoof_reset_wallet_rcs_failed,
+                        Toast.LENGTH_SHORT).show();
+            });
+        };
+
+        for (String pkg : dataClearTargets) {
+            try {
+                pm.clearApplicationUserData(pkg, new IPackageDataObserver.Stub() {
+                    @Override
+                    public void onRemoveCompleted(String packageName, boolean succeeded) {
+                        if (!succeeded) {
+                            allSucceeded.set(false);
+                            Log.w(TAG, "clearApplicationUserData failed for " + packageName);
+                        }
+                        finish.run();
+                    }
+                });
+            } catch (Exception e) {
+                allSucceeded.set(false);
+                Log.e(TAG, "Failed to clear user data for " + pkg, e);
+                finish.run();
+            }
+        }
+    }
+
+    private static boolean isPackageInstalled(PackageManager pm, String pkg) {
+        try {
+            pm.getPackageInfo(pkg, 0);
+            return true;
+        } catch (PackageManager.NameNotFoundException e) {
+            return false;
+        }
     }
 
     private static void forceStopPackages(Context ctx, String[] packages) {

@@ -418,10 +418,11 @@
 <string name="spoof_reset_playstore_done">Play Store data cleared and Play Services restarted</string>
 <string name="spoof_reset_playstore_failed">Failed to clear Play Store data</string>
 <string name="spoof_reset_wallet_rcs_title">Reset Wallet &amp; RCS</string>
-<string name="spoof_reset_wallet_rcs_summary">Clear stuck Wallet attestation and restart Wallet, Messages &amp; Carrier Services</string>
+<string name="spoof_reset_wallet_rcs_summary">Clear Wallet &amp; Carrier Services data, Messages/GMS caches, and restart services</string>
 <string name="spoof_reset_wallet_rcs_dialog_title">Reset Wallet &amp; RCS?</string>
-<string name="spoof_reset_wallet_rcs_dialog_message">This clears stuck tap-to-pay attestation records in Play Services, clears Wallet and Messages caches, and restarts Wallet, Google Messages, Carrier Services, and Play Services. Your SMS/MMS messages are kept intact.</string>
+<string name="spoof_reset_wallet_rcs_dialog_message">This clears Google Wallet and Carrier Services app data, clears Messages and Play Services caches, and restarts Wallet, Google Messages, Carrier Services, and Play Services. Your SMS/MMS messages and Google account cards are kept intact.</string>
 <string name="spoof_reset_wallet_rcs_confirm">Reset Wallet &amp; RCS</string>
-<string name="spoof_reset_wallet_rcs_done">Wallet attestation cleared and RCS/GMS services restarted</string>
+<string name="spoof_reset_wallet_rcs_done">Wallet &amp; RCS reset and Play Services restarted</string>
+<string name="spoof_reset_wallet_rcs_failed">Failed to clear Wallet or Carrier Services data</string>
 <string name="ts_suppressed_pif_only_banner">Suppressed by PIF Only mode</string>
 </resources>
