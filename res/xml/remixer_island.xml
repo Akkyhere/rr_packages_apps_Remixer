@@ -93,6 +93,11 @@
         android:dependency="rr_island">
         <com.resurrection.settings.island.IslandLookPreference
             android:key="island_look" />
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_island_album_tint"
+            android:title="@string/island_album_tint"
+            android:summary="@string/island_album_tint_summary"
+            android:defaultValue="false" />
         <com.resurrection.settings.preferences.SystemSettingListPreference
             android:key="rr_island_surface"
             android:title="@string/island_surface"
@@ -287,6 +292,16 @@
         android:key="island_extras_category"
         android:title="@string/island_extras"
         android:dependency="rr_island">
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_island_card_app"
+            android:title="@string/island_card_app"
+            android:summary="@string/island_card_app_summary"
+            android:defaultValue="true" />
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_island_queue"
+            android:title="@string/island_queue"
+            android:summary="@string/island_queue_summary"
+            android:defaultValue="true" />
         <lineageos.preference.SystemSettingSwitchPreference
             android:key="rr_island_music_art_blur"
             android:title="@string/island_music_art_blur"

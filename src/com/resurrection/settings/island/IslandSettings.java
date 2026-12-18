@@ -52,6 +52,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
     private static final String SPECTRUM_COLOR = "rr_island_spectrum_color";
     private static final String FEEL = "rr_island_feel";
     private static final String DISMISS_STYLE = "rr_island_dismiss_style";
+    private static final String ALBUM_TINT = "rr_island_album_tint";
     private static final String PHOTO_FIRST = "rr_island_photo_first";
     private static final String PILL = "rr_island_pill";
     private static final String THICKNESS = "rr_island_thickness";
@@ -73,7 +74,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
             CALM_BARS, PHOTO_FIRST, PILL, THICKNESS, LENS, OFFSET_Y,
             SURFACE, RIM_STRENGTH, SWEEP_GLOW, SWEEP_COLOR, SWEEP_STYLE,
             RING, RING_STYLE, RING_WIDTH, RING_GAP,
-            BARS, SPECTRUM_STYLE, SPECTRUM_COLOR, FEEL};
+            BARS, SPECTRUM_STYLE, SPECTRUM_COLOR, FEEL, ALBUM_TINT};
     /** The sample menu's first id, for all of them; each sample follows in order. */
     private static final int MENU_ALL = 1;
     private static final int STAGE_RIPPLE = 0x33FFFFFF;
@@ -204,12 +205,15 @@ public class IslandSettings extends SettingsPreferenceFragment {
         if (timeout != null) {
             timeout.setEnabled(islandOn && !keepExpanded);
         }
+        final int surface = get(SURFACE, IslandRenderer.SURFACE_GLASS);
+        findPreference(ALBUM_TINT).setEnabled(surface != IslandRenderer.SURFACE_AMOLED);
         if (mPreview == null) {
             return;
         }
         mPreview.setLook(mLook.getLook());
         mPreview.setRim(mLook.getRim());
-        mPreview.setSurface(get(SURFACE, IslandRenderer.SURFACE_GLASS));
+        mPreview.setSurface(surface);
+        mPreview.setAlbumTint(get(ALBUM_TINT, 0) != 0);
         mPreview.setRimStrength(get(RIM_STRENGTH, 100));
         mPreview.setSweepGlow(get(SWEEP_GLOW, 1) != 0);
         mPreview.setSweepColor(get(SWEEP_COLOR, 0));

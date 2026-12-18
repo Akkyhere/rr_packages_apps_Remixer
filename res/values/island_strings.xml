@@ -26,9 +26,12 @@
     <string name="island_battery_ring_gap">Gap from the camera</string>
     <string name="island_look">Look</string>
     <string name="island_rim">Rim colour</string>
+    <string name="island_rim_prism">Prism</string>
     <string name="island_apply">Apply</string>
     <string name="island_applied">Applied</string>
     <string name="island_sweep">Sweep</string>
+    <string name="island_album_tint">Tint with the album</string>
+    <string name="island_album_tint_summary">Glass and Monet take the cover\'s colour</string>
     <string name="island_surface">Surface</string>
     <string name="island_rim_strength">Rim glow strength</string>
     <string name="island_rim_strength_summary">Outline intensity around the pill and open card</string>
@@ -78,6 +81,10 @@
     <string name="island_all_popups">All pop-up notifications</string>
     <string name="island_all_popups_summary">Route heads-up alerts into the island using the safe filter</string>
     <string name="island_extras">Card extras</string>
+    <string name="island_card_app">App name beside the camera</string>
+    <string name="island_card_app_summary">And the time, on messages</string>
+    <string name="island_queue">Up next</string>
+    <string name="island_queue_summary">When the player shares its queue</string>
     <string name="island_music_art_blur">Blurred album backdrop</string>
     <string name="island_music_art_blur_summary">Soft cover art tint behind the Music card</string>
     <string name="island_charging_persistent">Keep while charging</string>
@@ -98,7 +105,7 @@
         <item>Neon</item>
         <item>Ghost</item>
     </string-array>
-    <!-- rr_island_rim 0 to 3 -->
+    <!-- rr_island_rim 0 to 3; 4 is island_rim_prism -->
     <string-array name="island_rims">
         <item>Activity</item>
         <item>Accent</item>

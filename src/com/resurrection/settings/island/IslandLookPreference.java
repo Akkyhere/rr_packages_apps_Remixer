@@ -25,9 +25,11 @@ import androidx.preference.PreferenceViewHolder;
 
 import com.android.settings.R;
 import com.android.systemui.rr.island.render.IslandPreviewView;
+import com.android.systemui.rr.island.render.IslandRenderer;
 
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 import java.util.Random;
 
@@ -36,7 +38,10 @@ import java.util.Random;
  * only play on the stage until Apply writes them.
  */
 public class IslandLookPreference extends Preference {
-    private static final int COUNT = 4;
+    private static final int LOOKS = 4;
+    /** The rims in the order they show. */
+    private static final int[] RIMS = {IslandRenderer.RIM_ACTIVITY, IslandRenderer.RIM_ACCENT,
+            IslandRenderer.RIM_GREY, IslandRenderer.RIM_PRISM, IslandRenderer.RIM_OFF};
 
     private static final String KEY_THICKNESS = "rr_island_thickness";
     private static final String KEY_SURFACE = "rr_island_surface";
@@ -95,7 +100,9 @@ public class IslandLookPreference extends Preference {
         setSelectable(false);
         setPersistent(false);
         mLooks = context.getResources().getTextArray(R.array.island_looks);
-        mRims = context.getResources().getTextArray(R.array.island_rims);
+        mRims = Arrays.copyOf(context.getResources().getTextArray(R.array.island_rims),
+                RIMS.length);
+        mRims[IslandRenderer.RIM_PRISM] = context.getText(R.string.island_rim_prism);
         readApplied();
         mLook = mAppliedLook;
         mRim = mAppliedRim;
@@ -119,8 +126,8 @@ public class IslandLookPreference extends Preference {
         int look;
         int rim;
         do {
-            look = random.nextInt(COUNT);
-            rim = random.nextInt(COUNT);
+            look = random.nextInt(LOOKS);
+            rim = random.nextInt(RIMS.length);
         } while (look == mLook && rim == mRim);
         pick(look, rim);
     }
@@ -174,12 +181,12 @@ public class IslandLookPreference extends Preference {
 
     private void readApplied() {
         final ContentResolver resolver = getContext().getContentResolver();
-        mAppliedLook = valid(Settings.System.getInt(resolver, IslandSettings.LOOK, 0));
-        mAppliedRim = valid(Settings.System.getInt(resolver, IslandSettings.RIM, 0));
+        mAppliedLook = valid(Settings.System.getInt(resolver, IslandSettings.LOOK, 0), LOOKS);
+        mAppliedRim = valid(Settings.System.getInt(resolver, IslandSettings.RIM, 0), RIMS.length);
     }
 
-    private static int valid(int value) {
-        return value >= 0 && value < COUNT ? value : 0;
+    private static int valid(int value, int count) {
+        return value >= 0 && value < count ? value : 0;
     }
 
     private void pick(int look, int rim) {
@@ -258,7 +265,7 @@ public class IslandLookPreference extends Preference {
         final ViewGroup looks = (ViewGroup) holder.findViewById(R.id.island_looks);
         looks.removeAllViews();
         mLookViews.clear();
-        for (int i = 0; i < COUNT; i++) {
+        for (int i = 0; i < LOOKS; i++) {
             final int look = i;
             final View column = ui.deckColumn(context,
                     new IslandLookView(context, ui, look, accent), mLooks[look], look);
@@ -272,9 +279,8 @@ public class IslandLookPreference extends Preference {
         final ViewGroup rims = (ViewGroup) holder.findViewById(R.id.island_rims);
         rims.removeAllViews();
         mRimViews.clear();
-        for (int i = 0; i < COUNT; i++) {
-            final int rim = i;
-            final TextView chip = ui.choiceChip(context, mRims[i]);
+        for (int rim : RIMS) {
+            final TextView chip = ui.choiceChip(context, mRims[rim]);
             chip.setOnClickListener(v -> pick(mLook, rim));
             chip.setEnabled(enabled);
             chip.setAlpha(enabled ? 1f : 0.5f);
@@ -316,7 +322,7 @@ public class IslandLookPreference extends Preference {
             mLookViews.get(i).setSelected(i == mLook);
         }
         for (int i = 0; i < mRimViews.size(); i++) {
-            mRimViews.get(i).setSelected(i == mRim);
+            mRimViews.get(i).setSelected(RIMS[i] == mRim);
         }
         if (mApply != null) {
             final boolean pending = mLook != mAppliedLook || mRim != mAppliedRim;
