@@ -502,7 +502,8 @@ public class HomepageHeaderView extends LinearLayout {
                 : context.getString(btOn ? R.string.rr_homepage_on : R.string.rr_homepage_off));
 
         final boolean dark = isDarkTheme();
-        mDark.bind(dark, context.getString(dark ? R.string.rr_homepage_on : R.string.rr_homepage_off));
+        mDark.bind(dark, context.getString(isPowerSave() ? R.string.rr_homepage_dark_saver
+                : dark ? R.string.rr_homepage_on : R.string.rr_homepage_off));
 
         final boolean saver = isPowerSave();
         mSaver.bind(saver, context.getString(saver ? R.string.rr_homepage_on : R.string.rr_homepage_off));
@@ -701,6 +702,12 @@ public class HomepageHeaderView extends LinearLayout {
     }
 
     private void toggleDarkTheme() {
+        // Battery Saver holds dark theme on, so a tap would change nothing: show the page that
+        // says why instead.
+        if (isPowerSave()) {
+            launch(new Intent(Settings.ACTION_DARK_THEME_SETTINGS));
+            return;
+        }
         final UiModeManager ui = getContext().getSystemService(UiModeManager.class);
         if (ui != null) {
             ui.setNightModeActivated(!isDarkTheme());

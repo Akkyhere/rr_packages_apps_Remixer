@@ -36,6 +36,8 @@
     <string name="rr_homepage_dark_theme">Dark theme</string>
     <string name="rr_homepage_on">On</string>
     <string name="rr_homepage_off">Off</string>
+    <!-- Dark theme tile state while Battery Saver keeps dark theme on -->
+    <string name="rr_homepage_dark_saver">On with Battery Saver</string>
     <string name="rr_homepage_extras">Extra settings</string>
     <string name="rr_homepage_saver">Saver</string>
     <string name="rr_homepage_link"><xliff:g id="label" example="Storage">%1$s</xliff:g> ›</string>
