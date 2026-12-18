@@ -43,6 +43,12 @@ abstract class IslandTileView extends View {
                 mUi.hsl(0.35f, 0.08f), Shader.TileMode.CLAMP);
     }
 
+    /** Takes over the song on the stage. */
+    void refresh() {
+        mTile.setShader(background());
+        invalidate();
+    }
+
     /** Draws once more, in the same frame as the other tiles; 30 times a second at most. */
     final void drawSoon() {
         removeCallbacks(mRedraw);

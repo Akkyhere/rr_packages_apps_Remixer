@@ -14,6 +14,15 @@
         android:defaultValue="true" />
 
     <PreferenceCategory
+        android:key="island_remixes_category"
+        android:title="@string/island_remixes"
+        android:dependency="rr_island">
+        <com.resurrection.settings.island.IslandRemixesPreference
+            android:key="island_remixes"
+            android:entries="@array/island_remix_entries" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="island_size_category"
         android:title="@string/island_size"
         android:dependency="rr_island">

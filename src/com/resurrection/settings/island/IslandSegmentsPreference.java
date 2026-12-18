@@ -70,6 +70,7 @@ public class IslandSegmentsPreference extends Preference {
 
     private void pick(int entry) {
         write(getKey(), mValues[entry]);
+        callChangeListener(mValues[entry]);
         for (int i = 0; i < mSegments.length; i++) {
             mSegments[i].setSelected(i == entry);
         }

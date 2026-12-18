@@ -57,6 +57,7 @@ abstract class IslandDeckPreference extends Preference {
     void pick(int entry) {
         Settings.System.putIntForUser(getContext().getContentResolver(), getKey(), entry,
                 UserHandle.USER_CURRENT);
+        callChangeListener(entry);
         sync();
     }
 
@@ -66,7 +67,7 @@ abstract class IslandDeckPreference extends Preference {
     }
 
     /** Marks the chosen tile in place; no view is rebuilt for a pick. */
-    final void sync() {
+    void sync() {
         final int chosen = chosen();
         for (int i = 0; i < mColumns.length; i++) {
             mColumns[i].setSelected(i == chosen);
@@ -81,7 +82,7 @@ abstract class IslandDeckPreference extends Preference {
     /** Another song is on: the tiles take its cover and colours. */
     void refresh() {
         for (View column : mColumns) {
-            ((ViewGroup) column).getChildAt(0).invalidate();
+            ((IslandTileView) ((ViewGroup) column).getChildAt(0)).refresh();
         }
     }
 

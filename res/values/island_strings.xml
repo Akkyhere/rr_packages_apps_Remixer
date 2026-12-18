@@ -13,6 +13,7 @@
     <string name="island_card_close">Close card</string>
     <string name="island_card_new">2 new</string>
     <string name="island_card_reply">Reply</string>
+    <string name="island_remixes">Remixes</string>
     <string name="island_size">Size and position</string>
     <string name="island_pill">Pill</string>
     <string name="island_pill_summary">How long the island is. 100 is standard</string>
@@ -108,6 +109,17 @@
     <string name="island_hide_landscape">Hide in landscape</string>
     <string name="island_footer">Nothing draws while nothing changes. Timers tick once a second, and only while you can see them.</string>
 
+    <!-- In the order of IslandRemix.ALL -->
+    <string-array name="island_remix_entries">
+        <item>Crimson</item>
+        <item>Liquid</item>
+        <item>Prism</item>
+        <item>Neon</item>
+        <item>Solar</item>
+        <item>Grid</item>
+        <item>Album</item>
+        <item>Pure</item>
+    </string-array>
     <!-- Settings.System rr_island_look 0 to 3 -->
     <string-array name="island_looks">
         <item>Halo</item>

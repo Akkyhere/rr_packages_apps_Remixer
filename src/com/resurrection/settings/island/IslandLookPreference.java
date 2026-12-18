@@ -31,7 +31,6 @@ import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
-import java.util.Random;
 
 /**
  * The Look tile: the four looks drawn by the island's renderer, the rim colours and Apply. Picks
@@ -44,14 +43,12 @@ public class IslandLookPreference extends Preference {
             IslandRenderer.RIM_GREY, IslandRenderer.RIM_PRISM, IslandRenderer.RIM_OFF};
 
     private static final String KEY_THICKNESS = "rr_island_thickness";
-    private static final String KEY_SURFACE = "rr_island_surface";
     private static final String KEY_RIM_STRENGTH = "rr_island_rim_strength";
     private static final String KEY_SWEEP_GLOW = "rr_island_sweep_glow";
     private static final String KEY_SWEEP_COLOR = "rr_island_sweep_color";
     private static final String KEY_SWEEP_STYLE = "rr_island_sweep_style";
 
     private static final Uri URI_THICKNESS = Settings.System.getUriFor(KEY_THICKNESS);
-    private static final Uri URI_SURFACE = Settings.System.getUriFor(KEY_SURFACE);
     private static final Uri URI_RIM_STRENGTH = Settings.System.getUriFor(KEY_RIM_STRENGTH);
     private static final Uri URI_SWEEP_GLOW = Settings.System.getUriFor(KEY_SWEEP_GLOW);
     private static final Uri URI_SWEEP_COLOR = Settings.System.getUriFor(KEY_SWEEP_COLOR);
@@ -121,17 +118,6 @@ public class IslandLookPreference extends Preference {
         mOnPicked = onPicked;
     }
 
-    /** Another look and rim at random; Apply keeps them. */
-    void remix(Random random) {
-        int look;
-        int rim;
-        do {
-            look = random.nextInt(LOOKS);
-            rim = random.nextInt(RIMS.length);
-        } while (look == mLook && rim == mRim);
-        pick(look, rim);
-    }
-
     /** The settings changed: picks nobody touched follow them. */
     void refresh() {
         final boolean untouched = mLook == mAppliedLook && mRim == mAppliedRim;
@@ -152,8 +138,6 @@ public class IslandLookPreference extends Preference {
         }
         final ContentResolver resolver = getContext().getContentResolver();
         resolver.registerContentObserver(URI_THICKNESS, false, mStageObserver,
-                UserHandle.USER_CURRENT);
-        resolver.registerContentObserver(URI_SURFACE, false, mStageObserver,
                 UserHandle.USER_CURRENT);
         resolver.registerContentObserver(URI_RIM_STRENGTH, false, mStageObserver,
                 UserHandle.USER_CURRENT);
@@ -189,7 +173,7 @@ public class IslandLookPreference extends Preference {
         return value >= 0 && value < count ? value : 0;
     }
 
-    private void pick(int look, int rim) {
+    void pick(int look, int rim) {
         mLook = look;
         mRim = rim;
         update();
@@ -227,13 +211,11 @@ public class IslandLookPreference extends Preference {
         }
         final ContentResolver resolver = getContext().getContentResolver();
         final int thickness = Settings.System.getInt(resolver, KEY_THICKNESS, 100);
-        final int surface = Settings.System.getInt(resolver, KEY_SURFACE, 0);
         final int rimStrength = Settings.System.getInt(resolver, KEY_RIM_STRENGTH, 100);
         final boolean sweepGlow = Settings.System.getInt(resolver, KEY_SWEEP_GLOW, 1) != 0;
         final int sweepColor = Settings.System.getInt(resolver, KEY_SWEEP_COLOR, 0);
         final int sweepStyle = Settings.System.getInt(resolver, KEY_SWEEP_STYLE, 1);
         preview.setThickness(thickness);
-        preview.setSurface(surface);
         preview.setRimStrength(rimStrength);
         preview.setSweepGlow(sweepGlow);
         preview.setSweepColor(sweepColor);

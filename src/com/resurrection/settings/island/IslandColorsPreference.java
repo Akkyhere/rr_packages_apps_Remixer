@@ -48,6 +48,7 @@ public class IslandColorsPreference extends Preference {
     private void pick(int color) {
         Settings.System.putIntForUser(getContext().getContentResolver(), getKey(), color,
                 UserHandle.USER_CURRENT);
+        callChangeListener(color);
         sync();
     }
 

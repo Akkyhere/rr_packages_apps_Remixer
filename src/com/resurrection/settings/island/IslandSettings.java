@@ -24,7 +24,9 @@ import android.view.animation.PathInterpolator;
 import android.widget.PopupMenu;
 import android.widget.TextView;
 
+import androidx.preference.ListPreference;
 import androidx.preference.Preference;
+import androidx.preference.TwoStatePreference;
 
 import com.android.internal.logging.nano.MetricsProto.MetricsEvent;
 import com.android.internal.util.catalyxx.GlassSettings;
@@ -52,21 +54,21 @@ public class IslandSettings extends SettingsPreferenceFragment {
     private static final String PRESS_STRETCH = "rr_island_press_stretch";
     private static final String CARD_TIMEOUT = "rr_island_card_timeout";
     static final String CALM_BARS = "rr_island_calm_bars";
-    private static final String BARS = "rr_island_bars";
-    private static final String SPECTRUM_STYLE = "rr_island_spectrum_style";
-    private static final String SPECTRUM_COLOR = "rr_island_spectrum_color";
-    private static final String CARD_SPECTRUM = "rr_island_card_spectrum";
+    static final String BARS = "rr_island_bars";
+    static final String SPECTRUM_STYLE = "rr_island_spectrum_style";
+    static final String SPECTRUM_COLOR = "rr_island_spectrum_color";
+    static final String CARD_SPECTRUM = "rr_island_card_spectrum";
     private static final String CARD_APP = "rr_island_card_app";
     private static final String QUEUE = "rr_island_queue";
-    private static final String FEEL = "rr_island_feel";
-    private static final String DISMISS_STYLE = "rr_island_dismiss_style";
-    private static final String ALBUM_TINT = "rr_island_album_tint";
+    static final String FEEL = "rr_island_feel";
+    static final String DISMISS_STYLE = "rr_island_dismiss_style";
+    static final String ALBUM_TINT = "rr_island_album_tint";
     private static final String PHOTO_FIRST = "rr_island_photo_first";
     private static final String PILL = "rr_island_pill";
     private static final String THICKNESS = "rr_island_thickness";
     private static final String LENS = "rr_island_lens";
     private static final String OFFSET_Y = "rr_island_offset_y";
-    private static final String SURFACE = "rr_island_surface";
+    static final String SURFACE = "rr_island_surface";
     private static final String RIM_STRENGTH = "rr_island_rim_strength";
     private static final String SWEEP_GLOW = "rr_island_sweep_glow";
     private static final String SWEEP_COLOR = "rr_island_sweep_color";
@@ -100,6 +102,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
         @Override
         public void onChange(boolean selfChange, Uri uri) {
             mLook.refresh();
+            syncRows();
             updateStage();
             if (MUSIC_KEYS.contains(uri.getLastPathSegment())) {
                 mPreview.play();
@@ -116,13 +119,16 @@ public class IslandSettings extends SettingsPreferenceFragment {
 
         @Override
         public void onSongChanged() {
+            mRemixes.refresh();
             mSpectrum.refresh();
             mColors.sync();
             mDismiss.refresh();
         }
     };
+    private IslandRemixesPreference mRemixes;
     private IslandLookPreference mLook;
     private IslandRingStylePreference mRingStyle;
+    private IslandBarsPreference mBars;
     private IslandSpectrumPreference mSpectrum;
     private IslandColorsPreference mColors;
     private IslandFeelPreference mFeel;
@@ -143,11 +149,26 @@ public class IslandSettings extends SettingsPreferenceFragment {
         addPreferencesFromResource(R.xml.remixer_island);
         mLook = findPreference("island_look");
         mLook.setOnPicked(this::updateStage);
+        mRemixes = findPreference("island_remixes");
+        mRemixes.setLook(mLook);
         mRingStyle = findPreference(RING_STYLE);
+        mBars = findPreference(BARS);
         mSpectrum = findPreference(SPECTRUM_STYLE);
         mColors = findPreference(SPECTRUM_COLOR);
         mFeel = findPreference(FEEL);
         mDismiss = findPreference(DISMISS_STYLE);
+        for (Preference row : new Preference[] {mBars, mSpectrum, mColors, mFeel, mDismiss,
+                findPreference(SURFACE), findPreference(ALBUM_TINT),
+                findPreference(CARD_SPECTRUM)}) {
+            row.setOnPreferenceChangeListener((preference, value) -> {
+                // Switches and lists only save once this returns.
+                getListView().post(() -> {
+                    mRemixes.drop(preference.getKey());
+                    updateStage();
+                });
+                return true;
+            });
+        }
         final SystemSettingSeekBarPreference offset = findPreference(OFFSET_Y);
         final int[] range = IslandLens.offsetRange(getContext());
         offset.setVisible(range[0] < range[1]);
@@ -180,6 +201,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mPreview.setAccent(context.getColor(android.R.color.system_accent1_400));
         mSampleNames = getResources().getStringArray(R.array.island_samples);
         mPreview.setOnSampleChangeListener(this::showSample);
+        mRemixes.setStage(mPreview);
         mSpectrum.setStage(mPreview);
         mColors.setStage(mPreview);
         mFeel.setStage(mPreview);
@@ -188,7 +210,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
         final TextView remix = header.findViewById(R.id.island_remix);
         remix.setTextColor(ui.onAccent);
         setUpPill(ui, remix, ui.accent);
-        remix.setOnClickListener(v -> mLook.remix(mRandom));
+        remix.setOnClickListener(v -> mRemixes.remix(mRandom));
         mSample = header.findViewById(R.id.island_sample);
         setUpPill(ui, mSample, DARK_PILL);
         mSample.setOnClickListener(this::pickSample);
@@ -306,7 +328,23 @@ public class IslandSettings extends SettingsPreferenceFragment {
         super.onStop();
     }
 
-    /** Plays the picked look and rim, and the switches that change what the island does. */
+    /** The rows a Remix fills in show what's set. */
+    private void syncRows() {
+        mBars.sync();
+        mSpectrum.sync();
+        mColors.sync();
+        mFeel.sync();
+        mDismiss.sync();
+        final ContentResolver resolver = getContentResolver();
+        this.<ListPreference>findPreference(SURFACE).setValue(
+                String.valueOf(Settings.System.getInt(resolver, SURFACE, 0)));
+        for (String key : new String[] {ALBUM_TINT, CARD_SPECTRUM}) {
+            this.<TwoStatePreference>findPreference(key).setChecked(
+                    Settings.System.getInt(resolver, key, 0) != 0);
+        }
+    }
+
+    /** Plays what's picked, and the switches that change what the island does. */
     private void updateStage() {
         final int ring = get(RING, IslandRenderer.BATTERY_OFF);
         final int width = get(RING_WIDTH, IslandRenderer.BATTERY_WIDTH_DEFAULT);
@@ -359,10 +397,11 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mPreview.setOffset(get(OFFSET_Y, 0));
         mPreview.setBatteryRing(ring, get(RING_STYLE, IslandRenderer.BATTERY_LEVEL), width, gap);
         mPreview.setAlpha(islandOn ? 1f : 0.4f);
+        mRemixes.sync();
     }
 
     private int get(String key, int def) {
-        return Settings.System.getInt(getContentResolver(), key, def);
+        return mRemixes.value(key, def);
     }
 
     private void showSample(int sample) {
