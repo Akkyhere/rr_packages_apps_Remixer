@@ -25,6 +25,8 @@
     <string name="nightstand_brightness_summary">How bright the always-on display may get while Nightstand is on</string>
     <string name="nightstand_face">Clock face</string>
     <string name="nightstand_face_keep">Keep the current face</string>
+    <!-- Clock face row summary while the lock screen uses the system clock, which Nightstand can't swap -->
+    <string name="nightstand_face_system">Pick a custom lock screen clock first; Nightstand keeps the system clock</string>
     <string name="nightstand_style">Nightstand style</string>
     <string-array name="nightstand_style_entries">
         <item>Classic</item>

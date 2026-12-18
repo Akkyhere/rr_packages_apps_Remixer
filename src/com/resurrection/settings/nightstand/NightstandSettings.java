@@ -33,6 +33,7 @@ public class NightstandSettings extends SettingsPreferenceFragment {
     static final String KEY_FROM = "rr_nightstand_from";
     static final String KEY_TO = "rr_nightstand_to";
     static final String KEY_FACE = "rr_nightstand_face";
+    private static final String KEY_PREV_FACE = "rr_nightstand_prev_face";
     static final String KEY_STYLE = "rr_nightstand_style";
     static final String KEY_MOTTO = "rr_nightstand_motto";
     static final String DEFAULT_MOTTO = "RESURRECTED REMIX";
@@ -63,6 +64,7 @@ public class NightstandSettings extends SettingsPreferenceFragment {
         face.setEntries(entries);
         face.setEntryValues(values);
         if (face.getValue() == null) face.setValue("-1");
+        updateFaceRow();
 
         mMotto = findPreference(KEY_MOTTO);
         if (mMotto != null) {
@@ -136,7 +138,24 @@ public class NightstandSettings extends SettingsPreferenceFragment {
     public void onResume() {
         super.onResume();
         updateMottoSummary();
+        updateFaceRow();
         if (mPreview != null) mPreview.refresh();
+    }
+
+    /**
+     * Nightstand swaps faces only between two custom ones, so the picker does nothing over the
+     * system clock: say so. While it runs, the user's own face is the one it saved.
+     */
+    private void updateFaceRow() {
+        ListPreference face = findPreference(KEY_FACE);
+        if (face == null) return;
+        int saved = Settings.System.getIntForUser(getContentResolver(), KEY_PREV_FACE, -1,
+                UserHandle.USER_CURRENT);
+        int own = saved > 0 ? saved : Settings.Secure.getIntForUser(getContentResolver(),
+                Settings.Secure.LOCK_SCREEN_CUSTOM_CLOCK_STYLE, 0, UserHandle.USER_CURRENT);
+        boolean custom = own > 0;
+        face.setEnabled(custom);
+        face.setSummary(custom ? "%s" : getString(R.string.nightstand_face_system));
     }
 
     /** A time of day kept as minutes since midnight. */
