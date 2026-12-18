@@ -13,10 +13,13 @@ import android.content.IntentFilter;
 import android.content.res.ColorStateList;
 import android.os.BatteryManager;
 import android.os.Build;
+import android.os.Environment;
+import android.os.FileUtils;
 import android.os.storage.StorageManager;
 import android.text.format.Formatter;
 import android.util.AttributeSet;
 import android.util.DisplayMetrics;
+import android.util.Log;
 import android.view.Display;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -31,6 +34,7 @@ import com.android.settingslib.deviceinfo.StorageManagerVolumeProvider;
 import com.android.settingslib.utils.ThreadUtils;
 
 import java.io.BufferedReader;
+import java.io.File;
 import java.io.FileReader;
 import java.io.IOException;
 import java.text.NumberFormat;
@@ -39,6 +43,8 @@ import java.util.Map;
 
 /** The About phone hardware grid: processor, memory, storage, display, battery and kernel. */
 public class AboutSpecsView extends LinearLayout {
+
+    private static final String TAG = "AboutSpecsView";
 
     private static final long GB = 1000L * 1000 * 1000;
     private static final long GIB = 1024L * 1024 * 1024;
@@ -99,9 +105,7 @@ public class AboutSpecsView extends LinearLayout {
         mStorage.set(" ", 28, " ");
         ThreadUtils.postOnBackgroundThread(() -> {
             long maxKhz = maxCpuKhz(cores);
-            PrivateStorageInfo info = PrivateStorageInfo.getPrivateStorageInfo(
-                    new StorageManagerVolumeProvider(
-                            context.getSystemService(StorageManager.class)));
+            PrivateStorageInfo info = storageInfo(context);
             ThreadUtils.postOnMainThread(() -> {
                 if (maxKhz > 0) {
                     processor.set(soc, 18,
@@ -238,6 +242,22 @@ public class AboutSpecsView extends LinearLayout {
             }
         }
         return Math.round((double) info.totalMem / GIB);
+    }
+
+    /**
+     * Over 512 GB the total comes from vold's read of the block device, and anything that
+     * throws here would leave the tile blank: measure /data then.
+     */
+    private static PrivateStorageInfo storageInfo(Context context) {
+        try {
+            return PrivateStorageInfo.getPrivateStorageInfo(new StorageManagerVolumeProvider(
+                    context.getSystemService(StorageManager.class)));
+        } catch (RuntimeException e) {
+            Log.w(TAG, "Storage size unavailable, measuring /data", e);
+            File data = Environment.getDataDirectory();
+            return new PrivateStorageInfo(data.getUsableSpace(), FileUtils.roundStorageSize(
+                    data.getTotalSpace() + Environment.getRootDirectory().getTotalSpace()));
+        }
     }
 
     private static long maxCpuKhz(int cores) {
