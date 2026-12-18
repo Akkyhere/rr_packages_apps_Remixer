@@ -42,6 +42,11 @@
     <string name="island_card_spectrum_summary">Stands on the seek line</string>
     <string name="island_motion">Motion and gestures</string>
     <string name="island_motion_summary">When you go home from its app</string>
+    <string name="island_feel">Spring feel</string>
+    <string name="island_feel_span"><xliff:g id="seconds" example="0.62">%1$s</xliff:g> s</string>
+    <string name="island_dismiss">When you send a card off</string>
+    <string name="island_swipe_clears">Swipe also clears</string>
+    <string name="island_swipe_clears_summary">Takes the notification out of the shade too</string>
     <string name="island_duo">Duo</string>
     <string name="island_duo_summary">A second activity splits off as a bubble</string>
     <string name="island_stack_swipe">Stack swipe</string>
@@ -172,6 +177,28 @@
         <item>Lift</item>
         <item>Absorb</item>
         <item>Off</item>
+    </string-array>
+    <!-- rr_island_feel 0 to 3, and what each does -->
+    <string-array name="island_feel_entries">
+        <item>RR</item>
+        <item>Bouncy</item>
+        <item>Smooth</item>
+        <item>Snappy</item>
+    </string-array>
+    <string-array name="island_feel_notes">
+        <item>RR\'s own spring. Barely passes its mark.</item>
+        <item>Goes 6% past and settles back.</item>
+        <item>No bounce at all.</item>
+        <item>Lands in about two thirds of the time.</item>
+    </string-array>
+    <!-- rr_island_dismiss_style 0 to 5 -->
+    <string-array name="island_dismiss_entries">
+        <item>Throw</item>
+        <item>Camera</item>
+        <item>Flip</item>
+        <item>Vortex</item>
+        <item>Vapor</item>
+        <item>Bounce</item>
     </string-array>
     <!-- rr_island_card_swipe 0 to 2 -->
     <string-array name="island_card_swipe_entries">

@@ -144,10 +144,23 @@
         android:key="island_motion_category"
         android:title="@string/island_motion"
         android:dependency="rr_island">
+        <com.resurrection.settings.island.IslandFeelPreference
+            android:key="rr_island_feel"
+            android:title="@string/island_feel"
+            android:entries="@array/island_feel_entries" />
         <com.resurrection.settings.island.IslandSegmentsPreference
             android:key="rr_island_motion"
             android:summary="@string/island_motion_summary"
             android:entries="@array/island_motions" />
+        <com.resurrection.settings.island.IslandDismissPreference
+            android:key="rr_island_dismiss_style"
+            android:title="@string/island_dismiss"
+            android:entries="@array/island_dismiss_entries" />
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_island_swipe_clears"
+            android:title="@string/island_swipe_clears"
+            android:summary="@string/island_swipe_clears_summary"
+            android:defaultValue="false" />
         <lineageos.preference.SystemSettingSwitchPreference
             android:key="rr_island_duo"
             android:title="@string/island_duo"

@@ -50,6 +50,8 @@ public class IslandSettings extends SettingsPreferenceFragment {
     private static final String BARS = "rr_island_bars";
     private static final String SPECTRUM_STYLE = "rr_island_spectrum_style";
     private static final String SPECTRUM_COLOR = "rr_island_spectrum_color";
+    private static final String FEEL = "rr_island_feel";
+    private static final String DISMISS_STYLE = "rr_island_dismiss_style";
     private static final String PHOTO_FIRST = "rr_island_photo_first";
     private static final String PILL = "rr_island_pill";
     private static final String THICKNESS = "rr_island_thickness";
@@ -71,7 +73,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
             CALM_BARS, PHOTO_FIRST, PILL, THICKNESS, LENS, OFFSET_Y,
             SURFACE, RIM_STRENGTH, SWEEP_GLOW, SWEEP_COLOR, SWEEP_STYLE,
             RING, RING_STYLE, RING_WIDTH, RING_GAP,
-            BARS, SPECTRUM_STYLE, SPECTRUM_COLOR};
+            BARS, SPECTRUM_STYLE, SPECTRUM_COLOR, FEEL};
     /** The sample menu's first id, for all of them; each sample follows in order. */
     private static final int MENU_ALL = 1;
     private static final int STAGE_RIPPLE = 0x33FFFFFF;
@@ -89,6 +91,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
     private IslandRingStylePreference mRingStyle;
     private IslandSpectrumPreference mSpectrum;
     private IslandColorsPreference mColors;
+    private IslandDismissPreference mDismiss;
     private IslandPreviewView mPreview;
     private TextView mSample;
     private String[] mSampleNames;
@@ -103,6 +106,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mRingStyle = findPreference(RING_STYLE);
         mSpectrum = findPreference(SPECTRUM_STYLE);
         mColors = findPreference(SPECTRUM_COLOR);
+        mDismiss = findPreference(DISMISS_STYLE);
         final SystemSettingSeekBarPreference offset = findPreference(OFFSET_Y);
         final int[] range = IslandLens.offsetRange(getContext());
         offset.setVisible(range[0] < range[1]);
@@ -136,6 +140,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mPreview.setOnSampleChangeListener(this::showSample);
         mSpectrum.setStage(mPreview);
         mColors.setStage(mPreview);
+        mDismiss.setStage(mPreview);
 
         final TextView remix = header.findViewById(R.id.island_remix);
         remix.setTypeface(Typeface.create(Typeface.DEFAULT, 700, false));
@@ -221,6 +226,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
         final int color = get(SPECTRUM_COLOR, SpectrumPalette.ALBUM);
         mPreview.setSpectrum(get(SPECTRUM_STYLE, IslandSpectrum.BARS), color);
         mSpectrum.setColor(color);
+        mPreview.setFeel(get(FEEL, 0));
         mPreview.setPhotoFirst(get(PHOTO_FIRST, 1) != 0);
         mPreview.setSize(get(PILL, 100), get(LENS, 100));
         mPreview.setThickness(get(THICKNESS, 100));
