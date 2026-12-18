@@ -71,6 +71,12 @@
     <string name="island_sweep_events">Sweep triggers</string>
     <string name="island_shows">What shows</string>
     <string name="island_shows_ringer">Ringer</string>
+    <string name="island_apps">Apps that never show</string>
+    <string name="island_apps_none">None</string>
+    <plurals name="island_apps_hidden">
+        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> hidden</item>
+        <item quantity="other"><xliff:g id="count" example="3">%1$d</xliff:g> hidden</item>
+    </plurals>
     <string name="island_calls_messages">Calls and messages</string>
     <string name="island_photo_first">Photo first</string>
     <string name="island_photo_first_summary">A caller\'s or sender\'s photo for 3 s, then the app icon</string>

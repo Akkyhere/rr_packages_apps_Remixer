@@ -260,6 +260,9 @@
         android:dependency="rr_island">
         <com.resurrection.settings.island.IslandShowsPreference
             android:key="rr_island_hidden" />
+        <com.resurrection.settings.island.IslandAppsPreference
+            android:key="rr_island_blocked"
+            android:title="@string/island_apps" />
     </PreferenceCategory>
 
     <PreferenceCategory

@@ -53,9 +53,9 @@ public class IslandShowsPreference extends Preference {
     }
 
     /** Comma-separated ids as written, unknown ones kept for future System UI additions. */
-    private Set<String> readIds(String key) {
-        final String value = Settings.System.getStringForUser(getContext().getContentResolver(),
-                key, UserHandle.USER_CURRENT);
+    static Set<String> readIds(Context context, String key) {
+        final String value = Settings.System.getStringForUser(context.getContentResolver(), key,
+                UserHandle.USER_CURRENT);
         final Set<String> ids = new LinkedHashSet<>();
         if (value != null) {
             for (String id : value.split(",")) {
@@ -71,7 +71,7 @@ public class IslandShowsPreference extends Preference {
     private void toggle(String id, TextView chip) {
         final boolean optIn = OPTIN_IDS.contains(id);
         final String key = optIn ? KEY_OPTIN : getKey();
-        final Set<String> ids = readIds(key);
+        final Set<String> ids = readIds(getContext(), key);
         if (!ids.remove(id)) {
             ids.add(id);
         }
@@ -88,8 +88,8 @@ public class IslandShowsPreference extends Preference {
         final boolean enabled = isEnabled();
         final ViewGroup chips = (ViewGroup) holder.findViewById(R.id.island_chips);
         chips.removeAllViews();
-        final Set<String> hidden = readIds(getKey());
-        final Set<String> optIn = readIds(KEY_OPTIN);
+        final Set<String> hidden = readIds(context, getKey());
+        final Set<String> optIn = readIds(context, KEY_OPTIN);
         for (int i = 0; i < IDS.length; i++) {
             final String id = IDS[i];
             if (!mTorch && id.equals("flashlight")) {
