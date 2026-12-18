@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Oordopjes in het eiland houden</string>
     <string name="island_buds_persistent_summary">Uit toont kort een verbindingsmelding; aan blijft zolang verbonden</string>
     <string name="island_battery">"Batterij"</string>
-    <string name="island_calm_bars">Rustige balken</string>
-    <string name="island_calm_bars_summary">Muziekbalken blijven stil in de albumkleur</string>
     <string name="island_hide_fullscreen">Verbergen in volledig scherm-apps</string>
     <string name="island_hide_fullscreen_summary">Games en video gebruiken het hele scherm</string>
     <string name="island_fullscreen_mode">Gedrag bij volledig scherm</string>

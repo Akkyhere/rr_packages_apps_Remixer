@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Құлаққаптар аралда қалсын</string>
     <string name="island_buds_persistent_summary">Өшірулі кезде қысқа қосылу хабары көрсетіледі; қосулы кезде қосылған күйде қалады</string>
     <string name="island_battery">"Батарея"</string>
-    <string name="island_calm_bars">Тыныш жолақтар</string>
-    <string name="island_calm_bars_summary">Музыка жолақтары альбом түсінде қозғалмай тұрады</string>
     <string name="island_hide_fullscreen">Толық экрандағы қолданбаларда жасыру</string>
     <string name="island_hide_fullscreen_summary">Ойындар мен бейне бүкіл экранды алады</string>
     <string name="island_fullscreen_mode">Толық экран әрекеті</string>

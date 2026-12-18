@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">ကျွန်းတွင် နားကြပ်ကို ထားရန်</string>
     <string name="island_buds_persistent_summary">ပိတ်ထားလျှင် ချိတ်ဆက်မှု အသိပေးချက်တိုသာ ပြမည်၊ ဖွင့်ထားလျှင် ချိတ်ဆက်စဉ် ဆက်ရှိနေမည်</string>
     <string name="island_battery">"ဘက်ထရီ"</string>
-    <string name="island_calm_bars">တည်ငြိမ်သော ဘားများ</string>
-    <string name="island_calm_bars_summary">Music ဘားများသည် အယ်လ်ဘမ်အရောင်ဖြင့် မလှုပ်ဘဲ ရပ်နေသည်</string>
     <string name="island_hide_fullscreen">မျက်နှာပြင်အပြည့် အက်ပ်များတွင် ဖျောက်ရန်</string>
     <string name="island_hide_fullscreen_summary">ဂိမ်းနှင့် ဗီဒီယိုများက မျက်နှာပြင်တစ်ခုလုံးကို ထားသည်</string>
     <string name="island_fullscreen_mode">မျက်နှာပြင်အပြည့် အပြုအမူ</string>

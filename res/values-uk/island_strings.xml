@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Зберігати навушники в острівці</string>
     <string name="island_buds_persistent_summary">Вимк.: короткочасне сповіщення про підключення; увімк.: залишається, доки підключено</string>
     <string name="island_battery">"Акумулятор"</string>
-    <string name="island_calm_bars">Спокійні смужки</string>
-    <string name="island_calm_bars_summary">Смужки музики не рухаються і мають колір альбому</string>
     <string name="island_hide_fullscreen">Приховувати в повноекранних програмах</string>
     <string name="island_hide_fullscreen_summary">Ігри та відео займають весь екран</string>
     <string name="island_fullscreen_mode">Поведінка в повноекранному режимі</string>

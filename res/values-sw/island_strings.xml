@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Weka vifaa vya masikioni kwenye kisiwa</string>
     <string name="island_buds_persistent_summary">Ikiwa imezimwa, huonyesha ujumbe mfupi wa kuunganishwa; ikiwashwa, hubaki wakati umeunganishwa</string>
     <string name="island_battery">"Betri"</string>
-    <string name="island_calm_bars">Pau tulivu</string>
-    <string name="island_calm_bars_summary">Pau za muziki hazisogei kwa rangi ya albamu</string>
     <string name="island_hide_fullscreen">Ficha kwenye programu za skrini nzima</string>
     <string name="island_hide_fullscreen_summary">Michezo na video huhifadhi skrini nzima</string>
     <string name="island_fullscreen_mode">Tabia ya skrini nzima</string>

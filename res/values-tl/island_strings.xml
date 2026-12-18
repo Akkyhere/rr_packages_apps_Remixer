@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Panatilihin ang earbuds sa island</string>
     <string name="island_buds_persistent_summary">Naka-off: maikling toast ng koneksyon ang lalabas; naka-on: mananatili habang nakakonekta</string>
     <string name="island_battery">"Baterya"</string>
-    <string name="island_calm_bars">Kalmadong bar</string>
-    <string name="island_calm_bars_summary">Hindi gumagalaw ang music bar at may kulay ng album</string>
     <string name="island_hide_fullscreen">Itago sa fullscreen na app</string>
     <string name="island_hide_fullscreen_summary">Pinapanatili ng laro at video ang buong screen</string>
     <string name="island_fullscreen_mode">Kilos sa fullscreen</string>

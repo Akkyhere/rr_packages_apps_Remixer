@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">イヤホンをアイランドに保持</string>
     <string name="island_buds_persistent_summary">オフの場合は短い接続通知を表示し、オンの場合は接続中ずっと表示します</string>
     <string name="island_battery">"バッテリー"</string>
-    <string name="island_calm_bars">落ち着いたバー</string>
-    <string name="island_calm_bars_summary">ミュージックのバーがアルバムの色で動かずに表示されます</string>
     <string name="island_hide_fullscreen">全画面アプリで非表示</string>
     <string name="island_hide_fullscreen_summary">ゲームや動画では画面全体を使用します</string>
     <string name="island_fullscreen_mode">全画面時の動作</string>

@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Ohrhörer in der Insel behalten</string>
     <string name="island_buds_persistent_summary">Aus zeigt eine kurze Verbindungsmeldung; an bleibt, solange verbunden</string>
     <string name="island_battery">"Akku"</string>
-    <string name="island_calm_bars">Ruhige Balken</string>
-    <string name="island_calm_bars_summary">Die Musikbalken bleiben in der Albumfarbe ruhig stehen</string>
     <string name="island_hide_fullscreen">In Vollbild-Apps ausblenden</string>
     <string name="island_hide_fullscreen_summary">Spiele und Videos nutzen den ganzen Bildschirm</string>
     <string name="island_fullscreen_mode">Verhalten im Vollbild</string>

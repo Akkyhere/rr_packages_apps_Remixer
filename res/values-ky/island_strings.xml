@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Гарнитураны островокто сактоо</string>
     <string name="island_buds_persistent_summary">Өчүк болсо, кыска туташуу билдирүүсү көрүнөт; күйүк болсо, туташкан учурда калат</string>
     <string name="island_battery">"Батарея"</string>
-    <string name="island_calm_bars">Тынч тилкелер</string>
-    <string name="island_calm_bars_summary">Музыка тилкелери альбом түсүндө кыймылсыз турат</string>
     <string name="island_hide_fullscreen">Толук экрандагы колдонмолордо жашыруу</string>
     <string name="island_hide_fullscreen_summary">Оюндар жана видеолор бүтүн экранды сактайт</string>
     <string name="island_fullscreen_mode">Толук экрандын жүрүм-туруму</string>

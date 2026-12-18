@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Laikyti ausines saloje</string>
     <string name="island_buds_persistent_summary">Išjungta: rodomas trumpas prijungimo pranešimas; įjungta: lieka, kol prijungta</string>
     <string name="island_battery">"Akumuliatorius"</string>
-    <string name="island_calm_bars">Ramios juostos</string>
-    <string name="island_calm_bars_summary">Muzikos juostos stovi vietoje albumo spalva</string>
     <string name="island_hide_fullscreen">Slėpti pilno ekrano programose</string>
     <string name="island_hide_fullscreen_summary">Žaidimai ir vaizdo įrašai užima visą ekraną</string>
     <string name="island_fullscreen_mode">Pilno ekrano elgsena</string>

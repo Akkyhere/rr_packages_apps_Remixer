@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">ಇಯರ್‌ಬಡ್‌ಗಳನ್ನು ಐಲ್ಯಾಂಡ್‌ನಲ್ಲಿ ಇಡಿ</string>
     <string name="island_buds_persistent_summary">ಆಫ್ ಆಗಿದ್ದರೆ ಸಣ್ಣ ಸಂಪರ್ಕ ಸಂದೇಶ; ಆನ್ ಆಗಿದ್ದರೆ ಸಂಪರ್ಕವಿರುವವರೆಗೆ ಉಳಿಯುತ್ತದೆ</string>
     <string name="island_battery">"ಬ್ಯಾಟರಿ"</string>
-    <string name="island_calm_bars">ಶಾಂತ ಬಾರ್‌ಗಳು</string>
-    <string name="island_calm_bars_summary">ಸಂಗೀತ ಬಾರ್‌ಗಳು ಆಲ್ಬಂ ಬಣ್ಣದಲ್ಲಿ ಚಲಿಸದೆ ನಿಲ್ಲುತ್ತವೆ</string>
     <string name="island_hide_fullscreen">ಪೂರ್ಣ ಪರದೆ ಆ್ಯಪ್‌ಗಳಲ್ಲಿ ಮರೆಮಾಡಿ</string>
     <string name="island_hide_fullscreen_summary">ಗೇಮ್‌ಗಳು ಮತ್ತು ವಿಡಿಯೋ ಪೂರ್ಣ ಸ್ಕ್ರೀನ್ ಉಳಿಸಿಕೊಳ್ಳುತ್ತವೆ</string>
     <string name="island_fullscreen_mode">ಪೂರ್ಣ ಪರದೆಯ ವರ್ತನೆ</string>

@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Kulaklıkları adada tut</string>
     <string name="island_buds_persistent_summary">Kapalıyken kısa bağlantı bildirimi gösterilir; açıkken bağlı kaldığı sürece görünür kalır</string>
     <string name="island_battery">"Pil"</string>
-    <string name="island_calm_bars">Sakin çubuklar</string>
-    <string name="island_calm_bars_summary">Müzik çubukları albüm renginde hareketsiz kalır</string>
     <string name="island_hide_fullscreen">Tam ekran uygulamalarda gizle</string>
     <string name="island_hide_fullscreen_summary">Oyunlar ve videolar tüm ekranı kullanır</string>
     <string name="island_fullscreen_mode">Tam ekran davranışı</string>

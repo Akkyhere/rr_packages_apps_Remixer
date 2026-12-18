@@ -41,9 +41,18 @@ public class IslandSegmentsPreference extends Preference {
         }
     }
 
+    int read(String key, int def) {
+        return Settings.System.getIntForUser(getContext().getContentResolver(), key, def,
+                UserHandle.USER_CURRENT);
+    }
+
+    void write(String key, int value) {
+        Settings.System.putIntForUser(getContext().getContentResolver(), key, value,
+                UserHandle.USER_CURRENT);
+    }
+
     private int value() {
-        final int value = Settings.System.getIntForUser(getContext().getContentResolver(),
-                getKey(), mValues[0], UserHandle.USER_CURRENT);
+        final int value = read(getKey(), mValues[0]);
         for (int i = 0; i < mValues.length; i++) {
             if (mValues[i] == value) {
                 return i;
@@ -60,8 +69,7 @@ public class IslandSegmentsPreference extends Preference {
     }
 
     private void pick(int entry) {
-        Settings.System.putIntForUser(getContext().getContentResolver(), getKey(),
-                mValues[entry], UserHandle.USER_CURRENT);
+        write(getKey(), mValues[entry]);
         for (int i = 0; i < mSegments.length; i++) {
             mSegments[i].setSelected(i == entry);
         }

@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Mantener los auriculares en la isla</string>
     <string name="island_buds_persistent_summary">Desactivado muestra un breve aviso de conexión; activado se mantiene mientras esté conectado</string>
     <string name="island_battery">"Batería"</string>
-    <string name="island_calm_bars">Barras tranquilas</string>
-    <string name="island_calm_bars_summary">Las barras de música se mantienen quietas con el color del álbum</string>
     <string name="island_hide_fullscreen">Ocultar en apps a pantalla completa</string>
     <string name="island_hide_fullscreen_summary">Juegos y vídeo usan toda la pantalla</string>
     <string name="island_fullscreen_mode">Comportamiento a pantalla completa</string>

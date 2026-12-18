@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">इयरबडहरू आइल्याण्डमा राख्नुहोस्</string>
     <string name="island_buds_persistent_summary">बन्द हुँदा छोटो जडान सूचना देखिन्छ; खुला हुँदा जडित रहँदा देखिन्छ</string>
     <string name="island_battery">"ब्याट्री"</string>
-    <string name="island_calm_bars">शान्त पट्टीहरू</string>
-    <string name="island_calm_bars_summary">सङ्गीतका पट्टीहरू एल्बम रङमा स्थिर रहन्छन्</string>
     <string name="island_hide_fullscreen">फुलस्क्रिन एपहरूमा लुकाउनुहोस्</string>
     <string name="island_hide_fullscreen_summary">खेल र भिडियोले पूरा स्क्रिन राख्छन्</string>
     <string name="island_fullscreen_mode">फुलस्क्रिन व्यवहार</string>

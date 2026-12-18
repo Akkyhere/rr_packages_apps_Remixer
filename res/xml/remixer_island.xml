@@ -119,6 +119,28 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="island_bars_category"
+        android:title="@string/island_bars"
+        android:dependency="rr_island">
+        <com.resurrection.settings.island.IslandBarsPreference
+            android:key="rr_island_bars"
+            android:entries="@array/island_bars_entries" />
+        <com.resurrection.settings.island.IslandSpectrumPreference
+            android:key="rr_island_spectrum_style"
+            android:title="@string/island_spectrum"
+            android:entries="@array/island_spectrum_entries" />
+        <com.resurrection.settings.island.IslandColorsPreference
+            android:key="rr_island_spectrum_color"
+            android:title="@string/island_spectrum_colors"
+            android:entries="@array/island_spectrum_color_entries" />
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="rr_island_card_spectrum"
+            android:title="@string/island_card_spectrum"
+            android:summary="@string/island_card_spectrum_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="island_motion_category"
         android:title="@string/island_motion"
         android:dependency="rr_island">
@@ -273,11 +295,6 @@
         android:key="island_battery_category"
         android:title="@string/island_battery"
         android:dependency="rr_island">
-        <lineageos.preference.SystemSettingSwitchPreference
-            android:key="rr_island_calm_bars"
-            android:title="@string/island_calm_bars"
-            android:summary="@string/island_calm_bars_summary"
-            android:defaultValue="false" />
         <lineageos.preference.SystemSettingSwitchPreference
             android:key="rr_island_hide_fullscreen"
             android:title="@string/island_hide_fullscreen"

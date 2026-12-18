@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Halda heyrnartólum í eyjunni</string>
     <string name="island_buds_persistent_summary">Slökkt sýnir stutta tengingartilkynningu; kveikt helst meðan tengt er</string>
     <string name="island_battery">"Rafhlaða"</string>
-    <string name="island_calm_bars">Rólegar súlur</string>
-    <string name="island_calm_bars_summary">Tónlistarsúlur haldast kyrrar í lit plötunnar</string>
     <string name="island_hide_fullscreen">Fela í öllum skjá forritum</string>
     <string name="island_hide_fullscreen_summary">Leikir og myndskeið nota allan skjáinn</string>
     <string name="island_fullscreen_mode">Hegðun í öllum skjá</string>

@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">আইল্যান্ডে ইয়ারবাড রাখুন</string>
     <string name="island_buds_persistent_summary">বন্ধ থাকলে সংযোগের সংক্ষিপ্ত বার্তা দেখাবে; চালু থাকলে সংযুক্ত থাকা পর্যন্ত থাকবে</string>
     <string name="island_battery">"ব্যাটারি"</string>
-    <string name="island_calm_bars">শান্ত বার</string>
-    <string name="island_calm_bars_summary">মিউজিকের বার অ্যালবামের রঙে স্থির থাকে</string>
     <string name="island_hide_fullscreen">ফুলস্ক্রিন অ্যাপে লুকান</string>
     <string name="island_hide_fullscreen_summary">গেম ও ভিডিও পুরো স্ক্রিন দখল করে রাখে</string>
     <string name="island_fullscreen_mode">ফুলস্ক্রিন আচরণ</string>

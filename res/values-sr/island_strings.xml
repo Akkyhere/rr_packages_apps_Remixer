@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Задржи слушалице на острву</string>
     <string name="island_buds_persistent_summary">Искључено приказује кратку поруку о повезивању; укључено остаје док је повезано</string>
     <string name="island_battery">"Батерија"</string>
-    <string name="island_calm_bars">Мирне траке</string>
-    <string name="island_calm_bars_summary">Траке музике стоје мирно у боји албума</string>
     <string name="island_hide_fullscreen">Сакриј у апликацијама на целом екрану</string>
     <string name="island_hide_fullscreen_summary">Игре и видео задржавају цео екран</string>
     <string name="island_fullscreen_mode">Понашање на целом екрану</string>

@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">ጠፍቷል አጭር የግንኙነት መልዕክት ያሳያል፤ በርቶ ሳለ ተገናኝቶ እስካለ ድረስ ይቆያል</string>
     <string name="island_buds_persistent_summary">ጠፍቶ ከሆነ ለአጭር ጊዜ የግንኙነት መልዕክት ያሳያል፤ በርቶ ከሆነ ተገናኝቶ እስካለ ድረስ ይቆያል</string>
     <string name="island_battery">"ባትሪ"</string>
-    <string name="island_calm_bars">የሙዚቃ አሞሌዎች በአልበሙ ቀለም ቦታቸውን ይዘው ይቆያሉ</string>
-    <string name="island_calm_bars_summary">ሙሉ ማያ ገጽ መተግበሪያዎች ውስጥ ደብቅ</string>
     <string name="island_hide_fullscreen">ጨዋታዎች እና ቪዲዮ ሙሉውን ማያ ገጽ ይይዛሉ</string>
     <string name="island_hide_fullscreen_summary">ሙሉ ማያ ገጽ ባህሪ</string>
     <string name="island_fullscreen_mode">በአግድም ሲሆን ደብቅ</string>

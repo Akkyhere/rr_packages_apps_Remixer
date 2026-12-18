@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">คงหูฟังไว้ในไอส์แลนด์</string>
     <string name="island_buds_persistent_summary">ปิดจะแสดงการแจ้งเตือนการเชื่อมต่อสั้น ๆ เปิดจะค้างไว้ขณะเชื่อมต่อ</string>
     <string name="island_battery">"แบตเตอรี่"</string>
-    <string name="island_calm_bars">แถบนิ่ง</string>
-    <string name="island_calm_bars_summary">แถบเพลงนิ่งด้วยสีอัลบั้ม</string>
     <string name="island_hide_fullscreen">ซ่อนในแอปเต็มจอ</string>
     <string name="island_hide_fullscreen_summary">เกมและวิดีโอใช้หน้าจอทั้งหมด</string>
     <string name="island_fullscreen_mode">พฤติกรรมเต็มจอ</string>

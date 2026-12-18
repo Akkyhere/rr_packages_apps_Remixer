@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">ఐలాండ్‌లో ఇయర్‌బడ్స్‌ను ఉంచు</string>
     <string name="island_buds_persistent_summary">ఆఫ్ చేస్తే క్లుప్త కనెక్ట్ టోస్ట్ చూపుతుంది; ఆన్ చేస్తే కనెక్ట్ అయి ఉన్నంత వరకు ఉంటుంది</string>
     <string name="island_battery">"బ్యాటరీ"</string>
-    <string name="island_calm_bars">ప్రశాంత బార్‌లు</string>
-    <string name="island_calm_bars_summary">మ్యూజిక్ బార్‌లు ఆల్బమ్ రంగులో కదలకుండా ఉంటాయి</string>
     <string name="island_hide_fullscreen">ఫుల్‌స్క్రీన్ యాప్‌లలో దాచు</string>
     <string name="island_hide_fullscreen_summary">గేమ్‌లు మరియు వీడియో పూర్తి స్క్రీన్‌ను ఉంచుతాయి</string>
     <string name="island_fullscreen_mode">ఫుల్‌స్క్రీన్ ప్రవర్తన</string>

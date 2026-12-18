@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Păstrează căștile în island</string>
     <string name="island_buds_persistent_summary">Dezactivat afișează o scurtă notificare de conectare; activat rămâne cât timp e conectat</string>
     <string name="island_battery">"Baterie"</string>
-    <string name="island_calm_bars">Bare calme</string>
-    <string name="island_calm_bars_summary">Barele muzicii rămân nemișcate în culoarea albumului</string>
     <string name="island_hide_fullscreen">Ascunde în aplicațiile pe ecran complet</string>
     <string name="island_hide_fullscreen_summary">Jocurile și videoclipurile folosesc tot ecranul</string>
     <string name="island_fullscreen_mode">Comportamentul ecranului complet</string>

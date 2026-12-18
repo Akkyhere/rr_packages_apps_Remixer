@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">아일랜드에 이어폰 유지</string>
     <string name="island_buds_persistent_summary">끄면 연결 시 잠깐 토스트 표시, 켜면 연결된 동안 계속 표시</string>
     <string name="island_battery">"배터리"</string>
-    <string name="island_calm_bars">차분한 막대</string>
-    <string name="island_calm_bars_summary">음악 막대가 앨범 색상으로 움직이지 않고 고정됨</string>
     <string name="island_hide_fullscreen">전체 화면 앱에서 숨기기</string>
     <string name="island_hide_fullscreen_summary">전체 화면 동작</string>
     <string name="island_fullscreen_mode">가로 방향에서 숨기기</string>

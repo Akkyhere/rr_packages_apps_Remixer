@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Pertahankan earbud di island</string>
     <string name="island_buds_persistent_summary">Nonaktif menampilkan notifikasi singkat saat terhubung; aktif tetap tampil selama terhubung</string>
     <string name="island_battery">"Baterai"</string>
-    <string name="island_calm_bars">Batang diam</string>
-    <string name="island_calm_bars_summary">Batang musik tetap diam dengan warna album</string>
     <string name="island_hide_fullscreen">Sembunyikan di aplikasi layar penuh</string>
     <string name="island_hide_fullscreen_summary">Game dan video memakai seluruh layar</string>
     <string name="island_fullscreen_mode">Perilaku layar penuh</string>

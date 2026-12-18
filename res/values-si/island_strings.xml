@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">කනකොටුව දූපතේ තබන්න</string>
     <string name="island_buds_persistent_summary">ක්‍රියාවිරහිත නම් කෙටි සම්බන්ධ පණිවිඩයක් පෙන්වයි; ක්‍රියාත්මක නම් සම්බන්ධව සිටින තෙක් රැඳේ</string>
     <string name="island_battery">"බැටරිය"</string>
-    <string name="island_calm_bars">සන්සුන් තීරු</string>
-    <string name="island_calm_bars_summary">සංගීත තීරු ඇල්බම් වර්ණයෙන් නිශ්චලව රැඳේ</string>
     <string name="island_hide_fullscreen">පූර්ණ තිර යෙදුම්වල සඟවන්න</string>
     <string name="island_hide_fullscreen_summary">ක්‍රීඩා සහ වීඩියෝ මුළු තිරයම ගනී</string>
     <string name="island_fullscreen_mode">පූර්ණ තිර හැසිරීම</string>

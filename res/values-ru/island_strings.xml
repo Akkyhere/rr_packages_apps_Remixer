@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Держать наушники в острове</string>
     <string name="island_buds_persistent_summary">Выкл.: короткое уведомление о подключении; вкл.: остаётся, пока подключено</string>
     <string name="island_battery">"Батарея"</string>
-    <string name="island_calm_bars">Спокойные полоски</string>
-    <string name="island_calm_bars_summary">Полоски музыки не двигаются и окрашены в цвет альбома</string>
     <string name="island_hide_fullscreen">Скрывать в полноэкранных приложениях</string>
     <string name="island_hide_fullscreen_summary">Игры и видео занимают весь экран</string>
     <string name="island_fullscreen_mode">Поведение в полноэкранном режиме</string>

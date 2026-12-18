@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Διατήρηση ακουστικών στο Island</string>
     <string name="island_buds_persistent_summary">Ανενεργό εμφανίζει σύντομο μήνυμα σύνδεσης· ενεργό παραμένει όσο είναι συνδεδεμένα</string>
     <string name="island_battery">"Μπαταρία"</string>
-    <string name="island_calm_bars">Ήρεμες μπάρες</string>
-    <string name="island_calm_bars_summary">Οι μπάρες της μουσικής μένουν ακίνητες στο χρώμα του άλμπουμ</string>
     <string name="island_hide_fullscreen">Απόκρυψη σε εφαρμογές πλήρους οθόνης</string>
     <string name="island_hide_fullscreen_summary">Τα παιχνίδια και τα βίντεο διατηρούν ολόκληρη την οθόνη</string>
     <string name="island_fullscreen_mode">Συμπεριφορά πλήρους οθόνης</string>

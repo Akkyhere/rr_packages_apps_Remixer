@@ -33,6 +33,13 @@
     <string name="island_rim_strength">Rim glow strength</string>
     <string name="island_rim_strength_summary">Outline intensity around the pill and open card</string>
     <string name="island_card_density">Card density</string>
+    <string name="island_bars">Music bars</string>
+    <string name="island_spectrum">Spectrum</string>
+    <string name="island_spectrum_card_only">For the music card. The pill shows Bars instead.</string>
+    <string name="island_spectrum_colors">Colours</string>
+    <string name="island_spectrum_color_note"><xliff:g id="name" example="Album">%1$s</xliff:g>: <xliff:g id="note" example="follows the cover">%2$s</xliff:g></string>
+    <string name="island_card_spectrum">On the music card</string>
+    <string name="island_card_spectrum_summary">Stands on the seek line</string>
     <string name="island_motion">Motion and gestures</string>
     <string name="island_motion_summary">When you go home from its app</string>
     <string name="island_duo">Duo</string>
@@ -73,8 +80,6 @@
     <string name="island_buds_persistent">Keep earbuds in island</string>
     <string name="island_buds_persistent_summary">Off shows a brief connect toast; on stays while connected</string>
     <string name="island_battery">Saving power</string>
-    <string name="island_calm_bars">Calm bars</string>
-    <string name="island_calm_bars_summary">Music bars hold still in the album colour</string>
     <string name="island_hide_fullscreen">Hide in fullscreen apps</string>
     <string name="island_hide_fullscreen_summary">Games and video keep the whole screen</string>
     <string name="island_fullscreen_mode">Fullscreen behavior</string>
@@ -116,6 +121,50 @@
         <item>0</item>
         <item>1</item>
         <item>2</item>
+    </string-array>
+    <!-- rr_island_calm_bars on, then rr_island_bars 0 and 1 -->
+    <string-array name="island_bars_entries">
+        <item>Calm</item>
+        <item>Animated</item>
+        <item>Live</item>
+    </string-array>
+    <!-- rr_island_spectrum_style 0 to 11 -->
+    <string-array name="island_spectrum_entries">
+        <item>Bars</item>
+        <item>Mirror</item>
+        <item>Peaks</item>
+        <item>Wave</item>
+        <item>Aurora</item>
+        <item>Pulse</item>
+        <item>Helix</item>
+        <item>Radial</item>
+        <item>Orbit</item>
+        <item>Blob</item>
+        <item>Dots</item>
+        <item>Matrix</item>
+    </string-array>
+    <!-- rr_island_spectrum_color 0 to 8, and what each looks like -->
+    <string-array name="island_spectrum_color_entries">
+        <item>Album</item>
+        <item>Accent</item>
+        <item>Monet</item>
+        <item>Crimson</item>
+        <item>Cyber</item>
+        <item>Aurora</item>
+        <item>Solar</item>
+        <item>Prism</item>
+        <item>Rainbow</item>
+    </string-array>
+    <string-array name="island_spectrum_color_notes">
+        <item>follows the cover</item>
+        <item>your Monet accent, flat</item>
+        <item>your accent into its neighbour</item>
+        <item>RR red, whatever the wallpaper</item>
+        <item>cyan, violet, magenta</item>
+        <item>green, ice, violet</item>
+        <item>gold, orange, red</item>
+        <item>a hue range that drifts</item>
+        <item>the full wheel</item>
     </string-array>
     <!-- rr_island_motion 0 to 3: how an app goes into the island when you go home -->
     <string-array name="island_motions">

@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">إبقاء السماعات في الجزيرة</string>
     <string name="island_buds_persistent_summary">عند الإيقاف تظهر رسالة اتصال قصيرة؛ عند التشغيل تبقى ما دامت متصلة</string>
     <string name="island_battery">"البطارية"</string>
-    <string name="island_calm_bars">أشرطة هادئة</string>
-    <string name="island_calm_bars_summary">أشرطة الموسيقى تبقى ثابتة بلون الألبوم</string>
     <string name="island_hide_fullscreen">إخفاء في التطبيقات ملء الشاشة</string>
     <string name="island_hide_fullscreen_summary">الألعاب والفيديو يحتفظان بالشاشة كاملة</string>
     <string name="island_fullscreen_mode">سلوك ملء الشاشة</string>

@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Quloqchinni orolda saqlash</string>
     <string name="island_buds_persistent_summary">O‘chiq bo‘lsa, qisqa ulanish xabari chiqadi; yoqiq bo‘lsa, ulangan vaqtda qoladi</string>
     <string name="island_battery">"Batareya"</string>
-    <string name="island_calm_bars">Sokin chiziqlar</string>
-    <string name="island_calm_bars_summary">Musiqa chiziqlari albom rangida qotib turadi</string>
     <string name="island_hide_fullscreen">To‘liq ekranli ilovalarda yashirish</string>
     <string name="island_hide_fullscreen_summary">O‘yin va videolar butun ekranni egallaydi</string>
     <string name="island_fullscreen_mode">To‘liq ekran xatti-harakati</string>

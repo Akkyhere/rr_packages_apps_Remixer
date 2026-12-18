@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Gcina ama-earbuds ku-island</string>
     <string name="island_buds_persistent_summary">Kuvaliwe kubonisa isaziso esifushane sokuxhuma; kuvulekile kuhlala kuze kube sekugcineni kokuxhuma</string>
     <string name="island_battery">"Ibhethri"</string>
-    <string name="island_calm_bars">Amabha acwebile</string>
-    <string name="island_calm_bars_summary">Amabha omculo amile ngombala wealbhamu</string>
     <string name="island_hide_fullscreen">Fihla ezinhlelweni ezigcwele isikrini</string>
     <string name="island_hide_fullscreen_summary">Imidlalo nevidiyo zigcina isikrini sonke</string>
     <string name="island_fullscreen_mode">Ukuziphatha kokugcwele isikrini</string>

@@ -30,6 +30,8 @@ import com.android.settings.SettingsPreferenceFragment;
 import com.android.systemui.rr.island.render.IslandLens;
 import com.android.systemui.rr.island.render.IslandPreviewView;
 import com.android.systemui.rr.island.render.IslandRenderer;
+import com.android.systemui.rr.island.render.IslandSpectrum;
+import com.android.systemui.rr.island.render.SpectrumPalette;
 import com.resurrection.settings.preferences.SystemSettingSeekBarPreference;
 
 import java.util.Random;
@@ -44,7 +46,10 @@ public class IslandSettings extends SettingsPreferenceFragment {
     private static final String KEEP_EXPANDED = "rr_island_keep_expanded";
     private static final String PRESS_STRETCH = "rr_island_press_stretch";
     private static final String CARD_TIMEOUT = "rr_island_card_timeout";
-    private static final String CALM_BARS = "rr_island_calm_bars";
+    static final String CALM_BARS = "rr_island_calm_bars";
+    private static final String BARS = "rr_island_bars";
+    private static final String SPECTRUM_STYLE = "rr_island_spectrum_style";
+    private static final String SPECTRUM_COLOR = "rr_island_spectrum_color";
     private static final String PHOTO_FIRST = "rr_island_photo_first";
     private static final String PILL = "rr_island_pill";
     private static final String THICKNESS = "rr_island_thickness";
@@ -65,7 +70,8 @@ public class IslandSettings extends SettingsPreferenceFragment {
             GlassSettings.BEND, GlassSettings.RAINBOW, GlassSettings.RIM_WIDTH,
             CALM_BARS, PHOTO_FIRST, PILL, THICKNESS, LENS, OFFSET_Y,
             SURFACE, RIM_STRENGTH, SWEEP_GLOW, SWEEP_COLOR, SWEEP_STYLE,
-            RING, RING_STYLE, RING_WIDTH, RING_GAP};
+            RING, RING_STYLE, RING_WIDTH, RING_GAP,
+            BARS, SPECTRUM_STYLE, SPECTRUM_COLOR};
     /** The sample menu's first id, for all of them; each sample follows in order. */
     private static final int MENU_ALL = 1;
     private static final int STAGE_RIPPLE = 0x33FFFFFF;
@@ -81,6 +87,8 @@ public class IslandSettings extends SettingsPreferenceFragment {
     };
     private IslandLookPreference mLook;
     private IslandRingStylePreference mRingStyle;
+    private IslandSpectrumPreference mSpectrum;
+    private IslandColorsPreference mColors;
     private IslandPreviewView mPreview;
     private TextView mSample;
     private String[] mSampleNames;
@@ -93,6 +101,8 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mLook = findPreference("island_look");
         mLook.setOnPicked(this::updateStage);
         mRingStyle = findPreference(RING_STYLE);
+        mSpectrum = findPreference(SPECTRUM_STYLE);
+        mColors = findPreference(SPECTRUM_COLOR);
         final SystemSettingSeekBarPreference offset = findPreference(OFFSET_Y);
         final int[] range = IslandLens.offsetRange(getContext());
         offset.setVisible(range[0] < range[1]);
@@ -124,6 +134,8 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mPreview.setAccent(context.getColor(android.R.color.system_accent1_400));
         mSampleNames = getResources().getStringArray(R.array.island_samples);
         mPreview.setOnSampleChangeListener(this::showSample);
+        mSpectrum.setStage(mPreview);
+        mColors.setStage(mPreview);
 
         final TextView remix = header.findViewById(R.id.island_remix);
         remix.setTypeface(Typeface.create(Typeface.DEFAULT, 700, false));
@@ -205,6 +217,10 @@ public class IslandSettings extends SettingsPreferenceFragment {
                 get(GlassSettings.RAINBOW, GlassSettings.DEFAULT_RAINBOW),
                 get(GlassSettings.RIM_WIDTH, GlassSettings.DEFAULT_RIM_WIDTH));
         mPreview.setCalmBars(get(CALM_BARS, 0) != 0);
+        mPreview.setLiveBars(get(BARS, 0) != 0);
+        final int color = get(SPECTRUM_COLOR, SpectrumPalette.ALBUM);
+        mPreview.setSpectrum(get(SPECTRUM_STYLE, IslandSpectrum.BARS), color);
+        mSpectrum.setColor(color);
         mPreview.setPhotoFirst(get(PHOTO_FIRST, 1) != 0);
         mPreview.setSize(get(PILL, 100), get(LENS, 100));
         mPreview.setThickness(get(THICKNESS, 100));

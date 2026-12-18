@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Mbaje kufjet në ishull</string>
     <string name="island_buds_persistent_summary">Joaktive shfaq një njoftim të shkurtër lidhjeje; aktive qëndron ndërsa është e lidhur</string>
     <string name="island_battery">"Bateria"</string>
-    <string name="island_calm_bars">Shiritat e qetë</string>
-    <string name="island_calm_bars_summary">Shiritat e muzikës qëndrojnë të palëvizur në ngjyrën e albumit</string>
     <string name="island_hide_fullscreen">Fshih në aplikacionet me ekran të plotë</string>
     <string name="island_hide_fullscreen_summary">Lojërat dhe videot mbajnë të gjithë ekranin</string>
     <string name="island_fullscreen_mode">Sjellja në ekran të plotë</string>

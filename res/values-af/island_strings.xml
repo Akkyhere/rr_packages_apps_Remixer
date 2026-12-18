@@ -55,8 +55,6 @@
     <string name="island_buds_persistent">Hou oortjies in die eiland</string>
     <string name="island_buds_persistent_summary">Af wys \'n kort koppelingskennisgewing; aan bly solank dit gekoppel is</string>
     <string name="island_battery">Battery</string>
-    <string name="island_calm_bars">Rustige balke</string>
-    <string name="island_calm_bars_summary">Musiekbalke bly stil in die albumkleur</string>
     <string name="island_hide_fullscreen">Versteek in volskermprogramme</string>
     <string name="island_hide_fullscreen_summary">Speletjies en video hou die hele skerm</string>
     <string name="island_fullscreen_mode">Volskermgedrag</string>
