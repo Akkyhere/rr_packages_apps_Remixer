@@ -11,6 +11,7 @@ import android.widget.TextView;
 import androidx.preference.PreferenceViewHolder;
 
 import com.android.settings.R;
+import com.android.systemui.rr.island.render.IslandPreviewView;
 
 /** How the island's springs feel, with the curve and a line about the one chosen. */
 public class IslandFeelPreference extends IslandSegmentsPreference {
@@ -18,6 +19,7 @@ public class IslandFeelPreference extends IslandSegmentsPreference {
     private final CharSequence[] mNotes;
     private IslandCurveView mCurve;
     private TextView mNote;
+    private IslandPreviewView mStage;
 
     public IslandFeelPreference(Context context, AttributeSet attrs) {
         super(context, attrs);
@@ -26,10 +28,16 @@ public class IslandFeelPreference extends IslandSegmentsPreference {
         mNotes = context.getResources().getTextArray(R.array.island_feel_notes);
     }
 
+    void setStage(IslandPreviewView stage) {
+        mStage = stage;
+    }
+
     @Override
     void write(String key, int value) {
         super.write(key, value);
         show(value);
+        mStage.setFeel(value);
+        mStage.replayFeel();
     }
 
     @Override

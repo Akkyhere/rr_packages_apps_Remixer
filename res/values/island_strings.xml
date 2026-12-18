@@ -9,6 +9,10 @@
     <string name="island_show">Show the island</string>
     <string name="island_preview">Preview: <xliff:g id="sample" example="Music">%1$s</xliff:g></string>
     <string name="island_preview_all">All</string>
+    <string name="island_card_open">Open card</string>
+    <string name="island_card_close">Close card</string>
+    <string name="island_card_new">2 new</string>
+    <string name="island_card_reply">Reply</string>
     <string name="island_size">Size and position</string>
     <string name="island_pill">Pill</string>
     <string name="island_pill_summary">How long the island is. 100 is standard</string>

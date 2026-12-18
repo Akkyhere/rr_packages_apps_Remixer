@@ -25,11 +25,6 @@ public class IslandSpectrumPreference extends IslandDeckPreference {
 
     void setColor(int color) {
         mColor = color;
-        refresh();
-    }
-
-    /** Another colour or song: the tiles take it over and play on. */
-    void refresh() {
         for (IslandSpectrumView tile : mTiles) {
             if (tile != null) {
                 tile.setColor(mColor);

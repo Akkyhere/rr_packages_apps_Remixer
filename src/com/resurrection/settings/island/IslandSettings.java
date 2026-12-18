@@ -4,12 +4,14 @@
  */
 package com.resurrection.settings.island;
 
+import android.animation.ValueAnimator;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.res.ColorStateList;
 import android.database.ContentObserver;
 import android.graphics.Typeface;
 import android.graphics.drawable.Drawable;
+import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
@@ -18,6 +20,7 @@ import android.view.DisplayCutout;
 import android.view.Menu;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.animation.PathInterpolator;
 import android.widget.PopupMenu;
 import android.widget.TextView;
 
@@ -34,7 +37,9 @@ import com.android.systemui.rr.island.render.IslandSpectrum;
 import com.android.systemui.rr.island.render.SpectrumPalette;
 import com.resurrection.settings.preferences.SystemSettingSeekBarPreference;
 
+import java.util.Arrays;
 import java.util.Random;
+import java.util.Set;
 
 /** RR Island's page: the real island on a stage, and the options System UI and Launcher3 read. */
 public class IslandSettings extends SettingsPreferenceFragment {
@@ -50,6 +55,9 @@ public class IslandSettings extends SettingsPreferenceFragment {
     private static final String BARS = "rr_island_bars";
     private static final String SPECTRUM_STYLE = "rr_island_spectrum_style";
     private static final String SPECTRUM_COLOR = "rr_island_spectrum_color";
+    private static final String CARD_SPECTRUM = "rr_island_card_spectrum";
+    private static final String CARD_APP = "rr_island_card_app";
+    private static final String QUEUE = "rr_island_queue";
     private static final String FEEL = "rr_island_feel";
     private static final String DISMISS_STYLE = "rr_island_dismiss_style";
     private static final String ALBUM_TINT = "rr_island_album_tint";
@@ -74,28 +82,59 @@ public class IslandSettings extends SettingsPreferenceFragment {
             CALM_BARS, PHOTO_FIRST, PILL, THICKNESS, LENS, OFFSET_Y,
             SURFACE, RIM_STRENGTH, SWEEP_GLOW, SWEEP_COLOR, SWEEP_STYLE,
             RING, RING_STYLE, RING_WIDTH, RING_GAP,
-            BARS, SPECTRUM_STYLE, SPECTRUM_COLOR, FEEL, ALBUM_TINT};
+            BARS, SPECTRUM_STYLE, SPECTRUM_COLOR, FEEL, ALBUM_TINT,
+            CARD_SPECTRUM, CARD_APP, QUEUE, DISMISS_STYLE};
+    private static final Set<String> MUSIC_KEYS =
+            Set.of(CALM_BARS, BARS, SPECTRUM_STYLE, SPECTRUM_COLOR, CARD_SPECTRUM, QUEUE);
     /** The sample menu's first id, for all of them; each sample follows in order. */
     private static final int MENU_ALL = 1;
     private static final int STAGE_RIPPLE = 0x33FFFFFF;
+    private static final int DARK_PILL = 0x73000000;
+    private static final int STAGE_MS = 340;
+    /** The shortest window with room for the stage's card and some options under it. */
+    private static final int CARD_ROOM_DP = 520;
 
     private final Random mRandom = new Random();
     private final ContentObserver mObserver = new ContentObserver(
             new Handler(Looper.getMainLooper())) {
         @Override
-        public void onChange(boolean selfChange) {
+        public void onChange(boolean selfChange, Uri uri) {
             mLook.refresh();
             updateStage();
+            if (MUSIC_KEYS.contains(uri.getLastPathSegment())) {
+                mPreview.play();
+            }
+        }
+    };
+    private final IslandPreviewView.OnCardChangeListener mCardListener =
+            new IslandPreviewView.OnCardChangeListener() {
+        @Override
+        public void onCardChanged(boolean open, int height) {
+            mCard.setText(open ? R.string.island_card_close : R.string.island_card_open);
+            resizeStage(open ? height : mStageHeight);
+        }
+
+        @Override
+        public void onSongChanged() {
+            mSpectrum.refresh();
+            mColors.sync();
+            mDismiss.refresh();
         }
     };
     private IslandLookPreference mLook;
     private IslandRingStylePreference mRingStyle;
     private IslandSpectrumPreference mSpectrum;
     private IslandColorsPreference mColors;
+    private IslandFeelPreference mFeel;
     private IslandDismissPreference mDismiss;
+    private View mStage;
+    private int mStageHeight;
+    private ValueAnimator mResize;
     private IslandPreviewView mPreview;
+    private TextView mCard;
     private TextView mSample;
     private String[] mSampleNames;
+    private String[] mSampleLabels;
     private int mFixed = IslandPreviewView.SAMPLE_LOOP;
 
     @Override
@@ -107,6 +146,7 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mRingStyle = findPreference(RING_STYLE);
         mSpectrum = findPreference(SPECTRUM_STYLE);
         mColors = findPreference(SPECTRUM_COLOR);
+        mFeel = findPreference(FEEL);
         mDismiss = findPreference(DISMISS_STYLE);
         final SystemSettingSeekBarPreference offset = findPreference(OFFSET_Y);
         final int[] range = IslandLens.offsetRange(getContext());
@@ -131,9 +171,10 @@ public class IslandSettings extends SettingsPreferenceFragment {
         }
         final Context context = getContext();
         final IslandUi ui = new IslandUi(context);
-        final View stage = header.findViewById(R.id.island_stage);
-        stage.setBackground(ui.stage());
-        stage.setClipToOutline(true);
+        mStage = header.findViewById(R.id.island_stage);
+        mStage.setBackground(ui.stage());
+        mStage.setClipToOutline(true);
+        mStageHeight = mStage.getLayoutParams().height;
 
         mPreview = header.findViewById(R.id.island_preview);
         mPreview.setAccent(context.getColor(android.R.color.system_accent1_400));
@@ -141,33 +182,111 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mPreview.setOnSampleChangeListener(this::showSample);
         mSpectrum.setStage(mPreview);
         mColors.setStage(mPreview);
+        mFeel.setStage(mPreview);
         mDismiss.setStage(mPreview);
 
         final TextView remix = header.findViewById(R.id.island_remix);
-        remix.setTypeface(Typeface.create(Typeface.DEFAULT, 700, false));
         remix.setTextColor(ui.onAccent);
-        ui.setPillBackground(remix, ColorStateList.valueOf(ui.accent), null, 40, STAGE_RIPPLE);
-        final Drawable shuffle = context.getDrawable(R.drawable.remixer_ic_shuffle).mutate();
+        setUpPill(ui, remix, ui.accent);
+        remix.setOnClickListener(v -> mLook.remix(mRandom));
+        mSample = header.findViewById(R.id.island_sample);
+        setUpPill(ui, mSample, DARK_PILL);
+        mSample.setOnClickListener(this::pickSample);
+        mCard = header.findViewById(R.id.island_card);
+        setUpPill(ui, mCard, DARK_PILL);
+        setUpCard();
+        fitPills(ui, remix);
+        showSample(mPreview.getSample());
+        updateStage();
+    }
+
+    private void setUpCard() {
+        if (getResources().getConfiguration().screenHeightDp < CARD_ROOM_DP) {
+            mCard.setVisibility(View.GONE);
+            return;
+        }
+        mCard.setOnClickListener(v -> {
+            if (mPreview.isCardOpen()) {
+                mPreview.closeCard();
+            } else {
+                mPreview.openCard();
+            }
+        });
+        final String[] kinds = getResources().getStringArray(R.array.island_shows_entries);
+        mPreview.setOnCardChangeListener(mCardListener);
+        mPreview.setCardWords(kinds[0], kinds[1],
+                getString(com.android.internal.R.string.now_string_shortest),
+                getString(R.string.island_card_new), getString(R.string.island_queue),
+                getString(R.string.island_card_reply));
+    }
+
+    @Override
+    public void onDestroyView() {
+        mPreview.setOnCardChangeListener(null);
+        if (mResize != null) {
+            mResize.cancel();
+        }
+        super.onDestroyView();
+    }
+
+    private static void setUpPill(IslandUi ui, TextView pill, int color) {
+        pill.setTypeface(Typeface.create(Typeface.DEFAULT, 700, false));
+        ui.setPillBackground(pill, ColorStateList.valueOf(color), null, 40, STAGE_RIPPLE);
+    }
+
+    /**
+     * Holds each pill at its longest label's width, so none of them moves. Where a language is
+     * too long for the row, the sample goes without "Preview", and then Remix it is an icon.
+     */
+    private void fitPills(IslandUi ui, TextView remix) {
+        mSampleLabels = new String[mSampleNames.length];
+        Arrays.setAll(mSampleLabels, i -> getString(R.string.island_preview, mSampleNames[i]));
+        final float room = (getResources().getConfiguration().screenWidthDp - 48) * ui.density;
+        int others = hold(remix, remix.getText().toString());
+        if (mCard.getVisibility() != View.GONE) {
+            others += hold(mCard, getString(R.string.island_card_open),
+                    getString(R.string.island_card_close));
+        }
+        if (others + hold(mSample, mSampleLabels) <= room) {
+            return;
+        }
+        mSampleLabels = mSampleNames;
+        if (others + hold(mSample, mSampleLabels) <= room) {
+            return;
+        }
+        final Drawable shuffle = getContext().getDrawable(R.drawable.remixer_ic_shuffle).mutate();
         final int icon = Math.round(16 * ui.density);
         shuffle.setBounds(0, 0, icon, icon);
         shuffle.setTint(ui.onAccent);
         remix.setCompoundDrawablesRelative(shuffle, null, null, null);
-        remix.setOnClickListener(v -> mLook.remix(mRandom));
+        remix.setContentDescription(remix.getText());
+        remix.setText(null);
+        remix.setMinWidth(0);
+    }
 
-        mSample = header.findViewById(R.id.island_sample);
-        mSample.setTypeface(Typeface.create(Typeface.DEFAULT, 700, false));
-        ui.setPillBackground(mSample, ColorStateList.valueOf(0x73000000), null, 40, STAGE_RIPPLE);
-        mSample.setOnClickListener(this::pickSample);
-        // As wide as its longest label, so the pills hold still while the samples change.
+    private static int hold(TextView pill, String... labels) {
         float widest = 0;
-        for (String name : mSampleNames) {
-            widest = Math.max(widest, mSample.getPaint().measureText(
-                    getString(R.string.island_preview, name)));
+        for (String label : labels) {
+            widest = Math.max(widest, pill.getPaint().measureText(label));
         }
-        mSample.setMinWidth(Math.round(widest) + mSample.getPaddingStart()
-                + mSample.getPaddingEnd());
-        showSample(mPreview.getSample());
-        updateStage();
+        final int width = (int) Math.ceil(widest) + pill.getPaddingStart() + pill.getPaddingEnd();
+        pill.setMinWidth(width);
+        return width;
+    }
+
+    private void resizeStage(int height) {
+        if (mResize != null) {
+            mResize.cancel();
+        }
+        final ViewGroup.LayoutParams lp = mStage.getLayoutParams();
+        mResize = ValueAnimator.ofInt(lp.height, height);
+        mResize.setDuration(STAGE_MS);
+        mResize.setInterpolator(new PathInterpolator(0.3f, 0f, 0.15f, 1f));
+        mResize.addUpdateListener(animator -> {
+            lp.height = (int) animator.getAnimatedValue();
+            mStage.requestLayout();
+        });
+        mResize.start();
     }
 
     @Override
@@ -230,7 +349,10 @@ public class IslandSettings extends SettingsPreferenceFragment {
         final int color = get(SPECTRUM_COLOR, SpectrumPalette.ALBUM);
         mPreview.setSpectrum(get(SPECTRUM_STYLE, IslandSpectrum.BARS), color);
         mSpectrum.setColor(color);
+        mPreview.setCardParts(get(CARD_SPECTRUM, 0) != 0, get(CARD_APP, 1) != 0,
+                get(QUEUE, 1) != 0);
         mPreview.setFeel(get(FEEL, 0));
+        mPreview.setDismissStyle(get(DISMISS_STYLE, 0));
         mPreview.setPhotoFirst(get(PHOTO_FIRST, 1) != 0);
         mPreview.setSize(get(PILL, 100), get(LENS, 100));
         mPreview.setThickness(get(THICKNESS, 100));
@@ -244,10 +366,8 @@ public class IslandSettings extends SettingsPreferenceFragment {
     }
 
     private void showSample(int sample) {
-        if (sample >= 0 && sample < mSampleNames.length) {
-            // The preview can still tick while the page closes, after the fragment detaches.
-            mSample.setText(mSample.getContext().getString(R.string.island_preview,
-                    mSampleNames[sample]));
+        if (sample >= 0 && sample < mSampleLabels.length) {
+            mSample.setText(mSampleLabels[sample]);
         }
     }
 

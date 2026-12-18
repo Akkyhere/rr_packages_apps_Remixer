@@ -12,7 +12,7 @@ import com.android.systemui.rr.island.render.IslandDismiss;
 import com.android.systemui.rr.island.render.IslandPreviewView;
 import com.android.systemui.rr.island.render.IslandRenderer;
 
-/** The six ways a card leaves. */
+/** The six ways a card leaves. A pick sends off the stage's open card too. */
 public class IslandDismissPreference extends IslandDeckPreference {
     private final IslandDismissView[] mTiles = new IslandDismissView[IslandDismiss.BOUNCE + 1];
     private IslandRenderer mRenderer;
@@ -34,5 +34,7 @@ public class IslandDismissPreference extends IslandDeckPreference {
     void pick(int entry) {
         super.pick(entry);
         mTiles[entry].send();
+        mStage.setDismissStyle(entry);
+        mStage.replayDismiss();
     }
 }

@@ -3,7 +3,7 @@
      SPDX-FileCopyrightText: The Resurrected Remix Project
      SPDX-License-Identifier: Apache-2.0
 -->
-<!-- Pinned above the options: the real island on a mock status bar, and the stage's two pills. -->
+<!-- Pinned above the options: the real island on a mock status bar, and the stage's pills. -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -25,14 +25,14 @@
             android:layout_height="wrap_content"
             android:layout_gravity="bottom|center_horizontal"
             android:layout_marginBottom="16dp"
+            android:baselineAligned="false"
             android:orientation="horizontal">
             <TextView
                 android:id="@+id/island_remix"
                 android:layout_width="wrap_content"
                 android:layout_height="40dp"
-                android:drawablePadding="8dp"
                 android:gravity="center"
-                android:paddingHorizontal="16dp"
+                android:paddingHorizontal="15dp"
                 android:singleLine="true"
                 android:text="@string/remixer_remix"
                 android:textSize="14sp" />
@@ -41,9 +41,22 @@
                 android:layout_width="wrap_content"
                 android:layout_height="40dp"
                 android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
                 android:gravity="center"
-                android:paddingHorizontal="16dp"
+                android:paddingHorizontal="15dp"
                 android:singleLine="true"
+                android:textColor="#FFF0DEE0"
+                android:textSize="14sp" />
+            <TextView
+                android:id="@+id/island_card"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginStart="8dp"
+                android:gravity="center"
+                android:paddingHorizontal="15dp"
+                android:singleLine="true"
+                android:text="@string/island_card_open"
                 android:textColor="#FFF0DEE0"
                 android:textSize="14sp" />
         </LinearLayout>
