@@ -77,6 +77,13 @@ public class IslandSettings extends SettingsPreferenceFragment {
     private static final String RING_STYLE = "rr_island_battery_ring_style";
     private static final String RING_WIDTH = "rr_island_battery_ring_width";
     private static final String RING_GAP = "rr_island_battery_ring_gap";
+    private static final String TEXT_FOLLOW_QS = "rr_island_text_follow_qs";
+    private static final String TEXT_PRIMARY = "rr_island_text_primary";
+    private static final String TEXT_SECONDARY = "rr_island_text_secondary";
+    private static final String TEXT_TIMER = "rr_island_text_timer";
+    private static final String TEXT_CHARGING = "rr_island_text_charging";
+    private static final String QS_TEXT_PRIMARY = "rr_qs_text_primary";
+    private static final String QS_TEXT_SECONDARY = "rr_qs_text_secondary";
     private static final String[] RING_OPTIONS = {RING_STYLE, RING_WIDTH, RING_GAP};
     private static final String[] STAGE_KEYS = {
             ENABLED, LOOK, RIM, DUO, STACK_SWIPE, KEEP_EXPANDED, PRESS_STRETCH,
@@ -85,7 +92,9 @@ public class IslandSettings extends SettingsPreferenceFragment {
             SURFACE, RIM_STRENGTH, SWEEP_GLOW, SWEEP_COLOR, SWEEP_STYLE,
             RING, RING_STYLE, RING_WIDTH, RING_GAP,
             BARS, SPECTRUM_STYLE, SPECTRUM_COLOR, FEEL, ALBUM_TINT,
-            CARD_SPECTRUM, CARD_APP, QUEUE, DISMISS_STYLE};
+            CARD_SPECTRUM, CARD_APP, QUEUE, DISMISS_STYLE,
+            TEXT_FOLLOW_QS, TEXT_PRIMARY, TEXT_SECONDARY, TEXT_TIMER, TEXT_CHARGING,
+            QS_TEXT_PRIMARY, QS_TEXT_SECONDARY};
     private static final Set<String> MUSIC_KEYS =
             Set.of(CALM_BARS, BARS, SPECTRUM_STYLE, SPECTRUM_COLOR, CARD_SPECTRUM, QUEUE);
     /** The sample menu's first id, for all of them; each sample follows in order. */
@@ -371,6 +380,10 @@ public class IslandSettings extends SettingsPreferenceFragment {
         mPreview.setRim(mLook.getRim());
         mPreview.setSurface(surface);
         mPreview.setAlbumTint(get(ALBUM_TINT, 0) != 0);
+        final boolean followQs = get(TEXT_FOLLOW_QS, 0) != 0;
+        mPreview.setTextColors(get(followQs ? QS_TEXT_PRIMARY : TEXT_PRIMARY, 0),
+                get(followQs ? QS_TEXT_SECONDARY : TEXT_SECONDARY, 0),
+                get(TEXT_TIMER, 0), get(TEXT_CHARGING, 0));
         mPreview.setRimStrength(get(RIM_STRENGTH, 100));
         mPreview.setSweepGlow(get(SWEEP_GLOW, 1) != 0);
         mPreview.setSweepColor(get(SWEEP_COLOR, 0));
