@@ -52,6 +52,7 @@ public class Spoofing extends SettingsPreferenceFragment implements
     private static final String PI_SNAPCHAT_SPOOF = "pi_snapchat_spoof";
     private static final String KEY_TENSOR_TARGETS = "tensor_targets_settings";
     private static final String KEY_RESET_DEFAULTS = "spoofing_reset_defaults";
+    private static final String WALLET_RESET_NONCE_KEY = "spoof_wallet_reset_nonce";
 
     private static final String PHOTOS_PACKAGE = "com.google.android.apps.photos";
     private static final String SNAPCHAT_PACKAGE = "com.snapchat.android";
@@ -217,6 +218,16 @@ public class Spoofing extends SettingsPreferenceFragment implements
     private void resetWalletAndRcs() {
         final Context ctx = getContext();
         if (ctx == null) return;
+        // Request an unconditional in-process clear of GMS's TapAndPay / Pay
+        // databases and prefs on its next startup before force-stopping GMS.
+        try {
+            ContentResolver cr = ctx.getContentResolver();
+            long prevNonce = Settings.Secure.getLong(cr, WALLET_RESET_NONCE_KEY, 0L);
+            long nextNonce = Math.max(Math.max(1L, System.currentTimeMillis()), prevNonce + 1L);
+            Settings.Secure.putLong(cr, WALLET_RESET_NONCE_KEY, nextNonce);
+        } catch (Exception e) {
+            Log.w(TAG, "Failed to schedule GMS TapAndPay state reset", e);
+        }
         forceStopPackages(ctx, WALLET_RCS_PACKAGES);
 
         final PackageManager pm = ctx.getPackageManager();
